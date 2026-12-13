@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_175953_d9c2ed",
-  "ts": "2026-12-13T17:59:53+00:00",
+  "id": "pkt_20261213_180145_291484",
+  "ts": "2026-12-13T18:01:45+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "1c37b702",
+  "h": "5286d0a6",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -57,7 +57,7 @@
         "t": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
         "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "PENDING",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
