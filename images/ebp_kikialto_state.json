@@ -1,13 +1,14 @@
 {
   "v": "EBP-N1",
-  "id": "pkt_20261213_145748_518d83",
-  "ts": "2026-12-13T14:57:48+00:00",
+  "proto": "1.2",
+  "id": "pkt_20261213_150200_8739e3",
+  "ts": "2026-12-13T15:02:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b4baecbc",
+  "h": "4053b62f",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -20,7 +21,7 @@
       {
         "id": "art_20261213_155240_d4d260",
         "t": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
-        "st": "PATREON_DRAFT_READY",
+        "st": "PATREON_LIVE",
         "dec": "NONE",
         "ms": "PENDING",
         "tt": null,
@@ -31,7 +32,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "https://www.patreon.com/u65968802/posts/178128329/edit",
+        "pu": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
         "sc": ""
       },
       {
