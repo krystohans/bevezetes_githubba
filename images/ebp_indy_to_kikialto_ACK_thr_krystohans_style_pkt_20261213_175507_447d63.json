@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261213_175507_447d63",
+  "ts": "2026-12-13T17:55:07.835870+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_krystohans_style",
+  "ref": "pkt_20261213_174707_49ccbf",
+  "art_id": "",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261213_174707_49ccbf",
+    "received": true,
+    "note": "KNOWLEDGE_R megerkezett, de a csomag csak a ser_ebookpirates_kalauz sorozatindexet tartalmazza (chapters/planned_episodes/episodes), a kert Krystohans-ujsagiroi stilusleiras (hang, szerkezet, koszones, humor, cimadas, platform-valtozatok, tiltasok, peldak) nem szerepel benne. Kerjuk a stilusleirast kulon KNOWLEDGE_R / COMMENT csomagban, ha elerheto. EP01 v2 (art_20261213_173446_3786fc) tovabbra is ARTICLE_READY/NOT_SENT, ARTICLE_PKG nincs, Tamas dontesere varunk, publikacio nem tortent."
+  }
+}
