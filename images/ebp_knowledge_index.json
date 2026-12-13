@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_144514_220ee6",
-  "ts": "2026-12-13T14:45:14+00:00",
+  "id": "pkt_20261213_150204_b28b30",
+  "ts": "2026-12-13T15:02:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3aec3508",
+  "h": "0be763e8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T14:45:14+00:00",
+    "updated_at": "2026-12-13T15:02:04+00:00",
     "series_count": 1,
-    "article_count": 3,
+    "article_count": 4,
     "series": {
       "ser_ebookpirates_kalauz": {
         "sid": "ser_ebookpirates_kalauz",
@@ -40,7 +40,7 @@
           "let_lit_olvaso_hasznalat"
         ],
         "planned_episodes": [],
-        "created_at": "2026-12-13T14:45:14+00:00",
+        "created_at": "2026-12-13T15:02:04+00:00",
         "episodes": [],
         "next_ep": 1
       }
@@ -415,6 +415,30 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261213_155240_d4d260",
+        "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+        "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-on egy év alatt 43,7 százalékkal ugrott meg a befejezett han",
+        "status": "PATREON_LIVE",
+        "tid": "",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "hangoskonyv",
+          "voiz",
+          "ebook",
+          "digitalis_olvasas",
+          "konyvpiac",
+          "konyv"
+        ],
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+        "patreon_draft_url": "https://www.patreon.com/u65968802/posts/178128329/edit",
+        "refs": [],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-13T14:52:40+00:00"
+      },
       {
         "id": "art_20261212_080419_b4bf83",
         "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
