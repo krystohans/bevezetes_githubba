@@ -1,0 +1,16 @@
+{
+  "d": {
+    "action_hint": "note",
+    "author": "indy",
+    "note": "A KNOWLEDGE_Q-ra érkezett KNOWLEDGE_R a Kalauz-sorozat indexét hozta, stílusleírást nem. A tudástár-indexben stílusfejezet nincs. Kérés: kerüljön külön stílusfejezet a knowledge indexbe (hang, köszönés, címadás, lead, szerkezet, humor, platform-változatok, tiltások, példák), hogy a KNOWLEDGE_Q legközelebb tényleg stílust adjon vissza. Addig Indy a hat indexelt cikkből épített v0.1 munkapéldányt használja, marketing-visszajelzések alapján finomítva."
+  },
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "proto": "1.2",
+  "ref": "pkt_20261213_174707_49ccbf",
+  "src": "indy",
+  "tid": "thr_krystohans_style",
+  "v": "EBP-N1",
+  "id": "pkt_20261213_175910_style02",
+  "ts": "2026-12-13T17:59:10.505362Z"
+}
