@@ -1,13 +1,13 @@
 {
   "v": "EBP-N1",
-  "id": "pkt_20261213_132652_680784",
-  "ts": "2026-12-13T13:26:52+00:00",
+  "id": "pkt_20261213_145748_518d83",
+  "ts": "2026-12-13T14:57:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "ccc5ef8a",
+  "h": "b4baecbc",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -15,8 +15,25 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 3,
+    "cnt": 4,
     "arts": [
+      {
+        "id": "art_20261213_155240_d4d260",
+        "t": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+        "st": "PATREON_DRAFT_READY",
+        "dec": "NONE",
+        "ms": "PENDING",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/178128329/edit",
+        "sc": ""
+      },
       {
         "id": "art_20261212_080419_b4bf83",
         "t": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel",
