@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_155442_ec693c",
-  "ts": "2026-12-13T15:54:42+00:00",
+  "id": "pkt_20261213_162845_0bb6d9",
+  "ts": "2026-12-13T16:28:45+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9a600f43",
+  "h": "3e2b2b25",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T15:54:42+00:00",
+    "updated_at": "2026-12-13T16:28:45+00:00",
     "series_count": 1,
     "article_count": 5,
     "series": {
@@ -81,7 +81,7 @@
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "USER_VETOED"
           }
         ],
         "next_ep": 2
@@ -91,7 +91,7 @@
       {
         "num": 1,
         "chapter_id": "bevezetes_vilag",
-        "title": "Abrigó és a Betűk Tengere: A 16 Kanonikus Régió és Hebok Kulcsfigurái",
+        "title": "Abrigó és a Betűk Tengere: Ahol a könyveket nem írják, hanem halásszák",
         "keywords": [
           "Abrigó",
           "Betűk Tengere",
@@ -113,7 +113,7 @@
       {
         "num": 2,
         "chapter_id": "kezdo_lepesek_belepes",
-        "title": "Első lépések az eBookPirates-ben: 3D Terminál, Regisztráció és PIN-védelem",
+        "title": "Első lépések a fedélzetre: Érkezés Abrigó kapujában",
         "keywords": [
           "Terminál",
           "regisztráció",
@@ -134,7 +134,7 @@
       {
         "num": 3,
         "chapter_id": "tutorial_matrozkepzes",
-        "title": "A 3D Tutorial és az Akadálymentes Matrózképzés teljes menete",
+        "title": "Az első vitorlabontás: Zozó csónakja és a Matrózképzés kalandja",
         "keywords": [
           "Tutorial",
           "Zozó",
@@ -156,7 +156,7 @@
       {
         "num": 4,
         "chapter_id": "kikoto_3d_es_hivatalok",
-        "title": "Hebok 3D Kikötője, Barba Negra 5 Monitora és a Toborzóbarakk Rangszabályai",
+        "title": "Séta Hebok Kikötőjében: Barba Negra és a tengerészélet",
         "keywords": [
           "Hebok",
           "Barba Negra",
@@ -176,7 +176,7 @@
       {
         "num": 5,
         "chapter_id": "taverna_rozsaszin_gyongy",
-        "title": "Fogadó a Rózsaszín Gyöngyhöz: Szőke Rozmár, Bétázók Asztala és VIP Kártyaszoba",
+        "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
         "keywords": [
           "Taverna",
           "Rózsaszín Gyöngy",
@@ -195,7 +195,7 @@
       {
         "num": 6,
         "chapter_id": "fedelzet_flotta_hajonaplo",
-        "title": "A Fedélzet 8-Gombos Dokkoló Konzolja, Kihajózási Szabályok és a Hajónapló",
+        "title": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
         "keywords": [
           "Fedélzet",
           "dokkoló",
@@ -215,7 +215,7 @@
       {
         "num": 7,
         "chapter_id": "hajomuhely_hajoepites",
-        "title": "Holckopf és Fiai Hajóműhely: Javítás, Használt Piac és a 22 Hajótípus",
+        "title": "Fűrészpor és kátrány: Holckopf mester hajóműhelye",
         "keywords": [
           "Hajóműhely",
           "Holckopf",
@@ -235,7 +235,7 @@
       {
         "num": 8,
         "chapter_id": "minijatekok_hartyavadaszat_kocka",
-        "title": "Nyílt Tengeri Minijátékok: 3D Hártyavadászat, Dupla vagy Semmi és D100 Kockapróba",
+        "title": "Kincshalászat és szerencsekocka a nyílt tengeren",
         "keywords": [
           "Hártyavadászat",
           "Dupla vagy Semmi",
@@ -254,7 +254,7 @@
       {
         "num": 9,
         "chapter_id": "piac_es_ebank_penz_utja",
-        "title": "A Pénz Útja: Kalózpiac, eBankPirates (Loan Shark) és a 3-Csatornás Gazdaság",
+        "title": "Kalózpiac és eBank: Hogyan forog a kincs írók, terjesztők és játékosok között?",
         "keywords": [
           "Kalózpiac",
           "eBankPirates",
@@ -275,7 +275,7 @@
       {
         "num": 10,
         "chapter_id": "tekercsmester_masolomuhely",
-        "title": "Hártyától a Másolatig: Tekercspréselő Műhely, Másolóműhely és PNG Tekercsek",
+        "title": "A hártyától a kódexig: A Tekercsmester és a Másolóműhely titkai",
         "keywords": [
           "Tekercsmester",
           "Másolóműhely",
@@ -293,7 +293,7 @@
       {
         "num": 11,
         "chapter_id": "felhokolostor_papat_monkok",
-        "title": "A Felhőkolostor 5.0: Papát AI, Anonymus, Gyűjteményes Kötetek és a Monk Hierarchia",
+        "title": "Fent a felhők fölött: A Felhőkolostor és a szerzők útja a közönséghez",
         "keywords": [
           "Felhőkolostor",
           "Papát",
@@ -314,7 +314,7 @@
       {
         "num": 12,
         "chapter_id": "konyvszentely_paideia_letkristaly",
-        "title": "Paideia Könyvszentélye: Főoltár, 10%/1% Jutaléklánc, Áldozati Kút és 2. Út",
+        "title": "Paideia Könyvszentélye: Amikor az olvasó és a terjesztő is részesül a sikerből",
         "keywords": [
           "Könyvszentély",
           "Paideia",
@@ -334,7 +334,7 @@
       {
         "num": 13,
         "chapter_id": "konyvtar_kincsek_kryst_vault",
-        "title": "Könyvtárszoba, Kincses Leltár és a Kryst Vault SQL + 3D Hologram Konzol",
+        "title": "A Könyvtárszoba csendje és a Kincses Leltár kincsei",
         "keywords": [
           "Könyvtárszoba",
           "Kincses Leltár",
@@ -353,7 +353,7 @@
       {
         "num": 14,
         "chapter_id": "konyv_utja_kryst_p2p_nft",
-        "title": "A Krystálykönyv Teljes Útja és a Böngészős P2P / OPFS / NFT Vault Működése",
+        "title": "Kézből kézbe a Betűk Tengerén: A Krystálykönyv szabad útja",
         "keywords": [
           "Krystálykönyv",
           "vízjel",
@@ -374,7 +374,7 @@
       {
         "num": 15,
         "chapter_id": "jatek_utja_rangok_profi_szintek",
-        "title": "A Játék Útja: Karrierív a Matróztól a Világteremtő Játékmesterig (8 Szint)",
+        "title": "Matrózból világteremtő: Mennyi minden válhat belőled Abrigón",
         "keywords": [
           "karrier",
           "ranglétra",
@@ -395,7 +395,7 @@
       {
         "num": 16,
         "chapter_id": "let_kryst_studio_hasznalat",
-        "title": "LET.kryst Szinkron Stúdió Használati Útmutató: 3 Arc, Hangklónozás és Felszentelés",
+        "title": "Amikor a könyv megszólal és megelevenedik: A LET.kryst Stúdió varázsa",
         "keywords": [
           "LET.kryst",
           "Stúdió",
@@ -417,7 +417,7 @@
       {
         "num": 17,
         "chapter_id": "kryst_terkepgenerator_hasznalat",
-        "title": "Kryst AI Térképgenerátor & Pecsétkovács: 7 Réteg, 666-os Törvény és Hibrid PNG",
+        "title": "Rajzolj saját szigeteket: Kalandozás a Térképgenerátorral",
         "keywords": [
           "Térképgenerátor",
           "666",
@@ -439,7 +439,7 @@
       {
         "num": 18,
         "chapter_id": "let_lit_olvaso_hasznalat",
-        "title": "LET-LIT Olvasó Használati Útmutató: 4 Szint, Zénia, OPFS Piper és Mapbook",
+        "title": "Bekuckózva a LET-LIT Olvasóval: Könyv, hang és térkép egy helyen",
         "keywords": [
           "LET-LIT",
           "Olvasó",
@@ -463,7 +463,7 @@
         "id": "art_20261213_165404_b014c9",
         "title": "eBookPirates Kalauz 1. rész: Abrigó világa, ahol a könyveket nem írják, hanem halásszák",
         "lead": "Kedves Olvtársak! Vitorlázzunk el Abrigó poszt-civilizációs világába, ahol a könyveket a tengerből halásszák ki, majd járjuk végig lépésről lépésre Hebok kalózszigetének minden fontos állomását, árfolyamát és mesterember",
-        "status": "ARTICLE_READY",
+        "status": "USER_VETOED",
         "tid": "thr_kalauz_ep01",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
