@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_171744_540f15",
-  "ts": "2026-12-13T17:17:44+00:00",
+  "id": "pkt_20261213_172526_c5522a",
+  "ts": "2026-12-13T17:25:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5d2a151e",
+  "h": "b1df8ed7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T17:17:44+00:00",
+    "updated_at": "2026-12-13T17:25:26+00:00",
     "series_count": 1,
     "article_count": 6,
     "series": {
@@ -75,6 +75,15 @@
         "updated_at": "2026-12-13T16:55:41+00:00",
         "episodes": [
           {
+            "art_id": "art_20261213_165404_b014c9",
+            "ep": 1,
+            "title": "eBookPirates Kalauz 1. rész: Abrigó világa, ahol a könyveket nem írják, hanem halásszák",
+            "chapter_id": "bevezetes_vilag",
+            "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+            "url": "",
+            "status": "USER_VETOED"
+          },
+          {
             "art_id": "art_20261213_173446_3786fc",
             "ep": 1,
             "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
@@ -110,9 +119,10 @@
           "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája"
         ],
         "covered_articles": [
-          "art_20261213_173446_3786fc"
+          "art_20261213_173446_3786fc",
+          "art_20261213_165404_b014c9"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 2,
