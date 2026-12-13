@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_164632_9d5545",
-  "ts": "2026-12-13T16:46:32+00:00",
+  "id": "pkt_20261213_165544_9d7ad3",
+  "ts": "2026-12-13T16:55:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d9e6495e",
+  "h": "6a4ee745",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T16:46:32+00:00",
+    "updated_at": "2026-12-13T16:55:44+00:00",
     "series_count": 1,
     "article_count": 6,
     "series": {
@@ -48,7 +48,7 @@
           {
             "ep": 2,
             "chapter_id": "bevezetes_vilag",
-            "subtopic": "A hajózás és a kikötővárosok kialakulása Abrigón (Sárkánygerinc, vízi utak és tengeri kapuk)"
+            "subtopic": "1.5. Abrigó Krónikája: A Mítoszoktól a Hajózás, a Kikötővárosok és a Kalózok Évszázadáig"
           },
           {
             "ep": 3,
@@ -72,7 +72,7 @@
           }
         ],
         "created_at": "2026-12-13T15:53:12+00:00",
-        "updated_at": "2026-12-13T16:46:28+00:00",
+        "updated_at": "2026-12-13T16:55:41+00:00",
         "episodes": [
           {
             "art_id": "art_20261213_173446_3786fc",
@@ -103,7 +103,11 @@
         "subtopics": [
           "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
           "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-          "1.3. Hebok: A Kalózsziget Fő Helyszínei és Kulcs NJK-i"
+          "1.3. Hebok: A Kalózsziget Fő Helyszínei és Kulcs NJK-i",
+          "1.4. A Világ Rejtett Eredete: A Hold-Tokamak Projekt („Amiről csak suttognak”)",
+          "1.5. Abrigó Krónikája: A Mítoszoktól a Hajózás, a Kikötővárosok és a Kalózok Évszázadáig",
+          "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
+          "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája"
         ],
         "covered_articles": [
           "art_20261213_173446_3786fc"
