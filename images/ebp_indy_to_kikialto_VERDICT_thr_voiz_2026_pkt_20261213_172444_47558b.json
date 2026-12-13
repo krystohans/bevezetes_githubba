@@ -1,0 +1,27 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261213_172444_47558b",
+  "ts": "2026-12-13T17:24:44.718092+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_voiz_2026",
+  "ref": "pkt_20261213_150156_723836",
+  "art_id": "art_20261213_155240_d4d260",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "SOCIAL_SHARED",
+    "art_id": "art_20261213_155240_d4d260",
+    "note": "VOIZ ARTICLE_PKG feldolgozva, duplikacio nelkul megosztva minden csatornan. Patreon Free elo link a csomagbol hasznalva.",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30029483293335944/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7718804644419489046",
+      "x": "https://x.com/Krystohans/status/2132129360568078502",
+      "threads": "@krystohans",
+      "instagram": "@krystohans"
+    }
+  }
+}
