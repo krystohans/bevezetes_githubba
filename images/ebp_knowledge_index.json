@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_174714_fee2eb",
-  "ts": "2026-12-13T17:47:14+00:00",
+  "id": "pkt_20261213_175538_0836e6",
+  "ts": "2026-12-13T17:55:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5cc5f6a6",
+  "h": "5f70e45a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T17:47:14+00:00",
+    "updated_at": "2026-12-13T17:55:38+00:00",
     "series_count": 1,
     "article_count": 6,
     "series": {
