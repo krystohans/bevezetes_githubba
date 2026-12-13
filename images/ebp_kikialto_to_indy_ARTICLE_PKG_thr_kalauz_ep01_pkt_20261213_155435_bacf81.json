@@ -1,0 +1,69 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261213_155435_bacf81",
+  "ts": "2026-12-13T15:54:35+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep01",
+  "ref": "",
+  "h": "1c8642b3",
+  "d": {
+    "id": "art_20261213_165404_b014c9",
+    "title": "eBookPirates Kalauz 1. rész: Abrigó világa, ahol a könyveket nem írják, hanem halásszák",
+    "lead": "Kedves Olvtársak! Vitorlázzunk el Abrigó poszt-civilizációs világába, ahol a könyveket a tengerből halásszák ki, majd járjuk végig lépésről lépésre Hebok kalózszigetének minden fontos állomását, árfolyamát és mesteremberét.",
+    "mood": "benedek_meerwolf",
+    "chars": 5294,
+    "article_markdown": "Kedves Olvtársak! Vitorlázzunk el Abrigó poszt-civilizációs világába, ahol a könyveket a tengerből halásszák ki, majd járjuk végig lépésről lépésre Hebok kalózszigetének minden fontos állomását, árfolyamát és mesteremberét.\n\nKedves Olvtársak! Vitorlázzunk el ma együtt Abrigó poszt-civilizációs világába, ahol a történeteket nem tinta szüli, hanem a tengerből halásszák ki őket. Első kalauzunkban megismerkedtek a let őselemével, a tizenhat kanonikus régióval, valamint Hebok kalózszigetének minden fontos műhelyével és szabályával a kezdő kikötéstől a profi könyvszentelésig.\n\n## Ahol a könyveket halásszák: a let és a Betűk Tengere\n\nHallgassátok csak, Olvtársak, milyen csodás rendje van ennek az öreg Föld árnyékában, kéken sugárzó Hold alatt létező világnak! Abrigó tengereiben és északi jégmezőiben egy különleges információs őselem, a **let** (letpor, kristályos formában **letkristály**) kering. A szélvédett öblökben a **kohéziós erő** finom **lethártyákat** sző a lebegő letporból; ezekről a kihalászott és érlelt hártyákról rajzolódnak ki idővel az értelmes szövegek és krónikák.\n\nHogy mi hívta életre mindezt? A Szívmágusok és Könyvszentélyek szerint egy sarkvidéki jégpáncél alatt nyugvó **világteremtő kristálykönyv**, míg a keleti **Tu-a-ni Birodalom** tudósai mélyjég-bányászattal termelik ki a múlt és jövő lenyomatait őrző letkristályokat. Mivel a kontinenst kettészelő **Sárkánygerinc-hegységen** szárazföldön szinte lehetetlen átkelni, a gőzgépekkel hajtott hajók és könyvkalózok korában minden áru és kézirat a vízen mozog – főként az antigravitációs anomáliákkal teli **Cultur-óceán** megszelídült beltengerén, a **Letter-tengeren** (a Betűk Tengerén).\n\n## A 16 kanonikus régió és a világkoordináta-háló\n\nA Kryst Térképgenerátor (**K.06**) és az Abrigó Világfejlesztő Szkriptórium egy egységes, **1408×768**-as koordinátatérben tartja nyilván Abrigó (`REG-0000-ABRIGO`) **16 kanonikus régióját**:\n- Északon és a középső válaszfalon húzódik **Az Örök Fagy Koronája** (`fagyvidek`), **A Suttogó Fjordok** (`suttogo_fjordok`) és **A Sárkánygerinc-hegység** (`sarkanygerinc`).\n- Keleten feszül egymásnak **A Tu-a-ni Birodalom** (`tuani`), **A Keleti Királyságok Síkja** (`kiralysikok`), **A Királyok Dombjai** (`kiralydombok`), **Az Óvó Erdő** (`ovo_erdo`) és **A Zsáner-tenger** (`lektur_tenger`).\n- Nyugaton és délen **Aria Szívföldje** (`aria_szivfoldje`), **A Viharpart / Viharportál** (`viharpart`), **A Katarakbis Medencéje** (`katarakbis`), **A Deltavidék** (`deltavidek`), **Az Agave Szigetbirodalom** (`agave`), **A Letter-tenger** (`letter_tenger`), **A Yogga-szigetek** (`yogga`) és **A Cultur-óceán** (`cultur_ocean`) zárja a kört. A Yogga-szigetek déli zátonyai mögött bújik meg a 3D FPS-ben bejárható **Hebok-öböl** – a következő epizódban mind a 16 régiót tüzetesen is bemutatjuk!\n\n## Lépésről lépésre Hebok szigetén: a kezdőtől a profi szintig\n\n**1. Kezdés a Kikötőben és a Hajóműhelyben (`kikoto_oldal`, `hajomuhely_oldal`):** Első utatok **Barba Negra** kikötőmesterhez vezessen: nála történik a kauciós hajóbérlés, a **Térképraktár** (**30 Kr**), a név- és jelszóátírás (**50 Kr**), a könyvmustra, valamint a kötelező kifutási ellenőrzés (**HP >= 2**). Ha csónakotok **< 2 HP** alá sérül, **Holckopf Mester** vontatja be a **Hajóműhelybe**, ahol **100 Kr/HP** áron javít, **110/100 Kr/HP** áron ad-vesz használt hajót, és **150 Kr/HP**-ért épít újat.\n\n**2. Halászat és préselés (`tekercsmester_oldal`):** A Letter-tengerből kihalászott nyers hártyákat a **Tekercsmester** **30 db → 1 Kr** áron váltja be, vagy **10 Kr + 30 hártya** ellenében préseli tekerccsé (tekercs-adásvétel: **11 / 10 Kr**), és nála áll az **Összefűző Katedra** is.\n\n**3. Taverna, Piac és Bank (`taverna_oldal`, `piac_oldal`, `bank_oldal`):** A *Fogadó a Rózsaszín Gyöngyhöz* (melyről korábban már külön is meséltünk) pultjánál **Szőke Rozmár** vár **1/2/5 Kr**-es itallappal, küldetésekkel és pult alatti bétaolvasói kéziratokkal, a kandallónál pedig **Madam Raven** könyvügynök szemléz. A Kalózpiacon **Hortenzi Mama** tart rendet, az **eBankPirates** pultjánál pedig **Loan Shark** intézi a **1:100** arányú Tálentum→Kredit váltást, a P2P átutalást és a **20% kamatú** hiteleket (**100→120**, **500→600 Kr**).\n\n**4. Profi tippek: Másolóműhely, Felhőkolostor és Könyvszentély (`masolatok_oldal`, `felhokolostor_oldal`, `konyvszentely_oldal`):** A **Másolóműhely & Szkriptórium** termében **Atlasz Mester** kezeli a 4 térkép-utat és a **Térképész próbát** (**350 Kr** vs. **2500 Kr**), s itt segít a **Játékmester** is. A **Felhőkolostorban** **Anonymus Testvér** és **Szkriptor Testvér** kísér a **0. lépéses** világ-beágyazódásnál (**30 Kr**-es PNG tekercs), a **Szkriptórium Mester** **50 Kalózkreditért** bérelhető AI alkotótárs, **Univer Testvér** pedig a READ-ONLY **Művek Univerzuma** 5-szintű tudástárába vezet be. A művekről **Nagytiszteletű Papát** (**Zoli papa** és **AI Papát**) dönt, míg az elutasított kéziratok és a **Szeméthalom** (**OPFS Monk Lemez**) felett **Nagytiszteletű Antipát** (**Maggoth**) őrködik. Végül a **Könyvszentélyben** **Paideia Papnője** a **Főoltáron** szentel könyvet, **1 db → 1 Tálentum** áron vesz letkristályt, és az **5 Tálentumos** egyedi példányszerkesztő (`LET.kryst`) mentora.\n\nÍgy válik hát a partra vetett hártyából élő, szentelt könyv Abrigó vizein – tartsatok velünk a folytatásban is, Olvtársak!\n\n### Kapcsolódó olvasmányok\n- [Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true)\n- [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n\nForrás: A cikkhez generált eBookPirates témakép – Abrigó, a Betűk Tengere és Hebok világa (Kézikönyv: bevezetes_vilag / témakép-hivatkozás)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261213_165404_b014c9_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Elindult az eBookPirates Kalauz-sorozatunk! Az első részben bemutatjuk Abrigó világát, ahol a könyveket a letből és lethártyákból halásszák ki, és lépésről lépésre végigvesszük Hebok szigetének minden állomását Barba Negrától Paideia Papnőjéig – pontos Kredit- és Tálentum-árakkal. Ti melyik műhelybe látogatnátok el először? Olvassátok el itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Elindult az eBookPirates Kalauz-sorozatunk! Az első részben bemutatjuk Abrigó világát, ahol a könyveket a letből és lethártyákból halásszák ki, és lépésről lépésre végigvesszük Hebok szigetének minden állomását Barba Negrától Paideia Papnőjéig – pontos Kredit- és Tálentum-árakkal. Ti melyik műhelybe látogatnátok el először? Olvassátok el itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Megjelent az eBookPirates Kalauz 1. része! Ismerjétek meg Abrigó 16 kanonikus régióját, a letkristályok titkát és Hebok kalózszigetének teljes használati útmutatóját a kikötőtől a Felhőkolostorig.",
+      "fb_first_comment": "A teljes kalauz pontos árakkal, NJK-kal és profi tippekkel itt olvasható: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Ahol a könyveket nem írják, hanem halásszák! 🏴‍☠️📖 Megérkezett az eBookPirates Kalauz 1. része: Abrigó világa, a 16 kanonikus régió és Hebok szigetének teljes lépésről lépésre útmutatója a linkben (Patreon)! #ebook #konyv #digitalis_olvasas #ebookpirates #abrigo #hebok #konyvkaloz",
+      "threads": "Olvtársak, indul az eBookPirates Kalauz! Az 1. részben Abrigó világát, a let és a kohézió szerepét, valamint Hebok minden műhelyét és árfolyamát mutatjuk be lépésről lépésre. Részletek: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "eBookPirates Kalauz 1. rész: Abrigó világa, a 16 régió és Hebok szigetének pontos, lépésről lépésre útmutatója árakkal és NJK-kal. Olvtársak, vitorlát fel! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "eBookPirates Kalauz 1. rész: Abrigó világa, a let és Hebok szigetének teljes útmutatója Barba Negrától a Felhőkolostorig! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261213_165404_b014c9",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 1,
+    "chapter_id": "bevezetes_vilag",
+    "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+    "prev_art_id": "",
+    "prev_url": "",
+    "next_hint": "2. rész: Abrigó 16 hivatalos kanonikus régiója és a világkoordináta-háló"
+  },
+  "refs": [
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_075626_86403d",
+      "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+      "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+      "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
