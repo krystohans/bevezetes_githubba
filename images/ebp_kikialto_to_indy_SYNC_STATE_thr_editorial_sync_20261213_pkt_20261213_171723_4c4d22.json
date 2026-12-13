@@ -1,0 +1,54 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261213_171723_4c4d22",
+  "ts": "2026-12-13T17:17:23+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "SYNC_STATE",
+  "tid": "thr_editorial_sync_20261213",
+  "ref": "",
+  "h": "4114a8eb",
+  "d": {
+    "event": "EDITORIAL_AND_CANON_ALIGNMENT",
+    "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
+    "editorial_philosophy": [
+      "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
+      "Ez nem gyorsulási verseny: rengeteg időnk van heteken át kibontani a világot és a lehetőségeket — egy cikk csak egyetlen élvezetes szeletet, jelenetet vagy élményt mutasson meg.",
+      "A cikkek célja, hogy az emberek AKARJANAK itt játszani, olvasni, írni, beszélgetni és időt tölteni: közvetítsék a könnyed kikapcsolódás, a kaland és a jó társaság ígéretét.",
+      "Emberközpontú hangnem: mutasd meg a konkrét lehetőségeket és élményeket — mit nyer itt az olvasó, a játékos, a terjesztő vagy az író — ne száraz szabályzatként, hanem hívogató lehetőségként.",
+      "Tilos a fejlesztői, gépi zsargon (fájlnevek, HTML/JS nevek, kódnevek, nyers táblázatok, felsorolás-halmok) a cikk szövegében.",
+      "Hipertext-szövés: amikor csak adódik korábbi élő cikk, fűzd vissza természetes, barátságos utalással és linkkel, és hagyj nyitva csábító mellékszálakat későbbi írásoknak.",
+      "Minden adat, helyszín, árfolyam és szabály maradjon 100%-ban hű a valós projekthez, de szellős, könnyed bekezdésekben, legfeljebb 2-3 jól elhelyezett részletet beleszőve."
+    ],
+    "audience_promises": {
+      "olvasok": "Különleges, hanggal és térképpel életre kelő olvasási élmény, jó történetek, barátságos olvasóközösség.",
+      "jatekosok": "Könnyed kikapcsolódás, egybefüggő és véget nem érő tengeri-léghajós kalandok, értékes kapcsolatok a fedélzeten és a tavernában.",
+      "irok": "Saját hanggal és látványvilággal feldobott megjelenés, valódi olvasói visszajelzések, jutalékos és jövedelmező kiadói út.",
+      "terjesztok": "Kincskeresés, kézirat-halászat, saját példányok és térképek kereskedelme, játékpénz- és jutalékkereseti lehetőségek."
+    },
+    "world_canon_rules": {
+      "moon_sun_rule": "A távoli jövőben a Föld régen hátrahagyta a Napot. Abrigón a felemelkedő kék fényű Hold adja a világosságot ('nappal'), és az este akkor száll le, amikor a Hold eltűnik a látóhatáron. A 'nappal' és 'holdvilág' szavak eredeti Naphoz kötött jelentése az évmilliók ködébe veszett.",
+      "lunar_tokamak_secret": "A 60 km mély holdi fúziós Tokamak, a Jupiter-parittya, a Sötét Energia Pajzs és az antigravitációs félteke kristálymemória-kísérlete (a let eredete) a háttérkánon része — olvasói cikkekben finoman, 'amiről csak suttognak' stílusban adagoljuk, ne rántsuk le egyszerre a leplet."
+    },
+    "series_status": {
+      "sid": "ser_ebookpirates_kalauz",
+      "vetoed_articles": [
+        "art_20261213_165404_b014c9"
+      ],
+      "ep01_ready_awaiting_user_patreon": {
+        "art_id": "art_20261213_173446_3786fc",
+        "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+        "status": "ARTICLE_READY"
+      },
+      "ep02_planned": {
+        "ep": 2,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.5. Abrigó Krónikája: A Mítoszoktól a Hajózás, a Kikötővárosok és a Kalózok Évszázadáig",
+        "focus": "Hajózás és kikötővárosok kialakulása Abrigón"
+      },
+      "rss_news_rule": "Közbejövő Google Alerts RSS e-book hírek bátran mehetnek köztes posztként, eltérő hangulatban.",
+      "housekeeping_rule": "Kikiáltó időszakosan takarítja a lezárt/vétózott csomagokat az images/ mappából."
+    }
+  }
+}
