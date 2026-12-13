@@ -1,0 +1,73 @@
+{
+  "v": "EBP-N1",
+  "id": "pkt_20261213_132652_680784",
+  "ts": "2026-12-13T13:26:52+00:00",
+  "src": "kikialto",
+  "dst": "all",
+  "op": "SYNC_STATE",
+  "tid": "",
+  "ref": "",
+  "h": "ccc5ef8a",
+  "d": {
+    "auto_pub": false,
+    "tt_handle": "krystohans",
+    "social_pfs": [
+      "fb_page",
+      "bluesky"
+    ],
+    "cnt": 3,
+    "arts": [
+      {
+        "id": "art_20261212_080419_b4bf83",
+        "t": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "PENDING",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+        "sc": "2026-12-12T11:04:19+00:00"
+      },
+      {
+        "id": "art_20261212_075626_86403d",
+        "t": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fo",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "NOT_SENT",
+        "tt": "ERROR",
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+        "sc": "2026-12-12T10:56:26+00:00"
+      },
+      {
+        "id": "art_20261211_225116_2bc1b9",
+        "t": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itth",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "PENDING",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+        "sc": "2026-12-12T01:51:16+00:00"
+      }
+    ]
+  }
+}
