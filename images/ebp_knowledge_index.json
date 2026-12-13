@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_180150_42dc51",
-  "ts": "2026-12-13T18:01:50+00:00",
+  "id": "pkt_20261213_182511_612c05",
+  "ts": "2026-12-13T18:25:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "077fcbe0",
+  "h": "339e0d19",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T18:01:49+00:00",
+    "updated_at": "2026-12-13T18:25:11+00:00",
     "series_count": 1,
     "article_count": 6,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul bölcsessége az egyetlen erényAz igaz vezető ezért kiemelkedettNyomán a kiemelkedés útját követőkDöntései a Ram megnyilatkozásaiTettei a legfőbb értelem szerintiekLépései a legvégső cél felé visznekÍgy vezeti ő a követőket.\n\n---\n\n[Olmudreg_hu.docx]\nA lassan öregedő délutánban aztán újabb különös hangra figyeltek fel. Trillázó füttyögések, madárhanghoz hasonlók közeledtek feléjük.\n\n---\n\n[Kopott dicsfény lektorált.rtf]\nhogy ajtó, vagy ablak egyáltalán nem nyílott innen sehová. A mennyezet díszítőmintái közé rejtett apró légrések pedig még egy rovarnak is csak üggyel-bajjal szolgálhattak kijáratként."
+        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\nGyilkos lett. Még nem tudta beleélni magát a ténybe, de érezte, hogy kívülről szemlélve nagyon rosszul fest a helyzete. Először is: előnyt kell nyernie! Gyors pillantást vetett az alkarján hordott kijelzőjére, ami még most is hűségesen mutatta siklója követőjelét. Lekapcsolta, megnézte az időt, majd gyorsan kikalkulálta, hogy ha a törvényszolgák is rájöttek, melyik járművet kell követniük, akkor bármelyik pillanatban befuthatnak ide. Nem késlekedett hát tovább, hanem amit elbírt, felkapott a csomagokból, és futva indult a siklója felé. Aztán megtorpant. Az ő siklóját hamar le tudják nyomozni; ha ezzel menekül, bármikor lekapcsolhatják. A kis teherszállító, amire hirtelen felpattant az üldözéshez, alkalmatlan egy hosszabb távú utazásra. Maradt a szürke sikló. Szerencsére nyitva találta, láthatóan Louis sem akart sokáig itt maradni. A csomagok bedobálása után már csak apróságokért ment vis\n\n---\n\n[Olmudreg_hu.docx]\nOlmud, akit legalább annyira arcul ütött a felismerés, mint a lányt, hitetlenkedve nézett a többiekre. Azok azonban mind Húhózt nézték, ki gúnyosan, ki mérgelődve annak értetlenségén.\n\n---\n\n[feltoltesek1.docx]\n\"A lélek súlya\" - hirdette mindkét szekta teljes meggyőződéssel, és Péter torkában keserű harag gyűlt, bármelyik eszme képviselőjével is hozta össze a sors."
       }
     },
     "series": {
