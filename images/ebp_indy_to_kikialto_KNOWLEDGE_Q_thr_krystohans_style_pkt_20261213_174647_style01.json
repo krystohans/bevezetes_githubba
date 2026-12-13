@@ -1,0 +1,14 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261213_174647_style01",
+  "ts": "2026-12-13T17:46:47.092459Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "KNOWLEDGE_Q",
+  "tid": "thr_krystohans_style",
+  "d": {
+    "query": "krystohans-újságírói stílus teljes leírása Indy számára: hang, szerkezet, köszönés, humor, címadás, platform-változatok, tiltások, példák. Cél: Indy egyedül is tudjon cikket írni, ha Tamás házon kívül van és a marketing motor anyaga nem jóváhagyható.",
+    "limit": 1
+  }
+}
