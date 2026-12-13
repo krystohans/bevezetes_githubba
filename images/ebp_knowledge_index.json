@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_162845_0bb6d9",
-  "ts": "2026-12-13T16:28:45+00:00",
+  "id": "pkt_20261213_164632_9d5545",
+  "ts": "2026-12-13T16:46:32+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3e2b2b25",
+  "h": "d9e6495e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T16:28:45+00:00",
+    "updated_at": "2026-12-13T16:46:32+00:00",
     "series_count": 1,
-    "article_count": 5,
+    "article_count": 6,
     "series": {
       "ser_ebookpirates_kalauz": {
         "sid": "ser_ebookpirates_kalauz",
@@ -48,7 +48,7 @@
           {
             "ep": 2,
             "chapter_id": "bevezetes_vilag",
-            "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója és Hebok kulcsfigurái"
+            "subtopic": "A hajózás és a kikötővárosok kialakulása Abrigón (Sárkánygerinc, vízi utak és tengeri kapuk)"
           },
           {
             "ep": 3,
@@ -72,16 +72,16 @@
           }
         ],
         "created_at": "2026-12-13T15:53:12+00:00",
-        "updated_at": "2026-12-13T15:53:12+00:00",
+        "updated_at": "2026-12-13T16:46:28+00:00",
         "episodes": [
           {
-            "art_id": "art_20261213_165404_b014c9",
+            "art_id": "art_20261213_173446_3786fc",
             "ep": 1,
-            "title": "eBookPirates Kalauz 1. rész: Abrigó világa, ahol a könyveket nem írják, hanem halásszák",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
             "url": "",
-            "status": "USER_VETOED"
+            "status": "ARTICLE_READY"
           }
         ],
         "next_ep": 2
@@ -106,7 +106,7 @@
           "1.3. Hebok: A Kalózsziget Fő Helyszínei és Kulcs NJK-i"
         ],
         "covered_articles": [
-          "art_20261213_165404_b014c9"
+          "art_20261213_173446_3786fc"
         ],
         "covered_count": 1
       },
@@ -459,6 +459,59 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261213_173446_3786fc",
+        "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+        "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt Abrigó varázslatos partjaira, ahol az olvasás, az írás és a k",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep01_v2",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 1,
+          "chapter_id": "bevezetes_vilag",
+          "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+          "prev_art_id": "",
+          "prev_url": "",
+          "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+        },
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "tags": [
+          "ebookpirates",
+          "abrigo",
+          "digitalis_olvasas",
+          "tortenetmeseles",
+          "kalandjatek"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "refs": [
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-13T16:34:46+00:00"
+      },
       {
         "id": "art_20261213_165404_b014c9",
         "title": "eBookPirates Kalauz 1. rész: Abrigó világa, ahol a könyveket nem írják, hanem halásszák",
