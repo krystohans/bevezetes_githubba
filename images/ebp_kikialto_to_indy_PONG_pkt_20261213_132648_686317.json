@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "id": "pkt_20261213_132648_686317",
+  "ts": "2026-12-13T13:26:48+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PONG",
+  "tid": "",
+  "ref": "gh_aa1ef79065",
+  "h": "98e07748",
+  "d": {
+    "ok": true,
+    "v": "EBP-N1",
+    "auto_pub": false
+  }
+}
