@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_155441_4d6251",
-  "ts": "2026-12-14T15:54:41+00:00",
+  "id": "pkt_20261214_164015_039c63",
+  "ts": "2026-12-14T16:40:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5eccc308",
+  "h": "831a638d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T15:54:41+00:00",
+    "updated_at": "2026-12-14T16:40:15+00:00",
     "series_count": 1,
-    "article_count": 14,
+    "article_count": 15,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nÉs az a szürkés szőrű, sárga szemű perzsa is egyetlen lompos ugrással mellette termett, végigcsiklandozta a hasát, mintegy felületesen figyelmeztetve, hogy a Való Világ követelései rá is vonatkoznak.\n\n---\n\n[Könyvhalászok-Ok3.docx]\n– Akivel végre beszélni tudtam, azt mondta, egyedül van az őrsön, szólnia kell az ünnepséget felügyelő kollégáknak. – Alex vett már részt a város legnagyobb mulatságán, amit minden évben a mukula betakarítása után tartottak. Az Első Sör Ünnepére még a távolabbi városokból is szívesen utaztak oda. –  Ki tudja, mikor érkeztek ki végül? Közben pedig tudtam, hogy Jonas a siklómmal lépett le, a kijelzőmön még az is megvolt, melyik irányba futott ki… aztán besántikált Karas, az is csak hörögni tudott, amikor meglátta anyámat meg nagyapámat abban a rengeteg vérben, én meg begőzöltem… leakasztottam azt a nyílköpőt, felugrottam az első járműre, ami ott volt, és meg sem álltam, amíg be nem értem azt a rohadékot."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA kislány mindezt kellően durcás arrccal mondta, mint aki mindenáron azt akarja, hogy el is higgyék neki amit mond. (Maya elmeséli az álmát, anyja kicsit furcsálja, de aztán arra gondol, hogy túl sok indián gyerek jár abba az óvodába. Minden esetre a dalocskától ihletet kap.)\n\n---\n\n[Kopott dicsfény lektorált.rtf]\nbként, mint egy-egy meredek lépcsősor. A kép élesen elüt a falon kívüli egyhangúságtól; minden ház más stílusban épült – ha követ stílust egyáltalán. Majd mindegyik büszkélkedhet kisebb-nagyobb toronnyal is,    a verse"
       }
     },
     "series": {
@@ -257,6 +257,16 @@
       }
     },
     "hypertext_graph": {
+      "H-06": {
+        "art_id": "art_20261214_173934_0c2093",
+        "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-07": {
         "art_id": "art_20261214_163803_cbb0b5",
         "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
@@ -819,6 +829,61 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261214_173934_0c2093",
+        "ref_code": "H-06",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+        "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték a nadrágokat. A Boox új aprósága, a Picco viszont bebizonyí",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_boox_s_picco_takes_t",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "ekonyv_olvaso",
+          "boox_picco",
+          "digitalis_olvasas",
+          "konyvmoly",
+          "kutyu"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "ref_code": "H-03",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "ref_code": "H-02",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T16:39:34+00:00"
+      },
       {
         "id": "art_20261214_163803_cbb0b5",
         "ref_code": "K-07",
