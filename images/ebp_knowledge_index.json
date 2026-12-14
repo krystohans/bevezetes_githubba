@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_182511_612c05",
-  "ts": "2026-12-13T18:25:11+00:00",
+  "id": "pkt_20261214_014341_463702",
+  "ts": "2026-12-14T01:43:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "339e0d19",
+  "h": "7ff46097",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-13T18:25:11+00:00",
+    "updated_at": "2026-12-14T01:43:41+00:00",
     "series_count": 1,
-    "article_count": 6,
+    "article_count": 10,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\nGyilkos lett. Még nem tudta beleélni magát a ténybe, de érezte, hogy kívülről szemlélve nagyon rosszul fest a helyzete. Először is: előnyt kell nyernie! Gyors pillantást vetett az alkarján hordott kijelzőjére, ami még most is hűségesen mutatta siklója követőjelét. Lekapcsolta, megnézte az időt, majd gyorsan kikalkulálta, hogy ha a törvényszolgák is rájöttek, melyik járművet kell követniük, akkor bármelyik pillanatban befuthatnak ide. Nem késlekedett hát tovább, hanem amit elbírt, felkapott a csomagokból, és futva indult a siklója felé. Aztán megtorpant. Az ő siklóját hamar le tudják nyomozni; ha ezzel menekül, bármikor lekapcsolhatják. A kis teherszállító, amire hirtelen felpattant az üldözéshez, alkalmatlan egy hosszabb távú utazásra. Maradt a szürke sikló. Szerencsére nyitva találta, láthatóan Louis sem akart sokáig itt maradni. A csomagok bedobálása után már csak apróságokért ment vis\n\n---\n\n[Olmudreg_hu.docx]\nOlmud, akit legalább annyira arcul ütött a felismerés, mint a lányt, hitetlenkedve nézett a többiekre. Azok azonban mind Húhózt nézték, ki gúnyosan, ki mérgelődve annak értetlenségén.\n\n---\n\n[feltoltesek1.docx]\n\"A lélek súlya\" - hirdette mindkét szekta teljes meggyőződéssel, és Péter torkában keserű harag gyűlt, bármelyik eszme képviselőjével is hozta össze a sors."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet.\n\n---\n\n[egi_haboru.docx]\n– Márpedig ez így nem maradhat – csapott a kormányra elkeseredve Siobhan. – Wanda biztosan nem enged haza ebben az állapotban, és tényleg bele fogunk hülyülni."
       }
     },
     "series": {
@@ -190,9 +190,45 @@
             "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261214_023948_e945d0",
+            "ep": 2,
+            "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+            "chapter_id": "bevezetes_vilag",
+            "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+            "url": "",
+            "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261214_024044_3693e8",
+            "ep": 3,
+            "title": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbarakk árnyékában",
+            "chapter_id": "kikoto_3d_es_hivatalok",
+            "subtopic": "kikötő és hivatalok",
+            "url": "",
+            "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261214_024150_b28d32",
+            "ep": 4,
+            "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+            "chapter_id": "kezdo_lepesek_belepes",
+            "subtopic": "belépés és regisztráció",
+            "url": "",
+            "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261214_024300_e8efc6",
+            "ep": 5,
+            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+            "chapter_id": "tutorial_matrozkepzes",
+            "subtopic": "tutorial matrózképzés",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 2
+        "next_ep": 6
       }
     },
     "handbook_chapters": [
@@ -218,9 +254,10 @@
           "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája"
         ],
         "covered_articles": [
+          "art_20261214_023948_e945d0",
           "art_20261213_173446_3786fc"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 2,
@@ -240,8 +277,10 @@
           "2.3. Leléptetés (Fiók végleges törlése)",
           "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)"
         ],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20261214_024150_b28d32"
+        ],
+        "covered_count": 1
       },
       {
         "num": 3,
@@ -262,8 +301,10 @@
           "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20261214_024300_e8efc6"
+        ],
+        "covered_count": 1
       },
       {
         "num": 4,
@@ -282,8 +323,10 @@
           "4.2. Barba Negra, a Kikötőmester (`#harbormaster-modal`)",
           "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)"
         ],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20261214_024044_3693e8"
+        ],
+        "covered_count": 1
       },
       {
         "num": 5,
@@ -571,6 +614,219 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261214_024300_e8efc6",
+        "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+        "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonban senkit sem dobnak mentőmellény nélkül a mélyvízbe – még a",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep05",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 5,
+          "chapter_id": "tutorial_matrozkepzes",
+          "subtopic": "tutorial matrózképzés",
+          "prev_art_id": "art_20261214_024150_b28d32",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "tutorial matrózképzés",
+        "tags": [
+          "ebookpirates",
+          "matrozkepzes",
+          "akadalymentesseg",
+          "ebook",
+          "konyv",
+          "digitalis_olvasas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "refs": [
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T01:43:00+00:00"
+      },
+      {
+        "id": "art_20261214_024150_b28d32",
+        "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+        "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az első pár percbe, amikor egy jó kalóznév és három játékos szó me",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep04",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 4,
+          "chapter_id": "kezdo_lepesek_belepes",
+          "subtopic": "belépés és regisztráció",
+          "prev_art_id": "art_20261214_024044_3693e8",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "belépés és regisztráció",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "kaland"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "refs": [
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T01:41:50+00:00"
+      },
+      {
+        "id": "art_20261214_024044_3693e8",
+        "title": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbarakk árnyékában",
+        "lead": "Hebok kikötőjében nem a hivatalnokok száraz pecsétje, hanem sós tengeri szél, élő fények és egy sokat látott kikötőmester várja az embert. Nézzünk be együtt Barba Negrához és a Toborzóbarakkba, ahol a legkisebb csónakból",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep03",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 3,
+          "chapter_id": "kikoto_3d_es_hivatalok",
+          "subtopic": "kikötő és hivatalok",
+          "prev_art_id": "art_20261214_023948_e945d0",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "kikoto_3d_es_hivatalok",
+        "subtopic": "kikötő és hivatalok",
+        "tags": [
+          "ebook",
+          "ebookpirates",
+          "hebok",
+          "digitalis_olvasas",
+          "kalozkaland"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "refs": [
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T01:40:44+00:00"
+      },
+      {
+        "id": "art_20261214_023948_e945d0",
+        "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+        "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaskerekek, a bezárt világból nyüzsgő, kalandokkal teli kikötők ó",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep02",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 2,
+          "chapter_id": "bevezetes_vilag",
+          "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+          "prev_art_id": "art_20261213_173446_3786fc",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+        "tags": [
+          "ebook",
+          "ebookpirates",
+          "abrigo",
+          "kalandregeny",
+          "digitalis_olvasas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "refs": [
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T01:39:48+00:00"
+      },
       {
         "id": "art_20261213_173446_3786fc",
         "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
