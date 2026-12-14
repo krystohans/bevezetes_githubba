@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_015442_91e38e",
+  "ts": "2026-12-14T01:54:42.693825+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep03",
+  "ref": "pkt_20261214_014118_39d6bf",
+  "art_id": "art_20261214_024044_3693e8",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_014118_39d6bf",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "art_id": "art_20261214_024044_3693e8",
+    "note": "ARTICLE_PKG megerkezett es ellenorizve: ARTICLE_READY, kepfajl a randihelyen, elo Patreon-link nincs, placeholder nincs. Publikacio nem tortent; Tamas chatbeli jovahagyasara es emberi utemere var."
+  }
+}
