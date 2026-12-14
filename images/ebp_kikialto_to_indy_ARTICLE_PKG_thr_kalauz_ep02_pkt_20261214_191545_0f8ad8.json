@@ -1,0 +1,69 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_191545_0f8ad8",
+  "ts": "2026-12-14T19:15:45+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep02",
+  "ref": "",
+  "h": "705010b2",
+  "d": {
+    "id": "art_20261214_023948_e945d0",
+    "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+    "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaskerekek, a bezárt világból nyüzsgő, kalandokkal teli kikötők óceánja született.",
+    "mood": "verne_krystohans",
+    "chars": 2878,
+    "article_markdown": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaskerekek, a bezárt világból nyüzsgő, kalandokkal teli kikötők óceánja született.\n\nKedves Olvtársak!\n\nVolt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaskerekek, a bezárt világból nyüzsgő, kalandokkal teli kikötők óceánja született.\n\n### A hegyek fogságából a Mondzug hátára\n\nKépzeljetek el egy világot, ahol a szárazföldön szinte lehetetlen messzire jutni. A hatalmas Sárkánygerinc-hegység bércein évszázadokon át csak a szédítő Felhők Hágóján lehetett átkelni, így az utazók és kereskedők tekintete önkéntelenül is a hullámok felé fordult.\n\nÁm a tenger sokáig szigorú úr volt. A Deltavidék partjairól kifutó korai hajósok kizárólag a Holdat követő, keletről nyugatra tartó Mondzug áramlatot lovagolva jutottak el távolabbi vizekre — ha pedig a természet mást akart, a vitorlák tehetetlenül csapkodtak a szélcsendben.\n\n### Amikor a réz és a gőz legyőzte a szeleket\n\nAztán néhány évszázaddal ezelőtt megtörtént a csoda, amelyet még Verne Gyula is elismerő csettintéssel figyelt volna a távcsövén át: megjelentek az első gőzgépekkel és mechanikus szerkezetekkel hajtott hajók. A kazánok sziszegése és a lapátkerekek ütemes csobogása egyszeriben felszabadította a tengereket.\n\nAmint a kapitányok már nem csak a szél kegyéből haladtak, a partokon gomba módra szaporodni kezdtek az élettel teli kikötővárosok. Gondoljatok csak Rosmarg elegáns gyöngyhalász- és hajóépítő mólóira, vagy Anmer nyüzsgő, kalmárokkal teli sikátoraira, ahol minden sarkon új történet vár gazdára!\n\n### Mit jelent ez nekünk, Olvtársak?\n\nAbrigó tengeri ébredése pontosan az az élmény, amiért az eBookPirates világát építjük: itt nem csupán távoli betűket olvastok egy csendes szobában. A gőzhajók és digitális vizek találkozásáról már a [Gőzhajóval a digitális óceánon](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true) című írásunkban is elmélkedtünk, itt viszont ti magatok léphettek a fedélzetre.\n\nOlvasóként hangokkal és élő térképekkel kísért történetekbe merülhettek, játékosként pedig véget nem érő tengeri utazásokon vehettek részt jó társaságban — elég csak betérni egy pohár italra a [Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true) asztalaihoz. Az írók és terjesztők számára pedig ez maga a nyílt vízi szabadság: egyedi megjelenés, valódi közösségi visszhang és izgalmas kézirat-halászat várja azt, aki mer vitorlát bontani.\n\nPersze ahol ekkora kereskedelem és ennyi kincs gyűlik össze, ott előbb-utóbb megjelennek a vakmerő kapitányok és a térképekről lemaradt menedékek is — mint a titokzatos Hebok. Hogyan született meg mindebből a Kalózok Évszázada? A következő kikötőben erre is fény derül!\n\n**Kapcsolódó olvasmányok:**\n- [Gőzhajóval a digitális óceánon](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n- [Kósza csillagfény alatt nyitja meg kapuit a Taverna](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true)\n\nForrás: [Témakép: Abrigó gőzhajói és kikötővárosai](https://www.patreon.com/u65968802)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_023948_e945d0_16x9.jpg",
+    "fb_group_text": "Olvtársak, ti melyik kikötővárosban kötnétek ki először? ⚓ Abrigó partjain sokáig a Hold és a Mondzug áramlat diktálta a tempót, mígnem a gőzgépek és rézfogaskerekek megnyitották a tengereket Rosmarg és Anmer nyüzsgő világai felé. Ha egy különleges, hanggal és térképpel élő olvasmányban inkább egy békés gyöngyhalász-öbölbe vagy egy kalmárokkal teli fogadóba néznétek be, melyiket választanátok? Olvassátok el a friss kalauzt itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak, ti melyik kikötővárosban kötnétek ki először? ⚓ Abrigó partjain sokáig a Hold és a Mondzug áramlat diktálta a tempót, mígnem a gőzgépek és rézfogaskerekek megnyitották a tengereket Rosmarg és Anmer nyüzsgő világai felé. Ha egy különleges, hanggal és térképpel élő olvasmányban inkább egy békés gyöngyhalász-öbölbe vagy egy kalmárokkal teli fogadóba néznétek be, melyiket választanátok? Olvassátok el a friss kalauzt itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Gőzsziszegés, rézfogaskerekek és újonnan nyíló tengeri utak: felfedezzük, hogyan hódították meg Abrigó vizeit az első mechanikus hajók, és miért vár minden olvasóra, játékosra és íróra egy új kaland a Betűk Tengerén! 🚢📖 Részletek az első kommentben!",
+      "fb_first_comment": "A teljes, vernei lendületű útinapló és az élő linkek már várnak titeket a Patreonon: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Amikor a gőz és a rézfogaskerekek legyőzik a szelet, egy egész világ tárul fel a horizonton! ⚓✨ Abrigó hajósai egykor a Sárkánygerinc-hegység árnyékából a Mondzug áramlatra hagyatkozva indultak útnak, ma viszont Rosmarg és Anmer nyüzsgő kikötői várják az olvasókat, játékosokat és mesélőket. Lépj a fedélzetre a Patreonon! (Link a bióban!) #ebookpirates #abrigo #digitalisolvasas #kaland #fantazy #ebook #magyarkonyvek",
+      "threads": "Régen a Hold és az áramlatok döntötték el, meddig jutsz a tengeren – aztán jöttek a gőzgépek, és hirtelen kinyílt az egész óceán. Pont ilyen jó érzés, amikor egy könyv nem csak betű marad, hanem térképpel és hanggal együtt élő világgá válik. 🚢📖 https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Abrigó partjairól egykor csak a Mondzug áramlatán indulhattak útnak a hajósok – aztán felzúgtak a gőzgépek, és megszülettek a nyüzsgő kikötővárosok! ⚓📖 https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Gőzzel a Mondzug ellen: így nyitották meg az első mechanikus hajók Abrigó kikötőit és az eBookPirates kalandjainak tengerét! 🚢✨ https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_023948_e945d0",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 2,
+    "chapter_id": "bevezetes_vilag",
+    "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+    "prev_art_id": "art_20261213_173446_3786fc",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_075626_86403d",
+      "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+      "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+      "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
