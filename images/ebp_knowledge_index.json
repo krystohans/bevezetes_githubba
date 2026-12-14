@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_165456_d2e2a6",
-  "ts": "2026-12-14T16:54:56+00:00",
+  "id": "pkt_20261214_174738_764375",
+  "ts": "2026-12-14T17:47:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b21815d6",
+  "h": "6cfca376",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T16:54:56+00:00",
+    "updated_at": "2026-12-14T17:47:38+00:00",
     "series_count": 1,
     "article_count": 15,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[egi_haboru.docx]\nMég rosszabb volt azonban az, hogy a drón láthatóan simán közelített tovább, majd amikor már csak alig száz méter választotta el őket egymástól, az alján egy kis ajtó nyílt és előbukkant egy rakétákat tartó szerkezet.\n\n---\n\n[Olmudreg_hu.docx]\n– Nna, ez is megvolt, és legalább mind túlélte – sóhajtott fel Noyake, amikor végre megint Mauh fülei közé fúrhatta ujjait."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Elég fáradt volt, mire kidőlt a virrasztásból. Ne hagyjuk inkább aludni? – vetette ellen a munkatársának Tim doktor, amire Joe azonnal tiltakozni kezdett:\n\n---\n\n[Könyvhalászok-Ok3.docx]\n– Azt nem mondta el. Arról beszélt, hogy a Fuchjagerek nem nyughatnak, amíg meg nem találják a Cherubion eltűnt kincseit. Azt mondta, régen nem Ballonmentel volt a családneve, de miután megmenekült a megtámadott Cherubionról, megváltoztatta, hogy ne akadjanak a nyomára. Ezért telepedett le a szárazföldön, és lett mukulatermelő. Az egyetlen könyvkristályt, amit elhozott onnan, az Antiont Szentélynek ajánlotta fel, abból vett földet Mukuladionban…"
       }
     },
     "series": {
@@ -441,7 +441,8 @@
           "SERIES_PLAN",
           "VERDICT"
         ],
-        "intake_hint": "ARTICLE_PKG + store_in_newsroom=true esetén a beküldött anyag ARTICLE_READY cikként és ref_code-dal mentődik a Szerkesztőségbe."
+        "intake_hint": "ARTICLE_PKG + store_in_newsroom=true esetén a beküldött anyag ARTICLE_READY cikként és ref_code-dal mentődik a Szerkesztőségbe.",
+        "follow_up_protocol": "Bármely csomagban megadható follow_up={check_in_minutes: 1..120, reason, mode: 'poll_only'|'tick'} -> Kikiáltó Cloud Tasks egyszeri ébredést ütemez a megadott percre, és followup_scheduled mezőben visszaigazolja."
       }
     },
     "handbook_chapters": [
