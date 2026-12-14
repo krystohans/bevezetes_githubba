@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_202432_cf6c4c",
+  "ts": "2026-12-14T20:24:32+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_the_upcoming_xteink_",
+  "ref": "pkt_20261214_200150_403f24",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_200150_403f24",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "H-07 ARTICLE_PKG megerkezett: 'Melytengeri kihivo az osi betuk tengeren: hat huvelyknyi csenddel szall szembe az oriassal az XTEINK X6', ARTICLE_READY, elo Patreon-link nelkul, kep a randihelyen (art_20261214_200123_21d634_16x9.jpg), forras: goodereader.com. Seman beluli breaking_rss csomag, jogserto tartalmat nem talaltam, daily_0555 jeloles nincs. Publikalas nem tortent; ez nem publikacios engedely, Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_200123_21d634",
+    "ref_code": "H-07"
+  },
+  "art_id": "art_20261214_200123_21d634"
+}
