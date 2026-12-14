@@ -1,0 +1,65 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_235642_4d1b59",
+  "ts": "2026-12-14T23:56:42+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_rss_the_upcoming_xteink_",
+  "ref": "",
+  "h": "875f7eb0",
+  "d": {
+    "id": "art_20261214_200123_21d634",
+    "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+    "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül megzavarni a nagy hatalmú Kindle nyugalmát. Vajon elég a gyorsaság és a szabadság az óceánok ura ellen?",
+    "mood": "lovecraft_krystohans",
+    "chars": 3345,
+    "article_markdown": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül megzavarni a nagy hatalmú Kindle nyugalmát. Vajon elég a gyorsaság és a szabadság az óceánok ura ellen?\n\nKedves Olvtársak!\n\nA digitális tinta sötét, békés vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül megzavarni a nagy hatalmú Kindle nyugalmát. Vajon elég a gyorsaság és a szabadság az óceánok ura ellen?\n\nMég alig ült el a hírverés azután, hogy megcsodáltuk, miként erősödik a régi birodalom (erről a [Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle [H-04]](https://www.patreon.com/c/u65968802#ref=H-04) című írásunkban olvashattok hamarosan bővebben), máris megmozdult valami a mélyben. December 11-én az XTEINK kapitánya sejtelmes jelzést küldött a horizonton túlról, felfedve új hajójukat, az X6-ost.\n\n### Kinőtt a zsebek árnyékából\n\nAz XTEINK eddig olyan aprócska, 3,7 és 4,3 hüvelykes zsebtalizmánokkal bűvölte el a vándorokat, amelyek észrevétlenül lapultak meg egy kabát belső zsebében. Az X6 azonban szintet lép: ez a márka első olyan eszköze, amely a klasszikus, hat hüvelykes méretével pontosan akkora ablakot nyit az ősi betűk világára, mint a belépő szintű Kindle.\n\nFontos azonban tisztán látnunk a ködben: az új jövevény nem a 300 PPI-s kristálytiszta csillogással akar hódítani. A fejlesztők alacsonyabb felbontású kijelzőt választottak, mintha tudatosan lemondanának a hivalkodó díszekről, hogy minden figyelem magára a történetre és a könnyed lapozgatásra irányuljon.\n\n### Szabad vizeken, láncok nélkül\n\nAmi igazán megdobogtatja az eBookPirates vizein hajózó Olvtársak szívét, az a gépház titka. Az XTEINK X6 nem cipeli magán a nehézkes Android rendszer súlyát, és nem találunk rajta Kindle- vagy Libby-kapukat sem. Helyette a Licorice nevű, pehelykönnyű rendszer hajtja, amelyet kifejezetten a sebességre, az egyszerűségre és a szabad kéziratokra hangoltak.\n\nItt nincsenek másolásvédelmi béklyók: az EPUB és TXT szövegek úgy siklanak be a memóriába, mint a palackposta a csendes öbölbe. Ez a fajta sallangmentes szabadság pontosan azt az élményt idézi, amelyet itthon is keresünk a jó történetekben – legyen szó akár a [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654) kalandjairól, vagy arról a felszabadult élményről, amelyről a [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true) kapcsán meséltünk.\n\n### A ködbe burkolózó jövő\n\nHogy pontosan mikor fut be a kikötőbe az XTEINK X6, milyen kincseket rejt még a fedélzete, és hány aranytallért kérnek majd érte, azt egyelőre jótékony homály fedi. Egy biztos: aki egy sallangmentes, gyors és saját könyvtárra szabott útitársra vágyik a végtelen betűtengeren, annak érdemes nyitva tartania a szemét. A következő hetekben biztosan kiderül, képes-e ez a karcsú kis hajó hullámokat verni az óriás körül!\n\n### Kapcsolódó olvasmányok\n- [Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle [H-04]](https://www.patreon.com/c/u65968802#ref=H-04)\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n\nForrás: https://goodereader.com/blog/electronic-readers/the-upcoming-xteink-x6-will-try-to-take-on-the-amazon-kindle",
+    "sources": [
+      "https://goodereader.com/blog/electronic-readers/the-upcoming-xteink-x6-will-try-to-take-on-the-amazon-kindle"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_200123_21d634_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Újabb sejtelmes kihívó bukkant fel a digitális tinta tengerén: az apró zsebolvasóiról ismert XTEINK egy 6 hüvelykes, Android nélküli, kifejezetten EPUB és TXT fájlokra szabott olvasóval (XTEINK X6) készül szembeszállni a Kindle-lel – igaz, 300 PPI helyett szerényebb kijelzővel, de teljes szabadsággal. Ti mit tartotok fontosabbnak egy olvasónál: a tűéles képernyőt és az alkalmazásokat, vagy a sallangmentes, gyors, DRM-mentes működést? Olvassátok el a teljes írást itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Újabb sejtelmes kihívó bukkant fel a digitális tinta tengerén: az apró zsebolvasóiról ismert XTEINK egy 6 hüvelykes, Android nélküli, kifejezetten EPUB és TXT fájlokra szabott olvasóval (XTEINK X6) készül szembeszállni a Kindle-lel – igaz, 300 PPI helyett szerényebb kijelzővel, de teljes szabadsággal. Ti mit tartotok fontosabbnak egy olvasónál: a tűéles képernyőt és az alkalmazásokat, vagy a sallangmentes, gyors, DRM-mentes működést? Olvassátok el a teljes írást itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Valami megmozdult a mélyben! Az XTEINK kilép a miniatűr olvasók árnyékából, és hat hüvelyknyi tiszta, másolásvédelem-mentes egyszerűséggel hívja ki a Kindle birodalmát. Nézzétek meg, mit tudunk eddig a titokzatos XTEINK X6-ról a HEBOK legújabb cikkében!",
+      "fb_first_comment": "A teljes cikket és a kapcsolódó olvasmányokat itt találjátok, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Hat hüvelyknyi csend és szabad kéziratok a mélyből! 🌊📖 Az XTEINK X6 nem akar mindenáron okoseszköz lenni: nincs rajta Android, nincs Kindle vagy Libby, csak a gyors Licorice rendszer és a tiszta EPUB/TXT olvasás öröme. Vajon elég ez az óriás ellen? A teljes cikket megtalálod a Patreon-oldalunkon (link a bióban)! #ebook #eolvaso #konyvmoly #digitalisolvasas #ereader #xteink #konyv",
+      "threads": "Érdekes irány az XTEINK X6: elhagyja a 3,7-4,3 hüvelykes zsebméretet, felveszi a Kindle 6 hüvelykes alakját, de Android és 300 PPI nélkül, kizárólag gyors, DRM-mentes olvasásra gyúr. Nektek hiányoznának a bolti appok, vagy pont ez a letisztultság kellene? Részletek: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Kihívó emelkedik a digitális tinta mélyéből: az XTEINK X6 hat hüvelykkel és láncok nélküli szabadsággal száll szembe a Kindle-lel. Olvassátok el a részleteket! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Hat hüvelyknyi csend és másolásvédelem-mentes szabadság: megmutatta magát az XTEINK X6, a Kindle új kihívója. Íme a ködből előbukkanó részletek! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_200123_21d634",
+  "refs": [
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_043101_a4f973",
+      "ref_code": "H-04",
+      "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+      "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+      "url": "",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "ref_code": "H-03",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
