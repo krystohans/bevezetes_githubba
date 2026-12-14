@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_032602_938a36",
-  "ts": "2026-12-14T03:26:02+00:00",
+  "id": "pkt_20261214_033141_da67ff",
+  "ts": "2026-12-14T03:31:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9451b42b",
+  "h": "21ec92a9",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261214_043101_a4f973",
+        "t": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szá",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261214_024300_e8efc6",
         "t": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és réza",
@@ -170,23 +187,6 @@
         ],
         "pu": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
         "sc": "2026-12-12T10:56:26+00:00"
-      },
-      {
-        "id": "art_20261211_225116_2bc1b9",
-        "t": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itth",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
-        "sc": "2026-12-12T01:51:16+00:00"
       }
     ]
   }
