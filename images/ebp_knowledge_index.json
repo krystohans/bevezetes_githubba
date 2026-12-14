@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_153847_33a579",
-  "ts": "2026-12-14T15:38:47+00:00",
+  "id": "pkt_20261214_155441_4d6251",
+  "ts": "2026-12-14T15:54:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "08d21569",
+  "h": "5eccc308",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T15:38:46+00:00",
+    "updated_at": "2026-12-14T15:54:41+00:00",
     "series_count": 1,
     "article_count": 14,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nRégi szokás szerint őt is Abradóból, az északi jéghegyek tartományából kérte feleségnek Soumar másodszülött fia számára. Geri félt a házasságtól, hiszen neki már volt férje, s ifjú özvegyként már túl idősnek ér zte magát egy másodszülötthöz. Félelmei dacár\n\n---\n\n[Olmudreg_hu.docx]\n– Amint megérkeznek az íjászaim, a fehér szarvasanya tejét hátrahagyva nektek, azonmód indulunk is tovább. Nekem és szarvastestvéremnek azonban mindenképpen pihennem kell valamicskét addig, különben nem leszünk képesek tovább vezetni az üldözést.\n\n---\n\n[teakonyv.docx]\nA harcos üres: nem tervezi meg harcaitSzelleme és erkölcse áll készen bármireTudja, hogy a békesség Rhonogul áldásaKis tettek elegendők fenntartásáhozTudja, hogy a háború kín és pocsékolásCsak közelre és gyorsan van értelmes céljaVereséget hoz a késlekedés."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nÉs az a szürkés szőrű, sárga szemű perzsa is egyetlen lompos ugrással mellette termett, végigcsiklandozta a hasát, mintegy felületesen figyelmeztetve, hogy a Való Világ követelései rá is vonatkoznak.\n\n---\n\n[Könyvhalászok-Ok3.docx]\n– Akivel végre beszélni tudtam, azt mondta, egyedül van az őrsön, szólnia kell az ünnepséget felügyelő kollégáknak. – Alex vett már részt a város legnagyobb mulatságán, amit minden évben a mukula betakarítása után tartottak. Az Első Sör Ünnepére még a távolabbi városokból is szívesen utaztak oda. –  Ki tudja, mikor érkeztek ki végül? Közben pedig tudtam, hogy Jonas a siklómmal lépett le, a kijelzőmön még az is megvolt, melyik irányba futott ki… aztán besántikált Karas, az is csak hörögni tudott, amikor meglátta anyámat meg nagyapámat abban a rengeteg vérben, én meg begőzöltem… leakasztottam azt a nyílköpőt, felugrottam az első járműre, ami ott volt, és meg sem álltam, amíg be nem értem azt a rohadékot."
       }
     },
     "series": {
