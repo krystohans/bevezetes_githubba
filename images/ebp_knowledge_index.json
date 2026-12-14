@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_143706_11d52a",
-  "ts": "2026-12-14T14:37:06+00:00",
+  "id": "pkt_20261214_145506_d39b88",
+  "ts": "2026-12-14T14:55:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8f68dfae",
+  "h": "a9327be3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T14:37:06+00:00",
+    "updated_at": "2026-12-14T14:55:06+00:00",
     "series_count": 1,
     "article_count": 13,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be.\n\n---\n\n[Könyvhalászok-Ok3.docx]\nGyorsan betakarította a maradék ételt, leöblítette a megmaradt sörrel, majd a szokásos pipázását elhagyva inkább azonnal szedelődzködni kezdett. A kölcsönvett széket visszatolta a szomszéd asztalhoz, miközben aggódva tekintett szét, vajon feltűnhetett-e valakinek az iménti beszélgetésük. A fogadó élte a mindennapi életét, az ebédidő vége felé már csak alig páran ültek a konyhához közelebbi, hátsó részen. Csak a fogadósné lánya jött éppen, de láthatóan az is a konyhába igyekezett, a megkésett ebédjéhez. Krisztó az álmosságtól szédelegve természetesen pont akkor lépett elő a bokszból kishíján felborítva a lányt. Az néhány keresetlen szóval jutalmazta a közeledést, de le sem állt veszekedni. Rasztáit a válla mögé dobva, fitos orrát felkapva sietett tovább. Alex kissé megnyugodva látta, hogy igazából a kutyát sem érdekli sem a fiú, sem az, amiről az imént beszélgettek."
+        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nk vagyunk helyt állni egy megmérettetésben. Vezetőtök, Soumar Buthell két fiát veszítette el pár napja, csak mert ők nem állták ki azt a próbát, amit a kráni emelt eléjük. Most ő maga fog példát mutatni nektek, hogy okuljatok. Kövessetek!\n\n---\n\n[teakonyv.docx]\nA harcos figyelme, mint a szél simítása:Szeretettel öleli, mit megölni készülMindent megfigyel egyetlen pillanat alattDe port hint ellenség szemébe, hogy vakuljonA védelmen minden rejtett nyílást megtalálMegismeri ellenfelét és rejtve maradRam és szél teljessége egy törvény.\n\n---\n\n[egi_haboru.docx]\nCharon doktor erre hümmögött egy sort, Joe hallotta, ahogy felkaristol valamit a papírjára, majd egy torokköszörülés után rákérdezett:"
       }
     },
     "series": {
