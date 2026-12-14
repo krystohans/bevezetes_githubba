@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_191905_1be0e2",
-  "ts": "2026-12-14T19:19:05+00:00",
+  "id": "pkt_20261214_200048_850dcd",
+  "ts": "2026-12-14T20:00:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "4950aeeb",
+  "h": "3399a539",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -38,9 +38,9 @@
       {
         "id": "art_20261214_173934_0c2093",
         "t": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
