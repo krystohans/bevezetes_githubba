@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_145506_d39b88",
-  "ts": "2026-12-14T14:55:06+00:00",
+  "id": "pkt_20261214_152515_f3fbb8",
+  "ts": "2026-12-14T15:25:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a9327be3",
+  "h": "20ab608e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T14:55:06+00:00",
+    "updated_at": "2026-12-14T15:25:14+00:00",
     "series_count": 1,
     "article_count": 13,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nk vagyunk helyt állni egy megmérettetésben. Vezetőtök, Soumar Buthell két fiát veszítette el pár napja, csak mert ők nem állták ki azt a próbát, amit a kráni emelt eléjük. Most ő maga fog példát mutatni nektek, hogy okuljatok. Kövessetek!\n\n---\n\n[teakonyv.docx]\nA harcos figyelme, mint a szél simítása:Szeretettel öleli, mit megölni készülMindent megfigyel egyetlen pillanat alattDe port hint ellenség szemébe, hogy vakuljonA védelmen minden rejtett nyílást megtalálMegismeri ellenfelét és rejtve maradRam és szél teljessége egy törvény.\n\n---\n\n[egi_haboru.docx]\nCharon doktor erre hümmögött egy sort, Joe hallotta, ahogy felkaristol valamit a papírjára, majd egy torokköszörülés után rákérdezett:"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nTrritokk mélyet sóhajtott, majd megpróbálta tömören elmagyarázni a helyzetet. Bosszantotta, hogy a tanácsnokoknak ennyire ismeretlen a zrogdavar munkája.\n\n---\n\n[egi_haboru.docx]\n– Úgy örülök, hogy jól vagy! – bújt rég nem látott anyja karjai közé, és élvezte annak biztos, erős ölelését. Többet ért ez most bárminél… bár egy forró leves, vagy tea sem ártott volna már. – Apa hogy van?"
       }
     },
     "series": {
@@ -275,11 +275,11 @@
       "H-04": {
         "art_id": "art_20261214_043101_a4f973",
         "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30040102902273983/",
         "pending_outbound_refs": []
       },
       "K-05": {
@@ -947,7 +947,7 @@
         "priority": 2,
         "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
         "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, miért őrzik meg a Kindle-t békés olvasói szentélyként a táblag",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_rss_amazon_svp_kindle_is",
         "series": null,
         "chapter_id": "",
@@ -961,7 +961,7 @@
         ],
         "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30040102902273983/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
