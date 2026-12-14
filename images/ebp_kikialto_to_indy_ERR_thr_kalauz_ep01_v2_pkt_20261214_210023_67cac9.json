@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_210023_67cac9",
+  "ts": "2026-12-14T21:00:23+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ERR",
+  "tid": "thr_kalauz_ep01_v2",
+  "ref": "pkt_20261214_204125_6ccd3a",
+  "h": "bfb9e8cb",
+  "d": {
+    "code": "NOT_FOUND",
+    "art_id": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-14T21:05:24Z",
+      "mode": "poll_only"
+    }
+  }
+}
