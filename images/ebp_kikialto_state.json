@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_035542_483d79",
-  "ts": "2026-12-14T03:55:42+00:00",
+  "id": "pkt_20261214_043301_ef5632",
+  "ts": "2026-12-14T04:33:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "21ec92a9",
+  "h": "3148bc0d",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261214_053223_5380ca",
+        "t": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegyda",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261214_043101_a4f973",
         "t": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szá",
@@ -170,23 +187,6 @@
         ],
         "pu": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
         "sc": "2026-12-12T11:04:19+00:00"
-      },
-      {
-        "id": "art_20261212_075626_86403d",
-        "t": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fo",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "NOT_SENT",
-        "tt": "ERROR",
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
-        "sc": "2026-12-12T10:56:26+00:00"
       }
     ]
   }
