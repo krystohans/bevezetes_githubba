@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_165452_c2d23b",
-  "ts": "2026-12-14T16:54:52+00:00",
+  "id": "pkt_20261214_180112_7a7cb8",
+  "ts": "2026-12-14T18:01:12+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "bc1614f9",
+  "h": "01a5fa70",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261214_180041_638768",
+        "t": "Kék fényű nappalok: mit suttognak Abrigó kikötőiben a Hold titkáról?",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261214_173934_0c2093",
         "t": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261214_023948_e945d0",
         "t": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261213_173446_3786fc",
-        "t": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem ",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
