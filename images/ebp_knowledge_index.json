@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_143543_7557d0",
-  "ts": "2026-12-14T14:35:43+00:00",
+  "id": "pkt_20261214_143706_11d52a",
+  "ts": "2026-12-14T14:37:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "54aeda03",
+  "h": "8f68dfae",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T14:35:43+00:00",
+    "updated_at": "2026-12-14T14:37:06+00:00",
     "series_count": 1,
-    "article_count": 12,
+    "article_count": 13,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\n– Mégis, neked, hogy a fenébe sikerült belekeveredned? – vetette fel a kérdést, amikor az utcára léptek. – Ha jól tudom, te bent laktál a városban.\n\n---\n\n[egi_haboru.docx]\nViszont most a koponyája hátulját nyitották fel. Furcsa mód nem fűrésszel, hanem kulccsal – egy csapóajtó volt beépítve a tarkója fölé, ezen keresztül kezdte el egy robot precíziós gépkarokkal bekötni a szerkezet hátuljába a vékony kis vezetékeket, amik az agyából vezettek a szemüregéig. Amikor végzett és lecsukta a hátsó csapóajtót, már csak egyvalami akadályozta meg, hogy lásson az új szerkezettel: fel kellett ébrednie."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be.\n\n---\n\n[Könyvhalászok-Ok3.docx]\nGyorsan betakarította a maradék ételt, leöblítette a megmaradt sörrel, majd a szokásos pipázását elhagyva inkább azonnal szedelődzködni kezdett. A kölcsönvett széket visszatolta a szomszéd asztalhoz, miközben aggódva tekintett szét, vajon feltűnhetett-e valakinek az iménti beszélgetésük. A fogadó élte a mindennapi életét, az ebédidő vége felé már csak alig páran ültek a konyhához közelebbi, hátsó részen. Csak a fogadósné lánya jött éppen, de láthatóan az is a konyhába igyekezett, a megkésett ebédjéhez. Krisztó az álmosságtól szédelegve természetesen pont akkor lépett elő a bokszból kishíján felborítva a lányt. Az néhány keresetlen szóval jutalmazta a közeledést, de le sem állt veszekedni. Rasztáit a válla mögé dobva, fitos orrát felkapva sietett tovább. Alex kissé megnyugodva látta, hogy igazából a kutyát sem érdekli sem a fiú, sem az, amiről az imént beszélgettek."
       }
     },
     "series": {
@@ -247,6 +247,16 @@
       }
     },
     "hypertext_graph": {
+      "H-05": {
+        "art_id": "art_20261214_153625_640160",
+        "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-06": {
         "art_id": "art_20261214_053223_5380ca",
         "title": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal",
@@ -265,7 +275,7 @@
       "H-04": {
         "art_id": "art_20261214_043101_a4f973",
         "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -784,6 +794,61 @@
     ],
     "articles": [
       {
+        "id": "art_20261214_153625_640160",
+        "ref_code": "H-05",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+        "lead": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadói kopogtatás nélkül meghódítja a világ olvasóit és a New Yor",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_rewriting_the_rules_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "magankiadas",
+          "indie_irok",
+          "olvasokor"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "ref_code": "H-03",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "ref_code": "H-02",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T14:36:25+00:00"
+      },
+      {
         "id": "art_20261214_053223_5380ca",
         "ref_code": "K-06",
         "category": "series_kalauz",
@@ -882,7 +947,7 @@
         "priority": 2,
         "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
         "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, miért őrzik meg a Kindle-t békés olvasói szentélyként a táblag",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_amazon_svp_kindle_is",
         "series": null,
         "chapter_id": "",
