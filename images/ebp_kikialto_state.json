@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261213_182507_921972",
-  "ts": "2026-12-13T18:25:07+00:00",
+  "id": "pkt_20261214_014338_881b51",
+  "ts": "2026-12-14T01:43:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "5286d0a6",
+  "h": "9451b42b",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -16,8 +16,76 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 6,
+    "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261214_024300_e8efc6",
+        "t": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és réza",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261214_024150_b28d32",
+        "t": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261214_024044_3693e8",
+        "t": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbara",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261214_023948_e945d0",
+        "t": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261213_173446_3786fc",
         "t": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem ",
