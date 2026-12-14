@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_035500_3f54fc",
+  "ts": "2026-12-14T03:55:00.514122+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_amazon_svp_kindle_is",
+  "ref": "pkt_20261214_033137_da3f14",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_033137_da3f14",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "ARTICLE_PKG (H-04) megerkezett es ellenorizve: ARTICLE_READY/NONE/NOT_SENT, kepfajl art_20261214_043101_a4f973_16x9.jpg a randihelyen, elo Patreon-link nincs, placeholder nincs, forras megjelolve. Publikacio nem tortent; Tamas chatbeli jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_043101_a4f973"
+  },
+  "art_id": "art_20261214_043101_a4f973"
+}
