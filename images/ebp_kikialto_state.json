@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_145502_afedf3",
-  "ts": "2026-12-14T14:55:02+00:00",
+  "id": "pkt_20261214_152510_93d9ce",
+  "ts": "2026-12-14T15:25:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "f1407a40",
+  "h": "02a56e30",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -55,9 +55,9 @@
       {
         "id": "art_20261214_043101_a4f973",
         "t": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szá",
-        "st": "SENT_TO_MUSE",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "PENDING",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
