@@ -1,0 +1,69 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_014220_5627ea",
+  "ts": "2026-12-14T01:42:20+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep04",
+  "ref": "pkt_20261214_013409_ep04",
+  "h": "ddb83435",
+  "d": {
+    "id": "art_20261214_024150_b28d32",
+    "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+    "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az első pár percbe, amikor egy jó kalóznév és három játékos szó megnyitja előttetek a teljes fedélzetet.",
+    "mood": "verne_krystohans",
+    "chars": 2890,
+    "article_markdown": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az első pár percbe, amikor egy jó kalóznév és három játékos szó megnyitja előttetek a teljes fedélzetet.\n\nA minap már bekukkantottunk a csillagfényben fürdő [Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true) meleg világába, sőt korábban egy [digitális óceánon száguldó gőzhajó](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true) nyomába is eredtünk. Most viszont jöjjön a legizgalmasabb pillanat: hogyan lép fel az ember valójában a pallóra?\n\n### Két kapu, egyetlen kaland\n\nAbrigó kikötőjében senkit sem fogadnak morcos vámosok. Rögtön az érkezéskor választhatsz: ha csábít a felfedezők kíváncsisága, a térbeli Kozmikus Beléptető Terminál csillogó kijelzője előtt kattinthatsz a regisztrációra, ha pedig a nyugodt, letisztult utat szereted, az „eBookPirate leszek” feliratú hagyományos felületen is nekilódulhatsz.\n\nMindössze két apróságra lesz szükséged: az e-mail címedre és egy találó kalóznévre. Ha épp nem ugrik be semmi frappáns, egy segítőkész Névalkotó is súg ötleteket. Ezután elég egy határozott mozdulat a „Jelentkezés a Bandába” gombon, és a láthatatlan fogaskerekek máris megmozdulnak.\n\n### Három szó, egy titkos PIN és tíz perc varázslat\n\nItt jön az a kedves csavar, amelyből azonnal érzed, hogy nem egy unalmas könyvtári katalógusba tévedtél. A postafiókodba érkező üzenet egy három szóból álló jelszót rejt — amelyet belépéskor majd a „Kedvenc ételed” mezőbe kell beírnod! Mellette ott lapul az egyedi Fizetési PIN-kódod is.\n\nEgy baráti jótanács a rutinos léghajósoktól: ezt a PIN-kódot őrizd úgy, mint a szemed fényét! Míg a kalózneveden vagy a jelszavadon később 50 Kredit fejében segít változtatni a Kikötőmester, a fizetési kód örökre veled marad.\n\nÉs még egy apróság: az üzenet megérkezése után ne menj el háromórás délutáni sziesztára! Pontosan 10 perced van arra, hogy rákattints a levélben érkező megerősítő hivatkozásra, különben a kikötői szellő elsöpri a félbehagyott kérelmet. Egyetlen kattintás viszont mindent lezár, és felvillan az üzenet: *„Üdv a fedélzeten, kalóz!”*\n\n### Miért jó belépni ezen az ajtón?\n\nMert a képernyő túloldalán nem üres polcok, hanem egy élő világ vár. Az olvasó hanggal és térképpel életre kelő történetekre talál, a játékos barátságos társaságra és véget nem érő léghajós kalandokra, a terjesztő kincsvadászatra és kézirat-halászatra, az író pedig egyedi megjelenésre és valódi közönségre.\n\nA következő állomáson megnézzük, ki fogad a mólón, miután becsuktad magad mögött a terminált — és mire jó valójában az a bizonyos Kikötőmester.\n\n### Kapcsolódó olvasmányok\n\n- [Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true)\n- [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n\nForrás: [Belépés Abrigóra: a Kozmikus Beléptető Terminál – generált témakép](https://www.patreon.com/u65968802)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_024150_b28d32_16x9.jpg",
+    "fb_group_text": "Olvtársak, ti milyen kalóznévvel lépnétek be egy élő, térképes-hangoskönyves kalandvilágba? Abrigó Kozmikus Beléptető Terminálján még a jelszót is a „Kedvenc ételed” mezőbe kell beírni, az egész belépés pedig megvan tíz perc alatt. Csekkoljátok az új Kalauz-részt, és írjátok meg kommentben a saját kitalált kalózneveteket! https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak, ti milyen kalóznévvel lépnétek be egy élő, térképes-hangoskönyves kalandvilágba? Abrigó Kozmikus Beléptető Terminálján még a jelszót is a „Kedvenc ételed” mezőbe kell beírni, az egész belépés pedig megvan tíz perc alatt. Csekkoljátok az új Kalauz-részt, és írjátok meg kommentben a saját kitalált kalózneveteket! https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Hogyan lépj be Abrigóra unalmas űrlapok nélkül? Ismerd meg a Kozmikus Beléptető Terminált, a háromszavas „kedvenc étel” jelszót és a tízperces fedélzetre lépés trükkjét az eBookPirates kalauz új részében!",
+      "fb_first_comment": "A teljes, játékos beszállókalauzt és a kapcsolódó történeteket itt találjátok: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Háromszavas jelszó a „Kedvenc ételed” mezőbe, egy saját Fizetési PIN és 10 percnyi várakozó csillagfény – ilyen, amikor egy olvasói közösségbe nem űrlappal, hanem egy Kozmikus Terminálon lépsz be. A teljes cikket megtalálod a Patreonon a bióban lévő linken! #ebookpirates #ekonyv #olvasas #konyvvilag #hangoskonyv #digitalisolvasas #magyarolvasok",
+      "threads": "Szerintem zseniális, amikor már a regisztráció is egy kis játék: kalóznév, 3 szavas jelszó a kedvenc ételed helyére, és máris a fedélzeten vagy. Ti kipróbáltátok már Abrigót? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Abrigó kapujában 3 szavas „kedvenc étel” jelszó és 10 perces visszaigazolás vár – lépj fel a fedélzetre könnyedén! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Unalmas űrlap helyett Kozmikus Terminál és játékos kalóznév: így indul a kaland Abrigón! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_024150_b28d32",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 4,
+    "chapter_id": "kezdo_lepesek_belepes",
+    "subtopic": "belépés és regisztráció",
+    "prev_art_id": "art_20261214_024044_3693e8",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_075626_86403d",
+      "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+      "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+      "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
