@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_155437_592f50",
-  "ts": "2026-12-14T15:54:37+00:00",
+  "id": "pkt_20261214_164011_bab2a1",
+  "ts": "2026-12-14T16:40:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "51e81922",
+  "h": "bc1614f9",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261214_173934_0c2093",
+        "t": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261214_163803_cbb0b5",
         "t": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
@@ -159,23 +176,6 @@
         "t": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem ",
         "st": "ARTICLE_READY",
         "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261213_165404_b014c9",
-        "t": "eBookPirates Kalauz 1. rész: Abrigó világa, ahol a könyveket nem írják",
-        "st": "USER_VETOED",
-        "dec": "VETOED",
         "ms": "NOT_SENT",
         "tt": null,
         "tg": [
