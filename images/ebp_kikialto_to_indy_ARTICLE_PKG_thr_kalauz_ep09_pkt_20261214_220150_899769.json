@@ -1,0 +1,101 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_220150_899769",
+  "ts": "2026-12-14T22:01:50+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep09",
+  "ref": "pkt_20261214_220036_e81590",
+  "h": "d519b437",
+  "d": {
+    "id": "art_20261214_220134_569b3a",
+    "ref_code": "K-09",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+    "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtön kiderült, hol kezdődik az igazi kaland.",
+    "mood": "rejto_meerwolf",
+    "chars": 3344,
+    "article_markdown": "Kedves Olvtársak! Amikor a Félfülű Matyi két korsó fűszeres sör között vitatni merte, hogy Abrigó egész világa elfér egy kocsmaszobában, Meerwolf kapitány csak elmosolyodott, majd egyetlen suhintással lesöpörte az asztalról a kártyákat.\n\nA viaszosvászon alól előbukkanó térkép tizenhat önálló vidéket rajzolt ki az asztal lapjára, amelyek között minden olvasó, kalandor és leleményes terjesztő megtalálja a maga otthonát. Nem kell azonban mind a tizenhat partot egyetlen éjszaka alatt végigvitorlázni — elég, ha ma este csak három különleges szegletébe dugjuk bele a csizmánk orrát, pont ott folytatva a barangolást, ahol az [Előző rész [K-08]](https://www.patreon.com/c/u65968802#ref=K-08) hajóharangja elhallgatott.\n\n### Ahol még a vihar is a könyveknek dolgozik\n\n— Nézzétek csak meg a Viharpartot! — bökött Meerwolf a pipája szárával egy szaggatott partvonalra. — Ott fent akkora a huzat, hogy a szél a tengerész sapkáját még a fejével együtt is képes arrébb tenni. Ám pontosan az ott zúduló letes eső táplálja délen, a Yogga-szigetek mentén a legjobb hártyalelőhelyeket.\n\nMert ebben a világban a természet is a történeteket szolgálja. Amíg a szomszédos vizeken Pageborn-kikötő büszke gőzkarakkjai füstölögnek, a déli korallzátonyok takarásában ott bújik meg **Hebok, a Kalózsziget** — a szabad kalandorok, kincsvadászok és jókedvű kereskedők találkozóhelye. Akinek van szeme a jó kézirathoz vagy egy ritka térképhez, itt nem csupán izgalmas társaságra, hanem tisztességes haszonra és játékpénzre is lelhet.\n\n### Békés könyvtárak és ünnepi kristályok\n\nPersze akad olyan Olvtárs is, aki a zátonylovasok és a tengeri szél helyett inkább egy nyugodt karosszékre vágyik. Neki találta ki a sors **Aria Szívföldjét**, amelyet délről óvón ölelnek a hegyek.\n\n— Itt áll Oltáris Nagy Könyvtára és ispotálya, s innen indult hódító útjára a Sólyom Lovagrend is — magyarázta a kapitány, miközben gondosan leporolt egy képzeletbeli porszemet a lapról. — Ha pedig kicsit nyugatabbra, a Katarakbis Medencéje felé hajózol, még népünnepélyeken is megnyitják előtted a kristálykönyvek élményét. Ott a történet nem csupán papíron porosodik: hanggal, fénnyel és térképpel együtt kel életre, épp úgy, ahogyan a [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák [K-01]](https://www.patreon.com/c/u65968802#ref=K-01) lapjain is meséltük.\n\n### Minden parton vár egy újabb történet\n\nÉs hogy miért jó ide betérni egy fárasztó nap végén? Mert aki írni szeretne, itt saját hanggal és látványvilággal ruházhatja fel a művét, valódi közösségi visszajelzések mellett. Aki játszani jön, az a Sárkánygerinc zord bányáitól — amiről az [Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal [K-06]](https://www.patreon.com/c/u65968802#ref=K-06) írásunk szólt — egészen a déli beltengerekig szőheti a saját útját, miközben a [Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa [K-02]](https://www.patreon.com/c/u65968802#ref=K-02) hajósainak nyomába ered.\n\nHogy mi rejlik még a térkép legdélibb peremén, ahol a Cultur-óceán felett egész sziklák lebegnek a levegőben? Azt már a következő kocsmai estén bontjuk ki, addig is jó szelet minden fedélzetre, Olvtársak!\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-08]](https://www.patreon.com/c/u65968802#ref=K-08)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák [K-01]](https://www.patreon.com/c/u65968802#ref=K-01)\n- [Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal [K-06]](https://www.patreon.com/c/u65968802#ref=K-06)\n- [Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa [K-02]](https://www.patreon.com/c/u65968802#ref=K-02)\n\nForrás: [Abrigó tizenhat régiója a Betűk Tengerén – eBookPirates témakép](https://ebookpirates.hu/abrigo-tizenhat-regio)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_220134_569b3a_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Ha választhatnátok a kikötői kocsma térképéről: a viharos Yogga-szigetek és Hebok kalózbúvóhelye felé vitorláznátok, vagy inkább Aria Szívföldjén, Oltáris Nagy Könyvtárának csendjében lapoznátok bele egy hangzó kristálykönyvbe? Meerwolf kapitány ezúttal Abrigó 16 vidékének titkos kapuját nyitotta ki előttetek!\n\nOlvassátok el a teljes történetet és tartsatok velünk a Betűk Tengerén: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Ha választhatnátok a kikötői kocsma térképéről: a viharos Yogga-szigetek és Hebok kalózbúvóhelye felé vitorláznátok, vagy inkább Aria Szívföldjén, Oltáris Nagy Könyvtárának csendjében lapoznátok bele egy hangzó kristálykönyvbe? Meerwolf kapitány ezúttal Abrigó 16 vidékének titkos kapuját nyitotta ki előttetek!\n\nOlvassátok el a teljes történetet és tartsatok velünk a Betűk Tengerén: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Abrigó világa tizenhat különálló régióra oszlik — de egyetlen kocsmaasztalon is elfér, ha Meerwolf kapitány teríti ki a térképet! Ismerjétek meg Aria békés könyvtárait, a Katarakbis ünnepi kristálykönyveit és Hebok korallzátonyai között megbúvó kalandokat.",
+      "fb_first_comment": "A teljes magazincikk, a visszautalások és a világ legújabb részletei itt érhetők el a fedélzeten: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Tizenhat vidék egyetlen viaszosvászon térképen! 🗺️⚓ Meerwolf kapitány megmutatja, miért találja meg itt a számítását az elmélyült olvasó, a kincsvadász és a világépítő író egyaránt — Oltáris békés könyvtárától Hebok kalózszigetéig. A teljes történet linkjét megtalálod a bióban és a Patreon-oldalunkon!\n\n#ebookpirates #abrigo #konyv #olvasas #digitalis_olvasas #magyarfantasy #kaland",
+      "threads": "A jó történethez néha egy félreeső kocsmaasztal és egy viharvert világtérkép is elég. Abrigó 16 régiója között ott van a békés Aria Szívföldje és a kalózok kedvence, Hebok is — te merre indulnál először? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "16 régió az Örök Fagy Koronájától Hebok korallzátonyaiig! ⚓ Meerwolf kapitány megmutatja, mi vár az olvasóra és a kalandorra a Betűk Tengerén: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Tizenhat vidék egy térképen: Meerwolf kapitány elkalauzol Aria békés könyvtáraitól a Yogga-szigetek kalózöbléig! 🗺️📖 Olvass, játssz, kereskedj: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_220134_569b3a",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 9,
+    "chapter_id": "bevezetes_vilag",
+    "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+    "prev_art_id": "art_20261214_180041_638768",
+    "prev_ref_code": "K-08",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    },
+    {
+      "art_id": "art_20261214_053223_5380ca",
+      "ref_code": "K-06",
+      "title": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal",
+      "lead": "Kedves Olvtársak! Húzzátok csak közelebb a széket a fogadó lámpásához, mert ma nem száraz térképeket böngészünk, hanem megfüleljük a Sárkánygerinc mélyén zsongó",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 6,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
+        "prev_art_id": "art_20261214_024300_e8efc6",
+        "prev_ref_code": "K-05",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_023948_e945d0",
+      "ref_code": "K-02",
+      "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+      "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaske",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 2,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+        "prev_art_id": "art_20261213_173446_3786fc",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
