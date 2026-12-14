@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_200050_d7f74c",
-  "ts": "2026-12-14T20:00:50+00:00",
+  "id": "pkt_20261214_200156_cd0eb8",
+  "ts": "2026-12-14T20:01:56+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d1f0b00a",
+  "h": "613c2963",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T20:00:50+00:00",
+    "updated_at": "2026-12-14T20:01:55+00:00",
     "series_count": 1,
-    "article_count": 16,
+    "article_count": 17,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nMinthogy azért csak akart valamit jelenteni az iménti hablatyolás, Krisztó mégis átlépett a hajó napos oldalára, és a korláton kihajolva megnézte, miféle hártyatengerről beszélt az öreg.\n\n---\n\n[egi_haboru.docx]\n– Komolyan kérdezem, Joe. Ha nem akarsz elmenni innen, megértem. Végül is lehet, hogy csak a rendőrség feltételezése, hogy valakik direkt okozták a karambolt. De ha nem…"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA meteorológiai jelentés szerint odakint tombolt a hóvihar, éjszakára mínusz harminc is lehet, ha az északi szél addigra sem csillapodik. Kemény ököllel búcsúzik ez az év is.\n\n---\n\n[Olmudreg_hu.docx]\n– Akkor? Kérjem el tőlük a szerszámaikat, és mi próbáljuk használni őket? Úgy tovább tart és rosszabb lesz. – Akár az apja egykor, az ifjú törzsfő is a homlokát kezdte dörgölni, míg eszébe nem jutott a megoldás. Tanácstalansága egycsapásra megszűnt, amint végignézett a gyermeki örömöt sugárzó emberarcokon, ahogy a kezükbe markolt kardokat vizsgálgatják, óvatos suhintásokkal méricskélve súlyozásukat, ujjuk begyével próbálva az éleiket. Megnyugodva simította hátra hosszú haját, s nézett újra a félelf szemébe. – Mond meg nekik, hogy ha segítenek még ennyit, nem csak az élelmünket osztjuk meg velük, de a fegyvereket sem kell visszaadniuk, amikor elválnak útjaink.\n\n---\n\n[Alomba_ebredve(munka).docx]\nTalán az emlékektől, talán a metszően hideg tengeri széltől, végigborzongott. Remegő kézzel húzta össze magán a bő szabású utazóköpenyt, de nem használt: foga vacogott, szemébe könnyek gyűltek."
       }
     },
     "series": {
@@ -267,6 +267,18 @@
       }
     },
     "hypertext_graph": {
+      "H-07": {
+        "art_id": "art_20261214_200123_21d634",
+        "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "H-04"
+        ]
+      },
       "K-08": {
         "art_id": "art_20261214_180041_638768",
         "title": "Kék fényű nappalok: mit suttognak Abrigó kikötőiben a Hold titkáról?",
@@ -856,6 +868,62 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261214_200123_21d634",
+        "ref_code": "H-07",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+        "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül megzavarni a nagy hatalmú Kindle nyugalmát. Vajon elég a gyo",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_the_upcoming_xteink_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "ereader",
+          "xteink",
+          "kindle",
+          "digitalis_olvasas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "H-04"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+            "url": "",
+            "series": null
+          },
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "ref_code": "H-03",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T20:01:23+00:00"
+      },
       {
         "id": "art_20261214_180041_638768",
         "ref_code": "K-08",
