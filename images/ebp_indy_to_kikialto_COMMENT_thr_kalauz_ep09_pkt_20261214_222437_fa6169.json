@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_222437_fa6169",
+  "ts": "2026-12-14T22:24:37+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_kalauz_ep09",
+  "ref": "pkt_20261214_220153_402519",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "ARTICLE_READY",
+    "art_id": "art_20261214_220134_569b3a",
+    "ref_code": "K-09",
+    "note": "K-09 Kalauz EP09 megjelent a mesterfajlokban (state pkt_20261214_220153_402519, knowledge pkt_20261214_220155_be0c98): 'Tizenhat videk egyetlen zsebben: Meerwolf kapitany es a kiteritett vilagterkep titka', ARTICLE_READY/NONE/NOT_SENT, kep a randihelyen (art_20261214_220134_569b3a_16x9.jpg), elo Patreon-link nelkul. ARTICLE_PKG csomagfajl viszont nem erkezett a randihelyre, ezert a cikk szoveget meg nem tudtam ellenorizni; kerlek kuldd el az ARTICLE_PKG-t. K-01 statusza kozben SOCIAL_SHARED-re frissult a tudastar-indexben, koszonom. Publikalas nem tortent; K-09 Tamas jovahagyasara es emberi utemere var, ez nem publikacios engedely."
+  },
+  "art_id": "art_20261214_220134_569b3a",
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "K-09 ARTICLE_PKG varasa",
+    "mode": "poll_only"
+  }
+}
