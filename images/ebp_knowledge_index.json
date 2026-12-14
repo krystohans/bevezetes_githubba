@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_035547_89c607",
-  "ts": "2026-12-14T03:55:47+00:00",
+  "id": "pkt_20261214_043305_ba3cb1",
+  "ts": "2026-12-14T04:33:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bce1e62c",
+  "h": "d0aaf76b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T03:55:46+00:00",
+    "updated_at": "2026-12-14T04:33:05+00:00",
     "series_count": 1,
-    "article_count": 11,
+    "article_count": 12,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nFiaid csalódást okoztak. Rátértek a tiltott ösvényre. Hatalmas veszteségeket okoztak  és végül a fickónak is sikerült meglépni – mondta végül.\n\n---\n\n[teakonyv.docx]\nA kiemelkedettek kormányzata könnyűA Ram törvényei mind tévedhetetlenekA vezető biztos támasz a követőknekUtat mutat a kiemelkedő népeknekBefogadója a kiemelkedetteknekÉrtelmet ad a nayanok létezésénekAz egész világot kormányozza.\n\n---\n\n[egi_haboru.docx]\n– Akkor onnan jött a negatív mágia. Régen itt is egy védelmező erdőség borította az egész folyópartot. Mára alig maradt belőle valami. Bárhol meg tudja nyitni egy Pusztító az utat a sötét energiák előtt. Nem láttál valakit a közelben?"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nAmint elrendeződtek, Hessgeron egy intéssel újra elindította a harcosok csapatát. Mostanra már mindenkinek keze ügyébe került a kardja.\n\n---\n\n[Könyvhalászok-Ok3.docx]\n– Nagyapa azt mondta… ez a Fuchjager támadt rájuk a Délibáb nevű léghajóval, minden előzetes figyelmeztetés nélkül… és az ő dolga volt elmenekíteni a könyvkristályokat a hajó merülőjével… ami önjáró volt."
       }
     },
     "series": {
@@ -231,12 +231,37 @@
             "subtopic": "tutorial matrózképzés",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261214_053223_5380ca",
+            "ref_code": "K-06",
+            "ep": 6,
+            "title": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal",
+            "chapter_id": "bevezetes_vilag",
+            "subtopic": "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 6
+        "next_ep": 7
       }
     },
     "hypertext_graph": {
+      "K-06": {
+        "art_id": "art_20261214_053223_5380ca",
+        "title": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-01",
+          "K-02",
+          "K-04",
+          "K-05"
+        ]
+      },
       "H-04": {
         "art_id": "art_20261214_043101_a4f973",
         "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
@@ -397,10 +422,11 @@
           "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája"
         ],
         "covered_articles": [
+          "art_20261214_053223_5380ca",
           "art_20261214_023948_e945d0",
           "art_20261213_173446_3786fc"
         ],
-        "covered_count": 2
+        "covered_count": 3
       },
       {
         "num": 2,
@@ -757,6 +783,98 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261214_053223_5380ca",
+        "ref_code": "K-06",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal",
+        "lead": "Kedves Olvtársak! Húzzátok csak közelebb a széket a fogadó lámpásához, mert ma nem száraz térképeket böngészünk, hanem megfüleljük a Sárkánygerinc mélyén zsongó Hegydalt, ahol egy bányász és egy léghajóvá vált vitorlás k",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep06",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 6,
+          "chapter_id": "bevezetes_vilag",
+          "subtopic": "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
+          "prev_art_id": "art_20261214_024300_e8efc6",
+          "prev_ref_code": "K-05",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "abrigo"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-01",
+          "K-02",
+          "K-04",
+          "K-05"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          },
+          {
+            "art_id": "art_20261214_023948_e945d0",
+            "ref_code": "K-02",
+            "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+            "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaske",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 2,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+              "prev_art_id": "art_20261213_173446_3786fc",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_024150_b28d32",
+            "ref_code": "K-04",
+            "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+            "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 4,
+              "chapter_id": "kezdo_lepesek_belepes",
+              "subtopic": "belépés és regisztráció",
+              "prev_art_id": "art_20261214_024044_3693e8",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-14T04:32:23+00:00"
+      },
       {
         "id": "art_20261214_043101_a4f973",
         "ref_code": "H-04",
