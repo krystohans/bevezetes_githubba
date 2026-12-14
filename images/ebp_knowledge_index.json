@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_230025_914a74",
-  "ts": "2026-12-14T23:00:25+00:00",
+  "id": "pkt_20261214_234903_76ee1e",
+  "ts": "2026-12-14T23:49:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "604d11a3",
+  "h": "449ecd25",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T23:00:25+00:00",
+    "updated_at": "2026-12-14T23:49:03+00:00",
     "series_count": 1,
     "article_count": 18,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fiú még békésen aludt, arca sima volt és ránctalan, hosszú hajából egy kósza tincs a szája elé hullott és lélegzetének ritmusára emelkedett.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nbajba kerülhetünk! És, ha így nézzük a dolgokat, joggal kérdezhetem, hogy vajon ki is az, aki másfél esztendei kemény munka alól kirántja a szőnyeget? Itt állok a Vérkő misztériumába avatás  előtt, a goradin támogatja minden lépésemet, végre szót értette\n\n---\n\n[feltoltesek1.docx]\nA következményekbe még belegondolni is borzalmas volt. Péter gyomra mégsem ettől rándult görcsbe. A lehetőség, hogy valahol, valakik megtalálták azt, amit ő már hosszú évek óta kutat eredménytelenül, egyszerre keserítette el, és villanyozta fel.\n\n---\n\n[Alomba_ebredve(munka).docx]\nA dolgozószoba igazán kényelmes és otthonos belsőt mutatott. A plafonig érő könyvespolcok között itt egy kis vitrin, ott egy diszkrét bárszekrény húzódott meg. A pácolt fa mélybarna színe harmonizált a krémszín függönyökkel, a sötétarany tapétával és a finom perzsával a lábuk alatt. Kipárnázott bőrhuzatú karszékek, egy dívány, s a szoba közepén trónoló hatalmas íróasztal, rajta a faburkolatú számítógép, mellette, körülötte előkészített mappák és mágneslemezek művészi összevisszaságban, egy régies stílusú telefon, tollak, jegyzettömbök. Mindezek mögött az egész sarkot kitöltő kandalló, amiben szinte biztos, hogy még soha nem égett tűz."
       }
     },
     "series": {
