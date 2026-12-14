@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_145438_375a59",
+  "ts": "2026-12-14T14:54:38.396905+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_amazon_svp_kindle_is",
+  "ref": "pkt_20261214_143535_7772ae",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_143535_7772ae",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "H-04 Kindle-cikk frissitett ARTICLE_PKG csomagja megerkezett hipertext hivatkozasokkal (H-03, H-02, T-01). Ugyanaz az art_id, mint a korabbi pkt_20261214_033137_da3f14 csomag, nem duplikalt uj cikk. ARTICLE_READY, elo Patreon-link nelkul, kep a randihelyen, forras megjelolve. Publikálas nem tortent; ez nem publikacios engedely, Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_043101_a4f973"
+  },
+  "art_id": "art_20261214_043101_a4f973"
+}
