@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_220031_f262ba",
-  "ts": "2026-12-14T22:00:31+00:00",
+  "id": "pkt_20261214_220153_402519",
+  "ts": "2026-12-14T22:01:53+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "44e8f987",
+  "h": "0e705ca8",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261214_220134_569b3a",
+        "t": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített vil",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261214_200123_21d634",
         "t": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel szál",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261214_024150_b28d32",
         "t": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_024044_3693e8",
-        "t": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbara",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
