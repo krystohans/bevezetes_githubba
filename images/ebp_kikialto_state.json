@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_191547_ef7213",
-  "ts": "2026-12-14T19:15:47+00:00",
+  "id": "pkt_20261214_191905_1be0e2",
+  "ts": "2026-12-14T19:19:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "01a5fa70",
+  "h": "4950aeeb",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -174,9 +174,9 @@
       {
         "id": "art_20261214_023948_e945d0",
         "t": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
