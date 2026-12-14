@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_013409_ep03",
+  "ts": "2026-12-14T01:34:09.028805Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "DRAFT_REQ",
+  "tid": "thr_kalauz_ep03",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": "EP03",
+    "chapter_id": "kikoto_3d_es_hivatalok",
+    "subtopic": "kikötő és hivatalok"
+  },
+  "d": {
+    "mode": "project_showcase",
+    "chapter_id": "kikoto_3d_es_hivatalok",
+    "subtopic": "kikötő és hivatalok",
+    "title": "Hebok kikötője: ahol a matrózok sorba állnak a kalandért",
+    "snippet": "Éjszakai gyártás Tamás kérése szerint: félóránként/óránként egy új cikk a Kikiáltó Szerkesztőségben. ARTICLE_READY állapotba készítsd, publikálás Tamás emberi ütemében. Képfájl a GitHub images/ randihelyre fájlnévvel, helyi kép-cím nem elfogadható. WIKI-lánc: előző/következő rész hivatkozása.",
+    "urls": []
+  }
+}
