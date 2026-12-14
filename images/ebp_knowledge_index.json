@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_200156_cd0eb8",
-  "ts": "2026-12-14T20:01:56+00:00",
+  "id": "pkt_20261214_210028_a0cee2",
+  "ts": "2026-12-14T21:00:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "613c2963",
+  "h": "33bf4bdf",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T20:01:55+00:00",
+    "updated_at": "2026-12-14T21:00:28+00:00",
     "series_count": 1,
     "article_count": 17,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA meteorológiai jelentés szerint odakint tombolt a hóvihar, éjszakára mínusz harminc is lehet, ha az északi szél addigra sem csillapodik. Kemény ököllel búcsúzik ez az év is.\n\n---\n\n[Olmudreg_hu.docx]\n– Akkor? Kérjem el tőlük a szerszámaikat, és mi próbáljuk használni őket? Úgy tovább tart és rosszabb lesz. – Akár az apja egykor, az ifjú törzsfő is a homlokát kezdte dörgölni, míg eszébe nem jutott a megoldás. Tanácstalansága egycsapásra megszűnt, amint végignézett a gyermeki örömöt sugárzó emberarcokon, ahogy a kezükbe markolt kardokat vizsgálgatják, óvatos suhintásokkal méricskélve súlyozásukat, ujjuk begyével próbálva az éleiket. Megnyugodva simította hátra hosszú haját, s nézett újra a félelf szemébe. – Mond meg nekik, hogy ha segítenek még ennyit, nem csak az élelmünket osztjuk meg velük, de a fegyvereket sem kell visszaadniuk, amikor elválnak útjaink.\n\n---\n\n[Alomba_ebredve(munka).docx]\nTalán az emlékektől, talán a metszően hideg tengeri széltől, végigborzongott. Remegő kézzel húzta össze magán a bő szabású utazóköpenyt, de nem használt: foga vacogott, szemébe könnyek gyűltek."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRam útján járó nem szolgálja érzékeitNem korlátja tisztelet, törvény vagy szokásNem féli ezeket, de elvesztésüket semNem törekszik másokban vágyakat szítaniSzerelem és féltés nayan rabláncok csupánCsak a felelősség a kiemelkedettéAmivel célját szem előtt tartja.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKiáltására többen is felbukkantak. Fentről az öreg kapitány dübörgött le, de a fedélközből és a gépházból is bukkantak fel matróztársak."
       }
     },
     "series": {
