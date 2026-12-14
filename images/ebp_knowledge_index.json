@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_191142_20aae9",
-  "ts": "2026-12-14T19:11:42+00:00",
+  "id": "pkt_20261214_191550_0b7b2a",
+  "ts": "2026-12-14T19:15:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e65d3bea",
+  "h": "a92ab33b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T19:11:42+00:00",
+    "updated_at": "2026-12-14T19:15:50+00:00",
     "series_count": 1,
     "article_count": 16,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nA Sötét Úr színe előtt adtok választ kérdéseimre! – szólalt meg kenetteljes orrhangon Morceler.  – Akinek igaztalan szó hagyja el a száját, az vérével s szenvedésével mossa le vétkének mocskát!\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA kapitány azonban nem találgatott, hanem elővette zubbonya alól a távcsövét. Kicsit állítgatott a fókuszvezérlőn, majd teljesen egyértelműen kijelentette:\n\n---\n\n[egi_haboru.docx]\nA nem túl meggyőző dünnyögés után kissé kínos csend telepedett a társaságra. Joe egyszerűen ledöbbent. Miféle szörnyűségek lehetnek még a háttérben, amikről ő nem tudhat? És legfőbbképpen: miért nem?"
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Biztonsági okokból nincs. Sőt, biztonsági okokból a külföldi kimenő hívásokat is letiltattam egy negyedévre… - a telefon, ami szintén a hatalmas íróasztalon állt, úgy csörrent fel, mint aki észrevette, hogy róla van szó. A sejk felvette, és arabul kezdett beszélgetni valakivel. Anne nem az érthetetlen halandzsára figyelt, hanem magában mantrázva próbálta elrejteni gondolatait. Ugyanis azonnal érzékelte, amikor fogvatartója a telefonra koncentrálva megszólaltatta azt, ráadásul érzékeny fülei a sejk hangja mögött is hallották a kagylóból kiszűrődő egyhangú tű-tű-tűket.\n\n---\n\n[feltoltesek1.docx]\nA mentősöknek előzékenyen kinyitotta a mútszázadi hangulatot idéző kilincses ajtót, amit valami olajjal működtetett pneumatika igyekezett visszahúzni. Mint már annyiszor, most is vett a múlt elektromos vezérlés nélkül működő relikviájára egy futó, elismerő pillantást, aztán kilépett a mentősök után. A gurulós betegszállító már el ís tűnt a mentő hátuljában, a nyitot ajtón bepillantva egy üres rakteret mutatott a holo árnyékoló.\n\n---\n\n[Olmudreg_hu.docx]\n– Biztos, Hules. – Talarn fájdalmas grimasszal arcán nézett el oldalt. – Láttam, ahogy az egyik quetter a hasába markolva ragadta fel. Azonnal meghalt. – Nagyot sóhajtva pillantott fel. – Gyertek a táborunkba. Már gyújtottunk tüzet, és éppen azt beszéltük, hogy holnap elindulunk, hátha útközben még belétek is belebotlunk. Tudod, két napig csak egymást keresgettük."
       }
     },
     "series": {
@@ -190,7 +190,7 @@
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261214_023948_e945d0",
@@ -385,7 +385,7 @@
       "K-01": {
         "art_id": "art_20261213_173446_3786fc",
         "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1543,7 +1543,7 @@
         "priority": 3,
         "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
         "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt Abrigó varázslatos partjaira, ahol az olvasás, az írás és a k",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep01_v2",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
