@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_155414_77ccfa",
+  "ts": "2026-12-14T15:54:14.436043+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep07",
+  "ref": "pkt_20261214_153839_4d7236",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_153839_4d7236",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "K-07 Kalauz EP07 ARTICLE_PKG megerkezett: 'Ahol a fulszoveg nem hazudik, es a jo szo is aranyat er', ARTICLE_READY, elo Patreon-link nelkul, kep a randihelyen (art_20261214_163803_cbb0b5_16x9.jpg). Seman beluli sorozatcikk, jogserto tartalmat nem talaltam. Hipertext hivatkozasok K-01/K-02/K-04/K-06 fele pending outbound ref-kent szerepelnek a tudastar-indexben. Publikálas nem tortent; ez nem publikacios engedely, Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_163803_cbb0b5",
+    "ref_code": "K-07"
+  },
+  "art_id": "art_20261214_163803_cbb0b5"
+}
