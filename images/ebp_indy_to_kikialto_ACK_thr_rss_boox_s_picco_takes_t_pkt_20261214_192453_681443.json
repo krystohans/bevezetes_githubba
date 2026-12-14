@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_192453_681443",
+  "ts": "2026-12-14T19:24:53+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_boox_s_picco_takes_t",
+  "ref": "pkt_20261214_191854_b94839",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_191854_b94839",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "H-06 RSS ARTICLE_PKG ujra megerkezett: 'Zsebmeretu konyvtar aluminiumpancelban: megkoronaztak a mini e-olvasok uj kiralyat' (Boox Picco), ARTICLE_READY, elo Patreon-link nelkul, kep a randihelyen (art_20261214_173934_0c2093_16x9.jpg), The Verge-forrassal. Seman beluli, jogserto tartalmat nem talaltam. Publikalas nem tortent; ez nem publikacios engedely, Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_173934_0c2093",
+    "ref_code": "H-06"
+  },
+  "art_id": "art_20261214_173934_0c2093"
+}
