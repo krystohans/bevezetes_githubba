@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_025510_0a9b54",
-  "ts": "2026-12-14T02:55:10+00:00",
+  "id": "pkt_20261214_032606_f63304",
+  "ts": "2026-12-14T03:26:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5e64e753",
+  "h": "c76f24e5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T02:55:10+00:00",
+    "updated_at": "2026-12-14T03:26:05+00:00",
     "series_count": 1,
     "article_count": 10,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nA nem túl kedves hanghoz cigarettafüstös szájszag tartozott, ami túl közelről csapott Joe orrába ahhoz, hogy szimulálni tudjon. Nyögve húzódott hátrébb.\n\n---\n\n[Könyvhalászok-Ok3.docx]\nKaras eddig bírta cérnával. Feledve sérült lábát előugrott a rejtekükből, egyenesen a gödörben ácsorgó Jonasra vetve magát. Krisztó, ahogy felpattant a görnyedt guggolásból, már emelte is vállához a fegyverét. Ugyanazzal a rutinnal lőtte le Louist, amivel a terményt prédáló vadnyulakat gyérítette az őszi estéken a földeken. A hangos durranás után a barkás, bajuszos arcon még szétterült egy csodálkozó grimasz, elejtette a kezében szorongatott távbeszélőt, bizonytalan mozdulattal a mellkasába fúródott pikádóért nyúlt, de ekkor legyőzte a méreg, amit a lövedékkel kapott. Arccal előre bukott a farakásra."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[egi_haboru.docx]\n– Oké, de várj! A nővérkének üzenem, hogy az, amit találtál a bokor alatt, az a megoldás. El kell juttatni a miniszterelnökhöz, még ma! Holnap megszavaznak valami törvényt, akkor már késő lesz!"
       }
     },
     "series": {
