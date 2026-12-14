@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_164006_ba1c06",
+  "ts": "2026-12-14T16:40:06+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_rss_boox_s_picco_takes_t",
+  "ref": "pkt_20261214_163900_352480",
+  "h": "55ce7c23",
+  "d": {
+    "id": "art_20261214_173934_0c2093",
+    "ref_code": "H-06",
+    "category": "breaking_rss",
+    "priority": 2,
+    "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+    "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték a nadrágokat. A Boox új aprósága, a Picco viszont bebizonyítja, hogy egy tenyérnyi kütyüben is kényelmesen elfér egy egész tengerre való történet – méghozzá fémgombokkal és végre józan ésszel megáldott szoftverrel.",
+    "mood": "pratchett_krystohans",
+    "chars": 4002,
+    "article_markdown": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték a nadrágokat. A Boox új aprósága, a Picco viszont bebizonyítja, hogy egy tenyérnyi kütyüben is kényelmesen elfér egy egész tengerre való történet – méghozzá fémgombokkal és végre józan ésszel megáldott szoftverrel.\n\nKedves Olvtársak!\n\nAz emberi zseb az univerzum egyik legrejtélyesebb helye: valahol egy lejárt villamosjegy és két kallódó kulcs között mindig marad benne annyi hely, hogy az ember magával cipeljen egy egész kalandot. (A klasszikus papírkönyvek korában ehhez persze gyanúsan bő szabású kabátra volt szükség, amit a városi őrség joggal nézett volna rossz szemmel.) Az utóbbi időben azonban gombamód szaporodnak a miniatűr e-olvasók, és a The Verge friss próbája alapján úgy tűnik, új uralkodó ült a parányi trónra: megérkezett a Boox Picco.\n\n### Fémgombok és meleg fény a sötétben\n\nMíg a kategória eddigi kedvencei, az Xteink apróságai inkább a műanyag egyszerűségével és alacsonyabb árával hódítottak, a Boox úgy döntött, hogy a Picco egy fokkal komolyabb úriember lesz – igaz, ezért nagyjából tíz dollárral többet is kérnek érte a pénztárnál. Cserébe viszont alumíniumkeretet, tükröződésmentes üveget és olyan valódi fémgombokat kapunk, amelyeket öröm megnyomni, miközben a buszon zötykölődünk.\n\nKülön bájos részlet az oldalán található kis kapcsoló: alapból a háttérvilágítást kapcsolgatja, de ha a beállításokban átbillentjük, éjszaka egyetlen mozdulattal sötét módba fordítja a képernyőt. Így az Olvtársak akkor sem világítják be a kabint – vagy épp a hálószobát –, amikor az alvó házastárs mellett már csak „még egyetlen fejezetet” olvasnak el hajnal kettőkor.\n\n### Amikor a kütyü nem akar okostelefon lenni\n\nA legnagyobb meglepetés mégis odabent vár: a Boox ezúttal elengedte a teljes androidos rendszert, és inkább egy kifejezetten olvasásra szabott, letisztult felületet faragott. Nincsenek értesítések, nincs közösségi média, csak a feltöltött könyveink borítói sorakoznak békésen egymás mellett, mint egy jól nevelt könyvespolcon. Akad rajta ugyan egy apró időzítő és olvasási statisztika is, de lássuk be, aki egy alig négyhüvelykes E Ink kijelzőt vesz a kezébe, az nem táblázatot akar gyártani, hanem elveszni egy jó történetben – épp úgy, ahogyan azt a [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true) kapcsán is láttuk, amikor az ember csak zavartalanul élvezni szeretné a választott mesét.\n\nÉs itt jön a történet legjobb fordulata, amelyben a józan ész győzedelmeskedett a felesleges bonyolítás felett. Kezdetben ugyanis a gyártó egy külön alkalmazáson és weboldalon keresztül akarta áterőltetni a saját könyvfájljainkat – ami pontosan olyan kényelmes, mint csukott ajtón át teát felszolgálni. Szerencsére november közepén megérkezett a frissítés, így a DRM-mentes EPUB könyveinket már mindenféle trükközés nélkül, közvetlenül rámásolhatjuk a kis olvasóra.\n\n### Kinek szól a zsebméretű kaland?\n\nPersze a Picco nem a nagy e-könyv-áruházak kirakata: ide azokat a saját, megvásárolt vagy független íróktól begyűjtött kincseket érdemes elhozni, amelyeket bárhol, bármikor előkaphatunk a zsebünkből. Jó látni, hogy egyre többféle formában férünk hozzá a kedvenc történeteinkhez a hétköznapokban – legyen szó fülhallgatóról, mint arról a [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true) című írásunkban meséltünk, vagy egy tenyérnyi kijelzőről, amely nem fárasztja a szemet.\n\nOlvtársak, ti adnátok esélyt egy alig négyhüvelykes mini e-olvasónak a kabátzsebben, vagy maradtok a megszokott, nagyobb kijelzőknél?\n\n**Kapcsolódó olvasmányok:**\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n- [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n\nForrás: https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "sources": [
+      "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_173934_0c2093_16x9.jpg",
+    "fb_group_text": "Olvtársak, elfér egy egész könyvtár a farzsebben? A Boox új miniatűr e-olvasója, a Picco alumíniumkerettel, fémgombokkal és egy zseniális éjszakai kapcsolóval támad – ráadásul egy frissítésnek hála már mindenféle trükközés nélkül viszi a saját EPUB-könyveinket is! Ti használnátok egy alig négyhüvelykes olvasót útközben, vagy 6 hüvelyk alatt szóba sem jöhet a kényelmes olvasás? Részletek itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak, elfér egy egész könyvtár a farzsebben? A Boox új miniatűr e-olvasója, a Picco alumíniumkerettel, fémgombokkal és egy zseniális éjszakai kapcsolóval támad – ráadásul egy frissítésnek hála már mindenféle trükközés nélkül viszi a saját EPUB-könyveinket is! Ti használnátok egy alig négyhüvelykes olvasót útközben, vagy 6 hüvelyk alatt szóba sem jöhet a kényelmes olvasás? Részletek itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Tenyérnyi méret, valódi fémgombok és végre semmi felesleges okostelefonos sallang: megérkezett a Boox Picco, amely könnyedén a zsebméretű e-olvasók trónjára ülhet. Nézzük, mit tud az új apróság, és miért lett sokkal barátságosabb a legutóbbi frissítés óta! A teljes cikket az első kommentben találjátok.",
+      "fb_first_comment": "Olvassátok el a teljes bemutatót itt, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Elfér egy egész regényfolyam a kabátzsebben? 📚✨ A Boox új aprósága, a Picco fémgombokkal, tükröződésmentes E Ink kijelzővel és egy mozdulattal kapcsolható éjszakai móddal bizonyítja, hogy a kis méret is lehet prémium! Ráadásul már közvetlenül megeszi az EPUB-könyveket is. A teljes cikk linkjét megtaláljátok a Patreon-oldalunkon (link a bióban)! #ebook #ekonyv #booxpicco #olvasnijó #digitalisolvasas #ereader #bookstagramhungary",
+      "threads": "Néha a legjobb kütyü az, ami nem akar több lenni annál, amire kitalálták. A Boox Picco alig négyhüvelykes, fémgombos, és végre közvetlenül viszi a DRM-mentes EPUB-okat. Zsebkönyv a 21. századból! https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Zsebre vágnál egy alumíniumkeretes mini e-olvasót? A Boox Picco már trükközés nélkül megeszi az EPUB-okat – nézzük, mit tud az új könyvmoly-kedvenc! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Alig négyhüvelykes, fémgombos, és végre trükközés nélkül viszi a saját EPUB-könyveket: trónra lépett a Boox Picco mini e-olvasó! Olvass bele nálunk: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_173934_0c2093",
+  "refs": [
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "ref_code": "H-03",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "ref_code": "H-02",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
