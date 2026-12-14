@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261214_145440_a44aea",
+  "ts": "2026-12-14T14:54:40.728887+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_rewriting_the_rules_",
+  "ref": "pkt_20261214_143659_561803",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261214_143659_561803",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "H-05 uj RSS ARTICLE_PKG megerkezett: Allen Levi / Theo of Golden, ARTICLE_READY, elo Patreon-link nelkul, kep a randihelyen (art_20261214_153625_640160_16x9.jpg), forras megjelolve, magyar vonatkozas a fb_group_textben (fuggetlen szerzo itthon). Jogszerto tartalmat nem talaltam. Publikálas nem tortent; ez nem publikacios engedely, Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_153625_640160"
+  },
+  "art_id": "art_20261214_153625_640160"
+}
