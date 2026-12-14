@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_033145_94f0f5",
-  "ts": "2026-12-14T03:31:45+00:00",
+  "id": "pkt_20261214_035547_89c607",
+  "ts": "2026-12-14T03:55:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "09eabe19",
+  "h": "bce1e62c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T03:31:45+00:00",
+    "updated_at": "2026-12-14T03:55:46+00:00",
     "series_count": 1,
     "article_count": 11,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA Rhonogulban fejlődő nép győzhetetlenEllenségei egyetlen útja behódolásBölcs vezér népét Rhonogul elé vezetiKiemelkedett vezető kezére adjaBölcs vezér a kiemelkedés útjára lépNépe nayan tagjait szolgasorba vetiNayan természetes sorsa a kín.\n\n---\n\n[egi_haboru.docx]\n– Jól van, dokikám, csak semmi para! Megyek, aztán majd még jövök, ha lehet! Szia, Joe, vigyázz magadra! – Joe egy távcuppanós puszit hallott még, aztán Siobhan ugyanolyan viharosan távozott, mint ahogy érkezett, alig pár perccel korábban. Mindig ilyen volt, és bár szörnyű híreket hozott, Joe mégis úgy érezte, a napfény ment ki vele a betegszobából."
+        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nFiaid csalódást okoztak. Rátértek a tiltott ösvényre. Hatalmas veszteségeket okoztak  és végül a fickónak is sikerült meglépni – mondta végül.\n\n---\n\n[teakonyv.docx]\nA kiemelkedettek kormányzata könnyűA Ram törvényei mind tévedhetetlenekA vezető biztos támasz a követőknekUtat mutat a kiemelkedő népeknekBefogadója a kiemelkedetteknekÉrtelmet ad a nayanok létezésénekAz egész világot kormányozza.\n\n---\n\n[egi_haboru.docx]\n– Akkor onnan jött a negatív mágia. Régen itt is egy védelmező erdőség borította az egész folyópartot. Mára alig maradt belőle valami. Bárhol meg tudja nyitni egy Pusztító az utat a sötét energiák előtt. Nem láttál valakit a közelben?"
       }
     },
     "series": {
