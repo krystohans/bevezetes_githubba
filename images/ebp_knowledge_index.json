@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_164015_039c63",
-  "ts": "2026-12-14T16:40:15+00:00",
+  "id": "pkt_20261214_165456_d2e2a6",
+  "ts": "2026-12-14T16:54:56+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "831a638d",
+  "h": "b21815d6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T16:40:15+00:00",
+    "updated_at": "2026-12-14T16:54:56+00:00",
     "series_count": 1,
     "article_count": 15,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA kislány mindezt kellően durcás arrccal mondta, mint aki mindenáron azt akarja, hogy el is higgyék neki amit mond. (Maya elmeséli az álmát, anyja kicsit furcsálja, de aztán arra gondol, hogy túl sok indián gyerek jár abba az óvodába. Minden esetre a dalocskától ihletet kap.)\n\n---\n\n[Kopott dicsfény lektorált.rtf]\nbként, mint egy-egy meredek lépcsősor. A kép élesen elüt a falon kívüli egyhangúságtól; minden ház más stílusban épült – ha követ stílust egyáltalán. Majd mindegyik büszkélkedhet kisebb-nagyobb toronnyal is,    a verse"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[egi_haboru.docx]\nMég rosszabb volt azonban az, hogy a drón láthatóan simán közelített tovább, majd amikor már csak alig száz méter választotta el őket egymástól, az alján egy kis ajtó nyílt és előbukkant egy rakétákat tartó szerkezet.\n\n---\n\n[Olmudreg_hu.docx]\n– Nna, ez is megvolt, és legalább mind túlélte – sóhajtott fel Noyake, amikor végre megint Mauh fülei közé fúrhatta ujjait."
       }
     },
     "series": {
