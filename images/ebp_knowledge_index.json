@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_191917_6d342e",
-  "ts": "2026-12-14T19:19:17+00:00",
+  "id": "pkt_20261214_200050_d7f74c",
+  "ts": "2026-12-14T20:00:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9206eee4",
+  "h": "d1f0b00a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T19:19:17+00:00",
+    "updated_at": "2026-12-14T20:00:50+00:00",
     "series_count": 1,
     "article_count": 16,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nl tarkítva összeparancsolja a kutyákat, aztán visszahúzódott a párkány biztonságosabb oldalára. Örült, hogy ezt a napot is sikerült veszteségek nélkül megúsznia (hacsak az ingét nem számította annak), ám öröme eltörpült amellett a boldogság mellett, amit a\n\n---\n\n[Olmudreg_hu.docx]\n– Aha. Vigyél, akiket akarsz. A többit majd a tűznél megbeszéljük. Draudan! Eredj, nézz szét a környéken, hátha akad valami fűszernek való. De most ne csombort meg mentát hozzál! Keress medvehagymát, ha nő erre ilyesmi! Sónk van még?\n\n---\n\n[egi_haboru.docx]\nMiután készen volt a kitágított kehely, két másik köpenyes jött, akiknek a fejére egy szíjakból és pántokból összeállított tartót erősítettek, amik nagyítókat tartottak a szemük elé. A lencsék szörnyen eltorzították az arcukat, a szemük bogara kitöltötte majdnem az egészet. Csipeszeket, hosszú, vékony fogókat vettek a kezükbe, amikkel apró fogaskerekeket és áttéteket, vékonyka tengelyeket szereltek be hátulra. Az egésznek az orrüregén keresztül csináltak egy levezetést, és az aprócska meghajtókart beágyazták a garatja magasságában a szájpadlásába. Igaz, így nyelni nem tudott rendesen, de ha ügyesen mozgatta a nyelvét, irányítani tudta a szerkezetet. Erre a szerkezetre ültették rá a zöld smaragdokat, amik gyönyörű, briliáns csiszolást kaptak, csak úgy szórták a fényt szerteszét maguk körül. Néhány kalapácsütés azért kellett, hogy a foglalatba üljenek, majd kis forrasztás, hajlítás, reszel"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nMinthogy azért csak akart valamit jelenteni az iménti hablatyolás, Krisztó mégis átlépett a hajó napos oldalára, és a korláton kihajolva megnézte, miféle hártyatengerről beszélt az öreg.\n\n---\n\n[egi_haboru.docx]\n– Komolyan kérdezem, Joe. Ha nem akarsz elmenni innen, megértem. Végül is lehet, hogy csak a rendőrség feltételezése, hogy valakik direkt okozták a karambolt. De ha nem…"
       }
     },
     "series": {
@@ -285,7 +285,7 @@
       "H-06": {
         "art_id": "art_20261214_173934_0c2093",
         "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -957,7 +957,7 @@
         "priority": 2,
         "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
         "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték a nadrágokat. A Boox új aprósága, a Picco viszont bebizonyí",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_boox_s_picco_takes_t",
         "series": null,
         "chapter_id": "",
