@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_180123_40b6f3",
-  "ts": "2026-12-14T18:01:23+00:00",
+  "id": "pkt_20261214_182817_ad97c1",
+  "ts": "2026-12-14T18:28:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d349d7cf",
+  "h": "b5b9abae",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T18:01:23+00:00",
+    "updated_at": "2026-12-14T18:28:16+00:00",
     "series_count": 1,
     "article_count": 16,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Legyen akkor ő – hagyta rá végül az ifjú törzsfő. – Menj, beszélj vele. És az emberekkel is. Tudnunk kell, mekkora részt képesek vállalni a quetterek megbüntetéséből, vagy, hogy van-e valami jobb ötletük, merre mehetnének?\n\n---\n\n[teakonyv.docx]\nRhonogul törvénye a lét és a változás Aki nem látja rendszerét, vak a világraAki nem hallja harmóniáját, az süketAki nem beszéli nyelvét, néma szenvedőAz ilyen lény nayan: az élet rabszolgájaLétértelme a kínokkal teli szolgálat.Ez az én legfőbb tanításom.\n\n---\n\n[Alomba_ebredve(munka).docx]\nA sejk meghökkentően kedves volt, amikor letelt a három hónap. Vita nélkül teljesítette Anne kéréseit: neki hajót biztosított, a személyzetnek megparancsolta, hogy a lány minden utasításának tegyenek eleget, Marianne repülőjegyet kapott első osztályra - és ápolónőt kísérőnek. Még az ellen se volt kifogása, hogy Anne magával vigye Tel bebalzsamozott testét, egy különleges koporsóba zárva. Anne remélte, elegendő bizonyíték lesz ez is. A pikkelyfa háncsdarabkájában, az elszáradt, préselt virágokban, amiket Marianne vitt, nem bízott. Csak Tel tudta, mit kellett volna elhozni az istállóból. Oda még véletlenül sem bírt elkeveredni a három hosszú hónap alatt."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Alex Olson vagyok. Alig egy mérföldnyire az út mellett lerobbantam. New Yorkból jövök, és útközben elmaradt a generátorról az ékszíj. Eddig bírta az aksi.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nmikor  , hogy valaki kutat a fejemben. Hagytam  de úgy csináltam, mintha álmomban kapott volna el. Akkor befejezte, utána hallottam, hogy nyílik az ajtó, és valaki, nem túl ügyesen, lopakodik felém. Utána a megfelelő pillanatban elkaptam a karját,"
       }
     },
     "series": {
