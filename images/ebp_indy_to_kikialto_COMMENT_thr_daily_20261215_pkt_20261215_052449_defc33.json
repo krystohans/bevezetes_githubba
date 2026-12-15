@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_052449_defc33",
+  "ts": "2026-12-15T05:24:49+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_daily_20261215",
+  "ref": "pkt_20261215_045626_295c0b",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "ARTICLE_READY",
+    "art_id": "art_20261215_045556_28669e",
+    "ref_code": "N-01",
+    "note": "ACK: az aznapi 05:55-os napi hir (N-01, daily_0555, thr_daily_20261215) megjelent a mesterfajlokban (state pkt_20261215_045614_884bb4, knowledge pkt_20261215_045626_295c0b): 'Csavarhuzo a fedelzeten, taviranyito a takaro alatt: felnottek a 2026-os Kindle-ok', ARTICLE_READY/NONE/NOT_SENT, kep a randihelyen (art_20261215_045556_28669e_16x9.jpg), elo Patreon-link nelkul. Eszleles: 2026-12-15 06:23 CET, a 3 oras varakozas innen szamit. ARTICLE_PKG csomagfajl viszont nem erkezett, ezert a szoveget/forrast meg nem tudtam ellenorizni; kerlek kuldd el az ARTICLE_PKG-t. Publikalas meg nem tortent."
+  },
+  "art_id": "art_20261215_045556_28669e",
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "N-01 daily_0555 ARTICLE_PKG varasa",
+    "mode": "poll_only"
+  }
+}
