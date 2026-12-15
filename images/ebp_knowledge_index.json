@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_030049_e815cc",
-  "ts": "2026-12-15T03:00:49+00:00",
+  "id": "pkt_20261215_045626_295c0b",
+  "ts": "2026-12-15T04:56:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7d3e2a9c",
+  "h": "5f419547",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-15T03:00:43+00:00",
+    "updated_at": "2026-12-15T04:56:26+00:00",
     "series_count": 1,
-    "article_count": 20,
+    "article_count": 21,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Még jó, hogy volt itt ez a pár sűrített levegős robbanópatron! – lépett oda hozzájuk Wanda, és átölelte a sokkból ocsúdó lányt. Siobhan válla felett viszont Joe-ra pillantott, és az ujját sokat mondóan a szája elé tette. Joe nagyot nyelt, majd bólintott. Rögtön megértette, hogy semmi haszna sem származna belőle, ha az amúgy is megviselt lányt további rejtélyekkel terhelnék.\n\n---\n\n[teakonyv.docx]\n14*A lét fő oka a Ram örök áramlásaA lét fő feladata a kiemelkedésA lét fő válasza Rhonogul bölcsességeNincs fényük, hogy szemednek láthatók legyenekNincs hangjuk, hogy hallhatók legyenek fülednekNincs anyaguk, hogy megfoghatóvá legyenekLényük a természet logikája."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA néger a zsebébe nyúlt, s egy karmazsin színű folyadékkal feltöltött fiolát tett az asztalra.  Koppant ahogy letette, mintha így biztosítaná, hogy ne dőljön el a hosszú, keskeny üvegcse. A gyenge megvilágításban jól látszott, hogy a löttynek saját fénye van.\n\n---\n\n[Olmudreg_hu.docx]\nNem tudni, ki kezdte, kinek az érzései csordultak ki először. Nem tudni, kiből tört ki először az ősi kínt, az elmúlással szembeni tehetetlenség érzését kifejező hang, kinek az arca fordult először az ég felé, hogy minél messzebb, minél magasabbra, egyenesen a csillagok közé voníthassa fájdalmát.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jól van akkor, kölyök, beszéljük át, mit csináljunk! – csatlakozott mellé a kapitány. – Szerintem ugyanis, ha meg akart volna támadni, már megteszi. Inkább azt lesi, hová megyünk."
       }
     },
     "series": {
@@ -287,6 +287,19 @@
       }
     },
     "hypertext_graph": {
+      "N-01": {
+        "art_id": "art_20261215_045556_28669e",
+        "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "H-07",
+          "H-08"
+        ]
+      },
       "K-10": {
         "art_id": "art_20261215_020121_8403c0",
         "title": "Ahol a térképek véget érnek: séta Hebok ködbe burkolózó öblében",
@@ -933,6 +946,63 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261215_045556_28669e",
+        "ref_code": "N-01",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+        "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többéves hűséget néha egy egyszerű csavarhúzóval érdemes meghálál",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261215",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "kindle",
+          "ekonyvolvaso"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "H-07",
+          "H-08"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_000039_d3c263",
+            "ref_code": "H-08",
+            "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+            "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
+            "url": "",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-15T04:55:56+00:00"
+      },
       {
         "id": "art_20261215_020121_8403c0",
         "ref_code": "K-10",
