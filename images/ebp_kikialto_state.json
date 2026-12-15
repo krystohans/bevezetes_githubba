@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_010051_019220",
-  "ts": "2026-12-15T01:00:51+00:00",
+  "id": "pkt_20261215_020210_d04c47",
+  "ts": "2026-12-15T02:02:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "53700a57",
+  "h": "e3580de3",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261215_020121_8403c0",
+        "t": "Ahol a térképek véget érnek: séta Hebok ködbe burkolózó öblében",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261215_000039_d3c263",
         "t": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvas",
@@ -160,23 +177,6 @@
         "st": "SOCIAL_SHARED",
         "dec": "NONE",
         "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_024300_e8efc6",
-        "t": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és réza",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
         "tt": null,
         "tg": [
           "patreon",
