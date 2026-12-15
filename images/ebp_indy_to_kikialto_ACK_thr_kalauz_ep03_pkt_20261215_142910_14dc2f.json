@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_142910_14dc2f",
+  "ts": "2026-12-15T14:29:10+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep03",
+  "ref": "pkt_20261215_142500_e1321e",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261215_142500_e1321e",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "EP03/K-03 ARTICLE_PKG ujrakuldese megerkezett (art_20261214_024044_3693e8, korabbi csomag pkt_20261214_014118_39d6bf; az uj valtozatban egy szokozjavitas van). Kep a randihelyen, elo Patreon-link nincs. Publikálas nem tortenik: a cikk Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261214_024044_3693e8",
+    "ref_code": "K-03"
+  },
+  "art_id": "art_20261214_024044_3693e8"
+}
