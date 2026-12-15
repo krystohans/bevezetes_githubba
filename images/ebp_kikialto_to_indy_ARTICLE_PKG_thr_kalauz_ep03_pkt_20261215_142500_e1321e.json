@@ -1,0 +1,69 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_142500_e1321e",
+  "ts": "2026-12-15T14:25:00+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep03",
+  "ref": "",
+  "h": "967d606e",
+  "d": {
+    "id": "art_20261214_024044_3693e8",
+    "title": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbarakk árnyékában",
+    "lead": "Hebok kikötőjében nem a hivatalnokok száraz pecsétje, hanem sós tengeri szél, élő fények és egy sokat látott kikötőmester várja az embert. Nézzünk be együtt Barba Negrához és a Toborzóbarakkba, ahol a legkisebb csónakból is egy egész flotta kerekedhet!",
+    "mood": "rejto_meerwolf",
+    "chars": 2831,
+    "article_markdown": "Kedves Olvtársak!\n\nHebok kikötőjében nem a hivatalnokok száraz pecsétje, hanem sós tengeri szél, élő fények és egy sokat látott kikötőmester várja az embert. Nézzünk be együtt Barba Negrához és a Toborzóbarakkba, ahol a legkisebb csónakból is egy egész flotta kerekedhet!\n\n### Ahol a napszak is veled együtt lélegzik\n\nHa az ember egy hosszú nap után belép a kikötőbe, azonnal egy egyszerű, mégis pimaszul barátságos kérdés fogadja: *„Mi szél hozott a Kikötőbe?”* És itt tényleg számít, mikor érkezel. A partot nyaldosó hullámok és az égbolt színei ugyanis percről percre a saját órádhoz igazodnak – aki hajnalban néz be egy kávé mellett, az aranyló párában látja a mólót, aki viszont éjjel lopakodik ide egy jó fejezetért, arra lámpások fénye pislákol a sötét vízen.\n\nPersze, mire az ember körbefordulna, hogy megnézze, hová kötött ki a szomszéd vitorlása, máris elkapja a partvidék nyüzsgése. Nemrég már beültünk egy italra a [Fogadó a Rózsaszín Gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true) asztalaihoz, de a kikötői élet igazi ütőere odakint, a mólók és a hivatalok között lüktet.\n\n### Barba Negra szeme mindent lát\n\nA kikötőmester, Barba Negra nem az a típus, aki unalmas szabályzatokkal traktálja a frissen partra szálló matrózokat. Neki az a dolga, hogy eligazítson a tizenegy környékbeli állomás között – legyen szó a kéziratokkal kereskedő terjesztőkről, az új történetre éhes olvasókról vagy épp azokról az írókról, akik saját hanggal és látványvilággal szeretnék vízre bocsátani a művüket.\n\nHa valaki egy könnyed esti kikapcsolódásra vágyik – olyasmire, mint amikor a fülhallgatóval [egy jó hangoskönyv mellett feledkezünk bele a világba](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true) –, itt nemcsak olvasnivalót talál, hanem egy élő társaságot is. Barba Negra egyetlen intésével máris tudod, merre indulj: a Másolatok Boltja felé, a kikötői piac forgatagába, vagy egyenesen a fedélzetre.\n\n### A Toborzóbarakk csendes ígérete\n\nA móló végén áll a Toborzóbarakk. Kívülről csak egy viharvert épületnek tűnik, bent viszont itt dől el, ki marad örökös potyautas, és ki válik saját legénységgel bíró kapitánnyá. Senki nem sürget senkit: aki csak nézelődni jött, nyugodtan elbeszélgethet a többiekkel, aki pedig megérezte a kincskeresés és a könyvkereskedelem ízét, itt rakhatja össze az első csapatát. Egy jó matróz aranyat ér – főleg, ha még a térképet is tudja olvasni.\n\nPersze egy flottához hajó is kell, meg némi tőke az induláshoz. Hogy mit rejt a Hajóács Műhely fűrészporos félhomálya, és milyen ügyeket intéznek az eBankPirates pultjánál, azt egy következő körsétán derítjük ki!\n\n---\n\n**Kapcsolódó olvasmányok:**\n- [Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true)\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n- [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n\nForrás: Hebok kikötője – témakép és kalózkrónika az eBookPirates világából",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_024044_3693e8_16x9.jpg",
+    "fb_group_text": "Olvtársak! Ha egy digitális könyves világba léptek be, mi fog meg benneteket először: a közösségi hangulat, a történetek, vagy az a szabadság, hogy kedvetekre barangolhattok? Hebok kikötőjében Barba Negra és a Toborzóbarakk gondoskodik róla, hogy a valós napszakod fényeiben se unatkozz egy percig sem. Kíváncsi vagyok, ti hajnalban vagy inkább éjszaka szoktatok olvasni és kalandozni? Részletek itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak! Ha egy digitális könyves világba léptek be, mi fog meg benneteket először: a közösségi hangulat, a történetek, vagy az a szabadság, hogy kedvetekre barangolhattok? Hebok kikötőjében Barba Negra és a Toborzóbarakk gondoskodik róla, hogy a valós napszakod fényeiben se unatkozz egy percig sem. Kíváncsi vagyok, ti hajnalban vagy inkább éjszaka szoktatok olvasni és kalandozni? Részletek itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Sós szél, a saját órádhoz igazodó fények a vízen, és egy kikötőmester, aki tényleg jó irányba állít. Sétálj végig velünk Hebok kikötőjén Barba Negrától egészen a Toborzóbarakk ajtajáig – ahol minden olvasó és kalandor megtalálja a helyét!",
+      "fb_first_comment": "A kikötői séta teljes beszámolója és a kapcsolódó kalózkrónikák itt olvashatók: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Hajnalban aranyló pára, éjszaka lámpások fénye a hullámokon – Hebok kikötője pont akkor ébred vagy csendesedik el, amikor te. ⚓✨ Barba Negra már vár a mólón, a Toborzóbarakkban pedig mindig akad hely egy újabb kalandornak. A teljes cikket a Patreon oldalunkon találod!\n\n#ebookpirates #hebok #ekonyv #olvasnijo #kaland #magyarolvasok #konyvvilag",
+      "threads": "A legjobb kikötőkben nem száraz nyomtatványokkal fogadnak, hanem egy jó kérdéssel: mi szél hozott erre? ⚓ Hebokban a fények is a te órádhoz igazodnak, Barba Negra pedig mindig tudja, merre érdemes elindulni: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Mi szél hozott Hebok kikötőjébe? Valós napszak-fények, Barba Negra és a Toborzóbarakk várja az olvasókat és kalandorokat: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Séta Hebok kikötőjében: ahol a fények az órádhoz igazodnak, Barba Negra pedig utat mutat a kalandokhoz. ⚓ https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_024044_3693e8",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 3,
+    "chapter_id": "kikoto_3d_es_hivatalok",
+    "subtopic": "kikötő és hivatalok",
+    "prev_art_id": "art_20261214_023948_e945d0",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_075626_86403d",
+      "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+      "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+      "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
