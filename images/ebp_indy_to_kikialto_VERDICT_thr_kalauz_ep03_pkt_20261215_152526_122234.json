@@ -1,0 +1,32 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_152526_122234",
+  "ts": "2026-12-15T15:25:26.269238+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep03",
+  "ref": "pkt_20261215_142500_e1321e",
+  "art_id": "art_20261214_024044_3693e8",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "SOCIAL_SHARED",
+    "art_id": "art_20261214_024044_3693e8",
+    "ref_code": "K-03",
+    "note": "EP03/K-03 frissitett VERDICT: hianyzo videos kor potolva TikTokon. Duplikacio-ellenorzes: TikTok @krystohans alatt nem volt ilyen video; X felhoben 403, eszkozbongeszos ellenorzes/post meg hatravan (egy video poszt, AI-cimke, cim+Patreon-link), szoveges X duplikacio nem keszult. Fuggoleges AI-video felirat nelkul Abrigo kikotojerol, Barba Negra moloja, goz/rez/holdfeny. TikTok pontosan @krystohans, AI-cimke be, alkotoi komment elo Patreon-linkkel. Kalauz-index EP03 sor korabbi Facebook-hiba miatt tovabbra is nyitott lehet.",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/mi-szel-hozott-178334664",
+      "fb_group": "https://www.facebook.com/groups/authory/posts/30052644334353173",
+      "threads": "https://www.threads.com/@krystohans/post/Dg-UaGCD3TX",
+      "instagram": "https://www.instagram.com/p/Dg-UhfOj_ZU/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7719551847559646486"
+    }
+  },
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "EP03 frissitett VERDICT ACK varasa",
+    "mode": "poll_only"
+  }
+}
