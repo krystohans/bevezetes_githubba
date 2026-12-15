@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_010049_f80010",
+  "ts": "2026-12-15T01:00:49+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_the_upcoming_xteink_",
+  "ref": "pkt_20261215_001640_be2121",
+  "h": "2a4e00a3",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261214_200123_21d634",
+    "ms": "SOCIAL_SHARED",
+    "links": true
+  }
+}
