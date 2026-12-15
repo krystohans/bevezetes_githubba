@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_045612_5c2180",
+  "ts": "2026-12-15T04:56:12+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_daily_20261215",
+  "ref": "pkt_20261215_045522_b78acb",
+  "h": "62bff9d1",
+  "d": {
+    "id": "art_20261215_045556_28669e",
+    "ref_code": "N-01",
+    "category": "daily_0555",
+    "priority": 1,
+    "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+    "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többéves hűséget néha egy egyszerű csavarhúzóval érdemes meghálálni.",
+    "mood": "pratchett_krystohans",
+    "chars": 3070,
+    "article_markdown": "Kedves Olvtársak! Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többéves hűséget néha egy egyszerű csavarhúzóval érdemes meghálálni.\n\n### A gomb, amely elköltözött a könyökünk alól\n\nHa létezik az olvasóközösségnek olyan csendes, közös traumája, amelyről ritkán beszélünk a nyílt tengeren, az az olvasó aljára száműzött bekapcsológomb. Elég egy kényelmes támasztás az ágyban, és a legizgalmasabb párbeszéd közepén sötétül el a világ – mintha a kötet sértődötten becsukta volna saját magát. A 2026-os Kindle-flotta tervezői végre meghallották az éjszakai sóhajokat, és a gombot felköltöztették a jobb él felső sarkába.\n\nA külső is bátrabb lett: a fügétől az alpesi égboltig terjedő színek immár az előlapot is körbeölelik, a drágább modellek pedig alumínium hátlappal szállnak vízre. Persze a vizeken apróbb hajók is cirkálnak: hogy milyen hat hüvelyknyi csenddel száll szembe az óriással egy független kihívó, arról a [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6 [H-07]](https://www.patreon.com/c/u65968802#ref=H-07) című írásunk mesél majd.\n\n### Csavarhúzó és takaró alatti lapozás\n\nA valódi meglepetés azonban az olvasó alján, a töltő mellett lapul: két apró csavar. Ha évek múltán elfárad az akkumulátor, elég kitekerni a hátlapot, leolvasni a belső QR-kódot, és máris cserélhetjük a telepet – akár tízévnyi közös utazást nyerve. (Még egy vén kalózkapitány is elismerően bólintana ennyi józan ész láttán.)\n\nA téli kényelemről két új társ gondoskodik. A Kindle Click egy vezeték nélküli távirányító, amelyhez nem kell csipeszt akasztani a kijelzőre, így a kezünk a meleg takaró alatt maradhat lapozás közben. A Signature kiadásokhoz pedig mágneses, beépített fizikai gombokkal szerelt tok is készült, amely közvetlenül a hátlapból kapja az áramot. Ha pedig a szemünket is pihentetnénk, vár ránk a hangok birodalma, ahogy a [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654) című cikkünkben láttuk.\n\n### Mi kerül a kincsesládába?\n\nTökéletes térkép persze nincs: a dráguló alkatrészek miatt az árak az egekbe szöktek, a színes modellek pedig egyelőre beérik a régebbi, négyezer árnyalatos kijelzővel. Mégis, aki évek óta egy öreg olvasót szorongat, most először érezheti, hogy hosszú távra tervezett társat kap. Hogy mit is falnak pontosan az olvasók ezeken a gépeken, hamarosan kiderül a [Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban [H-08]](https://www.patreon.com/c/u65968802#ref=H-08) című történetünkből.\n\nTi mit választanátok, Olvtársak: a klasszikus fizikai gombokat vagy a paplan alatti távirányítót?\n\n### Kapcsolódó olvasmányok\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n- [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6 [H-07]](https://www.patreon.com/c/u65968802#ref=H-07)\n- [Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban [H-08]](https://www.patreon.com/c/u65968802#ref=H-08)\n\nForrás: https://goodereader.com/blog/kindle/the-kindle-new-2026-kindles-are-the-best-ones-yet",
+    "sources": [
+      "https://goodereader.com/blog/kindle/the-kindle-new-2026-kindles-are-the-best-ones-yet"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261215_045556_28669e_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Ti is kapcsoltátok már ki véletlenül az e-könyv-olvasótokat az ágyban fekve az alulra tett gomb miatt? A 2026-os Kindle-ök végre felköltöztették a gombot, sőt csavarozható hátlapot, otthon cserélhető akkut és paplan alatti távirányítót is hoztak. Nektek melyik újítás jön be a legjobban – a fizikai gombos tok vagy a kézmentes lapozás? Olvassátok el a teljes sztorit itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Ti is kapcsoltátok már ki véletlenül az e-könyv-olvasótokat az ágyban fekve az alulra tett gomb miatt? A 2026-os Kindle-ök végre felköltöztették a gombot, sőt csavarozható hátlapot, otthon cserélhető akkut és paplan alatti távirányítót is hoztak. Nektek melyik újítás jön be a legjobban – a fizikai gombos tok vagy a kézmentes lapozás? Olvassátok el a teljes sztorit itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Felnőttek az új Kindle-ök! A 2026-os széria végre száműzte a bosszantó alsó bekapcsológombot, csavarhúzóval is cserélhető akkumulátort kapott, és még egy csipesz nélküli távirányítóval is meglepte az esti olvasás szerelmeseit. Merülj el a részletekben legújabb cikkünkben – a linket megtalálod az első kommentben!",
+      "fb_first_comment": "A teljes, vidám hangulatú magazincikket itt olvashatod el az új Kindle-ökről: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Végre egy e-könyv-olvasó, ami nem sértődik meg és nem kapcsol ki, ha kényelmesen nekitámasztod a párnának! A 2026-os Kindle-ök új színekkel, házilag cserélhető akkuval és takaró alatti távirányítóval hódítanak. A teljes cikket keresd a Patreon-oldalunkon (link a bióban)! #ebook #ekonyv #kindle #olvasas #digitalisolvasas #konyvmoly #bookstagramhungary",
+      "threads": "A legjobb hír a könyvmolyoknak idén: a 2026-os Kindle-ökről végre elköltözött az alsó bekapcsológomb, az akkut pedig két csavarral otthon is ki lehet cserélni. Ilyen, amikor a technika végre a kényelmes olvasókat szolgálja! Részletek: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Végre elköltözött a bekapcsológomb a Kindle aljáról, cserélhető lett az akku, és jött a paplan alatti távirányító! Olvastad már a 2026-os újdonságokat? https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Csavarhúzóval szerelhető Kindle, fizikai gombos tok és kézmentes lapozás? A 2026-os modellek végre megértették a kényelmes olvasók lelkét! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261215_045556_28669e",
+  "refs": [
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    },
+    {
+      "art_id": "art_20261215_000039_d3c263",
+      "ref_code": "H-08",
+      "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+      "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
+      "url": "",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_200123_21d634",
+      "ref_code": "H-07",
+      "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+      "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+      "url": "",
+      "series": null
+    }
+  ]
+}
