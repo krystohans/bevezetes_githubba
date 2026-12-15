@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_030041_304d03",
-  "ts": "2026-12-15T03:00:41+00:00",
+  "id": "pkt_20261215_045614_884bb4",
+  "ts": "2026-12-15T04:56:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "e3580de3",
+  "h": "21a9a1b6",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261215_045556_28669e",
+        "t": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261215_020121_8403c0",
         "t": "Ahol a térképek véget érnek: séta Hebok ködbe burkolózó öblében",
@@ -160,23 +177,6 @@
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_043101_a4f973",
-        "t": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szá",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
