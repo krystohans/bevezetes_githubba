@@ -1,0 +1,31 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_151238_b6c530",
+  "ts": "2026-12-15T15:12:38.028410+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep03",
+  "ref": "pkt_20261215_142500_e1321e",
+  "art_id": "art_20261214_024044_3693e8",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "SOCIAL_SHARED",
+    "art_id": "art_20261214_024044_3693e8",
+    "ref_code": "K-03",
+    "note": "EP03/K-03 Tamas 2026-12-15 15:36 CET jovahagyasaval publikalva, duplikacio-ellenorzessel minden elert csatornan: Patreon Free fejleckeppel a torzs elejen a koszones elott, Facebook Hungarian e-books csoport keppel kozvetlenul csatolva es parent-linkkel, mentett 'Krystohans - eBookPirates Kalauz' gyujtemenybe sorolva, Threads es Instagram keppel. Hianyok: fuggoleges AI-video generalasa upstream hibaval meghiusult, ezert TikTok es X videos poszt nem keszult (szoveges X duplikaciot nem csinaltunk); Kalauz-index bovitese EP03 sorral Facebook 'Hiba tortent a keres vegrehajtasakor.' hibaval haromszor meghiusult, index valtozatlan. Kerjuk a linkek rogziteset es a statusz frissiteset.",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/mi-szel-hozott-178334664",
+      "fb_group": "https://www.facebook.com/groups/authory/posts/30052644334353173",
+      "threads": "https://www.threads.com/@krystohans/post/Dg-UaGCD3TX",
+      "instagram": "https://www.instagram.com/p/Dg-UhfOj_ZU/"
+    }
+  },
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "EP03 VERDICT ACK varasa",
+    "mode": "poll_only"
+  }
+}
