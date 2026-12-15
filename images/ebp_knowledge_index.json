@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_080133_6b108f",
-  "ts": "2026-12-15T08:01:33+00:00",
+  "id": "pkt_20261215_140047_27e3fc",
+  "ts": "2026-12-15T14:00:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "63fad733",
+  "h": "ac9c14c5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-15T08:01:33+00:00",
+    "updated_at": "2026-12-15T14:00:47+00:00",
     "series_count": 1,
     "article_count": 21,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nBár egy szót sem szóltak, teljesen egyszerre lendültek előre Viepával. Elsöprő rohamuk mégis késett egy kicsit; Mejime lesújtó kardja már nem bírta megállítani a halálos csapást, amitől Talarnnak egy pillanat alatt vérbe borult az arca. Fülén, szemén, orrán-száján vérpatakok szaladtak ki, miközben megtört tekintettel és bezúzott koponyával hanyatt dőlt.\n\n---\n\n[Alomba_ebredve(munka).docx]\nA lány megdermedt. Mostanáig kószáló, mindent rögzítő gondolatai döbbenten összpontosultak a férfira. Eddig nem tudta összerakni a részleteket, egy mozaik még hiányzott. A felismerés viszont arcul ütötte."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcos, ha csapatban küzd, eszközzé semmisülNem kíván védelmet sem küzdelmet magánakCélja feladata teljesítése maradTársaival egyként gondolkodik, cselekszikAzonnal kész meghalni, ha parancsba kapjaÖnfegyelme kikezdhetetlen sziklaoromSerege így győzedelmeskedik.\n\n---\n\n[feltoltesek1.docx]\n- Amint látja, a KAIZEN 07 LIN 117 szabvány szerint épült munkaállomás van itt is. - lépet elé egy deresedő hajú, acélkék tekintetű nő. Névről ugyan nem ismerte, de tudta, kiről van szó: szívesen lett volna az ő munkakörében."
       }
     },
     "series": {
@@ -200,7 +200,7 @@
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261214_024044_3693e8",
@@ -463,11 +463,11 @@
       "K-02": {
         "art_id": "art_20261214_023948_e945d0",
         "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30051338514483755/",
         "pending_outbound_refs": []
       },
       "K-01": {
@@ -1935,7 +1935,7 @@
         "priority": 3,
         "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
         "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaskerekek, a bezárt világból nyüzsgő, kalandokkal teli kikötők ó",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep02",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -1957,7 +1957,7 @@
         ],
         "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30051338514483755/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
