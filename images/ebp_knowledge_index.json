@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_060055_fc0e06",
-  "ts": "2026-12-15T06:00:55+00:00",
+  "id": "pkt_20261215_080133_6b108f",
+  "ts": "2026-12-15T08:01:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "82c72cf0",
+  "h": "63fad733",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-15T06:00:55+00:00",
+    "updated_at": "2026-12-15T08:01:33+00:00",
     "series_count": 1,
     "article_count": 21,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nAmikor a paraszthoz ért, az még mindig ugyanabba a félbehagyott mozdulat ba  me dt, mint amikor meglátta őt alig egy perccel, és kétszáz méternyivel előbb. Lendületes csavarás a fejen, száraz roppanás a nyakon.\n\n---\n\n[egi_haboru.docx]\n– Ne félj, kicsi Joe, majd megvédelek téged a manóktól! Nézd, már jön is a metró, erre szépen felszállsz, én meg visszatarom tőled az összes szörnyikét, jó?\n\n---\n\n[teakonyv.docx]\nÉlni, meghalni tanít a kiemelkedettNayan mesél túlvilágról hazugságokatA követő, ki érti halála értelmétTudja, hogy életét az életért éli megTudja, hogy halála a végső felébredésTudja, hogy mi tudhatatlan, most még nem tudjaLétezését értelemmel tölti."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nBár egy szót sem szóltak, teljesen egyszerre lendültek előre Viepával. Elsöprő rohamuk mégis késett egy kicsit; Mejime lesújtó kardja már nem bírta megállítani a halálos csapást, amitől Talarnnak egy pillanat alatt vérbe borult az arca. Fülén, szemén, orrán-száján vérpatakok szaladtak ki, miközben megtört tekintettel és bezúzott koponyával hanyatt dőlt.\n\n---\n\n[Alomba_ebredve(munka).docx]\nA lány megdermedt. Mostanáig kószáló, mindent rögzítő gondolatai döbbenten összpontosultak a férfira. Eddig nem tudta összerakni a részleteket, egy mozaik még hiányzott. A felismerés viszont arcul ütötte."
       }
     },
     "series": {
@@ -373,11 +373,11 @@
       "H-06": {
         "art_id": "art_20261214_173934_0c2093",
         "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://www.facebook.com/groups/authory/posts/30048234381460835/",
         "pending_outbound_refs": []
       },
       "K-07": {
@@ -1408,7 +1408,7 @@
         "priority": 2,
         "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
         "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték a nadrágokat. A Boox új aprósága, a Picco viszont bebizonyí",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_rss_boox_s_picco_takes_t",
         "series": null,
         "chapter_id": "",
@@ -1423,7 +1423,7 @@
         ],
         "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://www.facebook.com/groups/authory/posts/30048234381460835/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
