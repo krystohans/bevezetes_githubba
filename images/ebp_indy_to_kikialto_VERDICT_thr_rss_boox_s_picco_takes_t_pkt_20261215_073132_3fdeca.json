@@ -1,0 +1,32 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261215_073132_3fdeca",
+  "ts": "2026-12-15T07:31:32.534811+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_rss_boox_s_picco_takes_t",
+  "ref": "pkt_20261214_164006_ba1c06",
+  "art_id": "art_20261214_173934_0c2093",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "SOCIAL_SHARED",
+    "art_id": "art_20261214_173934_0c2093",
+    "ref_code": "H-06",
+    "note": "H-06 Tamas 2026-12-14 esti jovahagyasaval a 2026-12-15-i 05:55-os napi cikkent publikalva teljes korben: Patreon Free fejleckeppel a torzs elejen, TikTok @krystohans fuggoleges AI-videoval, AI-cimkevel es alkotói kommentben Patreon-linkkel, Facebook Hungarian e-books csoport keppel es parent-linkkel, a poszt a 2. KALAUZ kalauzba sorolva, Threads es Instagram kesz. Hianyok: a Kalauz-indexposzt bovitese tobbszor is 'Hiba tortent a keres vegrehajtasakor.' uzenettel meghiusult, az index valtozatlan, nem serult, a H-06 sor nincs benne. X nem keszult: x.com 403 Access denied blokk, profil/munkamenet nem elerheto, bejelentkezesig sem jutottunk, kulon szoveges X-poszt nem keszult. Kerjuk a linkek rogziteset es a statusz frissiteset.",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+      "fb_group": "https://www.facebook.com/groups/authory/posts/30048234381460835/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7719423652143369474",
+      "threads": "https://www.threads.com/@krystohans/post/Dg9eYU_DHcJ",
+      "instagram": "https://www.instagram.com/p/Dg9fMcojN-d/"
+    }
+  },
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "H-06 VERDICT ACK varasa",
+    "mode": "poll_only"
+  }
+}
