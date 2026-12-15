@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_235646_30b8f3",
-  "ts": "2026-12-14T23:56:46+00:00",
+  "id": "pkt_20261215_000110_2551a3",
+  "ts": "2026-12-15T00:01:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "20b0579b",
+  "h": "4a4ff25b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-14T23:56:46+00:00",
+    "updated_at": "2026-12-15T00:01:09+00:00",
     "series_count": 1,
-    "article_count": 18,
+    "article_count": 19,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nA lánynak kellett néhány pillanat, amíg túltette magát első megrökönyödésén. Önkéntelenül is felnevetett, amint belegondolt, micsoda bolondnak néznék a törzsében, ha visszamenne és elmesélné mindezeket. Aztán a gondolat el is szomorította. Most látott rá igazán, hogy az éhség és a hideg mellett mekkora tudatlanság is nyomorítja szegény hátrahagyottaikat. Nagyot sóhajtva inkább a saját dolgaikhoz tért vissza:\n\n---\n\n[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nRemélem, apám örökéből akad még egy ajándékokkal pakolt láda erejéig! Ha nem, összeszedhetem azt is, amit egykori bispóim hagytak hátra. Jogomnál fogva minden világi vagyonuk az egyházat  illeti, jelenleg tehát én rendelkezem a diocezzók minden bevételév\n\n---\n\n[Olmudreg_hu.docx]\nA ház, amiben a különös alakú tűzhely volt, a falu magasabbik végében állt. Ezért is nem költöztek bele, hiszen minden irányból érték a szelek. Ablakait sem deszka fedte, hanem valami jégszerű anyag, ami vékony volt és átlátszó, és úgy engedhette kifelé a meleget, mint egy nyitott ajtó. Mejiméék innen szerezték a ruháiknak való anyagot és a lábbelijüket megérkezésük után, ám azóta nem szívesen jártak felé, akárcsak a többiek. A tűzrevaló, fából készült holmikat természetesen kihordták belőle, de egyébként magányosan emelkedett a ház a falu fölé."
       }
     },
     "series": {
@@ -277,6 +277,19 @@
       }
     },
     "hypertext_graph": {
+      "H-08": {
+        "art_id": "art_20261215_000039_d3c263",
+        "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "H-04",
+          "H-07"
+        ]
+      },
       "K-09": {
         "art_id": "art_20261214_220134_569b3a",
         "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
@@ -295,7 +308,7 @@
       "H-07": {
         "art_id": "art_20261214_200123_21d634",
         "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -895,6 +908,64 @@
     ],
     "articles": [
       {
+        "id": "art_20261215_000039_d3c263",
+        "ref_code": "H-08",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+        "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olvasókedv 2026-ban! Kukkantsunk be a ködös Albion kabinjaiba, é",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_kindle_year_in_readi",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "kindle",
+          "olvasas",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "H-04",
+          "H-07"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+            "url": "",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-15T00:00:39+00:00"
+      },
+      {
         "id": "art_20261214_220134_569b3a",
         "ref_code": "K-09",
         "category": "series_kalauz",
@@ -996,7 +1067,7 @@
         "priority": 2,
         "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
         "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül megzavarni a nagy hatalmú Kindle nyugalmát. Vajon elég a gyo",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_the_upcoming_xteink_",
         "series": null,
         "chapter_id": "",
