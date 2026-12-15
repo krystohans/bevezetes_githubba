@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_000107_7002fa",
-  "ts": "2026-12-15T00:01:07+00:00",
+  "id": "pkt_20261215_010051_019220",
+  "ts": "2026-12-15T01:00:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "1ad611c0",
+  "h": "53700a57",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -55,9 +55,9 @@
       {
         "id": "art_20261214_200123_21d634",
         "t": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel szál",
-        "st": "SENT_TO_MUSE",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "PENDING",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
