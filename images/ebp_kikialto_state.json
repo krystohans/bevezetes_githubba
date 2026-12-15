@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261214_235644_57b54b",
-  "ts": "2026-12-14T23:56:44+00:00",
+  "id": "pkt_20261215_000107_7002fa",
+  "ts": "2026-12-15T00:01:07+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "0e705ca8",
+  "h": "1ad611c0",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261215_000039_d3c263",
+        "t": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvas",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261214_220134_569b3a",
         "t": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített vil",
@@ -38,9 +55,9 @@
       {
         "id": "art_20261214_200123_21d634",
         "t": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel szál",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261214_024300_e8efc6",
         "t": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és réza",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_024150_b28d32",
-        "t": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
