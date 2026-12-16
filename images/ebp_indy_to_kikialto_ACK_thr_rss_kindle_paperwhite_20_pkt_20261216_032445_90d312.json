@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_032445_90d312",
+  "ts": "2026-12-16T03:24:45+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_kindle_paperwhite_20",
+  "ref": "pkt_20261216_030146_a85cbe",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261216_030146_a85cbe",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "H-09 ARTICLE_PKG megerkezett (art_20261216_030129_619f44, breaking_rss, kep a randihelyen, forras mashable.com, elo Patreon-link nincs, daily_0555 jeloles nincs). Publikálas nem tortenik automatikusan: Tamas jovahagyasara es emberi utemere var.",
+    "art_id": "art_20261216_030129_619f44",
+    "ref_code": "H-09"
+  },
+  "art_id": "art_20261216_030129_619f44"
+}
