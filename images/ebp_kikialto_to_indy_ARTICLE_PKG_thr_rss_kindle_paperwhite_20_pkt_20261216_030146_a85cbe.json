@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_030146_a85cbe",
+  "ts": "2026-12-16T03:01:46+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_rss_kindle_paperwhite_20",
+  "ref": "pkt_20261216_030100_488191",
+  "h": "3083f5df",
+  "d": {
+    "id": "art_20261216_030129_619f44",
+    "ref_code": "H-09",
+    "category": "breaking_rss",
+    "priority": 2,
+    "title": "Szürke matróz vagy alumínium admirális? A 2026-os Kindle Paperwhite rejtélye",
+    "lead": "Két ikertestvér lépett be a kikötői kocsmába: az egyik szürke műanyag zubbonyt visel, a másik tengerzöld alumíniumban feszít – a Mashable próbája szerint pedig idén az utóbbi viszi el a pálmát.",
+    "mood": "rejto_meerwolf",
+    "chars": 2767,
+    "article_markdown": "Kedves Olvtársak! Két ikertestvér lépett be a kikötői kocsmába: az egyik szürke műanyag zubbonyt visel, a másik tengerzöld alumíniumban feszít – a Mashable próbája szerint pedig idén az utóbbi viszi el a pálmát.\n\nÁlljunk csak meg egy fél rumra a Betűk tengerének partján, Olvtársak, mert furcsa hajó futott be az Amazon műhelyéből! Amikor előkerült az új, 2026-os alap Kindle Paperwhite, öreg tengerészeink csak hunyorogtak. Belül ugyanis pontosan olyan fürge jószág maradt, mint két évvel ezelőtti elődje: a hétcolos, vízálló kijelzőjén tűélesek a betűk, a felhőből pillanatok alatt lerántja a könyveket, és az állítható meleg fénynél viharos éjszakán is öröm olvasni.\n\n### Szürke zubbony és rakoncátlan hátlap\n\nCsakhogy idén mintha fapadosra szabták volna a külsejét. Odalett a jáde és a magenta szín: az új alapmodell csak grafitfekete műanyagban kapható, szögletesebb élekkel.\n\nAkadt azért egy rég várt áldás is: a bekapcsológomb végre átköltözött az oldalára! Így többé nem altatjuk el véletlenül a gépet a legizgalmasabb fejezet közepén. A könnyebben lepattintható hátlap pedig gyerekjátékká teszi az akkucserét – bár szoros tokból kihúzva néha túl könnyen elenged. Nem véletlen, hogy a [Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök [N-01]](https://www.patreon.com/c/u65968802#ref=N-01) című írásunkban is külön kitértünk erre a szerelős fordulatra.\n\n### A tengerzöld Signature Edition elviszi a kincset\n\nHa mellétesszük a Signature Edition változatot, rögtön kiderül, miért érdemes inkább arra gyűjteni. A nagytestvér már alumínium páncélt hord grafit vagy tengerzöld színben, 16 helyett 32 gigabájtos a rakterülete, reklámmentes a záróképernyője, magától állítja a fényt, fordul a kijelzője, és vezeték nélkül is tölthető.\n\nA sima Paperwhite az új lapozós tokot sem támogatja, bár a kis Kindle Click távirányítóval azért boldogan elcsettintgethetünk vele a takaró alatt. Ám aki igazán falja az oldalakat – ahogy a [Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban [H-08]](https://www.patreon.com/c/u65968802#ref=H-08) című cikkünkben láttuk –, könnyen a Signature Edition mellett horgonyoz le. Ha pedig a csendes lapozgatás után hangos kalandra vágytok, az eBookPirates vizein is várnak a történetek, erről szól a [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654) írásunk is.\n\nTi melyiket vinnétek a fedélzetre, Olvtársak: a szürke alapgépet vagy a tengerzöld alumíniumot?\n\n### Kapcsolódó olvasmányok\n- [Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök [N-01]](https://www.patreon.com/c/u65968802#ref=N-01)\n- [Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban [H-08]](https://www.patreon.com/c/u65968802#ref=H-08)\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n\nForrás: https://mashable.com/tech/kindle-paperwhite-2026-review",
+    "sources": [
+      "https://mashable.com/tech/kindle-paperwhite-2026-review"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261216_030129_619f44_16x9.jpg",
+    "fb_group_text": "Olvtársak, befutott a kikötőbe az új, 2026-os Kindle Paperwhite, de úgy tűnik, idén a Signature Edition ellopta előle a kincsesládát! Oldalra került a bekapcsológomb és lepattintható lett a hátlap, viszont maradt a komor szürke műanyag – szemben a nagyobb testvér tengerzöld alumíniumával és extráival. Ti mit gondoltok: megéri a felár a Signature Editionért, vagy bőven elég a sima Paperwhite egy jó távirányítóval? A teljes hajónaplót itt találjátok: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak, befutott a kikötőbe az új, 2026-os Kindle Paperwhite, de úgy tűnik, idén a Signature Edition ellopta előle a kincsesládát! Oldalra került a bekapcsológomb és lepattintható lett a hátlap, viszont maradt a komor szürke műanyag – szemben a nagyobb testvér tengerzöld alumíniumával és extráival. Ti mit gondoltok: megéri a felár a Signature Editionért, vagy bőven elég a sima Paperwhite egy jó távirányítóval? A teljes hajónaplót itt találjátok: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Szürke műanyag vagy tengerzöld alumínium? A Mashable alaposan próbára tette a 2026-os Kindle Paperwhite-ot, és kiderült, miért lett idén a Signature Edition a titkos befutó. Tartsatok velünk a fedélzetre egy jóleső e-könyves mustrára!",
+      "fb_first_comment": "A teljes cikket és Meerwolf kapitány kikötői elemzését itt olvashatjátok el, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Két új Kindle lépett a fedélzetre, de csak az egyikük viszi el a kincset! ⚓📖 Míg az új 2026-os alap Paperwhite szürke műanyagban és lepattintható hátlappal próbálkozik, a Signature Edition tengerzöld alumíniummal, reklámmentes képernyővel és extra tárhellyel csábít. Te melyiket vinnéd magaddal a következő utazásra? Olvasd el a teljes történetet a Patreon-oldalunkon (link a bióban)! #ebook #kindle #olvasás #könyvmoly #ekönyv #digitalis_olvasas #bookstagramhungary",
+      "threads": "Végre oldalra került a bekapcsológomb a 2026-os Kindle Paperwhite-on, mégis a Signature Edition viszi a prímet a tengerzöld alumíniummal és a vezeték nélküli töltéssel. Ti váltanátok rá? Részletek itt: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Szürke műanyag vagy tengerzöld alumínium? A Mashable letesztelte a 2026-os Kindle Paperwhite-ot, és kiderült, miért viszi el a pálmát a Signature Edition! Olvasd el a jelentést: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Oldalsó bekapcsológomb és lepattintható hátlap – ennyi elég a 2026-os Kindle Paperwhite-nak, vagy jobb a Signature Edition? Meerwolf kapitány utánajárt! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto #ebook #kindle"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261216_030129_619f44",
+  "refs": [
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    },
+    {
+      "art_id": "art_20261215_045556_28669e",
+      "ref_code": "N-01",
+      "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+      "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+      "url": "",
+      "series": null
+    },
+    {
+      "art_id": "art_20261215_000039_d3c263",
+      "ref_code": "H-08",
+      "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+      "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
+      "url": "",
+      "series": null
+    }
+  ]
+}
