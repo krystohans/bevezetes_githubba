@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261215_160039_6a6087",
-  "ts": "2026-12-15T16:00:39+00:00",
+  "id": "pkt_20261216_001728_aade99",
+  "ts": "2026-12-16T00:17:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7c2bdf35",
+  "h": "d6780721",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-15T16:00:39+00:00",
+    "updated_at": "2026-12-16T00:17:27+00:00",
     "series_count": 1,
     "article_count": 21,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Képzelheted! Hozzá se szóltam miután… miután… Te, lehet,hogy beindítottuk a riasztót! Ott az a piros led elkezdett villogni!\n\n---\n\n[teakonyv.docx]\nA harcos stratégiája, mint a vízfolyás:Célja felé halad megállíthatatlanulSzilárdat elkoptatja, nehezet alámosGátfalon erőt gyűjt, és ha átszakította,Őserővel törli el az akadályokatEgyetlen jó eszköz tűzcsapás ellenébenRam és víz áramlása egy törvény.\n\n---\n\n[Olmudreg_hu.docx]\nEzüstszemű Levandel vagy megbolondult, vagy téved. Ha a jövőben tényleg lesz egy ilyen nevetséges egyesülés, akkor biztos, hogy nem ő fog az élén állni! Vagy csak szolgákként, seregei söpredékeként lesznek ott! Még az is megfordult a fejében, hogy csak ízetlen tréfa volt az előbbi megszólalás."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Nem, nem megyek többet ezekhez sem. Valami drogos antropológus koholmánya körül megy náluk valami újhullámos hisztéria. Több benne a drog, mint a misztérium, az biztos. A jaki kultúra egyfajta kiforgatása akar lenni az egész. Ráadásul rögtön le akartak gombolni rólam kétszáz dolcsit, és persze meg akarták vetetni velem azt a könyvet.\n\n---\n\n[Olmudreg_hu.docx]\nVégül aztán csak felnézett. Egy fél lépést hátrált Hulestől. Eszébe jutott, ő hogyan viselte a lavinába temetett társaik elvesztését. Vállára tette a kezét és mélyen a szemébe nézett:"
       }
     },
     "series": {
