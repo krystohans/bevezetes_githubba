@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_235359_7c1f8d",
+  "ts": "2026-12-16T23:53:59+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_rss_rewriting_the_rules_",
+  "ref": "",
+  "h": "03634053",
+  "d": {
+    "id": "art_20261214_153625_640160",
+    "ref_code": "H-05",
+    "category": "breaking_rss",
+    "priority": 2,
+    "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+    "lead": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadói kopogtatás nélkül meghódítja a világ olvasóit és a New York Times sikerlistájának élét.",
+    "mood": "verne_krystohans",
+    "chars": 3075,
+    "article_markdown": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadói kopogtatás nélkül meghódítja a világ olvasóit és a New York Times sikerlistájának élét.\n\nAmikor legutóbb léghajónkról kémleltük a digitális óceánt – például amikor a [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true) nyomába eredtünk –, láthattuk, mennyire átalakul az olvasás térképe. Ám ami Allen Levi regényével, a *Theo of Golden*-nel történt, az még a legmerészebb felfedezők távcsövét is bepárásítja.\n\n### Tollal és papírral a nagyvilág ellen\n\nAllen Levi nem modern írói szoftverekkel, hanem régimódi módon, kézzel írta meg első regényét egy férfiról, aki egy kávézóban kiállított portrékat vásárol fel, hogy visszajuttassa őket az alanyaiknak. A jóságról és emberi kapcsolódásról szóló történettel 2023-ban nem ügynököknél kuncsorogni indult – úgy érezte, hatvanon túl úgysem nyitna ajtót senki. Inkább unokahúga, Aron Ritchie segítségével belevágott a saját kiadásba az Amazonon.\n\nMíg mi a [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654) fedélzetén figyeltük, hogyan kelnek életre a történetek hanggal és közösséggel, Levi és unokahúga is a közvetlen emberi találkozásokra tett fel mindent. Összeállították a könyvet, aztán Levi bátran bejelentkezett minden egyes olvasókörbe, amelyik kíváncsi volt rá – még online, videóhívásokon keresztül is.\n\n### Amikor a könyvklubok vitorlája szelet fog\n\nAz eredmény minden álmot felülmúlt: az eredetileg remélt ezer példány helyett 150–200 ezer darab fogyott el független kiadásban. A lelkes olvasói beszélgetések híre végül eljutott Suzanne Gluckhoz, a William Morris Endeavor neves irodalmi ügynökéhez is, akinek egykori szerkesztő barátja lelkendezett a könyvklubos élményről. Így a folyó megfordult: ezúttal a New York-i kiadók kopogtattak a tóparti faház ajtaján.\n\nA Simon & Schuster égisze alatt a kötet azóta már 4,5 millió példányban kelt el, az élre ugrott a New York Times listáján, és Németországtól Thaiföldig hódít. Ahogy a [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true) kapcsán is láttuk, az olvasók ma már a saját kedvükre keresik a valódi kincseket – és a sikerlisták akár felét is olyan szerzők adják, akik mertek saját vitorlát bontani.\n\nÉs ki tudja, Olvtársak? Lehet, hogy a következő hasonló gyöngyszem éppen a mi tavernánk vagy fedélzetünk egyik új írójának kéziratából bukkan elő, amire elsőként lelkes olvasók és kincskereső terjesztők csapnak le. Legközelebb annak is utánajárunk, hogyan találhatnak egymásra nálunk az ilyen friss hangok és a kalandra éhes olvasók!\n\n### Kapcsolódó olvasmányok\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n- [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n\nForrás: https://www.cbsnews.com/news/theo-of-golden-how-a-self-published-authors-novel-became-a-new-york-times-bestseller/",
+    "sources": [
+      "https://www.cbsnews.com/news/theo-of-golden-how-a-self-published-authors-novel-became-a-new-york-times-bestseller/"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_153625_640160_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Mit szólnátok ahhoz, ha egy csendes tóparti faházból, hatvanon túl, minden előzetes kiadói hátszél nélkül írná meg valaki az év egyik legnagyobb sikerregényét? Allen Levi pontosan ezt tette: kézzel megírta a Theo of Goldent, az unokahúga segítségével maga adta ki, és online könyvklubokkal beszélgetve végül 4,5 millió eladott példányig és a New York Times lista éléig jutott! Szerintetek mi kell ahhoz, hogy egy független szerző itthon is ekkora utat járjon be? Olvassátok el a teljes sztorit itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Mit szólnátok ahhoz, ha egy csendes tóparti faházból, hatvanon túl, minden előzetes kiadói hátszél nélkül írná meg valaki az év egyik legnagyobb sikerregényét? Allen Levi pontosan ezt tette: kézzel megírta a Theo of Goldent, az unokahúga segítségével maga adta ki, és online könyvklubokkal beszélgetve végül 4,5 millió eladott példányig és a New York Times lista éléig jutott! Szerintetek mi kell ahhoz, hogy egy független szerző itthon is ekkora utat járjon be? Olvassátok el a teljes sztorit itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Kézzel írt regény egy tóparti faházból, amely kiadói kilincselés helyett könyvklubokon át hódította meg a világot – és ma már 4,5 millió példánynál tart. Fedezzétek fel velünk, hogyan írják át a játékszabályokat a független szerzők!",
+      "fb_first_comment": "A teljes cikk és a kaland folytatása itt vár rátok, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Egy tóparti faház, egy füzet, egy segítőkész unokahúg és rengeteg lelkes olvasókör – néha ennyi is elég, hogy megszülessen egy 4,5 milliós világsiker! Allen Levi története megmutatja, hogy a jó sztori mindig megtalálja az útját az olvasókhoz. A teljes magazincikk linkjét megtaláljátok a Patreon-oldalunkon! #ekonyv #olvasas #konyvmoly #indieauthor #magankiadas #konyvklub #ebookpirates",
+      "threads": "A kiadók helyett az olvasóköröknél kopogtatott egy hatvanas évei közepén járó elsőkönyves szerző – és a végén a New York Times csúcsán kötött ki. Jó látni, hogy a szívvel megírt történetek és a lelkes közösségek ma már hegyeket mozgatnak meg! Olvassátok el a részleteket: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Egy tóparti faházból a New York Times lista élére: hogyan hódította meg a világot egy hatvanon túli elsőkönyves független író? Olvtársak, irány a cikk: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Kézzel írt kézirat, családi összefogás és könyvklubok: így lett 4,5 milliós bestseller egy független regényből! A teljes sztori itt: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_153625_640160",
+  "refs": [
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "ref_code": "H-03",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "ref_code": "H-02",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
