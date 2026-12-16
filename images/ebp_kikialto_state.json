@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_010039_0e0d4f",
-  "ts": "2026-12-16T01:00:39+00:00",
+  "id": "pkt_20261216_010134_e96c03",
+  "ts": "2026-12-16T01:01:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "82a49756",
+  "h": "712cb089",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261216_010106_e7404f",
+        "t": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261215_045556_28669e",
         "t": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261214_153625_640160",
         "t": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tópar",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_053223_5380ca",
-        "t": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegyda",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
