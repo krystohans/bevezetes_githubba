@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_060114_f20388",
-  "ts": "2026-12-16T06:01:14+00:00",
+  "id": "pkt_20261216_070047_6cd520",
+  "ts": "2026-12-16T07:00:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d88a32dd",
+  "h": "ef60308d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-16T06:01:14+00:00",
+    "updated_at": "2026-12-16T07:00:47+00:00",
     "series_count": 1,
     "article_count": 24,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fickó nem kérette magát. Néhány hosszú lépéssel átszelte az előteret, majd tévedhetetlenül benyitott a folyosó első ajtaján a fürdőszobába.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Azt nem mondta el. Arról beszélt, hogy a Fuchjagerek nem nyughatnak, amíg meg nem találják a Cherubion eltűnt kincseit. Azt mondta, régen nem Ballonmentel volt a családneve, de miután megmenekült a megtámadott Cherubionról, megváltoztatta, hogy ne akadjanak a nyomára. Ezért telepedett le a szárazföldön, és lett mukulatermelő. Az egyetlen könyvkristályt, amit elhozott onnan, az Antiont Szentélynek ajánlotta fel, abból vett földet Mukuladionban…\n\n---\n\n[egi_haboru.docx]\n– Köszi. Apám jó kenguruvadász volt. Néha engem is elvitt, kislány koromban. Ha akarta, akár kézzel is elkapta a kisebb állatokat, de inkább csak becserkészte őket annyira, hogy húsz-harminc lépésről hókon tudja nyomni az áldozatát bumeránggal. Szerintem egy nindzsa hozzá képest elefánt lett volna a porcelánboltban."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Egyre varázslatosabb helyekre megyünk, fiatalúr! Valóságos hártyatengerben úszunk, és a Kék Sirályt is követi egy kék sirály!\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[egi_haboru.docx]\n– Nem mondanám. Azon kívül, hogy az összes kocsi a rossz oldalon megy, tök olyan, mintha itt lennék ősszel. Talán, ha eljutok északabbra, még havazást is kapok, de így is elég esőt láttam."
       }
     },
     "series": {
@@ -220,7 +220,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "belépés és regisztráció",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261214_024300_e8efc6",
@@ -338,11 +338,11 @@
       "N-01": {
         "art_id": "art_20261215_045556_28669e",
         "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30060808023536804/",
         "pending_outbound_refs": [
           "H-07",
           "H-08"
@@ -491,11 +491,11 @@
       "K-04": {
         "art_id": "art_20261214_024150_b28d32",
         "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30060806216870318/",
         "pending_outbound_refs": []
       },
       "K-03": {
@@ -1207,7 +1207,7 @@
         "priority": 1,
         "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
         "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többéves hűséget néha egy egyszerű csavarhúzóval érdemes meghálál",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261215",
         "series": null,
         "chapter_id": "",
@@ -1221,7 +1221,7 @@
         ],
         "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30060808023536804/",
         "pending_outbound_refs": [
           "H-07",
           "H-08"
@@ -2071,7 +2071,7 @@
         "priority": 3,
         "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
         "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az első pár percbe, amikor egy jó kalóznév és három játékos szó me",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep04",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -2093,7 +2093,7 @@
         ],
         "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30060806216870318/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
