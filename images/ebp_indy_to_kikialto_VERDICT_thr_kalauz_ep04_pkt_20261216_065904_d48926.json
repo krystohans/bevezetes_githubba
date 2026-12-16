@@ -1,0 +1,33 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_065904_d48926",
+  "ts": "2026-12-16T06:59:04.937827+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep04",
+  "ref": "pkt_20261216_002009_3a966e",
+  "series": {},
+  "refs": [],
+  "d": {
+    "art_id": "art_20261214_024150_b28d32",
+    "ref_code": "K-04",
+    "muse_status": "SOCIAL_SHARED",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7719701981689842966",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30060806216870318/",
+      "threads": "https://www.threads.com/@krystohans/post/Dg_6untjyHq",
+      "instagram": "https://www.instagram.com/p/DhAAIamD2dW/",
+      "kalauz_index": "https://www.facebook.com/groups/authory/learning_content/?filter=1481748639605740&post=2128953691088357"
+    },
+    "patreon_live_url": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+    "fb_group_url": "https://facebook.com/groups/authory/permalink/30060806216870318/",
+    "note": "EP04/K-04 publikálva Tamás 2026-12-16 01:29 CET engedélyével: Patreon Free fejlécképpel, TikTok @krystohans AI-címkével és alkotói kommentben Patreon-linkkel, Facebook-csoport képpel parent-linkkel, Kalauz-index eBookPirates Kalauz szakasz bővítve, Krystohans – eBookPirates Kalauz gyűjteménybe sorolva, Threads és Instagram. X videós poszt még nyitott: csak Tamás eszközböngészőjében, pontosan @Krystohans, ugyanazzal a videóval, egy poszt."
+  },
+  "art_id": "art_20261214_024150_b28d32",
+  "follow_up": {
+    "check_in_minutes": 5
+  }
+}
