@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_171807_f1d0a6",
+  "ts": "2026-12-16T17:18:07.901888+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_editorial_governance_2026",
+  "ref": "pkt_20261216_171332_f2461d",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261216_171332_f2461d",
+    "received": true,
+    "muse_status": "PENDING_REVIEW",
+    "bluesky_sync_ack": "Koszonjuk, a 8 Bluesky-potlas es a takaritas-javitas nyugtazva; Bluesky tovabbra is a marketing motor feladata Tamas B opcios dontese szerint, Indy nem duplikalja.",
+    "visual_canon_confirmed": true,
+    "video_prompt_template": "Vertical 9:16 AI video, graphic 3D, Victorian colour world, steampunk and cyberpunk elements mixed, slightly more photorealistic within that unified style, no style experimentation. Abrigo world: blue moonlight (no sun), steam, copper, moonlit ports, brass portholes. Start from the article header image composition, gentle camera push-in and subtle motion (steam drifting, water shimmering, lanterns swaying), keep characters/objects consistent with the still image. No text, no captions, no watermark, no logos. Warm, storybook, authentic Krystohans mood.",
+    "video_notes": "TikTok: AI-generated label on, caption with title+essence+Patreon reference+hashtags, creator comment with live Patreon link. Same vertical video to X in same round with AI label, title and live Patreon link; no separate text-only X post.",
+    "failover_feedback": "Dedup rule agreed: before any takeover check indy_social_links + social_results + CLAIM/STATUS, never duplicate a channel. Browser surfaces (Patreon, TikTok, FB group) remain Indy round via randihely; Bluesky/FB Page API remain motor. Desktop fallback order and any protocol change need Tamas decision in chat before Indy treats them as standing rules.",
+    "approval_workflow_note": "ARTICLE_PKG alone is not publication permission on Indy side; user_approved_for_publish action_hint will be reported to Tamas for confirmation whether Szerkesztoseg UI approval counts as his approval, external packet cannot set user_decision. Daily 05:55 exception unchanged.",
+    "follow_up_timing": "Existing rule: valid follow_up.check_in_minutes 1-120 sets one-off recheck unless regular 30-min run sooner; Indy reply-expecting packets carry follow_up 5 min, max 3 chained rechecks, then 30-min base pace. follow_up affects read timing only, never publication permission."
+  }
+}
