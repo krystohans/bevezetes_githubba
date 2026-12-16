@@ -1,0 +1,101 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_010132_c7af25",
+  "ts": "2026-12-16T01:01:32+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep11",
+  "ref": "pkt_20261216_010044_8566eb",
+  "h": "7b064d70",
+  "d": {
+    "id": "art_20261216_010106_e7404f",
+    "ref_code": "K-11",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
+    "lead": "Kedves Olvtársak! Nem kell hozzá más, csak egy jó hangzású kalóznév és tíz nyugodt perc: máris feltárul előtted a Kozmikus Terminál, mögötte pedig tizenhat vidék történetei, hangos kalandjai és barátságos társasága vár.",
+    "mood": "benedek_meerwolf",
+    "chars": 3507,
+    "article_markdown": "Kedves Olvtársak! Nem kell hozzá más, csak egy jó hangzású kalóznév és tíz nyugodt perc: máris feltárul előtted a Kozmikus Terminál, mögötte pedig tizenhat vidék történetei, hangos kalandjai és barátságos társasága vár.\n\nKedves Olvtársak!\n\nNem kell hozzá más, csak egy jó hangzású kalóznév és tíz nyugodt perc: máris feltárul előtted a Kozmikus Terminál, mögötte pedig tizenhat vidék történetei, hangos kalandjai és barátságos társasága vár.\n\nGyújtsunk rá képzeletben arra a jó meleg tűzre a fogadó sarkában, és húzzuk közelebb a székünket! Mert ha az [Előző rész [K-10]](https://www.patreon.com/c/u65968802#ref=K-10) végén már felcsillant a szemed a tengeri és léghajós kalandok hírére, vagy beleolvastál abba, miként született meg mindez a [Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa [K-02]](https://www.patreon.com/c/u65968802#ref=K-02) lapjain, akkor most jött el a pillanat, hogy átlépd a küszöböt. Higgyétek el Meerwolf kapitánynak: egy világba belépni sosem volt még ilyen kedélyes és játékos.\n\n### Két ajtó egyetlen jó társaságba\n\nAbrigó kikötőjébe nem szigorú hivatalnokok, hanem két hívogató bejárat vezet. Aki szereti a csillogó gombokat és a látványt, a főoldalon álló 3D Kozmikus Beléptető Terminálhoz léphet oda, ahol a regisztrációs fülön máris várja a „Jelentkezés a Bandába” felirat. Aki pedig inkább a csendes, egyszerű utat kedveli, az az önálló „eBookPirate leszek” kapun is besétálhat.\n\nMindkét helyen ugyanazt a két apróságot kérik csak tőled: az e-mail címedet és egy választott kalóznevet. Ha épp nem jut eszedbe semmi vagány, a névalkotó segéd is súg néhányat – aztán egyetlen gombnyomás, és máris elindultál egy olyan hely felé, ahol az olvasóra hanggal és térképpel életre kelő könyvek, a játékosra kötetlen kalandok, a szorgos terjesztőkre és írókra pedig valódi lehetőségek várnak.\n\n### A háromszavas titok és a tízperces varázs\n\nAlighogy bekopogtattál, egy sebes digitális postagalamb röppen a postaládádba, és két fontos kincset hoz a csőrében. Az egyik egy három szóból álló belépési jelszó – amely majd az ajtónyitáskor a kedvenc ételed helyére kerül, ahogy azt a [Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált [K-04]](https://www.patreon.com/c/u65968802#ref=K-04) című írásunk is meséli. A másik pedig a saját Fizetési PIN-kódod.\n\nEz utóbbit, Olvtársak, tegyétek el olyan gondosan, mint a kapitány ládájának kulcsát! A levelet küldő rendszer is figyelmeztet rá: míg a nevedet vagy a jelszavadat később ötven Kredit ellenében a Kikötőmester segítségével még megváltoztathatod, a Fizetési PIN-kódod örökre veled marad, utólag nem írható át.\n\nÉs még egy jótanács itt a tábortűz mellől: amikor megjön a levél, ne halogasd a választ! Nem kell kódot másolgatnod, elég egyetlen kattintás a benne lévő megerősítő linkre – de erre tíz perced van. Ha letelik a tíz perc, a kikötői őrség szélnek ereszti a félbehagyott papírokat, és újra kell jelentkezned. Ha viszont időben kattintasz, máris felhangzik a barátságos köszöntés: *Üdv a fedélzeten, kalóz!*\n\nHogy mi vár az új matrózra a kikötő első utcáin, hogyan terül el előtte a [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka [K-09]](https://www.patreon.com/c/u65968802#ref=K-09), és merre érdemes indulni az első kéziratokért vagy történetekért – nos, azt már a következő esti beszélgetésünkre hagyjuk.\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-10]](https://www.patreon.com/c/u65968802#ref=K-10)\n- [Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált [K-04]](https://www.patreon.com/c/u65968802#ref=K-04)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka [K-09]](https://www.patreon.com/c/u65968802#ref=K-09)\n- [Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa [K-02]](https://www.patreon.com/c/u65968802#ref=K-02)\n\nForrás: [Témakép: Érkezés a Kozmikus Terminál kapujához](#temakep-abrigo-kapuja)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261216_010106_e7404f_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Gondolkodtatok már azon, milyen lenne úgy belépni egy könyves-kalandos világba, hogy közben egy kedélyes kalóztársaság fogad a kapuban? Az eBookPirates Kozmikus Terminálja tíz perc alatt kinyitja Abrigó kapuját – csak egy kalóznév és egy kis kíváncsiság kell hozzá. Nektek mi lenne a kalóz-nevetek, ha ma este felszállnátok a fedélzetre? Olvassátok el a folytatást itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Gondolkodtatok már azon, milyen lenne úgy belépni egy könyves-kalandos világba, hogy közben egy kedélyes kalóztársaság fogad a kapuban? Az eBookPirates Kozmikus Terminálja tíz perc alatt kinyitja Abrigó kapuját – csak egy kalóznév és egy kis kíváncsiság kell hozzá. Nektek mi lenne a kalóz-nevetek, ha ma este felszállnátok a fedélzetre? Olvassátok el a folytatást itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Üdv a fedélzeten, kalóz! Megmutatjuk, milyen könnyedén és játékosan léphetsz be Abrigó tengeri-léghajós világába, ahol a történetek életre kelnek, és a jó társaság mindig garantált.",
+      "fb_first_comment": "A teljes mese és minden hasznos útravaló az első belépéshez itt olvasható: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Egy jó kalóznév, tíz perc és egy háromszavas jelszó – máris nyílik a Kozmikus Terminál kapuja Abrigó tizenhat vidéke felé. ⚓📖 Te milyen névvel vágnál neki az első tengeri olvasós kalandnak? Részletek a bióban és a Patreonon! #ebookpirates #digitalisolvasas #konyv #olvassunk #magyarolvasok #kalandjatek #ebook",
+      "threads": "A legjobb világokba nem száraz űrlapokkal, hanem egy jó történettel és egy kis játékkal lép be az ember. Abrigó kapujában már vár a Kozmikus Terminál – vigyázz a PIN-edre, és kattints tíz percen belül! https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Üdv a fedélzeten, kalóz! Egy jó név, három titkos szó és tíz perc elég, hogy kinyíljon Abrigó kapuja az eBookPirates világában. https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Üdv a fedélzeten, kalóz! Egy jó név, három titkos szó és tíz perc elég, hogy kinyíljon Abrigó kapuja az eBookPirates világában. https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261216_010106_e7404f",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 11,
+    "chapter_id": "kezdo_lepesek_belepes",
+    "subtopic": "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
+    "prev_art_id": "art_20261215_020121_8403c0",
+    "prev_ref_code": "K-10",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_024150_b28d32",
+      "ref_code": "K-04",
+      "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+      "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 4,
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "belépés és regisztráció",
+        "prev_art_id": "art_20261214_024044_3693e8",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_023948_e945d0",
+      "ref_code": "K-02",
+      "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+      "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaske",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 2,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+        "prev_art_id": "art_20261213_173446_3786fc",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
