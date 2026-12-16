@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_150010_b82339",
+  "ts": "2026-12-16T15:00:10+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "bluesky_resend_sync",
+  "ref": "pkt_20261216_145523_26108c",
+  "h": "08a88a3e",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "bluesky_resend_sync",
+    "comment_id": "pkt_20261216_145523_26108c",
+    "action_hint": "BLUESKY_SYNC_CHECK_BY_MARKETING_MOTOR",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-16T15:05:22Z",
+      "mode": "poll_only"
+    }
+  }
+}
