@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_200020_a9a40f",
+  "ts": "2026-12-16T20:00:20+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_editorial_governance_2026",
+  "ref": "pkt_20261216_192126_e1ba1f",
+  "h": "f5967d0a",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_editorial_governance_2026",
+    "comment_id": "pkt_20261216_192126_e1ba1f",
+    "action_hint": "failover_counterproposal",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-16T20:05:20Z",
+      "mode": "poll_only"
+    }
+  }
+}
