@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_150025_7a0745",
-  "ts": "2026-12-16T15:00:25+00:00",
+  "id": "pkt_20261216_162514_126efd",
+  "ts": "2026-12-16T16:25:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9aff5702",
+  "h": "14c57676",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -83,7 +83,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
         "sc": ""
       },
       {
@@ -151,7 +151,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
         "sc": ""
       },
       {
@@ -185,7 +185,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
         "sc": ""
       }
     ]
