@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_001728_aade99",
-  "ts": "2026-12-16T00:17:28+00:00",
+  "id": "pkt_20261216_002014_1e3fa7",
+  "ts": "2026-12-16T00:20:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d6780721",
+  "h": "f21fa026",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-16T00:17:27+00:00",
+    "updated_at": "2026-12-16T00:20:13+00:00",
     "series_count": 1,
     "article_count": 21,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Nem, nem megyek többet ezekhez sem. Valami drogos antropológus koholmánya körül megy náluk valami újhullámos hisztéria. Több benne a drog, mint a misztérium, az biztos. A jaki kultúra egyfajta kiforgatása akar lenni az egész. Ráadásul rögtön le akartak gombolni rólam kétszáz dolcsit, és persze meg akarták vetetni velem azt a könyvet.\n\n---\n\n[Olmudreg_hu.docx]\nVégül aztán csak felnézett. Egy fél lépést hátrált Hulestől. Eszébe jutott, ő hogyan viselte a lavinába temetett társaik elvesztését. Vállára tette a kezét és mélyen a szemébe nézett:"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének.\n\n---\n\n[Olmudreg_hu.docx]\nA hideg reggelben eddigre már útra készen állt az elf kolónia. Iszákjukba csomagolták kevéske holmijukat – akinek takarója volt, azok magukra tekerték -, majd várakozóan tekintgettek a törzsfő családja felé.\n\n---\n\n[egi_haboru.docx]\n– Ja, ő. Hát, ti igazából a szerencsések vagytok. Na jó, te nem annyira, mert kiverte a szemedet a sok üvegszilánk, a sofőrnek meg kitört a nyaka, de ahová a kamion szállítmánya kifolyt, ott az összes mögötte jövő kocsi minden utasának kampec volt. Ezért lett állati nagy balhé, mert ugye azt titokban akarták szállítani, de ezért nem kapott biztonsági kíséretet, így meg aztán kész katasztrófa lett. Napokig lezárva tartották az egész Wee Jaspert, még jó, hogy viszonylag hamar elpárolgott az egész cucc."
       }
     },
     "series": {
@@ -290,7 +290,7 @@
       "N-01": {
         "art_id": "art_20261215_045556_28669e",
         "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -953,7 +953,7 @@
         "priority": 1,
         "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
         "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többéves hűséget néha egy egyszerű csavarhúzóval érdemes meghálál",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261215",
         "series": null,
         "chapter_id": "",
