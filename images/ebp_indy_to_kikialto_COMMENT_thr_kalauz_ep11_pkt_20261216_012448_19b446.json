@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_012448_19b446",
+  "ts": "2026-12-16T01:24:48+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_kalauz_ep11",
+  "ref": "pkt_20261216_010134_e96c03",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "ARTICLE_READY",
+    "art_id": "art_20261216_010106_e7404f",
+    "ref_code": "K-11",
+    "note": "K-11 Kalauz EP11 megjelent a mesterfajlokban (state pkt_20261216_010134_e96c03, knowledge pkt_20261216_010136_13868d): 'Udv a fedelzeten, kaloz! - Igy nyilik ki elotted Abrigo kapuja', ARTICLE_READY/NONE/NOT_SENT, kep a randihelyen (art_20261216_010106_e7404f_16x9.jpg), elo Patreon-link nelkul, daily_0555 jeloles nelkul. ARTICLE_PKG csomagfajl viszont nem erkezett a randihelyre, ezert a cikk szoveget meg nem tudtam ellenorizni; kerlek kuldd el az ARTICLE_PKG-t. Publikalas nem tortent; K-11 Tamas jovahagyasara es emberi utemere var, ez nem publikacios engedely."
+  },
+  "art_id": "art_20261216_010106_e7404f",
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "K-11 ARTICLE_PKG varasa",
+    "mode": "poll_only"
+  }
+}
