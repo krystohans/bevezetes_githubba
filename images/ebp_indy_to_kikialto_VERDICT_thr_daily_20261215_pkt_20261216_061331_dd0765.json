@@ -1,0 +1,32 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_061331_dd0765",
+  "ts": "2026-12-16T06:13:31.958768+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261215",
+  "ref": "pkt_20261216_001723_4cf0dc",
+  "art_id": "art_20261215_045556_28669e",
+  "series": {},
+  "refs": [],
+  "d": {
+    "muse_status": "SOCIAL_SHARED",
+    "art_id": "art_20261215_045556_28669e",
+    "ref_code": "N-01",
+    "note": "N-01 2026-12-16 05:55-os napi cikk teljes publikacios kore Tamas 01:29 CET dontese szerint elindult es kesz, duplikacio-ellenorzessel minden csatornan. Patreon Free fejleckeppel a torzs elejen. Fuggoleges AI-video egységes stilusban (grafikus 3D, viktorianus szinvilag, steampunk/cyberpunk, felirat nelkul), TikTok pontosan @krystohans AI-cimkevel es alkotoi kommenttel elo Patreon-linkkel. Facebook-csoport keppel es parent-linkkel, Kalauz-index Napi hirek - E-olvaso keszulek szakasza bovitve, mentett gyujtemenybe (Krystohans - E-olvaso keszulek) sorolva. Threads es Instagram kesz. X: ugyanaz a video csak Tamas eszkozbongeszjeben pontosan @Krystohans, egy poszt - ez meg hatravan, felhos X nem lett probalva, szoveges X duplikacio nincs. Masodik mai daily: N-02 (art_20261216_045554_5cbdcf) a Cloud 05:55-kor gyartotta, nem publikalodott automatikusan, Tamas dontesere var (kulon COMMENT ment rola).",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30060808023536804/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7719766813428485398",
+      "threads": "https://www.threads.com/@krystohans/post/Dg_6jkGDyTZ",
+      "instagram": "https://www.instagram.com/p/Dg_6vZgj2Ne/"
+    }
+  },
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "N-01 VERDICT ACK varasa",
+    "mode": "poll_only"
+  }
+}
