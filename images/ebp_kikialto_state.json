@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_001725_1cf115",
-  "ts": "2026-12-16T00:17:25+00:00",
+  "id": "pkt_20261216_002011_676ff9",
+  "ts": "2026-12-16T00:20:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "eab01cf2",
+  "h": "82a49756",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261215_045556_28669e",
         "t": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "APPROVED",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
