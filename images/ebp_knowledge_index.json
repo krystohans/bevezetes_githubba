@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_030201_af6f93",
-  "ts": "2026-12-16T03:02:01+00:00",
+  "id": "pkt_20261216_040043_a7fb21",
+  "ts": "2026-12-16T04:00:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "32feccc4",
+  "h": "ee265269",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-16T03:02:00+00:00",
+    "updated_at": "2026-12-16T04:00:43+00:00",
     "series_count": 1,
     "article_count": 23,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nBátorságod fegyvereit nem kell hordanodRam szerinti uralkodásod természetesNincs még dolgod ott, hol nayanok vérengzenekA harci kín nayanok fejlesztőeszközeGyászkönnyük önző vágyaik méltó gyümölcseVéráldozatuk Rhonogul fényébe vezetRam győzelemre segít utadon.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nA teljes összeomlás széléről vitték fényes győzelemre az ifjú országot, hogy aztán hosszú évszázadokra kedvét szegje a tudatlanoknak hasonló meggondolatlanságoktól.  Amikor pedig néhány évtizede mégis újra megpróbálták, talán még keményebb leckét"
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Elő. Amikor még többen voltunk, ez még nem is volt akkora gond. De tudod, ebből tartjuk fenn magunkat. Régen nem volt kétezer dollár egy tagdíj, de nem is hetven-nyolcvan tanítványunk volt.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nEbből az erősítőből – mutatott az edénybe  – minden férfiharcos egy kortyot ihat naponta. Az ivartalanított harcosnők akár kettőt is. Van valaki, akinek megtaníthatom az ital készítését? Ért itt még valaki annyira a szerekhez?\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Igazából még nem mondtad el – állt meg Alex az utcasarkon, egy kifeszített árnyékoló ponyva alatt. Előttük a kikötői főút forgalma zsivajgott, ám ez a fogadóhoz vezető utcácska még szinte csöndesnek számított, ahol kiabálás nélkül beszélhettek. Kérdő tekintettel fordította maga felé Krisztót, aki mély sóhajjal a ház falának dőlve kezdett mesélni:"
       }
     },
     "series": {
