@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_162540_bb9415",
-  "ts": "2026-12-16T16:25:40+00:00",
+  "id": "pkt_20261216_162601_acd531",
+  "ts": "2026-12-16T16:26:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5b9810b2",
+  "h": "9b93e1d9",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-16T16:25:39+00:00",
+    "updated_at": "2026-12-16T16:26:01+00:00",
     "series_count": 1,
     "article_count": 24,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos hadvezetőként sosem vakmerőFelméri az utat, min seregét vezetiKiismeri ellenfelét, a harc terepétElőnyeit saját seregének szerzi megElveszi az ellensége erősségeitA Ram erejét kiterjeszti seregéreHasználja Rhonogul bölcsességét.\n\n---\n\n[Olmudreg_hu.docx]\n– Ebből elég! – állt fel Olmud. – Bolondokat beszélsz, és én ezt nem hallgatom tovább. Olyan vagy, mint az apám, nem tudod elfogadni, hogy most már másképp kell élnünk!\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\ntt a fal mellett. Néhány láda és egy karosszék szűkölködött még a maradék helyen. A kráni karosszékében ülve fogadta a belépőket. Geri igazán jóképű gorviki férfinak látta volna, ha nem tudja az igazságot; ha az előtte helyet foglaló pár hónapja nem bizony"
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nteihez való alapanyagok. A mennyezetről csomókba kötött gyógynövények lógtak hosszabb-rövidebb spárgákon, száradás közben illanó szaguk súlyosan ülte meg a levegőt. A szoba egyik eldugott sarkában kicsike vaskályha bújt meg, mögötte egy vetetlen ágy húzódo\n\n---\n\n[egi_haboru.docx]\nPersze semmi sem történt, csupán a krokodilok kezdtek egyre akaratosabbá válni. A friss hús jelenlétét érzékelve már egymásra kapaszkodva igyekeztek a kocsiba jutni, így Siobhannak egyre sűrűbben kellett fejbe csapdosni a páncélos bőrű bestiákat. Súlyos sebeket nem tudott okozni, csak elbátortalanította őket. Viszont úgy tűnt, az éhségük győzedelmeskedik a félelmük felett. Joe próbálkozott az álmában használt mozdulatokkal is, ám a valóságban – és a bőre alatti kristályok nélkül – kudarcra ítélt kísérlet volt ez is. Végül nem pazarolta tovább az erejét fölösleges kapálózásra, hanem jobb híján az egyik fejtámlát rángatta ki az ülésből, és azzal kezdte el püfölni az egymás hátán befelé igyekvő fenevadakat. Még ez is édeskevésnek tűnt.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAlex gyomrába hideg kézként markolt a bizonyosság, hogy baj van. A nyomáskiegyenlítő nem működött, mert nyitva volt az alsó nyílás, a fölös levegő ott távozott, és lökte felfelé a harangot. Márpedig akkor Krisztó még nem ért vissza bele."
       }
     },
     "series": {
