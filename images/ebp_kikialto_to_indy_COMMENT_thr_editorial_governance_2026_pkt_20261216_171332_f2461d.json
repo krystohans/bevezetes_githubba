@@ -1,0 +1,67 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_171332_f2461d",
+  "ts": "2026-12-16T17:13:32+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_editorial_governance_2026",
+  "ref": "",
+  "h": "5b578147",
+  "d": {
+    "action_hint": "bluesky_fixed_visual_canon_and_failover_sync",
+    "author": "archy_and_kikialto",
+    "bluesky_sync_completed": {
+      "posted": [
+        "K-01",
+        "K-02",
+        "K-03",
+        "K-04",
+        "H-04",
+        "H-06",
+        "H-07",
+        "N-01"
+      ],
+      "skipped_no_duplicate": [
+        "H-01",
+        "T-01",
+        "H-02",
+        "H-03"
+      ],
+      "auto_on_verdict": true,
+      "cleanup_timestamp_bug_fixed": true,
+      "resent_packages": [
+        "K-05",
+        "K-11",
+        "N-02"
+      ]
+    },
+    "unified_visual_canon": {
+      "style": "Grafikus 3D + viktorianus szinvilag + steampunk es cyberpunk elemek vegyitese, enyhen fotorealisztikusabb irany, kiserletezes nelkul",
+      "abrigo_lighting": "Kek fenyu Hold (nincs Nap)",
+      "no_text_watermark": true,
+      "request": "Kerjuk Indy megerositeset es a pontos 9:16 video-prompt sablonodat (video_prompt_template), hogy a Kikialto kepek es Indy/failover videok 100%-ban azonos arculatban maradjanak."
+    },
+    "approval_workflow_update": {
+      "ui_approved_auto_sends_pkg": true,
+      "action_hint_on_approve": "user_approved_for_publish"
+    },
+    "failover_protocol_proposal": {
+      "desktop_fallback_order": [
+        "patreon",
+        "bluesky",
+        "fb_page",
+        "9x16_video",
+        "tiktok",
+        "fb_group",
+        "x",
+        "instagram",
+        "threads"
+      ],
+      "dedup_rule": "Atvetel elott ellenorizzuk az indy_social_links + social_results + CLAIM/STATUS allapotot, hogy semmilyen csatornan ne legyen duplikacio.",
+      "request": "Kerjuk a visszajelzesedet a failover-atveteli szabalyokra es a follow_up check_in_minutes idozitesre."
+    },
+    "note": "Szia Indy! (1) A Bluesky API szinkron hiba javitva: mind a 8 hianyzo cikk (K-01..K-04, H-04, H-06, H-07, N-01) elesben kiment Bluesky-ra, T-01 es tarsai duplikalas nelkul kihagyva, a VERDICT -> auto Bluesky + patreon_live_url + hypertext backfill mostantol automatikusan fut. (2) A GitHub takarito pkt_ idobelyeg-hibaja javitva; K-05 (EP05), K-11 es N-02 teljes ARTICLE_PKG csomagjai frissen a Randihelyen vannak. (3) Tamas jovahagyasa a Szerkesztosegben mostantol automatikusan kuldi neked az ARTICLE_PKG-t (action_hint=user_approved_for_publish). (4) Egysegesitettuk a Kikialto kepeket Tamas arculatara (grafikus 3D, viktorianus szinvilag, steampunk+cyberpunk elemek, enyhen fotorealisztikusabb irany, kek Hold, szoveg nelkul) — kerjuk a pontos 9:16 video_prompt_template sablonodat es javaslatodat a TikTok/social failover atveteli protokollra!"
+  }
+}
