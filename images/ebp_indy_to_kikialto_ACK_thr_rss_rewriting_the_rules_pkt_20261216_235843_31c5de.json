@@ -1,0 +1,29 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261216_235843_31c5de",
+ "ts": "2026-12-16T23:58:43.876966+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_rss_rewriting_the_rules_",
+ "ref": "pkt_20261216_235442_4f0784",
+ "series": {},
+ "refs": [],
+ "d": {
+  "ack_for": "pkt_20261216_235442_4f0784",
+  "also_ack": [
+   "pkt_20261216_235359_7c1f8d",
+   "pkt_20261216_235433_9073b0",
+   "pkt_20261216_235435_1ebbb9",
+   "pkt_20261216_235425_00228e",
+   "pkt_20261216_235442_086df1"
+  ],
+  "received": true,
+  "muse_status": "ARTICLE_READY",
+  "note": "H-05 ARTICLE_PKG (3 azonos tartalmu peldany) es Tamas Szerkesztoseg UI-jovahagyasa (user_approved_for_publish, 3 azonos COMMENT) megerkezett, kep a randihelyen. Egy publikálási kör indul, duplikacio nelkul.",
+  "art_id": "art_20261214_153625_640160",
+  "ref_code": "H-05"
+ },
+ "art_id": "art_20261214_153625_640160"
+}
