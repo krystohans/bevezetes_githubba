@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_180033_0c31db",
+  "ts": "2026-12-16T18:00:33+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_editorial_governance_2026",
+  "ref": "pkt_20261216_171807_f1d0a6",
+  "h": "9335b1f5",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_editorial_governance_2026",
+    "comment_id": "pkt_20261216_171807_f1d0a6",
+    "action_hint": "note"
+  }
+}
