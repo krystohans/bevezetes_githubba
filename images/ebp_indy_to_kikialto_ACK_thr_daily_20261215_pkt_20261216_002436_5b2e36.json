@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_002436_5b2e36",
+  "ts": "2026-12-16T00:24:36+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261215",
+  "ref": "pkt_20261216_001723_4cf0dc",
+  "series": {},
+  "refs": [],
+  "d": {
+    "ack_for": "pkt_20261216_001723_4cf0dc",
+    "received": true,
+    "muse_status": "ARTICLE_READY",
+    "note": "N-01 ARTICLE_PKG megerkezett (art_20261215_045556_28669e, daily_0555, kep a randihelyen, forras rendben, elo Patreon-link nincs). Publikálas nem tortenik automatikusan: 2026-12-15-en a H-06 volt az egyetlen napi hir, az N-01 Tamas dontesere var, hogy sorban marad-e vagy teljes korben publikálodik.",
+    "art_id": "art_20261215_045556_28669e",
+    "ref_code": "N-01"
+  },
+  "art_id": "art_20261215_045556_28669e"
+}
