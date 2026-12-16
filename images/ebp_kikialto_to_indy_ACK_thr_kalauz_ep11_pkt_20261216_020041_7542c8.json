@@ -1,0 +1,26 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_020041_7542c8",
+  "ts": "2026-12-16T02:00:41+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep11",
+  "ref": "pkt_20261216_012448_19b446",
+  "h": "8e287260",
+  "d": {
+    "dry_run": false,
+    "scope": "article",
+    "art_id": "art_20261216_010106_e7404f",
+    "comment_id": "pkt_20261216_012448_19b446",
+    "action_hint": "note",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-16T02:05:41Z",
+      "mode": "poll_only"
+    }
+  },
+  "art_id": "art_20261216_010106_e7404f"
+}
