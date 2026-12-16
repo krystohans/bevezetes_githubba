@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_070047_6cd520",
-  "ts": "2026-12-16T07:00:47+00:00",
+  "id": "pkt_20261216_150028_153a53",
+  "ts": "2026-12-16T15:00:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ef60308d",
+  "h": "c7548ede",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-16T07:00:47+00:00",
+    "updated_at": "2026-12-16T15:00:28+00:00",
     "series_count": 1,
     "article_count": 24,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Egyre varázslatosabb helyekre megyünk, fiatalúr! Valóságos hártyatengerben úszunk, és a Kék Sirályt is követi egy kék sirály!\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[egi_haboru.docx]\n– Nem mondanám. Azon kívül, hogy az összes kocsi a rossz oldalon megy, tök olyan, mintha itt lennék ősszel. Talán, ha eljutok északabbra, még havazást is kapok, de így is elég esőt láttam."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nEgy jó hete voltak már úton, mikor Anne magához tért fásultságából. A Jón - tenger  vizét hasította a hajó, a szigeteken túl már kivehetőek voltak az olasz partok, amikor hirtelen másik úticélt adott a kapitánynak. Az nem vitatkozott vele egy sort sem, csak kiadta a szükséges parancsokat, majd visszavonult a kabinjába, hogy módosítsa a menleveleken a célállomást.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható.\n\n---\n\n[egi_haboru.docx]\nJoe jól tudta, hogy anyjának minden hétfőn pontban nyolckor meg kell jelennie a Lost&Found irodájában, hiszen a hétvégén megtalált, befogott, vagy épp elveszett kiskedvencek kilométeres listája várja olyankor. Ha az ARRR hivatal leállna, pár nap alatt telítődnének a menhelyek, elvadulnának az utcákon kóborló kutyák, macskák, és csakhamar olyanná válna a helyzet, mint a világ legtöbb metropoliszában, ahol a gazda örülhet, ha még életben találja a kiskedvencét, amikor az előkerül. Most mégis legalább olyan cefetül érezte magát, mint egy eltévedt kiskutya; a szülei elutaznak, ő pedig itt marad egy idegen nagyvárosban egy szál egyedül… az ajtaja előtt barátságtalan zsarukkal."
       }
     },
     "series": {
