@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261216_040043_a7fb21",
-  "ts": "2026-12-16T04:00:43+00:00",
+  "id": "pkt_20261216_045625_80ad54",
+  "ts": "2026-12-16T04:56:25+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ee265269",
+  "h": "f44429eb",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-16T04:00:43+00:00",
+    "updated_at": "2026-12-16T04:56:25+00:00",
     "series_count": 1,
-    "article_count": 23,
+    "article_count": 24,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Elő. Amikor még többen voltunk, ez még nem is volt akkora gond. De tudod, ebből tartjuk fenn magunkat. Régen nem volt kétezer dollár egy tagdíj, de nem is hetven-nyolcvan tanítványunk volt.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nEbből az erősítőből – mutatott az edénybe  – minden férfiharcos egy kortyot ihat naponta. Az ivartalanított harcosnők akár kettőt is. Van valaki, akinek megtaníthatom az ital készítését? Ért itt még valaki annyira a szerekhez?\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Igazából még nem mondtad el – állt meg Alex az utcasarkon, egy kifeszített árnyékoló ponyva alatt. Előttük a kikötői főút forgalma zsivajgott, ám ez a fogadóhoz vezető utcácska még szinte csöndesnek számított, ahol kiabálás nélkül beszélhettek. Kérdő tekintettel fordította maga felé Krisztót, aki mély sóhajjal a ház falának dőlve kezdett mesélni:"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nÚjra a konzolhoz lépett, hangbeviteli modult keresett, majd a meditációs beolvasáshoz használható felületet, de csak egy rakás, egymás mellé és alá szerelt gombot látott, mindegyiken más és más jellel. Ismeretlen volt számára, de az összesen huszonöt jel valami betűkódnak felelhetett meg. Gyerekkorában nagyapja csupa ilyen feladványokkal szórakoztatta. Most már biztos volt benne, hogy erre a pillanatra akarta felkészíteni. Márpedig, akkor ennek a megoldását pontosan ismeri! Elégedett sóhajjal nézett fel, amikor a beírt parancs után a letkijelzőn feltűnt a válasz, méghozzá könnyen olvasható adatok formájában. A legutóbbi útvonal, és az indulási hely pontos koordinátái. Innentől két választása van: vagy felkarcintja az adatokat az egyik jegyzetlapra és azzal megy vissza Alex bácsihoz, hogy ezt találta a megadott helyen, és bizonyára ott van a kincs, vagy megpróbálja beindítani a búvárhajót\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nA csoport előtt álló középkorú nő bal karja kiegyenesedett végre, miközben jobb kezének tenyere mellei elé ért. Egy pillanatnyi mozdulatlanság után a két kéz szerepet cserélt, s ugyanabba a mozdulatba kezdett, amit az előbb csinált, ám most testsúlyát alig"
       }
     },
     "series": {
@@ -297,6 +297,16 @@
       }
     },
     "hypertext_graph": {
+      "N-02": {
+        "art_id": "art_20261216_045554_5cbdcf",
+        "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-09": {
         "art_id": "art_20261216_030129_619f44",
         "title": "Szürke matróz vagy alumínium admirális? A 2026-os Kindle Paperwhite rejtélye",
@@ -985,6 +995,60 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261216_045554_5cbdcf",
+        "ref_code": "N-02",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
+        "lead": "Úgy tűnik, októberben a világ olvasói közösen döntöttek úgy, hogy a szürke tananyag helyett inkább a sárkányokat, a fülhallgatót és a jó történeteket választják – méghozzá látványos lendülettel.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261216",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "hangoskonyv",
+          "konyvpiac",
+          "olvasas",
+          "fantasy"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261213_155240_d4d260",
+            "ref_code": "H-03",
+            "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+            "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+            "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "ref_code": "H-02",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "ref_code": "T-01",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-16T04:55:54+00:00"
+      },
       {
         "id": "art_20261216_030129_619f44",
         "ref_code": "H-09",
