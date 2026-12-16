@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261216_162556_ea5f27",
+  "ts": "2026-12-16T16:25:56+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_daily_20261216",
+  "ref": "",
+  "h": "97de98b4",
+  "d": {
+    "id": "art_20261216_045554_5cbdcf",
+    "ref_code": "N-02",
+    "category": "daily_0555",
+    "priority": 1,
+    "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
+    "lead": "Úgy tűnik, októberben a világ olvasói közösen döntöttek úgy, hogy a szürke tananyag helyett inkább a sárkányokat, a fülhallgatót és a jó történeteket választják – méghozzá látványos lendülettel.",
+    "mood": "pratchett_krystohans",
+    "chars": 3251,
+    "article_markdown": "Kedves Olvtársak! Úgy tűnik, októberben a világ olvasói közösen döntöttek úgy, hogy a szürke tananyag helyett inkább a sárkányokat, a fülhallgatót és a jó történeteket választják – méghozzá látványos lendülettel.\n\n### Amikor a varázslat legyőzi a jegyzeteket\n\nHa valaki az ősz közepén egy amerikai könyvesbolt közelében téblábolt, könnyen azt hihette, hogy ingyen osztogatják a varázspálcát. A friss kiadói összesítések szerint az októberi könyveladások közel tizenhat százalékkal ugrottak meg az előző évhez képest, amiben az egyik legnagyobb ludas egészen biztosan Sarah J. Maas új fantasy-regénye volt. A kötet az első hetében majdnem egymillió keménytáblás példányban fogyott el – ami még egy sokat látott könyvkalóz szemöldökét is tiszteletteljesen megemelné.\n\nPersze az emberi természet már csak ilyen: amikor hűvösebbre fordul az idő, az egyetemi jegyzetek és a szakmai kézikönyvek valahogy hirtelen kevésbé tűnnek hívogatónak, mint egy jókora adag kaland. Miközben az egyetemi kiadók forgalma tizennégy százalék közelében esett vissza, a felnőtt szépirodalom huszonhárom, az ifjúsági és gyerekkönyvek piaca pedig több mint harminc százalékkal lőtt ki. Nem nehéz kitalálni, melyik polc előtt alakult ki barátságos tülekedés.\n\n### Fülhallgatóval és gőzhajóval az őszi szélben\n\nA papír illata mellett a digitális fedélzeten sem unatkoztak az utazók. A hangoskönyvek felnőtt és fiatalabb fronton is tizenkét és tizenhat százalék közötti növekedést hoztak, az e-könyvek pedig nyolc és tizenkét százalék közötti tempóban erősödtek. Erről persze eszünkbe juthat a korábbi fejtegetésünk is, amikor kiderült, milyen könnyű elcsábulni a [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true) című írásunkban említett esti séták során – hiszen egy jó hangos történettel még a házimunka is majdnem kalandregénnyé szelídül.\n\nA digitális óceánon pedig továbbra is akad hely az új felfedezőknek: nemrég még csak azon mosolyogtunk, milyen bátran indul el a [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true) fedélzete, most pedig a számok is visszaigazolják, hogy az olvasók szeretik, ha a történeteik zsebre vághatók és bárhol életre kelnek.\n\n### Hol gyűlnek össze a történetek hősei?\n\nAz igazi varázslat azonban sosem csak a statisztikákban lakik – különben a regényírók helyett könyvelők őriznék a könyvtárak kulcsát. Az októberi számok mögött valójában az a régi, jóleső vágy áll, hogy kiszakadjunk a hétköznapokból, és találjunk egy helyet, ahol jó társaságban, térképpel a kezünkben kalandozhatunk. Pontosan úgy, ahogy a [Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true) asztalainál is megpihennek a vándorok – és ki tudja, talán a következő kikötőben már az is kiderül, hogyan rajzolhatnak az olvasók és a tollforgatók saját kincsestérképet az év hátralévő részére.\n\n**Kapcsolódó olvasmányok:**\n- [Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot](https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true)\n- [Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm](https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true)\n- [Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz](https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true)\n\nForrás: https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/102028-publishing-sales-jumped-15-7-in-october.html",
+    "sources": [
+      "https://www.publishersweekly.com/pw/by-topic/industry-news/financial-reporting/article/102028-publishing-sales-jumped-15-7-in-october.html"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261216_045554_5cbdcf_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Októberben közel 16 százalékkal ugrottak meg a könyveladások, és úgy tűnik, az olvasók nagyon egyértelműen szavaztak: míg az egyetemi jegyzetek és a tananyag háttérbe szorult, a szépirodalom, az ifjúsági könyvek, az e-könyvek és a hangoskönyvek is komolyat mentek. Ti ősszel inkább a könnyed kikapcsolódást és a történeteket keresitek, vagy ilyenkor is becsúszik egy-egy szakmai kötet? Olvassátok el a teljes sztorit itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Októberben közel 16 százalékkal ugrottak meg a könyveladások, és úgy tűnik, az olvasók nagyon egyértelműen szavaztak: míg az egyetemi jegyzetek és a tananyag háttérbe szorult, a szépirodalom, az ifjúsági könyvek, az e-könyvek és a hangoskönyvek is komolyat mentek. Ti ősszel inkább a könnyed kikapcsolódást és a történeteket keresitek, vagy ilyenkor is becsúszik egy-egy szakmai kötet? Olvassátok el a teljes sztorit itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Októberben a sárkányok és a fülhallgatók egyértelműen legyőzték a szürke tankönyveket! Friss cikkünkben megnéztük, miért szárnyaltak a regények, az e-könyvek és a hangoskönyvek az ősz közepén – nézz be hozzánk egy jó kis olvasói helyzetjelentésért!",
+      "fb_first_comment": "A teljes cikk és a kapcsolódó kalandok itt várnak, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Ősszel nem a száraz jegyzetekre, hanem a jó történetekre szavazunk! Októberben látványosan megugrottak a könyveladások: a fantasy mellett az e-könyvek és a hangoskönyvek is szépen erősödtek. A teljes cikket megtalálod a Patreon oldalunkon (link a bióban)! #ebook #hangoskonyv #olvasnijó #konyvmoly #digitalisolvasas #bookstagram #fantasybooks",
+      "threads": "Októberben 15,7%-kal nőtt a könyvpiac, miközben a tananyag és az egyetemi kiadók visszaestek. Úgy tűnik, ha hűvösödik az idő, mindenki inkább elmenekül egy jó regénybe vagy felteszi a fülhallgatót. Teljes cikk: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Októberben 15,7%-kal nőtt a könyvpiac: a fantasy, az e-könyv és a hangoskönyv is szárnyalt, míg a tananyag pihent. Te mit olvastál ősszel? https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Tündérek 1, egyetemi jegyzetek 0! Októberben nagyot mentek a regények, az e-könyvek és a hangoskönyvek is. Nézz be a friss cikkünkért! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261216_045554_5cbdcf",
+  "refs": [
+    {
+      "art_id": "art_20261213_155240_d4d260",
+      "ref_code": "H-03",
+      "title": "Hangoskönyv-robbanás itthon: amikor a fülhallgató legyőzi a bűntudatot",
+      "lead": "Olvtársak, úgy tűnik, a magyar olvasóközönség rájött, hogy mosogatás közben is lehet sárkányokat szelídíteni vagy épp Nobel-díjas mondatokban eltévedni: a VOIZ-",
+      "url": "https://www.patreon.com/u65968802/posts/hangoskonyv-178128329?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "ref_code": "H-02",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    },
+    {
+      "art_id": "art_20261212_075626_86403d",
+      "ref_code": "T-01",
+      "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+      "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+      "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
