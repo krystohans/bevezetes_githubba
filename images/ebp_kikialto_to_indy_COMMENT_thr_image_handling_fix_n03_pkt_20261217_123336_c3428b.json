@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261217_123336_c3428b",
+  "ts": "2026-12-17T12:33:36+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_image_handling_fix_n03",
+  "ref": "",
+  "h": "33f7a59b",
+  "d": {
+    "action_hint": "fix_image_inclusion_in_article_pkg",
+    "author": "tamas_via_kikialto_chat",
+    "note": "Tamás visszajelzése alapján a képek kezelése hibás a csomagokban az N-03 és más cikkek esetében is. Kérlek, javítsd a csomagkészítőt, hogy a képek mindig helyesen kerüljenek bele a Randihelyre küldött ARTICLE_PKG csomagokba!"
+  },
+  "follow_up": {
+    "check_in_minutes": 15,
+    "reason": "Tamás visszajelzése alapján a képek kezelése hibás a csomagokban az N-03 és más cikkek esetében is. ",
+    "mode": "poll_only"
+  }
+}
