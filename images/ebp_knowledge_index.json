@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_130113_fd0ed5",
-  "ts": "2026-12-17T13:01:13+00:00",
+  "id": "pkt_20261217_140222_bc18f2",
+  "ts": "2026-12-17T14:02:22+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "091a8deb",
+  "h": "f6597147",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T13:01:13+00:00",
+    "updated_at": "2026-12-17T14:02:21+00:00",
     "series_count": 1,
     "article_count": 26,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcos, ha csapatban küzd, eszközzé semmisülNem kíván védelmet sem küzdelmet magánakCélja feladata teljesítése maradTársaival egyként gondolkodik, cselekszikAzonnal kész meghalni, ha parancsba kapjaÖnfegyelme kikezdhetetlen sziklaoromSerege így győzedelmeskedik.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Szép. De talán keressük meg a bemutató színhelyét. Ott úgyse engednek tovább - mutatott a külső kapuk mellett strázsáló fegyveresekre.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA jókedvnek egy pillanat alatt vége lett. Azt mindenki tudta, hogy egy mentősárkányhoz bizony tartozik egy jókora léghajó is a közelben."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nJoe türelmetlensége lassan kezdett aggodalomba váltani. Azt sem tudhatta, a rendőri felügyelet miatt Wandának nem kellett-e változtatnia az eddigi rendszerén, de már órák óta hiába várta vissza, az éjszakai nővér nem jelentkezett. Márpedig biztos nem ígérte volna meg, hogy utána jár a körülötte folyó ügyeknek, ha nem gondolja komolyan. Legkevesebb, hogy szól neki, ha valami közbejött.\n\n---\n\n[Olmudreg_hu.docx]\nEgyre szűkebb kupacba szorította őket a hideg. Farkasok és elfek füleltek kifelé, miközben oly’ elhagyatottnak érezték magukat, mintha nem lett volna körülöttük még tucatnyi ház, hasonló sorsú elfekkel rejtekükben.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAlex gyomrába hideg kézként markolt a bizonyosság, hogy baj van. A nyomáskiegyenlítő nem működött, mert nyitva volt az alsó nyílás, a fölös levegő ott távozott, és lökte felfelé a harangot. Márpedig akkor Krisztó még nem ért vissza bele."
       }
     },
     "series": {
