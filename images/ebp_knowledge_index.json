@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_122210_2b51af",
-  "ts": "2026-12-17T12:22:10+00:00",
+  "id": "pkt_20261217_130113_fd0ed5",
+  "ts": "2026-12-17T13:01:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2c990c90",
+  "h": "091a8deb",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T12:22:10+00:00",
+    "updated_at": "2026-12-17T13:01:13+00:00",
     "series_count": 1,
     "article_count": 26,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Még az sem lehetetlen. De biztos, hogy nem egy nőé. Szerintem ez, meg a vércsoport egyezés itt is ugyanolyan fontos, mint a veseátültetésnél. Végre ki tudtam csatolni a szíjakat. Óvatosan mozgasd a karjaidat, még el lehet merevedve.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Önök, feltételezem, életben akarnak maradni, és távozni. Ám, sajnálatosan megszegték törvényeimet, tehát ez az út sem járható. Marad az egyezség.\n\n---\n\n[feltoltesek1.docx]\n- Oké, de az üzletünk másik fele is áll, értve?! - a doki hirtelen elkomorodó tekintete ismét a másikéba fúródott. A caffétulajdonos erősen pigmentált bőre alól kifutott a vér."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcos, ha csapatban küzd, eszközzé semmisülNem kíván védelmet sem küzdelmet magánakCélja feladata teljesítése maradTársaival egyként gondolkodik, cselekszikAzonnal kész meghalni, ha parancsba kapjaÖnfegyelme kikezdhetetlen sziklaoromSerege így győzedelmeskedik.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Szép. De talán keressük meg a bemutató színhelyét. Ott úgyse engednek tovább - mutatott a külső kapuk mellett strázsáló fegyveresekre.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA jókedvnek egy pillanat alatt vége lett. Azt mindenki tudta, hogy egy mentősárkányhoz bizony tartozik egy jókora léghajó is a közelben."
       }
     },
     "series": {
