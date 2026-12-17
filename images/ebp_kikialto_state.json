@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_000030_7586e0",
-  "ts": "2026-12-17T00:00:30+00:00",
+  "id": "pkt_20261217_000138_ecad89",
+  "ts": "2026-12-17T00:01:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "14c57676",
+  "h": "20445c27",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261217_000101_e70add",
+        "t": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland ",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261216_045554_5cbdcf",
         "t": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_173934_0c2093",
-        "t": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
         "sc": ""
       }
     ]
