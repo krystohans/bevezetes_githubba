@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_071421_bb154f",
-  "ts": "2026-12-17T07:14:21+00:00",
+  "id": "pkt_20261217_080107_0b5f48",
+  "ts": "2026-12-17T08:01:07+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "6dd5e856",
+  "h": "41d63298",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261217_045549_2f1491",
         "t": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebb",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
