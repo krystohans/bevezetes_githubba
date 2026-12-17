@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261217_071418_f7607b",
+  "ts": "2026-12-17T07:14:18+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_daily_20261217",
+  "ref": "",
+  "h": "4df36298",
+  "d": {
+    "id": "art_20261217_045549_2f1491",
+    "ref_code": "N-03",
+    "category": "daily_0555",
+    "priority": 1,
+    "title": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebbe",
+    "lead": "Könyvet ajándékozni olyan, mint szélirány nélkül iránytűt adni egy vándornak – könnyű melléfogni a történettel. Egy okosan megválasztott e-olvasóval viszont maga a megajándékozott töltheti meg a hajóteret a kedvenc meséivel.",
+    "mood": "benedek_meerwolf",
+    "chars": 3210,
+    "article_markdown": "Könyvet ajándékozni olyan, mint szélirány nélkül iránytűt adni egy vándornak – könnyű melléfogni a történettel. Egy okosan megválasztott e-olvasóval viszont maga a megajándékozott töltheti meg a hajóteret a kedvenc meséivel.\n\nKedves Olvtársak! Húzzátok csak közelebb a széket a fogadóasztalhoz, ma este nem távoli zátonyokról, hanem egy régi, szívhez szóló kérdésről beszélgetünk: mivel lepjük meg azt, aki a betűk világában érzi igazán otthon magát? Egy jó könyv kincs, ám az ízlés kiszámíthatatlan. A szemkímélő e-tinta kijelzők viszont csöndes hűséggel őrzik akár ezernyi kötet álmát is, hogy az olvasó mindig ahhoz a történethez nyúlhasson, amelyre éppen vágyik.\n\n### A nagy öreg zászlóshajói – friss színekbe öltözve\n\nHa valaki az olvasók vizein hajózik, előbb-utóbb találkozik a jövőre már húszéves Kindle nevével. Bár a közelmúltban ötven dollárral drágult a flotta, cserébe csinosabb, sík előlapos ruhát és olyan kedves árnyalatokat kaptak az új darabok, mint a matcha zöld, az ube lila vagy a szilva. A 149,99 dollártól induló alapmodell könnyed társ a hétköznapokban, míg a 289,99 dolláros Colorsoft azoknak való, akik képregényeket és színes magazinokat lapozgatnának újságpapírra emlékeztető, szelíd tónusokkal – az apróbb inasoknak szánt Kids kiadás pedig színes védőtokkal és egyévnyi ingyenes olvasnivalóval érkezik.\n\nAki kíváncsi rá, hogyan lettek még szerelhetőbbek és kényelmesebbek ezek a gépek a takaró alatt, annak érdemes fellapoznia korábbi hajónaplónkat is a [Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök](https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608) című írásban. Igaz, a nagy öreg erősen ragaszkodik a saját kikötőjéhez és hangoskönyves boltjához – pedig ahogy nemrég a [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654) lapjain is láttuk, a meséknek egyre több szabadabb kikötője akad.\n\n### Egy apró potyautas, aki elrabolta az olvasók szívét\n\nDe mit adjunk annak az Olvtársnak, akinek már ott pihen egy Kindle az éjjeliszekrényén? Erre született a kilencvenkilenc dolláros Xteink X4 Pro, amely nemrég elnyerte a Lifehacker 2026-os Év Ajándéka címét. Ez a tenyérnyi, 4,3 hüvelykes zsebolvasó fürgébb lett elődjénél, meleg fényével esti olvasáshoz is barátságos, sőt mágnesesen akár a telefon hátuljára is felkapaszkodhat – nagyobb testvérét már közelebbről is megcsodáltuk a [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6](https://www.patreon.com/u65968802/posts/melytengeri-az-178277094) történetében.\n\nLegszebb tulajdonsága mégis a szabadsága: ez a kis vándor kizárólag a DRM-mentes, szabadon hordozható könyveket szereti, így azoknak különösen kedves ajándék, akik szeretik saját kezükben tartani digitális könyvtárukat. Sőt, a kikötőben már azt is suttogják, hogy egy még apróbb, nemesebb zsebékszer, a Boox Picco is horgonyt vetett a láthatáron – ám annak a meséjét hagyjuk meg a következő tábortűz mellé!\n\n### Kapcsolódó olvasmányok\n- [Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök](https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608)\n- [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6](https://www.patreon.com/u65968802/posts/melytengeri-az-178277094)\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n\nForrás: https://lifehacker.com/tech/best-e-readers-to-gift",
+    "sources": [
+      "https://lifehacker.com/tech/best-e-readers-to-gift"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://kikialto-automata-t2hmh4fyuq-ew.a.run.app/media/art_20261217_045549_2f1491_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Könyvet ajándékozni szép, de rizikós vállalkozás – egy jó e-olvasóval viszont egész könyvtárat adhatunk át. A friss színekbe öltözött 2026-os Kindle modellektől a tenyérnyi, DRM-mentes könyveket imádó Xteink X4 Pro zsebolvasóig sokféle út nyílik. Ti kaptatok vagy adtatok már e-olvasót ajándékba? Melyik típusnak örülnétek a legjobban a fa alatt? https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Könyvet ajándékozni szép, de rizikós vállalkozás – egy jó e-olvasóval viszont egész könyvtárat adhatunk át. A friss színekbe öltözött 2026-os Kindle modellektől a tenyérnyi, DRM-mentes könyveket imádó Xteink X4 Pro zsebolvasóig sokféle út nyílik. Ti kaptatok vagy adtatok már e-olvasót ajándékba? Melyik típusnak örülnétek a legjobban a fa alatt? https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebbe! Színes 2026-os Kindle újdonságok és egy tenyérnyi zsebolvasó, amely meghódította az olvasókat. Meerwolf kapitány újabb barátságos meséje a tábortűz mellől.",
+      "fb_first_comment": "A teljes történetet és a kapcsolódó hajónaplókat itt találjátok, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Mit ajándékozzunk annak, aki a történetekben él? Egy szemkímélő e-olvasóval nem egyetlen könyvet, hanem egy egész könyvtárat adunk át – akár a kabátzsebben is! Olvasd el a teljes cikket a Patreonunkon (link a bióban)! #ebook #eolvaso #olvasnijó #könyvmoly #digitalis_olvasas #kindle #ereader",
+      "threads": "Könyvet ajándékozni nehéz, de egy tenyérnyi, DRM-mentes e-olvasóval vagy egy színes Kindle-lel nehéz melléfogni. Ti melyiket választanátok útitársnak? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Egy egész könyvtár a zsebben: a 2026-os Kindle flottától a tenyérnyi Xteink X4 Pro zsebolvasóig. Olvtársak, jöhet a mese! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Ajándékba adott horizont: színes Kindle-ök és egy apró, szabadon használható zsebolvasó a legújabb írásunkban! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261217_045549_2f1491",
+  "refs": [
+    {
+      "art_id": "art_20261215_045556_28669e",
+      "ref_code": "N-01",
+      "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+      "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+      "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_200123_21d634",
+      "ref_code": "H-07",
+      "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+      "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+      "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+      "series": null
+    },
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    }
+  ]
+}
