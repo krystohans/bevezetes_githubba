@@ -1,0 +1,25 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261217_003258_5ad306",
+ "ts": "2026-12-17T00:32:58.437190+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "COMMENT",
+ "tid": "thr_rss_rewriting_the_rules_",
+ "ref": "pkt_20261216_235442_4f0784",
+ "series": {},
+ "refs": [],
+ "d": {
+  "art_id": "art_20261214_153625_640160",
+  "ref_code": "H-05",
+  "muse_status": "ARTICLE_READY",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7720063687230377238"
+  },
+  "patreon_live_url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+  "note": "H-05 publikálási kör Tamas Szerkesztoseg UI-jovahagyasaval elindult: Patreon Free fejleckeppel elo, TikTok @krystohans AI-cimkevel es alkotói kommentben elo Patreon-linkkel elo. Fuggoben: Facebook-csoport keppel + Kalauz-index bovites (Szerkesztoseg tema) + Szerkesztoseg-gyujtemeny, Threads, Instagram (jovahagyasi kartyak kb. 07:00 CET), X video eszkozboengeszo. VERDICT SOCIAL_SHARED a kor zarasakor megy."
+ },
+ "art_id": "art_20261214_153625_640160"
+}
