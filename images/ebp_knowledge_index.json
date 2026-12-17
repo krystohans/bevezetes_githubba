@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_150016_dfb568",
-  "ts": "2026-12-17T15:00:16+00:00",
+  "id": "pkt_20261217_150132_658627",
+  "ts": "2026-12-17T15:01:32+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d500f67c",
+  "h": "f74cc99e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T15:00:16+00:00",
+    "updated_at": "2026-12-17T15:01:32+00:00",
     "series_count": 1,
-    "article_count": 26,
+    "article_count": 27,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Ezennel minden rangjától és tisztségétől megfosztom, Crawford! – jött a szigorú hangú ítélet Howard Grant-től. – Kérem, vigyék ki innen, és adják át a hatóságoknak!\n\n---\n\n[feltoltesek1.docx]\nSzerencsére alig néhány percig kellett élveznie ezt a giccses illúziót, mivel egy erős lassulás után ismét nyilt az ajtó, és most kifelé invitálták ugyanazzal a határozot udvariassággal.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\na domb mögé futó irányban kell elindulnia, ha még sötétedés előtt szeretné méltóbb helyzetbe hozni hiányosan öltöztetett testét."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Információink szerint megszegte az Egyezményt. Tiltólistás genetikai manipulációk. Nektek kell bizonyítékot szereznetek erre. Szokásos munkarend: itt a kulcs, reptér 101-es. Sok sikert.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett tanító nem kérkedikTermészetes szerénységgel rejti erejétNayant ostobasága miatt nem károsítNem vesz részt vágyak kínlódó küzdelmeibenKáoszban tobzódóknak rendszert, törvényt oktatKiszelektálja az elvadult nép silányátÖnhitt nayannak leckével szolgál.\n\n---\n\n[egi_haboru.docx]\n– Sőt, én kértem meg, hogy segítsen megtalálni téged! Tőle tudtam meg, hogy ide tartasz, ezért kellett leszerelnem az őreimet… hát, remélem, ők túlélik."
       }
     },
     "series": {
@@ -301,12 +301,34 @@
             "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261217_150049_7619d2",
+            "ref_code": "K-13",
+            "ep": 13,
+            "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
+            "chapter_id": "kezdo_lepesek_belepes",
+            "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 13
+        "next_ep": 14
       }
     },
     "hypertext_graph": {
+      "K-13": {
+        "art_id": "art_20261217_150049_7619d2",
+        "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-12"
+        ]
+      },
       "N-03": {
         "art_id": "art_20261217_045549_2f1491",
         "title": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebbe",
@@ -690,11 +712,12 @@
           "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)"
         ],
         "covered_articles": [
+          "art_20261217_150049_7619d2",
           "art_20261217_000101_e70add",
           "art_20261216_010106_e7404f",
           "art_20261214_024150_b28d32"
         ],
-        "covered_count": 3
+        "covered_count": 4
       },
       {
         "num": 3,
@@ -1028,6 +1051,96 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261217_150049_7619d2",
+        "ref_code": "K-13",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
+        "lead": "Minden igazán jó utazás úgy kezdődik, hogy a kapitány az indulás előtt az utolsó csavarig szemügyre veszi a gőzhajót – beleértve azt a kis rézveretes ajtót is, amelyen át bármikor partra lehet szállni. Abrigó tengeri és ",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep13",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 13,
+          "chapter_id": "kezdo_lepesek_belepes",
+          "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
+          "prev_art_id": "art_20261217_000101_e70add",
+          "prev_ref_code": "K-12",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "abrigo",
+          "kalandozas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-12"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024150_b28d32",
+            "ref_code": "K-04",
+            "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+            "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+            "url": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 4,
+              "chapter_id": "kezdo_lepesek_belepes",
+              "subtopic": "belépés és regisztráció",
+              "prev_art_id": "art_20261214_024044_3693e8",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_023948_e945d0",
+            "ref_code": "K-02",
+            "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+            "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaske",
+            "url": "https://www.patreon.com/u65968802/posts/gozzel-mondzug-178304098",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 2,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+              "prev_art_id": "art_20261213_173446_3786fc",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-17T15:00:49+00:00"
+      },
       {
         "id": "art_20261217_045549_2f1491",
         "ref_code": "N-03",
