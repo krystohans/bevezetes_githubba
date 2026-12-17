@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_150014_4f1293",
-  "ts": "2026-12-17T15:00:14+00:00",
+  "id": "pkt_20261217_150130_1feaae",
+  "ts": "2026-12-17T15:01:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "41d63298",
+  "h": "2c51f207",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261217_150049_7619d2",
+        "t": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Koz",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261217_045549_2f1491",
         "t": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebb",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_200123_21d634",
-        "t": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel szál",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
         "sc": ""
       }
     ]
