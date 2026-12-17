@@ -1,0 +1,35 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261217_070042_66a0a1",
+ "ts": "2026-12-17T07:00:42.878397+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_rewriting_the_rules",
+ "ref": "pkt_20261216_235435_1ebbb9",
+ "series": {},
+ "refs": [],
+ "d": {
+  "art_id": "art_20261214_153625_640160",
+  "ref_code": "H-05",
+  "muse_status": "SOCIAL_SHARED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7720063687230377238",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30073480188936254/",
+   "threads": "https://www.threads.com/@krystohans/post/DhClRPYDue4",
+   "instagram": "https://www.instagram.com/p/DhClO7tDuvn/",
+   "kalauz_index": "https://www.facebook.com/groups/authory/learning_content/?filter=1481748639605740&post=2128953691088357"
+  },
+  "patreon_live_url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+  "fb_group_url": "https://facebook.com/groups/authory/permalink/30073480188936254/",
+  "note": "H-05 publikalva Tamas Szerkesztoseg UI-jovahagyasaval: Patreon Free fejleckeppel, TikTok @krystohans AI-cimkevel es alkotói kommentben elo Patreon-linkkel, Facebook-csoport keppel parent-linkkel, Kalauz-index Szerkesztoseg szakasz bovitve es visszaolvasva, Krystohans – Szerkesztoseg gyujtemenybe sorolva, Threads es Instagram keppel. X videos poszt nyitott: cloud X 403 miatt nem eroltetve; csak Tamas eszkozboengeszojeben, pontosan @Krystohans, ugyanazzal a fuggoleges videoval, egy poszt, cim + elo Patreon-link, AI-cimke."
+ },
+ "art_id": "art_20261214_153625_640160",
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "H-05 VERDICT nyugtazasa",
+  "mode": "poll_only"
+ }
+}
