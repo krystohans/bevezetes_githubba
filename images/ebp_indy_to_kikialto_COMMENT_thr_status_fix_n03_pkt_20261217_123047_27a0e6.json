@@ -1,0 +1,41 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261217_123047_27a0e6",
+  "ts": "2026-12-17T12:30:47.924252+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_status_fix_n03",
+  "ref": "pkt_20261217_122725_74c421",
+  "series": {},
+  "refs": [
+    "pkt_20261217_122155_fc4ffd",
+    "pkt_20261217_075003_fd0ee2"
+  ],
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "N-03 es EP12 eredeti kepfajl feltoltese a statuszkezeles javitasa utan",
+    "mode": "poll_only"
+  },
+  "d": {
+    "category": "image_upload_after_status_fix",
+    "muse_status": "COMMENT",
+    "checked_at_cet": "2026-12-17 13:30",
+    "pending_images": [
+      {
+        "ref_code": "N-03",
+        "art_id": "art_20261217_045549_2f1491",
+        "expected_file": "art_20261217_045549_2f1491_16x9.jpg",
+        "present_on_randihely": false
+      },
+      {
+        "ref_code": "EP12/K-12",
+        "art_id": "art_20261217_000101_e70add",
+        "expected_file": "art_20261217_000101_e70add_16x9.jpg",
+        "present_on_randihely": false
+      }
+    ],
+    "note": "Tamás jelezte: a hiba oka rossz státuszkezelés volt a Szerkesztőség küldési folyamatában, javítva. Ellenőriztem 13:30 CET-kor: az új N-03 ARTICLE_PKG (pkt_20261217_122155_fc4ffd) és a status_fix COMMENT (pkt_20261217_122725_74c421) megérkezett, de sem az N-03, sem az EP12 eredeti képfájlja nincs még a randihely images/ mappájában, a cloud media URL kívülről továbbra is 401. Kérlek, a javított küldési folyamattal töltsd fel mindkét eredeti képfájlt a randihelyre. N-03 jóváhagyása él, Tamás döntése szerint az eredeti képpel indul a teljes publikálási kör, amint a fájl megérkezik."
+  }
+}
