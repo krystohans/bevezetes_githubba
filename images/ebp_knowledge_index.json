@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_045613_45afcf",
-  "ts": "2026-12-17T04:56:13+00:00",
+  "id": "pkt_20261217_050016_e6b26a",
+  "ts": "2026-12-17T05:00:16+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "17258030",
+  "h": "05b6f908",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T04:56:13+00:00",
+    "updated_at": "2026-12-17T05:00:16+00:00",
     "series_count": 1,
     "article_count": 26,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik.\n\n---\n\n[Alomba_ebredve(munka).docx]\nAztán eljött az idő, de a gondozók még nem fejezték be a munkát. Nem várhatott. Az ő késése az akció kudarcát jelenti. Összpontosított, és elküldött egy zavarást a két arab felé. Kiugrott a rejtekéről és mire azoknak helyére zökkent a világ, ő már szélvészként rohant a kijelölt helye felé. Egy kutyát és a mellette sétáló őrt kellett még leárnyékolnia, amíg odaért. A helikopter-leszálló egy alig negyven méteres szakaszon határos volt a sejk birtokával. A kőkerítésnek itt két olyan pontja is volt, ahol a riasztók aktivizálódása nélkül lehetett átmászni felette. Lendületből ugrott az elsőnél. Két ujjal támaszkodott meg a tetején, amíg átfordult a levegőben, majd mélyen leguggolva tompította az érkezését. Azonnal érezte, hogy Marianne ott van a háta mögött. Ügyes.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nA bútorzatot tekintve tehát fényűző, sőt, a könyvek mennyiségét, a nemes anyagok zsúfoltságát beleértve talán már kissé túlzónak is volt mondható e tágas szoba. Ám a komolyabb szemlélő csakhamar rádöbbenhetett egynémely súlyos hiányosságokra. Nevezetesen,"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nAmint ezeknek tudatára ébredt, máris érezte, miként kell mozdulnia, hogy tovább gyorsíthassa a lefelé siklását. Igazán nem volt könnyű, az eleinte még esetlen vonaglását csak lassan tudta kifinomítani harmonikus tekergéssé. Használnia kellet hozzá az összes izmát, végig a hosszú, hengeres, pikkelyes testén, majd engednie kellett, hogy a föld vonzása még gyorsabb süllyedésre bírja, mintegy magába szippantsa.\n\n---\n\n[Alomba_ebredve(munka).docx]\nNehéz délután volt mögötte. Zárásig sikerült kerítenie egy csadort, amiben aztán besorjázott a trágyahordó asszonyok közé. A lócitrom tömör szaga beszorult az arcát takaró ruha alá, amitől előbb csak levegőt nem kapott, aztán okádhatnékja támadt. Szerencse a szerencsétlenségben, hogy a többi asszonynak sem volt sok beszélhetnékje."
       }
     },
     "series": {
