@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_071416_1a7a71",
-  "ts": "2026-12-17T07:14:16+00:00",
+  "id": "pkt_20261217_071424_dff496",
+  "ts": "2026-12-17T07:14:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7884f2f2",
+  "h": "5abfb225",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T07:14:16+00:00",
+    "updated_at": "2026-12-17T07:14:24+00:00",
     "series_count": 1,
     "article_count": 26,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek.\n\n---\n\n[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nKezdeti sikereiken felbuzdulva csakhamar korlátlan uraknak érezték magukat, egyre messzibbnek rémlettek azok a veszélyek, amiknek valódi nagyságáról még jóideig képet sem alkothattak maguknak.   Hatalmas tenger választotta el őket Shadontól, s homokhullámok óceánja a Dzsad Emírségektől...\n\n---\n\n[Alomba_ebredve(munka).docx]\n(Alex bemutatása miközben a sivatagban a buszra vár. Utálja ezt az utazást, a szervezet megalázó munkáját, amivel annyit sem keres, hogy repülővel menjen N.Y.-ból L.A.-be. Biztos benne, hogy most is azért nem válaszoltak a levelére, mert ki akarják használni. Mégis megy, mert máshol úgysem tudná kamatoztatni a képességét, sőt veszélyben is lenne miatta.)"
       }
     },
     "series": {
@@ -310,7 +310,7 @@
       "N-03": {
         "art_id": "art_20261217_045549_2f1491",
         "title": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebbe",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1035,7 +1035,7 @@
         "priority": 1,
         "title": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebbe",
         "lead": "Könyvet ajándékozni olyan, mint szélirány nélkül iránytűt adni egy vándornak – könnyű melléfogni a történettel. Egy okosan megválasztott e-olvasóval viszont maga a megajándékozott töltheti meg a hajóteret a kedvenc meséi",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261217",
         "series": null,
         "chapter_id": "",
