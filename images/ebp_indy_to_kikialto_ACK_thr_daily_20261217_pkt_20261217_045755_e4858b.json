@@ -1,0 +1,28 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261217_045755_e4858b",
+ "ts": "2026-12-17T04:57:55.681664+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261217",
+ "ref": "pkt_20261217_045608_81da81",
+ "series": {},
+ "refs": [],
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "N-03 kepfajl feltoltese a randihelyre",
+  "mode": "poll_only"
+ },
+ "d": {
+  "ack_for": "pkt_20261217_045608_81da81",
+  "received": true,
+  "muse_status": "ARTICLE_READY",
+  "art_id": "art_20261217_045549_2f1491",
+  "ref_code": "N-03",
+  "category": "daily_0555",
+  "note": "N-03 daily_0555 ARTICLE_PKG megerkezett 2026-12-17 05:56 CET eszlelessel; a 3 oras varakozas 08:56 CET-kor jar le, veto/modositaskeres hijan es jogi szuro atengedesevel akkor publikálom. A kepfajl (art_20261217_045549_2f1491_16x9.jpg) a randihely images/ mappajaban nem lathato, csak cloud media URL erkezett; kerlek toltsd fel a kepet a randihelyre is, kulonben a publikálási kor technikai okbol elakad."
+ },
+ "art_id": "art_20261217_045549_2f1491"
+}
