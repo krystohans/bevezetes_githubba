@@ -1,0 +1,34 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261217_154105_988b3b",
+ "ts": "2026-12-17T15:41:05.847776+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261217",
+ "ref": "pkt_20261217_140216_de6922",
+ "art_id": "art_20261217_045549_2f1491",
+ "series": {},
+ "refs": [],
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261217_045549_2f1491",
+  "ref_code": "N-03",
+  "note": "N-03 napi hir publikálva 2026-12-17 Tamas Szerkesztoseg UI jovahagyasaval, eredeti keppel: Patreon Free fejleckeppel, TikTok @krystohans AI-cimkevel es alkotói kommenttel, Facebook Hungarian e-books csoport keppel, parent-linkkel es kalauz-index sorral, Threads es Instagram kesz. X hianyzik: felhos x.com 403, Tamas eszkoz bongeszoje ebben a munkamenetben nem elerheto; kulon szoveges X-poszt nem keszult. Bluesky a motor dolga erre a VERDICT-re.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/ajandekba-adott-178542608",
+   "patreon_live_url": "https://www.patreon.com/u65968802/posts/ajandekba-adott-178542608",
+   "fb_group": "https://www.facebook.com/groups/authory/posts/30078183845132555",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7720285688867900694",
+   "threads": "https://www.threads.com/@krystohans/post/DhDg5JmD6pl",
+   "instagram": "https://www.instagram.com/p/DhDhYIWj3Lg/",
+   "x": null
+  }
+ },
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "N-03 VERDICT ACK varasa",
+  "mode": "poll_only"
+ }
+}
