@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_000033_e9af2b",
-  "ts": "2026-12-17T00:00:33+00:00",
+  "id": "pkt_20261217_000141_4662fd",
+  "ts": "2026-12-17T00:01:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6173ca16",
+  "h": "26e3ce40",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T00:00:32+00:00",
+    "updated_at": "2026-12-17T00:01:40+00:00",
     "series_count": 1,
-    "article_count": 24,
+    "article_count": 25,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fiú elvesztésének gondolatától fizikai rosszullét hullámzott rajta végig. Lábai megremegtek, jeges tüskeként szúrt szívébe a hírtelen rátörő félelem. Nyílt az ajtó, s a lány képtelen volt leplezni ijedelmét. Ostorcsapáként vágott bele valami negatív érzés, mikor  a belépő felé fordult.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nhatóan sem üldözőt, sem üldözöttet nem kívántak élve átengedni rajta. Raun fogást váltott ramieráin; a pengék lapjukkal simultak alkarjára. Bár jobb karját már egyáltalán nem érezte, az alkalmazni kívánt technikát – ősi mesterkháthát  – annak idején a\n\n---\n\n[Olmudreg_hu.docx]\n– Vagyis, ha még az erdőségen túlra is üldözik őket, az könnyen a végzetüket jelentheti. Ezért kellene, Olmud, hogy utánuk fussál, és figyelmeztessed őket!"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon.\n\n---\n\n[Olmudreg_hu.docx]\nMiután ezt is lefordította a félelf, gyorsan gazdára leltek a hozott fegyverek.  A több száz fogolyból majdnem a fele hajlandó volt küzdeni."
       }
     },
     "series": {
@@ -291,12 +291,34 @@
             "subtopic": "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261217_000101_e70add",
+            "ref_code": "K-12",
+            "ep": 12,
+            "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
+            "chapter_id": "kezdo_lepesek_belepes",
+            "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 12
+        "next_ep": 13
       }
     },
     "hypertext_graph": {
+      "K-12": {
+        "art_id": "art_20261217_000101_e70add",
+        "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-11"
+        ]
+      },
       "N-02": {
         "art_id": "art_20261216_045554_5cbdcf",
         "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
@@ -658,10 +680,11 @@
           "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)"
         ],
         "covered_articles": [
+          "art_20261217_000101_e70add",
           "art_20261216_010106_e7404f",
           "art_20261214_024150_b28d32"
         ],
-        "covered_count": 2
+        "covered_count": 3
       },
       {
         "num": 3,
@@ -995,6 +1018,96 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261217_000101_e70add",
+        "ref_code": "K-12",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
+        "lead": "Képzelj el egy csillagfényben forgó, különös műszert, amely nem szigorú űrlapokkal, hanem egy háromdimenziós kozmoszgömbbel várja az utazót. Néhány könnyed kattintás, egy falatnyi kedvenc étel jelszó gyanánt, és máris in",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep12",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 12,
+          "chapter_id": "kezdo_lepesek_belepes",
+          "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
+          "prev_art_id": "art_20261216_010106_e7404f",
+          "prev_ref_code": "K-11",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "kaland",
+          "interaktiv_olvasas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-11"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024150_b28d32",
+            "ref_code": "K-04",
+            "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+            "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+            "url": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 4,
+              "chapter_id": "kezdo_lepesek_belepes",
+              "subtopic": "belépés és regisztráció",
+              "prev_art_id": "art_20261214_024044_3693e8",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_023948_e945d0",
+            "ref_code": "K-02",
+            "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+            "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaske",
+            "url": "https://www.patreon.com/u65968802/posts/gozzel-mondzug-178304098",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 2,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+              "prev_art_id": "art_20261213_173446_3786fc",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-17T00:01:01+00:00"
+      },
       {
         "id": "art_20261216_045554_5cbdcf",
         "ref_code": "N-02",
