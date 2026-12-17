@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261217_071424_dff496",
+  "id": "pkt_20261217_071424_165419",
   "ts": "2026-12-17T07:14:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5abfb225",
+  "h": "a54ff22f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-17T07:14:24+00:00",
+    "updated_at": "2026-12-17T07:14:23+00:00",
     "series_count": 1,
     "article_count": 26,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nKezdeti sikereiken felbuzdulva csakhamar korlátlan uraknak érezték magukat, egyre messzibbnek rémlettek azok a veszélyek, amiknek valódi nagyságáról még jóideig képet sem alkothattak maguknak.   Hatalmas tenger választotta el őket Shadontól, s homokhullámok óceánja a Dzsad Emírségektől...\n\n---\n\n[Alomba_ebredve(munka).docx]\n(Alex bemutatása miközben a sivatagban a buszra vár. Utálja ezt az utazást, a szervezet megalázó munkáját, amivel annyit sem keres, hogy repülővel menjen N.Y.-ból L.A.-be. Biztos benne, hogy most is azért nem válaszoltak a levelére, mert ki akarják használni. Mégis megy, mert máshol úgysem tudná kamatoztatni a képességét, sőt veszélyben is lenne miatta.)"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Ez nem jó – vágott közbe a nő egy gyors mosoly kíséretében. – A ruháinkhoz ti még nem értetek. A szolgatörzsek elfjei nem ismerik a mágiát. Ehhez pedig az kell. Nélküle csak egy fehér lepel lenne rajtatok.\n\n---\n\n[feltoltesek1.docx]\nA meteorológiai jelentés szerint odakint tombolt a hóvihar, éjszakára mínusz harminc is lehet, ha az északi szél addigra sem csillapodik. Kemény ököllel búcsúzik ez az év is.\n\n---\n\n[teakonyv.docx]\nRhonogul harcosát kitölti az ürességMegjelenésében egyszerű, mint egy kavicsTetteiben fénylik fel Ram igaz törvényeLegyen bár követő, tanító vagy vezetőA hű Rhonogulita önzetlen kútforrásEgyetlen célja Rhonogulban feloldódniÍgy él az igaz Rhonogulita."
       }
     },
     "series": {
