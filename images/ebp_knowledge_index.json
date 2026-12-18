@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_000144_4e4b4d",
-  "ts": "2026-12-18T00:01:44+00:00",
+  "id": "pkt_20261218_010029_a16800",
+  "ts": "2026-12-18T01:00:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "79e4a688",
+  "h": "d87f4d02",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-18T00:01:44+00:00",
+    "updated_at": "2026-12-18T01:00:29+00:00",
     "series_count": 1,
     "article_count": 28,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nette a vezér csapatát, s mert azok már hátukon érezték a láthatatlan ellenség gyilkos pillantását, ezerszer körültekintőbben viselkedtek, mint tették eddig. A völgy kijárata felé tartottak, de útközben kétszer is kénytelenek voltak megállni, amikor újabb á\n\n---\n\n[Olmudreg_hu.docx]\nHessgeron túltéve magát előbbi csalódottságán és mellőzve kíváncsiságát, egész jókedvűen állt az élre, hogy mutassa az utat. Ahogy jobban belegondolt, egészen kedvére való volt, hogy ő vezesse a városba a régen látott Levandelt, a legendás tanítót, minden elfek legöregebbjét. Remélte, nem mutatkozott túlságosan tiszteletlennek.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett követi mestereitFelismerik, akik kívánják követni őtSenkik számukra mind a szolgák és hízelgőkS megvetik kik nayanként rettegik létüketEzt az őshierarchiát a Ram éltetiKiemelkedettet szolgálják alábbvalókHűek maradva természetükhöz."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nAmint megszünteted a carri-ombra lehetőségét, feláll ennek a lehetősége.  Nem tudom, hogy a frissen avatott bispóid miként néznének szembe az aquilón Fekete Carridával! Miként állítanának méltó sereget ellene a folyton zúgolódó parti városokból…\n\n---\n\n[egi_haboru.docx]\nAz égető érzés akkor lepte meg, amikor utat engedve a tudatának, megpróbálta megnézni, hol van. Azonban hiába próbálta kinyitni, olyan heves fájdalom tépett a szemébe, ami ledermesztette. Amikor pedig ösztönösen összeszorította volna a szemhéját, a lüktető fájdalom az arcából lobbant a fejébe. Kis híján újra visszaájult, ám csak erőt vett magán. A fülében zúgó vér zaján túl először csak halk háttérzörejként, majd egyre kivehetőbben, emberi beszédet kezdett hallani:"
       }
     },
     "series": {
