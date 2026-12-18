@@ -1,0 +1,101 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261218_000138_5d8158",
+  "ts": "2026-12-18T00:01:38+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep14",
+  "ref": "pkt_20261218_000038_1ef68e",
+  "h": "dd6a2ef7",
+  "d": {
+    "id": "art_20261218_000110_09a619",
+    "ref_code": "K-14",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+    "lead": "Kedves Olvtársak! Aki először lép ki a Kozmikus Terminál ajtaján, könnyen érezheti úgy magát, mint egy szárazföldi patkány a forgószélben – Meerwolf kapitány viszont megmutatja, hogyan tesz rendet a fejed felett lebegő réz iránytű.",
+    "mood": "rejto_meerwolf",
+    "chars": 2685,
+    "article_markdown": "Kedves Olvtársak! Aki először lép ki a Kozmikus Terminál ajtaján, könnyen érezheti úgy magát, mint egy szárazföldi patkány a forgószélben – Meerwolf kapitány viszont megmutatja, hogyan tesz rendet a fejed felett lebegő réz iránytű.\n\n### A Turista, akinek még a horgony is kezesbárány\n\n– Aztán ne kapaszkodjon bele a viharlámpába, fiatalember, mert az csak dísz – dünnyögte Meerwolf kapitány a mólón, miközben egy frissen érkezett utazó két kézzel szorongatta a kalapját. – Maga nyilván az az új fiú, aki [a kedvenc ételével nyitotta ki a Kozmikus Terminált](https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415), igaz?\n\nAz újonc bólintott, majd gyanakodva sandított felfelé. Bárhová lépett, a szeme előtt ott lebegett egy elegáns, három részre osztott fedélzeti sáv. Baloldalt szerényen ott virított az új névtáblája, egyelőre egyetlen szóval: *Turista*.\n\n– Ne szégyellje! – legyintett a kapitány, és rágyújtott egy görbe pipára. – Mindenki turistaként kezdi, mielőtt kiérdemli a maga becsületes kalóznevét. A lényeg, hogy innen már egyetlen rossz sikátorban sem téved el.\n\n### Erszény, Könyvtár és a hűséges Horgony\n\nA sáv közepe maga a józan ész: ott csörög a kredit egyenlege, amire elég rábökni, hogy lássa, mennyi aranya van – vagy virít-e pirosan a kocsmai *Tartozás*, ha elszaladt a ló a legutóbbi körnél. Ugyaninnen egyetlen mozdulattal nyílik a *Könyvtár* és a *Kincsek* ládája is.\n\nJobbra pedig ott pihen a *Horgony*, vagyis a *Vissza a kikötőbe* jele. Ha egy csavaros fejezet vagy egy [első hártyavadászat](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593) közben elszédülne az olvasó, máris újra a biztos parton találja magát. A mellette forgó földgömbön hét nyelv közül választhat azonnal, a *Hebok elhagyása* ajtaján át pedig bármikor visszasétálhat a csillagok közé – sőt, az egész világot a saját telefonjára is kiteheti.\n\n### Ahol a véleményed is csengő aranyat ér\n\n– És itt jön a legpofátlanabb trükkünk – kacsintott Meerwolf, ahogy az [Előző rész [K-13]](https://www.patreon.com/c/u65968802#ref=K-13) nyomdokain beljebb sétáltak. – Nálunk az olvasó véleménye is kamatozik.\n\nHa felbukkan *A Zsákmány Értékelése*, az ígéret egyszerű: *„Minden válaszod 1 Kalózkreditet ér!”* Az olvasó elmondja, hogyan tetszett a hanggal és térképpel életre kelt történet, az író valódi visszajelzést kap, a véleményező erszényébe pedig behullik a jutalom. Mielőtt még a kocsmapultnál valaki rád mordulna, hogy *„Mit akarsz?”*, vagy felütnéd a *Kvízkérdések Könyvét* és a saját *Hajónaplódat* – de erről már a következő grog mellett mesélünk!\n\n**Kapcsolódó olvasmányok:**\n- [Előző rész [K-13]](https://www.patreon.com/c/u65968802#ref=K-13)\n- [Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé [K-12]](https://www.patreon.com/c/u65968802#ref=K-12)\n- [Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált](https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415)\n- [Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593)\n\nForrás: [Témakép – Első pillantás Abrigó fedélzetéről](https://www.patreon.com/u65968802)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261218_000110_09a619_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Mit gondoltok, jó ötlet, ha egy olvasóplatformon nemcsak a könyvek várnak, hanem maga a felület is segít, hogy sose tévedj el – sőt, még a véleményedért is jutalmat kapsz? Abrigó fedélzetén mindenki Turistaként kezd, de a Horgony mindig visszahoz a kikötőbe, és minden őszinte válaszod 1 Kalózkreditet ér! Ti milyen kalóznevet választanátok elsőre, ha fellépnétek a fedélzetre? Olvassátok el Meerwolf kapitány új beszámolóját itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Mit gondoltok, jó ötlet, ha egy olvasóplatformon nemcsak a könyvek várnak, hanem maga a felület is segít, hogy sose tévedj el – sőt, még a véleményedért is jutalmat kapsz? Abrigó fedélzetén mindenki Turistaként kezd, de a Horgony mindig visszahoz a kikötőbe, és minden őszinte válaszod 1 Kalózkreditet ér! Ti milyen kalóznevet választanátok elsőre, ha fellépnétek a fedélzetre? Olvassátok el Meerwolf kapitány új beszámolóját itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Turistaként lépsz Abrigó fedélzetére, de pillanatok alatt otthon érzed majd magad: névtábla, csilingelő erszény, Könyvtár, Kincsek és egy hűséges Horgony, ami bármikor visszahoz a kikötőbe. Sőt, nálunk még a könyvekről mondott véleményed is Kalózkreditet ér! Olvasd el a friss beszámolót a cikkben!",
+      "fb_first_comment": "A teljes kaland és a fedélzeti kalauz itt olvasható: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Turistából tengerész pár lépés alatt! ⚓📖 Abrigó fedélzetén a fejed felett lebegő iránytű mutatja az utat a Könyvtárhoz, a Kincsekhez és a Horgonyhoz – és nálunk még a véleményed is Kalózkreditet ér! A teljes történet linkje a bióban és a Patreon-oldalunkon vár. #ebookpirates #digitalisolvasas #konyvmoly #interaktivtortenet #magyarkonyv #olvasnijo #ebook",
+      "threads": "Milyen érzés úgy belépni egy digitális könyves világba, mintha egy gőzhajó fedélzetére lépnél? Abrigón Turistaként kezdesz, de a Horgony mindig hazahoz, a véleményed pedig Kalózkreditet ér. Nézd meg az új részt: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Turistaként érkezel Abrigóra, de a Horgony és a válaszodért járó Kalózkredit máris otthonossá teszi a fedélzetet! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Első lépések Abrigón: a fedélzeti iránytű nem hagy eltévedni, sőt a véleményed is Kalózkreditet ér! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261218_000110_09a619",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 14,
+    "chapter_id": "kezdo_lepesek_belepes",
+    "subtopic": "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)",
+    "prev_art_id": "art_20261217_150049_7619d2",
+    "prev_ref_code": "K-13",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_024150_b28d32",
+      "ref_code": "K-04",
+      "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+      "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+      "url": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 4,
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "belépés és regisztráció",
+        "prev_art_id": "art_20261214_024044_3693e8",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261217_000101_e70add",
+      "ref_code": "K-12",
+      "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
+      "lead": "Képzelj el egy csillagfényben forgó, különös műszert, amely nem szigorú űrlapokkal, hanem egy háromdimenziós kozmoszgömbbel várja az utazót. Néhány könnyed katt",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 12,
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
+        "prev_art_id": "art_20261216_010106_e7404f",
+        "prev_ref_code": "K-11",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_024300_e8efc6",
+      "ref_code": "K-05",
+      "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+      "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+      "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 5,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "tutorial matrózképzés",
+        "prev_art_id": "art_20261214_024150_b28d32",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
