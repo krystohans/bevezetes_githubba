@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_045634_0bc44f",
-  "ts": "2026-12-18T04:56:34+00:00",
+  "id": "pkt_20261218_050045_5cc529",
+  "ts": "2026-12-18T05:00:45+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9168cc8f",
+  "h": "e9014229",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-18T04:56:33+00:00",
+    "updated_at": "2026-12-18T05:00:45+00:00",
     "series_count": 1,
     "article_count": 29,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nBaldi hiába érzékelte emberei rohamos elgyávulását, ő sem tehetett semmit. Meg se mert szólalni, attól félve, az ő hangja is megremegne, bármi bíztatót is próbálna mondani.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nVisszalépve a templomba egyenesen ahhoz az  melvényhez sietett, ahol még azóta is száradt vérrel felrajzolt védőköre. A rajzolaton belül kis szelence pihent a földön. Ezt vette fel, és kámzsája alól előkotort kis kulcsocskával ki is nyitotta. Apró fémlapot\n\n---\n\n[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nRaun nem erőltette tovább a hallását. Felfedezték, és ha nem akart idő előtt nyílt harcba bocsátkozni az egész corgával, ezt a néhány fejvadászt gyorsan el kellett intéznie. A zajokból ítélve legfeljebb tíz emberre számított odalent. Árnyékként siklott fel\n\n---\n\n[Alomba_ebredve(munka).docx]\nViszont ezt így nem lehet folytatni. Szintén tananyag, hogy ez hová vezet. Akkor meg inkább kiugrik az ablakon. Innen a negyvenedik emeletről ez lenne a legtutibb megoldás."
       }
     },
     "series": {
