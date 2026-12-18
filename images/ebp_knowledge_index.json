@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_010029_a16800",
-  "ts": "2026-12-18T01:00:29+00:00",
+  "id": "pkt_20261218_045634_0bc44f",
+  "ts": "2026-12-18T04:56:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d87f4d02",
+  "h": "9168cc8f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-18T01:00:29+00:00",
+    "updated_at": "2026-12-18T04:56:33+00:00",
     "series_count": 1,
-    "article_count": 28,
+    "article_count": 29,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nAmint megszünteted a carri-ombra lehetőségét, feláll ennek a lehetősége.  Nem tudom, hogy a frissen avatott bispóid miként néznének szembe az aquilón Fekete Carridával! Miként állítanának méltó sereget ellene a folyton zúgolódó parti városokból…\n\n---\n\n[egi_haboru.docx]\nAz égető érzés akkor lepte meg, amikor utat engedve a tudatának, megpróbálta megnézni, hol van. Azonban hiába próbálta kinyitni, olyan heves fájdalom tépett a szemébe, ami ledermesztette. Amikor pedig ösztönösen összeszorította volna a szemhéját, a lüktető fájdalom az arcából lobbant a fejébe. Kis híján újra visszaájult, ám csak erőt vett magán. A fülében zúgó vér zaján túl először csak halk háttérzörejként, majd egyre kivehetőbben, emberi beszédet kezdett hallani:"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nBaldi hiába érzékelte emberei rohamos elgyávulását, ő sem tehetett semmit. Meg se mert szólalni, attól félve, az ő hangja is megremegne, bármi bíztatót is próbálna mondani.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nVisszalépve a templomba egyenesen ahhoz az  melvényhez sietett, ahol még azóta is száradt vérrel felrajzolt védőköre. A rajzolaton belül kis szelence pihent a földön. Ezt vette fel, és kámzsája alól előkotort kis kulcsocskával ki is nyitotta. Apró fémlapot\n\n---\n\n[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó."
       }
     },
     "series": {
@@ -327,6 +327,16 @@
       }
     },
     "hypertext_graph": {
+      "N-04": {
+        "art_id": "art_20261218_045548_c6dd78",
+        "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-14": {
         "art_id": "art_20261218_000110_09a619",
         "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
@@ -1075,6 +1085,60 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261218_045548_c6dd78",
+        "ref_code": "N-04",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+        "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De vajon az ősi betűk igazi varázsát a régi papír zizegése vagy a",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261218",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "kindle",
+          "digitalis_olvasas",
+          "konyv",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+            "series": null
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-18T04:55:48+00:00"
+      },
       {
         "id": "art_20261218_000110_09a619",
         "ref_code": "K-14",
