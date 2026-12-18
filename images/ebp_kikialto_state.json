@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_000014_6b7bed",
-  "ts": "2026-12-18T00:00:14+00:00",
+  "id": "pkt_20261218_000141_477014",
+  "ts": "2026-12-18T00:01:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "79d210fc",
+  "h": "b863a478",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261218_000110_09a619",
+        "t": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261217_150049_7619d2",
         "t": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Koz",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261215_000039_d3c263",
         "t": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvas",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261214_220134_569b3a",
-        "t": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített vil",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
