@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261218_045629_a77ad2",
+  "ts": "2026-12-18T04:56:29+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_daily_20261218",
+  "ref": "pkt_20261218_045524_333cff",
+  "h": "e18ef8a5",
+  "d": {
+    "id": "art_20261218_045548_c6dd78",
+    "ref_code": "N-04",
+    "category": "daily_0555",
+    "priority": 1,
+    "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+    "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De vajon az ősi betűk igazi varázsát a régi papír zizegése vagy az e-tinta hűvös ragyogása őrzi jobban?",
+    "mood": "lovecraft_krystohans",
+    "chars": 2839,
+    "article_markdown": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De vajon az ősi betűk igazi varázsát a régi papír zizegése vagy az e-tinta hűvös ragyogása őrzi jobban?\n\nKedves Olvtársak! A mélytengeri áramlatok időnként különös, tiszavirág-életű ajándékokat vetnek partra a gyanútlan utazók lába elé. Az IGN híradása szerint a legújabb Amazon Kindle mindössze egyetlen napra húsz százalékkal könnyebben megkaparinthatóvá vált – épp csak annyi időre villan fel ez a kedvezmény, mint egy távoli világítótorony fénye a viharban.\n\n### Amikor a nagy óriás enged a szorításából\n\nNemrég még arról suttogtak a tengerészek a kikötői lámpások alatt, milyen elképesztő lendülettel hódít újra a [Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle](https://www.patreon.com/u65968802/posts/csendes-menedek-178230989) című beszámolónkban megénekelt eszköz. Egy ilyen hirtelen áresés csábító lehetőség mindazoknak, akik egyetlen vékony kis kőtáblába sűrítve szeretnék magukkal vinni egész digitális könyvtárukat a legmélyebb tengeri utakra vagy a felhők feletti léghajózásokra.\n\nPersze tudjuk jól, hogy a sötét vizeken nem csak az óriások járnak. Aki a független, rejtőzködőbb utakat keresi, az már találkozhatott azzal a hat hüvelykes különlegességgel is, amelyről a [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6](https://www.patreon.com/u65968802/posts/melytengeri-az-178277094) című írásunkban meséltünk.\n\n### Hogyan olvasunk a csillagok alatt?\n\nA hír kapcsán felmerülő ősi kérdés azonban sokkal izgalmasabb bármilyen árcédulánál: hogyan szerettek valójában elmerülni a történetekben? A jó öreg, kézzel fogható papírkönyvek társaságában, egy független e-könyv-olvasó szelíd fényénél, vagy éppen a nagy kiadói kikötők öblében?\n\nAz eBookPirates világában szerencsére nem kell egyetlen szigetre bezárkózni. Legyen szó térképpel és hanggal életre kelő kötetekről, barátságos fedélzeti beszélgetésekről vagy épp a hangok sodrásáról – ahogy arról a [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654) cikkünkben is szó esett –, nálunk minden történet új kalandot ígér. Hamarosan pedig abba is mélyebbre merülünk, hogyan válhat egy egyszerű olvasójegyből vagy megőrzött kéziratból valódi kincskereső térkép a terjesztők és az írók számára.\n\nAddig is álljunk meg egy pillanatra a taverna küszöbén, és mondjátok el, Olvtársak: ti milyen hajóra szálltok szívesebben, ha olvasásról van szó?\n\n### Kapcsolódó olvasmányok\n- [Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle](https://www.patreon.com/u65968802/posts/csendes-menedek-178230989)\n- [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6](https://www.patreon.com/u65968802/posts/melytengeri-az-178277094)\n- [Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!](https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654)\n\nForrás: https://www.ign.com/articles/the-newest-amazon-kindle-is-on-sale-for-20-off-today-only",
+    "sources": [
+      "https://www.ign.com/articles/the-newest-amazon-kindle-is-on-sale-for-20-off-today-only"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261218_045548_c6dd78_16x9.jpg",
+    "fb_group_text": "Olvtársak! Egyetlen napra húsz százalékot engedett az árából a legújabb Amazon Kindle – épp csak felvillant a fénye a digitális tengeren, mint egy távoli világítótorony. De a hír kapcsán felmerült bennünk az örök kérdés: ti hogyan szerettek igazán olvasni? Maradtok a régi jó papírkönyvek illatánál, az e-tinta csendes menedékét választjátok, vagy független vizeken hajóztok? Írjátok meg a tavernában, és olvassátok el a teljes gondolatfutamot itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak! Egyetlen napra húsz százalékot engedett az árából a legújabb Amazon Kindle – épp csak felvillant a fénye a digitális tengeren, mint egy távoli világítótorony. De a hír kapcsán felmerült bennünk az örök kérdés: ti hogyan szerettek igazán olvasni? Maradtok a régi jó papírkönyvek illatánál, az e-tinta csendes menedékét választjátok, vagy független vizeken hajóztok? Írjátok meg a tavernában, és olvassátok el a teljes gondolatfutamot itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Amikor a digitális könyvpiac legnagyobb leviatánja egyetlen árapály erejéig leereszti a hídját: az IGN híre szerint 20%-os kedvezménnyel bukkant fel a legújabb Kindle. Ezt a pillanatnyi kapunyitást használtuk ki arra, hogy elmerengjünk az olvasás különböző útjain – a papírtól az e-tintán át egészen a mesélő hangokig. Az Olvtársaknak szóló friss cikkünket az első kommentben találjátok!",
+      "fb_first_comment": "Merülj el a cikkben és a kapcsolódó olvasmányokban itt: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Egyetlen napos árapály a digitális betűk tengerén: 20%-kal olcsóbb lett a legújabb Kindle, de az igazi kincs mindig maga a történet marad. Papírkönyv, e-olvasó vagy hangoskönyv – nálad melyik viszi a prímet egy csendes estén? A teljes cikket keresd a Patreon-oldalunkon (link a bióban)! #ebook #olvasas #kindle #konyvmoly #digitaliskonyv #magyarolvasok #ebookpirates",
+      "threads": "Egyetlen napra húsz százalékkal olcsóbb lett a legújabb Kindle – apró jelenség a digitális tengeren, mégis jó alkalom arra, hogy megkérdezzük: nektek mi adja az igazi olvasási élményt? A kézzel fogható papír vagy az e-tinta csendje? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Egyetlen árapályra húsz százalékkal olcsóbb lett a legújabb Kindle, de az igazi kérdés örök: papír, e-tinta vagy hangoskönyv? Merülj el velünk az ősi betűk tengerében! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Egyetlen napos árapály: 20%-kal csökkent a legújabb Kindle ára az IGN híre szerint. Te hogyan szeretsz a legjobban olvasni a sötét tengeren: papíron vagy kijelzőn? https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261218_045548_c6dd78",
+  "refs": [
+    {
+      "art_id": "art_20261214_200123_21d634",
+      "ref_code": "H-07",
+      "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+      "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+      "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_043101_a4f973",
+      "ref_code": "H-04",
+      "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+      "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+      "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+      "series": null
+    },
+    {
+      "art_id": "art_20261211_225116_2bc1b9",
+      "ref_code": "H-01",
+      "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+      "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+      "series": null
+    }
+  ]
+}
