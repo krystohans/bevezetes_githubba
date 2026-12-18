@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_050043_322d18",
-  "ts": "2026-12-18T05:00:43+00:00",
+  "id": "pkt_20261218_070050_21c0c8",
+  "ts": "2026-12-18T07:00:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b04936a7",
+  "h": "c4e4f654",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -106,9 +106,9 @@
       {
         "id": "art_20261216_045554_5cbdcf",
         "t": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben",
-        "st": "SENT_TO_MUSE",
+        "st": "SOCIAL_SHARED",
         "dec": "APPROVED",
-        "ms": "PENDING",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
@@ -117,7 +117,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/tunderek-ellen-178590261",
         "sc": ""
       },
       {
