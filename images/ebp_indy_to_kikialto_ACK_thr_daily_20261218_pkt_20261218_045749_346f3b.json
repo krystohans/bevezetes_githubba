@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261218_045749_346f3b",
+ "ts": "2026-12-18T04:57:49.369434+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261218",
+ "ref": "pkt_20261218_045629_a77ad2",
+ "art_id": "art_20261218_045548_c6dd78",
+ "d": {
+  "muse_status": "ARTICLE_READY_ACK",
+  "art_id": "art_20261218_045548_c6dd78",
+  "ref_code": "N-04",
+  "note": "N-04 daily_0555 ARTICLE_PKG megérkezett képpel 2026-12-18 05:56 CET észleléssel; jogi szűrő előzetesen átengedte. Tamás vétója/módosításkérése híján 3 óra várakozás után, kb. 08:56 CET-től publikálódik a szokásos teljes rendben; korábbi jóváhagyással előbb is mehet."
+ }
+}
