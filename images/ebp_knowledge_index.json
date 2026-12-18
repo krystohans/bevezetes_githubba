@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_050045_5cc529",
-  "ts": "2026-12-18T05:00:45+00:00",
+  "id": "pkt_20261218_070053_567229",
+  "ts": "2026-12-18T07:00:53+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e9014229",
+  "h": "15785198",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-18T05:00:45+00:00",
+    "updated_at": "2026-12-18T07:00:52+00:00",
     "series_count": 1,
     "article_count": 29,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nRaun nem erőltette tovább a hallását. Felfedezték, és ha nem akart idő előtt nyílt harcba bocsátkozni az egész corgával, ezt a néhány fejvadászt gyorsan el kellett intéznie. A zajokból ítélve legfeljebb tíz emberre számított odalent. Árnyékként siklott fel\n\n---\n\n[Alomba_ebredve(munka).docx]\nViszont ezt így nem lehet folytatni. Szintén tananyag, hogy ez hová vezet. Akkor meg inkább kiugrik az ablakon. Innen a negyvenedik emeletről ez lenne a legtutibb megoldás."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nEngedett magának még két légvételnyi pihenőt, majd tovább ereszkedett. Talán még tíz méterig sem jutott, amikor éles nyilallás hasított a fülébe. Felüvöltött a kíntól, érezte, ahogy a hideg víz betódul a dobhártyái mögé, de semmit sem tehetett ellene. A fájdalom hosszú másodpercek után hideg lüktetéssé csillapodott, de Krisztó eddigre már teljesen elvesztette a tájékozódó képességét, émelygett és szédült. Felkapcsolta a kézi lámpát, ami jókora sávban világított előre. Meglátta a vezetőkábelt, ami vagy tíz méter után beleveszett a szürke vízbe. Tehát arra van a felfelé. Ellenállt a kísértésnek, hogy azonnal arra kezdjen úszni, hátha úgy megszabadulhat a kínjaitól, és inkább a másik irányba kezdett pásztázni a fénnyel.\n\n---\n\n[Olmudreg_hu.docx]\nMég egy pillanatig úgy állt ott, széttárt karokkal, szétterpesztett ujjakkal, mint aki választ vár, majd összekapta magán rongyos takaróját és elsietett a háza felé."
       }
     },
     "series": {
@@ -387,11 +387,11 @@
       "N-02": {
         "art_id": "art_20261216_045554_5cbdcf",
         "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
-        "fb_group_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tunderek-ellen-178590261",
+        "fb_group_url": "https://www.facebook.com/groups/authory/posts/30084111091206497",
         "pending_outbound_refs": []
       },
       "H-09": {
@@ -1471,7 +1471,7 @@
         "priority": 1,
         "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
         "lead": "Úgy tűnik, októberben a világ olvasói közösen döntöttek úgy, hogy a szürke tananyag helyett inkább a sárkányokat, a fülhallgatót és a jó történeteket választják – méghozzá látványos lendülettel.",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261216",
         "series": null,
         "chapter_id": "",
@@ -1483,9 +1483,9 @@
           "olvasas",
           "fantasy"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tunderek-ellen-178590261",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://www.facebook.com/groups/authory/posts/30084111091206497",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
