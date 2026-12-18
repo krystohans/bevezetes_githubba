@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_070053_567229",
-  "ts": "2026-12-18T07:00:53+00:00",
+  "id": "pkt_20261218_140028_57bc51",
+  "ts": "2026-12-18T14:00:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "15785198",
+  "h": "8620a598",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-18T07:00:52+00:00",
+    "updated_at": "2026-12-18T14:00:28+00:00",
     "series_count": 1,
     "article_count": 29,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nEngedett magának még két légvételnyi pihenőt, majd tovább ereszkedett. Talán még tíz méterig sem jutott, amikor éles nyilallás hasított a fülébe. Felüvöltött a kíntól, érezte, ahogy a hideg víz betódul a dobhártyái mögé, de semmit sem tehetett ellene. A fájdalom hosszú másodpercek után hideg lüktetéssé csillapodott, de Krisztó eddigre már teljesen elvesztette a tájékozódó képességét, émelygett és szédült. Felkapcsolta a kézi lámpát, ami jókora sávban világított előre. Meglátta a vezetőkábelt, ami vagy tíz méter után beleveszett a szürke vízbe. Tehát arra van a felfelé. Ellenállt a kísértésnek, hogy azonnal arra kezdjen úszni, hátha úgy megszabadulhat a kínjaitól, és inkább a másik irányba kezdett pásztázni a fénnyel.\n\n---\n\n[Olmudreg_hu.docx]\nMég egy pillanatig úgy állt ott, széttárt karokkal, szétterpesztett ujjakkal, mint aki választ vár, majd összekapta magán rongyos takaróját és elsietett a háza felé."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nÖles léptekkel sietett oda, majd elkezdte húzni a fedélzetmestertől átvett kötelet, miközben mögötte a búvárharang lassan visszakerült a hajó gyomrába. Egy pillantással felmérte, hogy ezzel most jó ideig nem merülnek sehová. A kötél viszont túl könnyen jött felfelé. Nagyon remélte, hogy a bolond kölke nem úszik felfelé. Igaz, ha meg már levegője nincs, mi mást tehetne? A kötél azonban elfogyott és a végén nem volt senki. Csak egy tenyérnyi lapocska fityegett a karabinerbe akasztva. Alex a zsebébe túrt a lámpájáért, felkattintotta, hogy el tudja olvasni a lapkára karcintott szöveget:\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Nos, kedvesem, vigyázzon magára. Egész életemben őrizni fogom emlékeimben ezt a pár hónapot, amit önnel tölthettem. Talán egyszer még találkozunk."
       }
     },
     "series": {
@@ -330,11 +330,11 @@
       "N-04": {
         "art_id": "art_20261218_045548_c6dd78",
         "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-        "status": "ARTICLE_READY",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
-        "fb_group_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30090097500607856/",
         "pending_outbound_refs": []
       },
       "K-14": {
@@ -1092,7 +1092,7 @@
         "priority": 1,
         "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
         "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De vajon az ősi betűk igazi varázsát a régi papír zizegése vagy a",
-        "status": "ARTICLE_READY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261218",
         "series": null,
         "chapter_id": "",
@@ -1104,9 +1104,9 @@
           "konyv",
           "ebookpirates"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30090097500607856/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
@@ -1135,7 +1135,7 @@
             "series": null
           }
         ],
-        "comments_count": 0,
+        "comments_count": 1,
         "pending_amendments_count": 0,
         "created_at": "2026-12-18T04:55:48+00:00"
       },
