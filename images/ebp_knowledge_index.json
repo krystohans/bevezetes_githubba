@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_193845_c822a5",
-  "ts": "2026-12-19T19:38:45+00:00",
+  "id": "pkt_20261219_200017_4cf000",
+  "ts": "2026-12-19T20:00:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0fb6a3d2",
+  "h": "163601e6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T19:38:45+00:00",
+    "updated_at": "2026-12-19T20:00:17+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul harcosa önzetlen célokért küzdNem önmagáért harcol, így nem vetélkedikIsmeretlen számára a bajvívó versenyGyőzelme úgy teljes, ha ellenfele átállAz is megfelelő, ha ellensége meghalTörhetetlen védelme nehéz küzdelmet szülCsak a halálba tud visszavonulni.\n\n---\n\n[Olmudreg_hu.docx]\n– Most mit akartok tenni? Ahhoz kevesen vagytok, hogy saját törzs legyetek. A farkastestvérek szabad népét, ha jól tudom, jó másfél évszázada elpusztították.\n\n---\n\n[egi_haboru.docx]\nJoe ez utóbbin elgondolkozott. Végül is, ha tanít nekik valamit, az még belefér. Már tudta is, hogy mit ajánl fel. Régen sokat villogott vele, hogy anyjától egész sok mindent eltanult az ő anyanyelvéből."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nlkedő kezeit. Néhányan már a hídon voltak, amikor az szilánkokra robbant a talpuk alatt. Volt  akit partra vetett a detonáció, ám a többit elragadta a sodrás. Húszan rekedtek szitkozódva a túlparton. Íjaik húrjára újabb vesszőket helyeztek, láthatóan nem a\n\n---\n\n[egi_haboru.docx]\nSzínes fények lobbantak fel a szeme előtt, nagyjából olyanok, mint amikor a nyomozó visszadobta őt az ágyra, de most nem társult hozzá szaggató fejfájás. Utána, mintha egy tűzijáték közepébe csöppent volna, színes szikragömbök robbantak körülötte mindenfelé.\n\n---\n\n[Olmudreg_hu.docx]\nOlmud ekkor kezdett ráébredni, micsoda eszeveszett sebességgel is szárnyalhatott tegnap a quetter. Még, ha az utána való kóborlása is messzebb vetette az ösvénytől, a nagyja távot a levegőben tette meg."
       }
     },
     "series": {
@@ -260,7 +260,7 @@
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.4. A Világ Rejtett Eredete: A Hold-Tokamak Projekt („Amiről csak suttognak”)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261214_220134_569b3a",
@@ -525,7 +525,7 @@
       "K-08": {
         "art_id": "art_20261214_180041_638768",
         "title": "Kék fényű nappalok: mit suttognak Abrigó kikötőiben a Hold titkáról?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -2120,7 +2120,7 @@
         "priority": 3,
         "title": "Kék fényű nappalok: mit suttognak Abrigó kikötőiben a Hold titkáról?",
         "lead": "Kedves Olvtársak! Elgondolkodtatok már azon, milyen érzés egy olyan kikötői fogadó teraszán megpihenni, ahol nem sárga napkorong, hanem egy kék fénnyel ragyogó Hold hozza el a reggelt?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep08",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
