@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_070020_a09ae2",
-  "ts": "2026-12-19T07:00:20+00:00",
+  "id": "pkt_20261219_070539_6838cd",
+  "ts": "2026-12-19T07:05:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "efa15207",
+  "h": "23f49b0e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T07:00:20+00:00",
+    "updated_at": "2026-12-19T07:05:39+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Mindegy. Örüljenek, hogy már nem lehet vadászni rájuk. Ha nem szédeleg az útra az a részeg disznó, most nem feküdnél itt.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Alex Olson vagyok. Alig egy mérföldnyire az út mellett lerobbantam. New Yorkból jövök, és útközben elmaradt a generátorról az ékszíj. Eddig bírta az aksi."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nFelért a hegytetőre. Pár lépéssel odébb riadt tekintetű múnok; nagytestű, csavart szarvú hegyi juhok dobták magukat a szakadékos lejtőre. Hatalmas szökkenéseiket, életveszélyes ugrásaikat még a kráni is megcsodálta. Pillanatok alatt eltűntek a fák és szikl\n\n---\n\n[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét."
       }
     },
     "series": {
@@ -249,7 +249,7 @@
             "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
             "status": "SENT_TO_MUSE"
           },
           {
@@ -553,8 +553,8 @@
         "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30099036343047305/",
         "pending_outbound_refs": [
           "K-01",
           "K-02",
@@ -2291,9 +2291,9 @@
           "olvasokozosseg",
           "betaolvasas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30099036343047305/",
         "pending_outbound_refs": [
           "K-01",
           "K-02",
