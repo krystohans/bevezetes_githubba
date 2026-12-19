@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_220759_a81ecf",
+  "ts": "2026-12-19T22:07:59Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep16",
+  "ref": "pkt_20261219_200122_f97614",
+  "art_id": "art_20261219_200055_02d6fe",
+  "d": {
+    "art_id": "art_20261219_200055_02d6fe",
+    "ref_code": "K-16",
+    "muse_status": "ARTICLE_READY",
+    "note": "EP16/K-16 ARTICLE_PKG atvettem, kep a randihelyen; Tamas jovahagyasara es utemere var, publikacio nem indult."
+  }
+}
