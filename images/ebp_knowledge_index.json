@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_020016_c0e651",
-  "ts": "2026-12-19T02:00:16+00:00",
+  "id": "pkt_20261219_045622_85eaf5",
+  "ts": "2026-12-19T04:56:22+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ca58d36f",
+  "h": "96232afc",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T02:00:16+00:00",
+    "updated_at": "2026-12-19T04:56:22+00:00",
     "series_count": 1,
-    "article_count": 30,
+    "article_count": 31,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nRaun Sh’Orta vezetésével neki és sorstársnőinek lett a legnehezebb sora. Eleinte úgy tűnt, menniük kell azoknak az özvegyeknek, akik leánygyermeket neveltek, gyermektelenek voltak vagy már felnevelték fiaikat. A kis falu   acorga nélkül, maroknyi férfival\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Mégis, mi okom lenne egy szárazföldi patkányt bújtatnom a hajómon? – kérdezte azért még rutinosan, nehogy úgy tűnjön, túl könnyen adja be a derekát. Közben visszahúzta maga elé a tányért, mert a másiknak láthatóan nem volt már étvágya. – Még csak segédmatrózhelyettesnek sem vehetlek fel így.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Önök, feltételezem, életben akarnak maradni, és távozni. Ám, sajnálatosan megszegték törvényeimet, tehát ez az út sem járható. Marad az egyezség."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– A hajón azt mondták, hogy akadt egy kis elintéznivalód a városban, azért nem vagy még a fedélzeten. A törvényszolgálattól kerestek?\n\n---\n\n[Alomba ebredve(munka).docx]\n- Sajnálom, de amíg a közvetlen közelemben van, ez szinte természetes. Főleg, hogy ön egyáltalán nem zárkózott személyiség. - Invitáló mozdulatot tett. - Fáradjon beljebb."
       }
     },
     "series": {
@@ -337,6 +337,16 @@
       }
     },
     "hypertext_graph": {
+      "N-05": {
+        "art_id": "art_20261219_045549_558e0b",
+        "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-15": {
         "art_id": "art_20261219_010044_167737",
         "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
@@ -1030,6 +1040,60 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261219_045549_558e0b",
+        "ref_code": "N-05",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+        "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek a történetek egyetlen szerver leállításával?",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261219",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "konyvtar",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          },
+          {
+            "art_id": "art_20261217_045549_2f1491",
+            "ref_code": "N-03",
+            "title": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebbe",
+            "lead": "Könyvet ajándékozni olyan, mint szélirány nélkül iránytűt adni egy vándornak – könnyű melléfogni a történettel. Egy okosan megválasztott e-olvasóval viszont mag",
+            "url": "https://www.patreon.com/u65968802/posts/ajandekba-adott-178542608",
+            "series": null
+          },
+          {
+            "art_id": "art_20261216_045554_5cbdcf",
+            "ref_code": "N-02",
+            "title": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben?",
+            "lead": "Úgy tűnik, októberben a világ olvasói közösen döntöttek úgy, hogy a szürke tananyag helyett inkább a sárkányokat, a fülhallgatót és a jó történeteket választják",
+            "url": "https://www.patreon.com/u65968802/posts/tunderek-ellen-178590261",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-19T04:55:49+00:00"
+      },
       {
         "id": "art_20261219_010044_167737",
         "ref_code": "K-15",
