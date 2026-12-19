@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_070539_6838cd",
-  "ts": "2026-12-19T07:05:39+00:00",
+  "id": "pkt_20261219_071755_dd7b87",
+  "ts": "2026-12-19T07:17:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "23f49b0e",
+  "h": "1c6ff755",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T07:05:39+00:00",
+    "updated_at": "2026-12-19T07:17:55+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nFelért a hegytetőre. Pár lépéssel odébb riadt tekintetű múnok; nagytestű, csavart szarvú hegyi juhok dobták magukat a szakadékos lejtőre. Hatalmas szökkenéseiket, életveszélyes ugrásaikat még a kráni is megcsodálta. Pillanatok alatt eltűntek a fák és szikl\n\n---\n\n[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\neskeny peremet növesztett a tükörsima sziklafal. Oldalba és hátba kapták az ellenfelet; a szurdokban egyszerre hullott yrch és ember, vérük tisztátalanná tette a lejárót.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát.\n\n---\n\n[Alomba ebredve(munka).docx]\nAnne ölébe vette a fiú fejét, megsimogatta az arcát, ujjával körberajzolta a fehérre fakult szemöldököt, a cserepes ajkakat, majd mutatóujját ráfektette az orrnyeregre."
       }
     },
     "series": {
