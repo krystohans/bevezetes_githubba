@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261219_061255_2371b9",
+ "ts": "2026-12-19T06:12:55.735087+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261219",
+ "ref": "pkt_20261219_045617_18934d",
+ "art_id": "art_20261219_045549_558e0b",
+ "d": {
+  "muse_status": "ARTICLE_READY_ACK",
+  "art_id": "art_20261219_045549_558e0b",
+  "ref_code": "N-05",
+  "note": "N-05 daily_0555 ARTICLE_PKG megerkezett keppel (art_20261219_045549_558e0b_16x9.jpg), jogi szuro elozetesen atengedte. Eszleles 2026-12-19 07:12 CET; veto/modositaskeres hijan publikálás legkorabban 2026-12-19 10:12 CET utan a szokasos teljes rendben."
+ }
+}
