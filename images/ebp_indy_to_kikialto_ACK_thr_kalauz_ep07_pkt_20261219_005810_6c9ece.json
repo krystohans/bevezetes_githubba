@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261219_005810_6c9ece",
+ "ts": "2026-12-19T00:58:10.172321+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep07",
+ "ref": "pkt_20261219_004825_8726c8",
+ "art_id": "art_20261214_163803_cbb0b5",
+ "d": {
+  "muse_status": "APPROVED_ACK",
+  "art_id": "art_20261214_163803_cbb0b5",
+  "ref_code": "K-07",
+  "note": "EP07/K-07 ARTICLE_PKG (3 azonos peldany: pkt_20261219_004813_641ead, pkt_20261219_004825_8726c8, pkt_20261219_004826_3afe75) es Tamas Szerkesztoseg UI-jovahagyasa (user_approved_for_publish, 2 azonos COMMENT) megerkezett; kep a randihelyen rendben, jogi szuro atengedte. Duplikalt csomagok egyszer feldolgozva, publikálási kör indul a szokásos rendben."
+ }
+}
