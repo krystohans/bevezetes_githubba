@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_071755_dd7b87",
-  "ts": "2026-12-19T07:17:55+00:00",
+  "id": "pkt_20261219_080054_672334",
+  "ts": "2026-12-19T08:00:54+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "1c6ff755",
+  "h": "cbfce894",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T07:17:55+00:00",
+    "updated_at": "2026-12-19T08:00:53+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\neskeny peremet növesztett a tükörsima sziklafal. Oldalba és hátba kapták az ellenfelet; a szurdokban egyszerre hullott yrch és ember, vérük tisztátalanná tette a lejárót.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát.\n\n---\n\n[Alomba ebredve(munka).docx]\nAnne ölébe vette a fiú fejét, megsimogatta az arcát, ujjával körberajzolta a fehérre fakult szemöldököt, a cserepes ajkakat, majd mutatóujját ráfektette az orrnyeregre."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Róluk semmit. Anyám kislány korában kezdték el a hálók alakítását, és azóta idáig jutottunk. Sokat köszönhetünk nekik, tiszteletünk jeléül fel is vettük a pókpásztorok nevet, de még nem kell olyan mélyre nyúlnunk az emlékek sötétjébe, hogy énekkel őrizzük meg a kezdeteket. Ezen a dombon találtuk a legtöbbet belőlük, és főnökasszonyunk fényes ötlete volt, hogy segítségüket kérjük örökös bujkálásunkhoz. Azóta már annyi szövedékünk van, hogy nem csak magunknak, de más testvéreinknek is adhatunk belőle. A szarvastestvérek viszik el délre, és cserébe kardokat, élelmet és sok mást kapunk.\n\n---\n\n[Alomba ebredve(munka).docx]\nChris elkámpicsorodva ette a csirketalléros szendvicsét. Ölében összegyűlt a morzsa, de nem seperte le. Majd, ha kiszáll a kocsiból, két mozdulattal elintézi.\n\n---\n\n[teakonyv.docx]\nRhonogul harcosát kitölti az ürességMegjelenésében egyszerű, mint egy kavicsTetteiben fénylik fel Ram igaz törvényeLegyen bár követő, tanító vagy vezetőA hű Rhonogulita önzetlen kútforrásEgyetlen célja Rhonogulban feloldódniÍgy él az igaz Rhonogulita."
       }
     },
     "series": {
@@ -340,7 +340,7 @@
       "N-05": {
         "art_id": "art_20261219_045549_558e0b",
         "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1047,7 +1047,7 @@
         "priority": 1,
         "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
         "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek a történetek egyetlen szerver leállításával?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261219",
         "series": null,
         "chapter_id": "",
