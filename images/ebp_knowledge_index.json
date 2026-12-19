@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261218_140028_57bc51",
-  "ts": "2026-12-18T14:00:28+00:00",
+  "id": "pkt_20261219_004818_7081fa",
+  "ts": "2026-12-19T00:48:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8620a598",
+  "h": "094c23ea",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-18T14:00:28+00:00",
+    "updated_at": "2026-12-19T00:48:18+00:00",
     "series_count": 1,
     "article_count": 29,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nÖles léptekkel sietett oda, majd elkezdte húzni a fedélzetmestertől átvett kötelet, miközben mögötte a búvárharang lassan visszakerült a hajó gyomrába. Egy pillantással felmérte, hogy ezzel most jó ideig nem merülnek sehová. A kötél viszont túl könnyen jött felfelé. Nagyon remélte, hogy a bolond kölke nem úszik felfelé. Igaz, ha meg már levegője nincs, mi mást tehetne? A kötél azonban elfogyott és a végén nem volt senki. Csak egy tenyérnyi lapocska fityegett a karabinerbe akasztva. Alex a zsebébe túrt a lámpájáért, felkattintotta, hogy el tudja olvasni a lapkára karcintott szöveget:\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Nos, kedvesem, vigyázzon magára. Egész életemben őrizni fogom emlékeimben ezt a pár hónapot, amit önnel tölthettem. Talán egyszer még találkozunk."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nBénultan tűrte, hogy bevezessék egy selymekkel burkolt szobába, lerángassák ruháját, elfátyolozott arcú nők lemosdassák. Nem szólt akkor sem, mikor könnyű, alakját kiemelő vékony selyemköpenyt húztak rá, haját hátrafésülték, kezét, nyakát ékszerekkel borították be.\n\n---\n\n[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét."
       }
     },
     "series": {
@@ -706,15 +706,7 @@
           "régió",
           "NJK"
         ],
-        "subtopics": [
-          "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-          "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-          "1.3. Hebok: A Kalózsziget Fő Helyszínei és Kulcs NJK-i",
-          "1.4. A Világ Rejtett Eredete: A Hold-Tokamak Projekt („Amiről csak suttognak”)",
-          "1.5. Abrigó Krónikája: A Mítoszoktól a Hajózás, a Kikötővárosok és a Kalózok Évszázadáig",
-          "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
-          "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája"
-        ],
+        "subtopics": [],
         "covered_articles": [
           "art_20261215_020121_8403c0",
           "art_20261214_220134_569b3a",
@@ -738,12 +730,7 @@
           "fejléc",
           "nyelv"
         ],
-        "subtopics": [
-          "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
-          "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
-          "2.3. Leléptetés (Fiók végleges törlése)",
-          "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)"
-        ],
+        "subtopics": [],
         "covered_articles": [
           "art_20261218_000110_09a619",
           "art_20261217_150049_7619d2",
@@ -765,13 +752,7 @@
           "Akadálymentes",
           "csónak"
         ],
-        "subtopics": [
-          "3.1. Célja és Kötelező Belépő Jellege",
-          "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-          "3.3. Irányítás, Fizika és Életerő (HP)",
-          "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
-          "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
-        ],
+        "subtopics": [],
         "covered_articles": [
           "art_20261214_024300_e8efc6"
         ],
@@ -789,11 +770,7 @@
           "pozíció",
           "rang"
         ],
-        "subtopics": [
-          "4.1. A 3D és 2D Kikötő (`kikoto_oldal.html` & `kikoto_3d.html`)",
-          "4.2. Barba Negra, a Kikötőmester (`#harbormaster-modal`)",
-          "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)"
-        ],
+        "subtopics": [],
         "covered_articles": [
           "art_20261214_024044_3693e8"
         ],
@@ -811,10 +788,7 @@
           "Postapult",
           "VIP"
         ],
-        "subtopics": [
-          "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
-          "5.2. Összes 3D Hotspot, 2D Gomb és Funkció"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -830,11 +804,7 @@
           "legénység",
           "GPS"
         ],
-        "subtopics": [
-          "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
-          "6.2. A 8 SVG Gomb Pontos Funkciói",
-          "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -850,11 +820,7 @@
           "búvárhajó",
           "léghajó"
         ],
-        "subtopics": [
-          "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
-          "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
-          "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -870,10 +836,7 @@
           "vontatás",
           "minijáték"
         ],
-        "subtopics": [
-          "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
-          "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -889,12 +852,7 @@
           "hitel",
           "kifosztás"
         ],
-        "subtopics": [
-          "9.1. Valuták és Alapvető Átváltások (`kalozadatok` & `eBankPirates`)",
-          "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
-          "9.3. Az eBankPirates (`bank_oldal.html`) és a Főkönyvi Prezentáció (`ebank_prognozis_prezentacio.html`)",
-          "9.4. Teljes Díj- és Bevétel-Összefoglaló + Kifosztási Szabály (`kifoszto.js`)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -909,10 +867,7 @@
           "PNG tekercs",
           "Játékmester"
         ],
-        "subtopics": [
-          "10.1. A Tekercspréselő Műhely (`tekercsmester_oldal.html`)",
-          "10.2. Másolóműhely & Kódex Archívum (`masolatok_oldal.html` & Atlasz Mester / Játékmester)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -928,12 +883,7 @@
           "Szkriptórium",
           "antológia"
         ],
-        "subtopics": [
-          "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
-          "11.2. Kézirat Beküldése és a Szkriptórium Műhely",
-          "11.3. Papát AI 2-Fázisú Elemzés, Plágiumszabály és Gyűjteményes Kötetek",
-          "11.4. A Monk Hierarchia és a „Nagytiszteletű” Vezetők"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -949,11 +899,7 @@
           "Áldozati Kút",
           "jutalék"
         ],
-        "subtopics": [
-          "12.1. A Szentély Szabályai és Paideia Papnő (`konyvszentely_oldal.html`)",
-          "12.2. Könyvszentelés a Főoltáron és a 10% / 1% Jutaléklánc",
-          "12.3. Áldozati Kút & Saját Krystálykönyv Egyedi Szerkesztése (2. Út)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -969,10 +915,7 @@
           "Radar",
           "BYOK"
         ],
-        "subtopics": [
-          "13.1. A Könyvtárszoba (`konyvtar.html`)",
-          "13.2. Kincses Leltár (`kincsek.html`) és a LET-Kincstár & Lajstrom Konzol (`kryst_vault`)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -989,11 +932,7 @@
           "ECDSA",
           "konszenzus"
         ],
-        "subtopics": [
-          "14.1. A Könyv Életciklusa és 16-Karakteres HEX Azonosítója",
-          "14.2. A Krystálykönyv 3 és a Térkép 4 Hivatalos Útja (Közös AI Tudástár: `KRYST_KB_01..13`)",
-          "14.3. A `.kryst` Konténer és a Webes P2P / OPFS / NFT Vault Működése"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -1010,11 +949,7 @@
           "LET-kristály",
           "képzettség"
         ],
-        "subtopics": [
-          "15.1. A Tengeri Ranglétra Képlete (`calculateRank`, `parancsnoki_hid.js`)",
-          "15.2. A 8 Hivatalos Haladási Szint és Szerepkör (Kezdőtől a Profiig)",
-          "15.3. A 15 Hivatalos HEBOK Képzettség (`jatekoskepzettsegek`)"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -1031,12 +966,7 @@
           "intonáció",
           "Felszentelés"
         ],
-        "subtopics": [
-          "16.1. Indítás, Szerver-állapotok és az 5 Fázisú Munkafolyamat-Sáv (`kryst_studio/`)",
-          "16.2. A Háromarcú Könyvműhely (`350 ms`-os Élő Szinkron + `⛶ Teljes Képernyő`)",
-          "16.3. 3. Fázis: Szinkronhangok, Auris Hangklónozás, Hangkártyák & Felszentelés",
-          "16.4. Kezdő és Profi Munkafolyamat"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -1053,12 +983,7 @@
           "réteg",
           "Pecsétkovács"
         ],
-        "subtopics": [
-          "17.1. Fejléc, Navigáció és Kettős Kanonikus Kapu (`KrystMapGenerator/`)",
-          "17.2. Bal Oldalsáv (6 Szekció) és Export Formátumok",
-          "17.3. A 7 Szerkesztőréteg Részletesen",
-          "17.4. A Pecsétkovács (`kryst_stamp_forge/`) Mester-Műhely és Munkafolyamatok"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       },
@@ -1075,11 +1000,7 @@
           "könyvjelző",
           "Auto-Ducking"
         ],
-        "subtopics": [
-          "18.1. A Fizikai Olvasó Konzol (`kryst_bookreader/` — *The LET-Library Machine v3.2*)",
-          "18.2. LETkristály Adattár és a 4 Bemutatási Szint",
-          "18.3. Ökoszisztéma Fájltípusok és Gyors Hibaelhárítás"
-        ],
+        "subtopics": [],
         "covered_articles": [],
         "covered_count": 0
       }
