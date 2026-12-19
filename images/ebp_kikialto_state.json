@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_080051_883f3a",
-  "ts": "2026-12-19T08:00:51+00:00",
+  "id": "pkt_20261219_140031_7024ed",
+  "ts": "2026-12-19T14:00:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "60fd19ba",
+  "h": "08f42f99",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261219_045549_558e0b",
         "t": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűni",
-        "st": "SENT_TO_MUSE",
+        "st": "SOCIAL_SHARED",
         "dec": "APPROVED",
-        "ms": "PENDING",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
@@ -32,7 +32,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
         "sc": ""
       },
       {
