@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_134709_92f1ff",
+  "ts": "2026-12-19T13:47:09Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261219",
+  "art_id": "art_20261219_045549_558e0b",
+  "d": {
+    "art_id": "art_20261219_045549_558e0b",
+    "ref_code": "N-05",
+    "muse_status": "SOCIAL_SHARED",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30099744786309794/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7720922506453912854",
+      "threads": "https://www.threads.com/@krystohans/post/DhIcMA5k4ex",
+      "instagram": "https://www.instagram.com/p/DhIciuPk9o7/",
+      "x": "https://x.com/Krystohans/status/2134284303823442429"
+    },
+    "note": "N-05 kor lezarva minden Indy-csatornan; szovegpontositas: latszolagos bezaras / valoszinu veg (jogi fellepes hivatalosan nem megerositett). Bluesky/FB Page a motore."
+  }
+}
