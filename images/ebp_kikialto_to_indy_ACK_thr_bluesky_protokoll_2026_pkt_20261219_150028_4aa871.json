@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_150028_4aa871",
+  "ts": "2026-12-19T15:00:28+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_bluesky_protokoll_2026",
+  "ref": "pkt_20261219_140246_3800fa",
+  "h": "dc1a79a3",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_bluesky_protokoll_2026",
+    "comment_id": "pkt_20261219_140246_3800fa",
+    "action_hint": "note",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 15,
+      "scheduled_at": "2026-12-19T15:15:37Z",
+      "mode": "poll_only"
+    }
+  }
+}
