@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_004818_7081fa",
-  "ts": "2026-12-19T00:48:18+00:00",
+  "id": "pkt_20261219_004830_a0826c",
+  "ts": "2026-12-19T00:48:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "094c23ea",
+  "h": "b13a1602",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T00:48:18+00:00",
+    "updated_at": "2026-12-19T00:48:30+00:00",
     "series_count": 1,
     "article_count": 29,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nBénultan tűrte, hogy bevezessék egy selymekkel burkolt szobába, lerángassák ruháját, elfátyolozott arcú nők lemosdassák. Nem szólt akkor sem, mikor könnyű, alakját kiemelő vékony selyemköpenyt húztak rá, haját hátrafésülték, kezét, nyakát ékszerekkel borították be.\n\n---\n\n[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n\"A lélek súlya\" - hirdette mindkét szekta teljes meggyőződéssel, és Péter torkában keserű harag gyűlt, bármelyik eszme képviselőjével is hozta össze a sors.\n\n---\n\n[egi_haboru.docx]\n– Tudom. A legtöbb szemsérült itt a klinikán csupa ilyesmiről álmodik. A legtöbbjüknek beteljesül. Remélem, ez már nálad is a gyógyulás jele!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nA legtöbb nőnek halovány fogalmai lehettek csupán a harcról: Abradoban születtek ugyan, ám már nagyon fiatalon férjhez adták őket Gorvikba, ahol kizárólag férfiaknak oktatták a fejvadászok tudományát    a gyilkolást. Geri kivétel volt közöttük; első férje"
       }
     },
     "series": {
@@ -250,7 +250,7 @@
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.7. Az eBookPirates Emberi Küldetése és Közösségi Filozófiája",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261214_180041_638768",
@@ -518,7 +518,7 @@
       "K-07": {
         "art_id": "art_20261214_163803_cbb0b5",
         "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -2107,7 +2107,7 @@
         "priority": 3,
         "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
         "lead": "Kedves Olvtársak! Meerwolf kapitány ma leteszi a szigonyt, és elmeséli, miért jobb egy kikötői asztalnál jó könyvről beszélgetni, mint a sötétben zsákbamacskát vásárolni.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep07",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
