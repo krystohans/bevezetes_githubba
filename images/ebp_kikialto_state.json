@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_020013_bb74e3",
-  "ts": "2026-12-19T02:00:13+00:00",
+  "id": "pkt_20261219_045619_ed2c3b",
+  "ts": "2026-12-19T04:56:19+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "df8911f4",
+  "h": "4dc4a02a",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261219_045549_558e0b",
+        "t": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűni",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261219_010044_167737",
         "t": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társas",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261215_045556_28669e",
-        "t": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
         "sc": ""
       }
     ]
