@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_190111_0dda9b",
-  "ts": "2026-12-19T19:01:11+00:00",
+  "id": "pkt_20261219_193841_c9fa57",
+  "ts": "2026-12-19T19:38:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "069f1ec6",
+  "h": "347fb94e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T19:01:10+00:00",
+    "updated_at": "2026-12-19T19:38:41+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Sőt, én kértem meg, hogy segítsen megtalálni téged! Tőle tudtam meg, hogy ide tartasz, ezért kellett leszerelnem az őreimet… hát, remélem, ők túlélik.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nMeredek domboldalakon fel, és le, völgyekben csobogó patakokon át, kidőlt fatörzsek felett, kefesűrű aljnövényzeten keresztül tépte magát előre,  hiszen jól tudta, csak addig növelheti az előnyét, amíg a mögötte maradottak össze nem szervezik az"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Még a lányodért sem hagysz fel ezzel a misztikázással? Jaj, Chris! Olyan nevetséges, ahogy egyik sarlatántól a másik kóklerig, szemfényvesztőktől balekpásztorokig szaladgálsz! Meg veszed azt a sok szemétrevaló...\n\n---\n\n[teakonyv.docx]\nA kiemelkedettek kormányzata könnyűA Ram törvényei mind tévedhetetlenekA vezető biztos támasz a követőknekUtat mutat a kiemelkedő népeknekBefogadója a kiemelkedetteknekÉrtelmet ad a nayanok létezésénekAz egész világot kormányozza.\n\n---\n\n[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek."
       }
     },
     "series": {
