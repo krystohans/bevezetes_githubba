@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_070524_ae7ab8",
+  "ts": "2026-12-19T07:05:24+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep07",
+  "ref": "pkt_20261219_070057_bc8fed",
+  "h": "d515da65",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261214_163803_cbb0b5",
+    "links": true,
+    "patreon_live_url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
+    "hydrated_links": true
+  }
+}
