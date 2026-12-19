@@ -1,0 +1,101 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_193839_8f3cb8",
+  "ts": "2026-12-19T19:38:39+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep08",
+  "ref": "",
+  "h": "69c49b43",
+  "d": {
+    "id": "art_20261214_180041_638768",
+    "ref_code": "K-08",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Kék fényű nappalok: mit suttognak Abrigó kikötőiben a Hold titkáról?",
+    "lead": "Kedves Olvtársak! Elgondolkodtatok már azon, milyen érzés egy olyan kikötői fogadó teraszán megpihenni, ahol nem sárga napkorong, hanem egy kék fénnyel ragyogó Hold hozza el a reggelt?",
+    "mood": "benedek_meerwolf",
+    "chars": 2709,
+    "article_markdown": "Kedves Olvtársak! Elgondolkodtatok már azon, milyen érzés egy olyan kikötői fogadó teraszán megpihenni, ahol nem sárga napkorong, hanem egy kék fénnyel ragyogó Hold hozza el a reggelt?\n\nÜljetek csak le mellém a tűz mellé, mesélek valamit, amiről Abrigó öreg tengerészei is csak félhangon, a pipafüst mögé bújva suttognak. Ha olvastátok az [Előző rész [K-07]](https://www.patreon.com/c/u65968802#ref=K-07) sorait, már ismeritek e táj hangulatát, de azt talán még nem, miért is kék a mi egünk.\n\n### Amikor a Hold hozza el a nappalt\n\nItt, a [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák [K-01]](https://www.patreon.com/c/u65968802#ref=K-01) világában már réges-rég elfelejtették a Napot. Számunkra a „nappal” azt a tucatnyi békés órát jelenti, amikor a kék fényű Hold a látóhatár fölött ragyog, az este pedig akkor száll le, amikor alábukik a peremen.\n\nEgy este, amikor a [Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal [K-06]](https://www.patreon.com/c/u65968802#ref=K-06) hőseihez hasonló hajósokkal ültünk össze, egy öreg kormányos közelebb hajolt. Azt suttogta, hogy a Hold hatvan kilométer mély kráteraknája alatt egy békés, láthatatlan erőforrás dobog, amely fénnyel és élettel látja el az egész világot.\n\n### Kaland és jó társaság a kék ég alatt\n\nPersze az embernek nem kell minden égi titkot megfejtenie ahhoz, hogy jól érezze magát a fedélzeten. Olvasóként itt hanggal és térképpel életre kelő mesék várnak rád, mintha magad is éreznéd a sós szellőt.\n\nHa pedig játékosként vagy kincskeresőként kelsz útra – amint a [Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa [K-02]](https://www.patreon.com/c/u65968802#ref=K-02) is megmutatta –, remek társaságra, véget nem érő tengeri kalandokra és kézirat-halászatra lelsz, amellyel még jutalékot is kereshetsz. Az írók pedig valódi visszajelzésekre és egyedi, látványos megjelenésre találnak.\n\n### Suttogások a déli vizekről\n\nA suttogások szerint ugyanez az ősi erő két féltekére osztotta világunkat: a biztos talajú északi partokra és a távoli déli Cultur-óceánra, ahol már a sziklák is lebegnek. Hogy milyen fénylő kristályok és titkok rejtőznek arrafelé, arról majd a következő tűz mellett mesélek, Olvtársak!\n\n**Kapcsolódó olvasmányok:**\n- [Előző rész [K-07]](https://www.patreon.com/c/u65968802#ref=K-07)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák [K-01]](https://www.patreon.com/c/u65968802#ref=K-01)\n- [Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal [K-06]](https://www.patreon.com/c/u65968802#ref=K-06)\n- [Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa [K-02]](https://www.patreon.com/c/u65968802#ref=K-02)\n\nForrás: eBookPirates témakép – A Hold kék fénye Abrigó egén",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261214_180041_638768_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! El tudtok képzelni egy olyan világot, ahol nem a Nap, hanem egy kék fénnyel ragyogó Hold hozza el a nappalt, a tengerészek pedig egy hatvan kilométer mély kráter alatti ősi erőről suttognak? Abrigó kikötőiben pont ilyen legendák mellett telnek az esték – miközben hangos, térképes történeteket olvashatsz vagy kincset halászhatsz a többiekkel. Ti szívesebben töltenétek egy estét egy kék holdfényes kikötői fogadóban, vagy inkább elindulnátok a déli lebegő sziklák felé? Olvassátok el a friss részt itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! El tudtok képzelni egy olyan világot, ahol nem a Nap, hanem egy kék fénnyel ragyogó Hold hozza el a nappalt, a tengerészek pedig egy hatvan kilométer mély kráter alatti ősi erőről suttognak? Abrigó kikötőiben pont ilyen legendák mellett telnek az esték – miközben hangos, térképes történeteket olvashatsz vagy kincset halászhatsz a többiekkel. Ti szívesebben töltenétek egy estét egy kék holdfényes kikötői fogadóban, vagy inkább elindulnátok a déli lebegő sziklák felé? Olvassátok el a friss részt itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Mit suttognak Abrigó kikötőiben a Hold titkáról? Ülj le mellénk a tűz mellé, és ismerd meg azt a kék fényű világot, ahol a könyvek hanggal és térképpel kelnek életre, a játékosokra és írókra pedig véget nem érő közös kalandok várnak!",
+      "fb_first_comment": "A teljes történetet és a kikötői legendát itt találjátok, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Abrigón nem sárga napkorong, hanem egy szelíd, kék fénnyel ragyogó Hold hozza el a reggelt. 🌙⚓ A kikötői fogadókban ma is suttognak a kráter mélyén dobogó ősi erőről és a déli, lebegő sziklás vizekről – gyere, olvass, játssz és kalandozz velünk a Betűk Tengerén! A linket a bióban találod a Patreon-oldalunkhoz.\n\n#ebook #konyv #olvasas #ebookpirates #abrigo #digitalisolvasas #fantasymagazin",
+      "threads": "Vajon milyen lehet egy olyan világban ébredni, ahol a Hold kék fénye jelenti a nappalt, a Nap szó pedig már csak egy elfeledett legenda? Abrigó tengerészei erről is mesélnek a tábortűz mellett. https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Abrigón egy kék fényű Hold hozza el a reggelt – de mi dobog a krátere mélyén? Ülj le a tűz mellé egy kalandos mesére! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Mit suttognak Abrigó tengerészei a kék holdfényről és az elfeledett Napról? Olvass, játssz és kalandozz velünk a Betűk Tengerén! https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261214_180041_638768",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 8,
+    "chapter_id": "bevezetes_vilag",
+    "subtopic": "1.4. A Világ Rejtett Eredete: A Hold-Tokamak Projekt („Amiről csak suttognak”)",
+    "prev_art_id": "art_20261214_163803_cbb0b5",
+    "prev_ref_code": "K-07",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    },
+    {
+      "art_id": "art_20261214_053223_5380ca",
+      "ref_code": "K-06",
+      "title": "Amikor a sziklák is mesélni kezdenek: a Sárkánygerinc népe és a Hegydal",
+      "lead": "Kedves Olvtársak! Húzzátok csak közelebb a széket a fogadó lámpásához, mert ma nem száraz térképeket böngészünk, hanem megfüleljük a Sárkánygerinc mélyén zsongó",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 6,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.6. Népek, Kultúrák és Életképek Abrigó Tájairól (Színesítő Kánon-Kincstár)",
+        "prev_art_id": "art_20261214_024300_e8efc6",
+        "prev_ref_code": "K-05",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_023948_e945d0",
+      "ref_code": "K-02",
+      "title": "Gőzzel a Mondzug ellen: így nyílt ki Abrigó tengeri világa",
+      "lead": "Kedves Olvtársak! Volt idő, amikor Abrigó partjairól csak a Hold járását lesve mertek elrugaszkodni a hajósok, ám amint felzúgtak az első gőzgépek és rézfogaske",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 2,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.5 hajozás és kikötővárosok kialakulása Abrigón",
+        "prev_art_id": "art_20261213_173446_3786fc",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
