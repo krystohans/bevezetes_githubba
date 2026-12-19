@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_193841_c9fa57",
-  "ts": "2026-12-19T19:38:41+00:00",
+  "id": "pkt_20261219_193845_c822a5",
+  "ts": "2026-12-19T19:38:45+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "347fb94e",
+  "h": "0fb6a3d2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T19:38:41+00:00",
+    "updated_at": "2026-12-19T19:38:45+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Még a lányodért sem hagysz fel ezzel a misztikázással? Jaj, Chris! Olyan nevetséges, ahogy egyik sarlatántól a másik kóklerig, szemfényvesztőktől balekpásztorokig szaladgálsz! Meg veszed azt a sok szemétrevaló...\n\n---\n\n[teakonyv.docx]\nA kiemelkedettek kormányzata könnyűA Ram törvényei mind tévedhetetlenekA vezető biztos támasz a követőknekUtat mutat a kiemelkedő népeknekBefogadója a kiemelkedetteknekÉrtelmet ad a nayanok létezésénekAz egész világot kormányozza.\n\n---\n\n[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul harcosa önzetlen célokért küzdNem önmagáért harcol, így nem vetélkedikIsmeretlen számára a bajvívó versenyGyőzelme úgy teljes, ha ellenfele átállAz is megfelelő, ha ellensége meghalTörhetetlen védelme nehéz küzdelmet szülCsak a halálba tud visszavonulni.\n\n---\n\n[Olmudreg_hu.docx]\n– Most mit akartok tenni? Ahhoz kevesen vagytok, hogy saját törzs legyetek. A farkastestvérek szabad népét, ha jól tudom, jó másfél évszázada elpusztították.\n\n---\n\n[egi_haboru.docx]\nJoe ez utóbbin elgondolkozott. Végül is, ha tanít nekik valamit, az még belefér. Már tudta is, hogy mit ajánl fel. Régen sokat villogott vele, hogy anyjától egész sok mindent eltanult az ő anyanyelvéből."
       }
     },
     "series": {
