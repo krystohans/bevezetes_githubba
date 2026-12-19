@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_224522_67e773",
+  "ts": "2026-12-19T22:45:22Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep08",
+  "art_id": "art_20261214_180041_638768",
+  "d": {
+    "art_id": "art_20261214_180041_638768",
+    "ref_code": "K-08",
+    "muse_status": "SOCIAL_SHARED_X_PENDING",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/kek-fenyu-mit-178768935",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30106932402257699/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7721148130669939990",
+      "threads": "https://www.threads.com/@krystohans/post/DhJanOik2y9",
+      "instagram": "https://www.instagram.com/p/DhJaqr_E2sq/",
+      "video_file": "images/art_20261214_180041_638768_video_9x16.mp4"
+    },
+    "note": "EP08/K-08 kor kesz Patreon/TikTok/FB csoport+kalauz-index+gyujtemeny/Threads/Instagram csatornakon; X felho 403 blokkoldal, potlasa hatra duplikacio-ellenorzessel, utana vegleges SOCIAL_SHARED VERDICT megy. Bluesky/FB Page a motore, video a randihelyen."
+  }
+}
