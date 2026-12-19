@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_140038_99adb8",
-  "ts": "2026-12-19T14:00:38+00:00",
+  "id": "pkt_20261219_150043_7ea073",
+  "ts": "2026-12-19T15:00:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "28436486",
+  "h": "76e6659c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T14:00:37+00:00",
+    "updated_at": "2026-12-19T15:00:42+00:00",
     "series_count": 1,
     "article_count": 31,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Csak leütötte a medve – jelentette ki végül. – A tarkóján felhasították a bőrt a karmai, meg rosszul is eshetett. Ahogy a légzését nézem, lehet, már reggelre magánál lesz. Akkor majd többet is megtudok.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nEgyikük torkára dobótőr szegezte a kiáltást, a másik fegyver azonban ezüst cikkanásokkal, pörögve tűnt el a félreugró célpontja mögött. A következő pillanatban rövid pengék siklottak elő a gorviki fattyak ruhái alól. Raun egyetlen szemvillanással felmérte\n\n---\n\n[teakonyv.docx]\nRhonogul törvénye a lét és a változás Aki nem látja rendszerét, vak a világraAki nem hallja harmóniáját, az süketAki nem beszéli nyelvét, néma szenvedőAz ilyen lény nayan: az élet rabszolgájaLétértelme a kínokkal teli szolgálat.Ez az én legfőbb tanításom."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nAztán rájött, Hules miért nem szól, a többiek miért álltak meg olyan tisztelettudó távolságban, s Húhózból miért tört fel a fél napja visszafojtott zokogás.\n\n---\n\n[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó."
       }
     },
     "series": {
