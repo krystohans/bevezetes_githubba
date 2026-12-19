@@ -1,0 +1,84 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_010100_722b25",
+  "ts": "2026-12-19T01:01:00+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep15",
+  "ref": "pkt_20261219_010027_7d0564",
+  "h": "9c2eae99",
+  "d": {
+    "id": "art_20261219_010044_167737",
+    "ref_code": "K-15",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+    "lead": "Kedves Olvtársak, kössétek ki a csónakot a mólónál, és lépjetek be a Rózsaszín Gyöngy meleg lámpafényébe! Ma este félretesszük a nagy hajszát, és megnézzük, hogyan találnak barátokra az olvasók, miközben a szemfüles bétázók jókedvűen csiszolják a friss történeteket.",
+    "mood": "benedek_meerwolf",
+    "chars": 2727,
+    "article_markdown": "Kedves Olvtársak, kössétek ki a csónakot a mólónál, és lépjetek be a Rózsaszín Gyöngy meleg lámpafényébe! Ma este félretesszük a nagy hajszát, és megnézzük, hogyan találnak barátokra az olvasók, miközben a szemfüles bétázók jókedvűen csiszolják a friss történeteket.\n\nOdakint halkan loccsan a hullám a hajópalánk mellett, idebent viszont barátságos duruzsolás és fűszeres tea meg habzó korsók illata fogadja a betérőt. Ha az [Előző rész [K-14]](https://www.patreon.com/c/u65968802#ref=K-14) után még maradt bennetek egy kis kíváncsiság a világunk mindennapjai iránt, húzzatok csak közelebb egy széket a sarokasztalhoz! A Rózsaszín Gyöngy ugyanis nem egyszerű kocsma a térkép szélén, hanem a mi közös nappalink, ahol a történetek szeretete hozza össze az embereket.\n\n### Ahol az olvasás közös élménnyé válik\n\nSokan azt hiszik, az e-könyvek világa magányos dolog, pedig aki betér közénk, hamar rájön az ellenkezőjére. Itt az asztalok mellett ugyanazok a lelkes olvasók ülnek, akik máskor talán egy [csendes e-olvasós menedékben](https://www.patreon.com/u65968802/posts/csendes-menedek-178230989) merülnek el egy-egy fejezetben, itt viszont végre kibeszélhetik, merre kanyarodott a hősök sorsa. Két korty között gazdát cserélnek a legjobb könyvtippek, néha pedig előkerül egy pakli kártya is a „Melyik az ász?” egy gyors, nevetős partijához, ahol egy kevéske kredittel a szerencsét is próbára lehet tenni.\n\n### Szemfüles bétázók a konyhapult közelében\n\nHa pedig körülnéztek a félhomályos zugokban, néhányan elmélyülten hajolnak egy friss kézirat fölé, ceruzával vagy jegyzetekkel a kezükben. Ők a bétázók, akik a nyilvános megjelenés előtt elsőként olvashatják el a nyers szövegeket. Ez bizony szép bizalmi feladat: olyan aktív, megbízható társak kapják meg, akik már kiérdemelték a Szemfüles rangot, vagy a vezetőség hívta meg őket erre a munkára.\n\nNem száraz nyelvtani szőrszálhasogatás ez, hanem igazi közös alkotás. A bétázók kiszűrik az elütéseket, jelzik, hol bicsaklik meg a ritmus, cserébe pedig nemcsak az írók háláját nyerik el, hanem valódi kreditet is kereshetnek a figyelmükkel. Így mire a könyv a többi Olvtárs elé kerül – akárcsak azok a művek, amelyekről a [Kék holdfényben születő történetek](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571) mesél –, már hibátlanul, tisztán cseng minden sora.\n\nDe ne szaladjunk előre, hiszen a taverna ajtaján túl már a hajóműhely kalapácsai is hallatszanak, hamarosan pedig arra is vetünk egy pillantást, hogyan válik a megkeresett kreditből saját vitorla és fedélzet!\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-14]](https://www.patreon.com/c/u65968802#ref=K-14)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n- [Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle](https://www.patreon.com/u65968802/posts/csendes-menedek-178230989)\n- [Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát](https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034)\n\nForrás: eBookPirates témakép – Esti lámpafény és baráti beszélgetés a Rózsaszín Gyöngy tavernában",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261219_010044_167737_16x9.jpg",
+    "fb_group_text": "Kedves Olvtársak! Milyen lenne egy olyan törzshely, ahol nemcsak jó könyvekről lehet beszélgetni egy esti ital mellett, hanem még az is kiderül, hogyan csiszolják közösen a friss kéziratokat a „Szemfüles” bétázók – miközben még kreditet is keresnek vele? Nézzetek be velünk a Rózsaszín Gyöngy tavernába! Ti szívesen kipróbálnátok magatokat előolvasóként, bétázóként, vagy inkább maradtok az olvasás tiszta élményénél? https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Milyen lenne egy olyan törzshely, ahol nemcsak jó könyvekről lehet beszélgetni egy esti ital mellett, hanem még az is kiderül, hogyan csiszolják közösen a friss kéziratokat a „Szemfüles” bétázók – miközben még kreditet is keresnek vele? Nézzetek be velünk a Rózsaszín Gyöngy tavernába! Ti szívesen kipróbálnátok magatokat előolvasóként, bétázóként, vagy inkább maradtok az olvasás tiszta élményénél? https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Húzzatok közelebb egy széket a Rózsaszín Gyöngy meleg lámpafényében! Mai történetünkben megmutatjuk, hogyan találnak baráti közösségre az olvasók az eBookPirates világában, és hogyan válik bizalmi, kreditet érő feladattá a szemfüles bétázás.",
+      "fb_first_comment": "A teljes esti mesét és a taverna részleteit itt olvashatjátok el, Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Esti lámpafény, barátságos beszélgetések és friss kéziratok illata a Rózsaszín Gyöngy tavernában. 🍻📖\n\nItt az olvasás nem magányos időtöltés: a közösség összetart, a szemfüles bétázók pedig még a megjelenés előtt segítenek csiszolni a történeteket – ráadásul kreditet is kereshetnek vele. A teljes cikket megtalálod a Patreon-oldalunkon!\n\n#ebookpirates #ebook #olvasás #könyvmoly #olvasóközösség #digitálisolvasás #bookcommunity",
+      "threads": "Sokan azt hiszik, az e-könyvek világa magányos műfaj – pedig a Rózsaszín Gyöngyben minden este bebizonyosodik az ellenkezője. Olvasók, egy kis szerencsejáték és a szemfüles bétázók bizalmi munkája egy fedél alatt: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Lámpafény, jó társaság és a szemfüles bétázók titka a Rózsaszín Gyöngyben: így lesz a közös olvasásból kaland és kredit! Olvass tovább itt: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Egy korsó mellett a Rózsaszín Gyöngyben: ahol az olvasók barátokra találnak, a szemfüles bétázók pedig kreditet keresnek a friss kéziratokkal. https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261219_010044_167737",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 15,
+    "chapter_id": "taverna_rozsaszin_gyongy",
+    "subtopic": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+    "prev_art_id": "art_20261218_000110_09a619",
+    "prev_ref_code": "K-14",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_173934_0c2093",
+      "ref_code": "H-06",
+      "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+      "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+      "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_043101_a4f973",
+      "ref_code": "H-04",
+      "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+      "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+      "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+      "series": null
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    }
+  ]
+}
