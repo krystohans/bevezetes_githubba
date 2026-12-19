@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_071755_6bdf70",
-  "ts": "2026-12-19T07:17:55+00:00",
+  "id": "pkt_20261219_080051_883f3a",
+  "ts": "2026-12-19T08:00:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "8c0a3347",
+  "h": "60fd19ba",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261219_045549_558e0b",
         "t": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűni",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "APPROVED",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
