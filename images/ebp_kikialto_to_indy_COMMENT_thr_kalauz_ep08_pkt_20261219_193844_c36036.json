@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261219_193844_c36036",
+  "ts": "2026-12-19T19:38:44+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_kalauz_ep08",
+  "ref": "",
+  "h": "415d5fe2",
+  "d": {
+    "action_hint": "user_approved_for_publish",
+    "author": "tamas_via_szerkesztoseg_ui",
+    "art_id": "art_20261214_180041_638768",
+    "ref_code": "K-08",
+    "user_decision": "APPROVED",
+    "note": "Tamás jóváhagyta a [K-08] cikket a Szerkesztőségben; az ARTICLE_PKG átadásra került, indulhat a publikálási kör."
+  },
+  "art_id": "art_20261214_180041_638768"
+}
