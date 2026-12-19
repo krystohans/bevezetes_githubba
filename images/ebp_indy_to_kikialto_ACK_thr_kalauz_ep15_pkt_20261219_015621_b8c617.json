@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261219_015621_b8c617",
+ "ts": "2026-12-19T01:56:21.845901+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep15",
+ "ref": "pkt_20261219_010100_722b25",
+ "art_id": "art_20261219_010044_167737",
+ "d": {
+  "muse_status": "ARTICLE_READY_ACK",
+  "art_id": "art_20261219_010044_167737",
+  "ref_code": "K-15",
+  "note": "EP15/K-15 ARTICLE_PKG megerkezett, kep a randihelyen (art_20261219_010044_167737_16x9.jpg), jogi szuro atengedte. user_approved_for_publish jeloles nincs, ezert publikálás nem indul; a cikk Tamas jovahagyasara es emberi utemere var a Szerkesztosegben."
+ }
+}
