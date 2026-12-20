@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_230100_863425",
-  "ts": "2026-12-19T23:01:00+00:00",
+  "id": "pkt_20261220_045642_e789f1",
+  "ts": "2026-12-20T04:56:42+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dfda099f",
+  "h": "33dbb82b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-19T23:01:00+00:00",
+    "updated_at": "2026-12-20T04:56:41+00:00",
     "series_count": 1,
-    "article_count": 32,
+    "article_count": 33,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Azt, te barom, hogy villámgyorsan pattanjunk le, két külön irányba, és majd megbeszélünk egy biztonságos helyet, ahol átadhatom a botot.\n\n---\n\n[egi_haboru.docx]\nJoe fáradtan pillantott oldalra. A sötét út szélén állt a kabrió, motorháza alól fekete füst és gőz keveréke szivárgott elő. A kormos szélvédő arról árulkodott, korábban volt ennél rosszabb is a helyzet. A lány egy fél palack ásványvízzel tért vissza. Óvatosan megemelte Joe fejét, úgy itatta. A fiú érezte, hogy segítség nélkül talán nem is működne a dolog.\n\n---\n\n[Olmudreg_hu.docx]\n– Népünk tanítóját minden nap visszavárjuk – tette kezét az ő vállára is. – Ha feladataid végzése közt megpihenni vágysz, méltó ünneppel várunk majd."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nSzótlanul lépett vissza a társai közé. Néhány alig észrevehető kézjellel útjára indította őket. Olmudékat továbbra is szorosan körbezárva indultak a dombon fölfelé. Libbenő ruháik földet seprő alja csodálatosan eltűntette lábaik nyomát.\n\n---\n\n[egi_haboru.docx]\n– Van egy mentős rokonom is… és eléggé valószínű volt, hogyha történik veletek valami, akkor a mentősökhöz fog befutni az első hír. Úgyhogy átvállaltam az aktuális fuvart, amikor Siobhan hívta őket.\n\n---\n\n[teakonyv.docx]\nNapfényként árad a Ram ereje a népre És Rhonogul bölcsességével bomlasztja aztMenekülnek tőle a vágyaikat óvókUszítanak ellene becsvágyó tudósokÍgy csak követőknek lehet vezetőjeAhol mindenki követő, megszűnik a népÁltaluk fölbomlasztva önmaguk."
       }
     },
     "series": {
@@ -347,6 +347,16 @@
       }
     },
     "hypertext_graph": {
+      "N-06": {
+        "art_id": "art_20261220_045551_7dc08b",
+        "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-16": {
         "art_id": "art_20261219_200055_02d6fe",
         "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
@@ -1064,6 +1074,60 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261220_045551_7dc08b",
+        "ref_code": "N-06",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+        "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunkat, hogy kutyafotókat és kávészámlákat rendezgetünk rajta.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261220",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "miniolvaso",
+          "xteink",
+          "konyv",
+          "digitalis_olvasas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_173934_0c2093",
+            "ref_code": "H-06",
+            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+            "series": null
+          },
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-20T04:55:51+00:00"
+      },
       {
         "id": "art_20261219_200055_02d6fe",
         "ref_code": "K-16",
