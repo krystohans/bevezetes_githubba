@@ -1,0 +1,14 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_193448_66e3aa",
+  "ts": "2026-12-20T19:34:48Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_abrigo_unnepek_2026",
+  "d": {
+    "art_id": "art_20261220_123102_bec831",
+    "note": "Tamas chatben jovahagyta 2026-12-20 este: H-10 holnap (2026-12-21, teli napfordulo) publikalando a szokasos teljes korben, napkozben indul a kor, hogy estere elo linkkel alljon. Kerem az ARTICLE_PKG-t a randihelyre, ha meg nincs ott. A napi 05:55 hir rendjet nem erinti."
+  }
+}
