@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_133104_9a6044",
-  "ts": "2026-12-20T13:31:04+00:00",
+  "id": "pkt_20261220_140057_876682",
+  "ts": "2026-12-20T14:00:57+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "854625da",
+  "h": "0891cb91",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T13:31:04+00:00",
+    "updated_at": "2026-12-20T14:00:57+00:00",
     "series_count": 1,
     "article_count": 34,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek.\n\n---\n\n[Olmudreg_hu.docx]\nAkivel csak találkozott, mindenkinek ezt kiabálta. Aztán már nem volt kinek. Körülötte, a lángoló erdőből már nem szaladtak felé többen. Olmud ziháló tüdővel torpant meg. Egyre jobban szaggatott az oldala, ott, ahol a quetter ütésétől a fának csapódott. Bőrét perzselte a forróság, alig kapott levegőt. Egyre sűrűsödött körülötte a füst, ami forró szélként cibálta haját. Szállongó pernye és parázs csipkedte arcát, fülét, vállait."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[egi_haboru.docx]\nA lány épp csak ki tudott fordulni a felugró hüllő támadása elől. Joe minden erejét beleadta az ütésbe, amitől a krokodil visszazuhant a többiek közé.\n\n---\n\n[feltoltesek1.docx]\nEgy virtuális karakter a Terra irányításával esetleg beléd rúg egy nagyot a virtuális világon, de ha felébredsz, maximum az emléke fáj. Ha viszont egy ilyen programozott lelket küldenek a Terra világaira, az bármikor elfoglalhatja a hasonmása testét - a Terra nem fogja tudni megkülönböztetni a kettőt. A Lélekvadász feladata lett volna valami fürkészt telepíteni a Terra rendszerébe, amivel le tudják másolni a fent lévő lelkeket, és a beküldött másolatokkal elfoglalhatták volna a terravilágokon lévők védtelen testeit."
       }
     },
     "series": {
@@ -269,8 +269,8 @@
             "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-            "url": "",
-            "status": "SENT_TO_MUSE"
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261215_020121_8403c0",
@@ -542,11 +542,11 @@
       "K-09": {
         "art_id": "art_20261214_220134_569b3a",
         "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30113498071601132/",
         "pending_outbound_refs": [
           "K-01",
           "K-02",
@@ -2209,7 +2209,7 @@
         "priority": 3,
         "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
         "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtön kiderült, hol kezdődik az igazi kaland.",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep09",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -2232,9 +2232,9 @@
           "kaland",
           "krystohans"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30113498071601132/",
         "pending_outbound_refs": [
           "K-01",
           "K-02",
