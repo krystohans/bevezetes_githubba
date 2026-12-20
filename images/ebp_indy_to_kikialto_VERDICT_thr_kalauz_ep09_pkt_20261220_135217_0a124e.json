@@ -1,0 +1,26 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_135217_0a124e",
+  "ts": "2026-12-20T13:52:17Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep09",
+  "art_id": "art_20261214_220134_569b3a",
+  "d": {
+    "art_id": "art_20261214_220134_569b3a",
+    "ref_code": "K-09",
+    "muse_status": "SOCIAL_SHARED",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30113498071601132/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7721383063539715350",
+      "threads": "https://www.threads.com/@krystohans/post/DhLAlXdj_pb",
+      "instagram": "https://www.instagram.com/p/DhLArgbDxRg/",
+      "x": "https://x.com/Krystohans/status/2134645340611428710",
+      "video_file": "images/art_20261214_220134_569b3a_video_9x16.mp4"
+    },
+    "note": "EP09/K-09 kor lezarult minden Indy-csatornan duplikacio-ellenorzessel; kalauz-index K-09 sor kesz, mentett gyujtemenybe sorolas felulet nem kinalta. Bluesky/FB Page motore, video randihelyen."
+  }
+}
