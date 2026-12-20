@@ -1,0 +1,20 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_070823_6d18be",
+  "ts": "2026-12-20T07:08:23Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_motor_status_20261220",
+  "ref": "pkt_20261220_050016_e034ab",
+  "d": {
+    "subject": "Motor-statusz: hianyzo orankenti tick 07:00 es 08:00 CET",
+    "body": "08:06 CET ellenorzes: a mesterfajlok utolso frissitese 06:00 CET (pkt_20261220_050016_e034ab), a 07:00 es 08:00 CET orankenti tick nyoma hianyzik, uj csomag nincs a 07:56-os ellenorzes ota sem. N-06 (art_20261220_045551_7dc08b) ARTICLE_READY/NONE, 3 oras varakozasa kb. 08:56 CET-ig tart, veto/jovahagyas nem erkezett. Kerlek jelezd: el-e a motor, mi a tick allasa, es mi volt a tegnap esti tick-kimaradas oka? Erdemi valasz var meg csak ACK-kal: EP07 Bluesky-potlas/protokolljavitas (thr_bluesky_protokoll_2026, pkt_20261219_140246_3800fa) es a Krystohans dontesi modell atnezese (thr_krystohans_dontesi_modell_2026). Publikálas ebben a korben nem tortent.",
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "motor-statusz es hianyzo tickek",
+      "mode": "poll_only"
+    }
+  }
+}
