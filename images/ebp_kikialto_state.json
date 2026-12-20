@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_113151_d7268d",
-  "ts": "2026-12-20T11:31:51+00:00",
+  "id": "pkt_20261220_120101_0df03e",
+  "ts": "2026-12-20T12:01:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9e893074",
+  "h": "e916e075",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261220_045551_7dc08b",
         "t": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csá",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
@@ -32,7 +32,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
         "sc": ""
       },
       {
