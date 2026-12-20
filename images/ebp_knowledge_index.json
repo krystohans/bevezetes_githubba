@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_120800_95eec0",
-  "ts": "2026-12-20T12:08:00+00:00",
+  "id": "pkt_20261220_123150_0f98e9",
+  "ts": "2026-12-20T12:31:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3d2c7454",
+  "h": "be9fdaff",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T12:08:00+00:00",
+    "updated_at": "2026-12-20T12:31:50+00:00",
     "series_count": 1,
-    "article_count": 33,
+    "article_count": 34,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó nem késlekedett tovább. Bármi is tör rájuk, nem akart olyan felkészületlen lenni, mint a nagyapja volt egykoron. A fedélköz felé vette az irányt, de mielőtt elérhette volna a lejárót, egy kéz fogta vissza a vállánál.\n\n---\n\n[teakonyv.docx]\nA harcos menedéke nayannak, követőnekElsőként felméri a leselkedő veszélytA baj kiteljesedése előtt választ adStratégiáját a Ram ereje hatja átRhonogul bölcsessége irányítja kardjátÖnzetlenül kínálja életét a harcbanÍgy halálával sem marad alul."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztónak kellett pár másodperc, mire leesett neki, hogy nem egy segítőkész, mesebeli szörnyről van szó, hanem a nagy léghajók egyik kötelező tartozékáról, ami a tengerjáró hajók mentőcsónakjához hasonlóan azt a célt szolgálja, hogy menekülést biztosítson, ha nagy a baj. És persze felderítésre is lehet használni. Sokatmondó pillantást vetett Alex bácsira, aki inkább elkapta a tekintetét, és újra a távcsővel kezdte vizsgálni az eget. Eddig heteken át azt bizonygatta neki, hogy ha a Délibáb is volt, ami megtámadta a Cherubiont, a fiatal Robert akkor is talpig becsületes üzletember, aki biztosan nem küldene verőembereket egy köztiszteletben álló öregúrra."
       }
     },
     "series": {
@@ -270,7 +270,7 @@
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261215_020121_8403c0",
@@ -347,6 +347,18 @@
       }
     },
     "hypertext_graph": {
+      "H-10": {
+        "art_id": "art_20261220_123102_bec831",
+        "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-09"
+        ]
+      },
       "N-06": {
         "art_id": "art_20261220_045551_7dc08b",
         "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
@@ -530,7 +542,7 @@
       "K-09": {
         "art_id": "art_20261214_220134_569b3a",
         "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1074,6 +1086,73 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261220_123102_bec831",
+        "ref_code": "H-10",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
+        "lead": "Amikor a leghosszabb éjszaka rátelepszik a Betűk Tengerére, Rosmarg kikötőitől a Katarakbis Medence szentélyeiig különös fények gyúlnak ki. Abrigóban az ünnep nem rohanás, hanem közös révülés az ősi történetek ölelésében",
+        "status": "ARTICLE_READY",
+        "tid": "thr_abrigo_unnepek_2026",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "abrigo",
+          "ebookpirates",
+          "krystohans",
+          "olvasas_unnepe"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-09"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-20T12:31:02+00:00"
+      },
       {
         "id": "art_20261220_045551_7dc08b",
         "ref_code": "N-06",
@@ -2130,7 +2209,7 @@
         "priority": 3,
         "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
         "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtön kiderült, hol kezdődik az igazi kaland.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep09",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
