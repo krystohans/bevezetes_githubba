@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_120104_928e5d",
-  "ts": "2026-12-20T12:01:04+00:00",
+  "id": "pkt_20261220_120758_e74057",
+  "ts": "2026-12-20T12:07:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e32e2dc8",
+  "h": "42e29680",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T12:01:04+00:00",
+    "updated_at": "2026-12-20T12:07:58+00:00",
     "series_count": 1,
     "article_count": 33,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát.\n\n---\n\n[Olmudreg_hu.docx]\nGondolta, jól hangzik majd a jelentésében, ha majd megemlíti, hogy a várakozásokkal ellentétben a tüzet is ismerik. Így még akár fémmegmunkálásra is jók lehetnek majd.  Persze ez már nem az ő gondja lesz! Valószínű, hogy a jelentése után egyenes útja nyílik a seregbe. Addig is azt tervezte, hogy alárendeltjei körében növeli a népszerűségét. Először is megszünteti a kötelező járőrszolgálatot az elfnyáj felé. Úgyis szinte büntetésszámba ment oda küldeni valakit arra a hideg, kietlen tájra, ahol még enni sem lehet.\n\n---\n\n[egi_haboru.docx]\nJoe az ablakon kinézve látta, hogy már a Parlament utcán száguldanak az országházat rejtő zöld, füvesített tetejű domb felé. Óriási sértés volt akár csak rálépni a golfpálya kinézetű gyepre, de most nem látszott más megoldás. Alistair Crawford, a Dobkins befolyása alatt álló belbiztonsági főnök bizonyára minden mozdítható emberével azon van, hogy ők ne jussanak élve a törvényhozás elé."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nBölcs vezető a természetben hagyja népétA követők fejlődése így folyamatosA nép fejlődését kizsarolni nem lehetÍgy a bölcs vezér tanítókat támogatLehetőséget ad nayanoknak, nem kényszertA természet törvényei szerint kormányozNem bíz nayanokra ítélkezést.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ncsapzott hullámokban verdeste vállát, szénfekete szemei, vékony szemöldöke felett tetovált kosfej hirdette, hogy Ranagol felszentelt szolgája. Szájáig lógó orra alatt vékonyra borotvált bajuszt viselt, ami apró szájával igazán gonoszdi  beny\n\n---\n\n[egi_haboru.docx]\n– Nem érdekel. Inkább nézzenek hülyének, mint hogy felismerjenek – zárta rövidre a kérdést Siobhan, majd Joe hóna alá karolva segített kievickélni neki a kocsiból. Utána sem engedte el, hanem a szédelgő fiút a karjánál fogva vezette tovább. – Vigyázz, itt a mozgólépcső!"
       }
     },
     "series": {
