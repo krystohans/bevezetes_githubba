@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_123150_0f98e9",
-  "ts": "2026-12-20T12:31:50+00:00",
+  "id": "pkt_20261220_130040_2e5aa7",
+  "ts": "2026-12-20T13:00:40+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "be9fdaff",
+  "h": "76145ed7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T12:31:50+00:00",
+    "updated_at": "2026-12-20T13:00:39+00:00",
     "series_count": 1,
     "article_count": 34,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztónak kellett pár másodperc, mire leesett neki, hogy nem egy segítőkész, mesebeli szörnyről van szó, hanem a nagy léghajók egyik kötelező tartozékáról, ami a tengerjáró hajók mentőcsónakjához hasonlóan azt a célt szolgálja, hogy menekülést biztosítson, ha nagy a baj. És persze felderítésre is lehet használni. Sokatmondó pillantást vetett Alex bácsira, aki inkább elkapta a tekintetét, és újra a távcsővel kezdte vizsgálni az eget. Eddig heteken át azt bizonygatta neki, hogy ha a Délibáb is volt, ami megtámadta a Cherubiont, a fiatal Robert akkor is talpig becsületes üzletember, aki biztosan nem küldene verőembereket egy köztiszteletben álló öregúrra."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– De én azt hallottam, hogy ezek farkasokkal élnek együtt, és azokkal vadásznak! Te nem azok közül hajtottál el egy nyájnyit?\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nTávoztukkal a folyosó ismét kiürült. A felbolydult kastély hamar visszatért a mindennapok rendjéhez, és senki sem kockáztatta, hogy jelenlétével alkalmatlankodjon a kiemelkedettek körül. Immáron ismét csak az ajtónállók szobroztak a posztjukon, és egy-egy\n\n---\n\n[teakonyv.docx]\nKiemelkedésünk lépcsőfokai kínokAddig kín a kín, amíg fejlődünk általaElhagyott kínjaink erényeinkké válnakEzért bízhatunk csakis az erényeinkbenEzért bízhatunk vezetést erényesekreCsak így juthatunk Rhonogul bölcsességébeMinden más nayanok útvesztője."
       }
     },
     "series": {
