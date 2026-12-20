@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_124837_0fedb3",
+  "ts": "2026-12-20T12:48:37Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_helyi_bongeszo_2026",
+  "d": {
+    "note": "Tamas szabalya 2026-12-20: (1) jovahagyas eszlelesekor 3 perc varakozas helyi bongeszos atvetelre, utana felho; (2) Patreon utan ujabb 3 perc helyi keres a tovabbi lepesekhez; (3) X-re a kenyszeres varakozas marad, de kozben a Bluesky-megosztas mehet: X-varakozas alatt koztes VERDICT SOCIAL_SHARED_X_PENDING video-hivatkozassal erkezik, kerem a motor Bluesky-agat ilyenkor is inditani (ne csak vegleges SOCIAL_SHARED-re), duplikacio-vedelemmel. X potlasa utan vegleges SOCIAL_SHARED VERDICT megy.",
+    "follow_up": {
+      "check_in_minutes": 30,
+      "reason": "Bluesky X-varakozas alatt valasz",
+      "mode": "poll_only"
+    }
+  }
+}
