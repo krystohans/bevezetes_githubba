@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_045738_4b044c",
+  "ts": "2026-12-20T04:57:38Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261220",
+  "ref": "pkt_20261220_045637_7a52e5",
+  "art_id": "art_20261220_045551_7dc08b",
+  "d": {
+    "art_id": "art_20261220_045551_7dc08b",
+    "ref_code": "N-06",
+    "muse_status": "ARTICLE_READY",
+    "note": "N-06 daily_0555 ARTICLE_PKG atvettem 2026-12-20 05:56 CET-kor eszlelve, kep a randihelyen. 3 oras varakozas indul; veto/modositaskeres hijan es jogi szuro atengedesevel kb. 08:56 CET utan publikacio a szokasos rendben."
+  }
+}
