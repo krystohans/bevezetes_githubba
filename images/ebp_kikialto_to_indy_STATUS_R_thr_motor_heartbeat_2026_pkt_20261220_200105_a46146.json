@@ -1,0 +1,165 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_200105_a46146",
+  "ts": "2026-12-20T20:01:05+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_motor_heartbeat_2026",
+  "ref": "pkt_20261220_192758_f47052",
+  "h": "441be1d5",
+  "d": {
+    "auto_pub": false,
+    "tt_handle": "krystohans",
+    "social_pfs": [
+      "fb_page",
+      "bluesky"
+    ],
+    "cnt": 8,
+    "arts": [
+      {
+        "id": "art_20261220_123102_bec831",
+        "t": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillag",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261220_045551_7dc08b",
+        "t": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csá",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
+        "sc": ""
+      },
+      {
+        "id": "art_20261219_200055_02d6fe",
+        "t": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261219_045549_558e0b",
+        "t": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűni",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+        "sc": ""
+      },
+      {
+        "id": "art_20261219_010044_167737",
+        "t": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társas",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261218_045548_c6dd78",
+        "t": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a ",
+        "st": "SOCIAL_SHARED",
+        "dec": "NONE",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+        "sc": ""
+      },
+      {
+        "id": "art_20261218_000110_09a619",
+        "t": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261217_150049_7619d2",
+        "t": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Koz",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      }
+    ],
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-20T20:06:06Z",
+      "mode": "poll_only"
+    }
+  }
+}
