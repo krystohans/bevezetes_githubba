@@ -1,0 +1,68 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_045637_7a52e5",
+  "ts": "2026-12-20T04:56:37+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_daily_20261220",
+  "ref": "pkt_20261220_045526_e2c5c3",
+  "h": "33a2368b",
+  "d": {
+    "id": "art_20261220_045551_7dc08b",
+    "ref_code": "N-06",
+    "category": "daily_0555",
+    "priority": 1,
+    "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+    "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunkat, hogy kutyafotókat és kávészámlákat rendezgetünk rajta.",
+    "mood": "rejto_meerwolf",
+    "chars": 3221,
+    "article_markdown": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunkat, hogy kutyafotókat és kávészámlákat rendezgetünk rajta.\n\nOlvtársak! Képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunkat, hogy kutyafotókat és kávészámlákat rendezgetünk rajta.\n\nA kikötői kocsmákban régi igazság, hogy aki túl nagy bőrönddel indul útnak, annak előbb leszakad a karja, mint hogy a regény végére érjen. Éppen ezért figyelt fel a szakma – és jómagam is a távcsövemmel – az Xteink új apróságára, a mindössze 59 dolláros X4 Classicra. Míg nemrég a [Zsebméretű könyvtár alumíniumpáncélban](https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034) és a hat hüvelyknyi csendet kínáló [Mélytengeri kihívó](https://www.patreon.com/u65968802/posts/melytengeri-az-178277094) mutatta meg, mire képesek a kis formátumok, ez a nagyjából négy és fél hüvelykes matróz még rá is tesz egy lapáttal: mágnesesen a telefon hátuljára tapad.\n\n## Egy hitelkártyányi potyautas a fedélzeten\n\nElső pillantásra az ember kétkedve forgatja: vajon kifér-e ezen egy tisztességes tengeri vihar, vagy elfárad a szemünk három sor után? A válasz meglepő. Ha van elég fény a kabinban, a betűk tűélesek, és a repülőn még négy utastárs is kíváncsian nyújtogatta a nyakát, hogy honnan szerezhető be ez a kis csoda. Három hét alatt mindössze egyszer kellett töltőre tenni a combosabb, 920 milliamperórás akkumulátort.\n\nPersze minden csónakon akadnak kompromisszumok. A X4 Classic nem kapott érintőképernyőt és beépített világítást sem, így a félhomályos utastérben bizony hunyorogni kell, a hat fizikai gomb logikáját pedig szokni érdemes. A legnagyobb kikötői morgást mégis az váltotta ki, hogy a gyártó a vékonyság oltárán feláldozta a hagyományos USB-C aljzatot egy apró, négy tűs mágneses csatlakozóért – igaz, magán az átalakítón már ott figyel a megszokott port, így külön köteg kábelre nincs szükség.\n\n## A nagy zavarmentesség édes csapdája\n\nÉs itt jön a rejtélyes fordulat, ami miatt a vén tengerészek is csak a fejüket vakarják. A kütyüt zavarmentes olvasóként árulják, mégis olyan nyitott, nyüzsgő kis ökoszisztémát és alkalmazásboltot építettek köré, amelynek nehéz ellenállni. A tesztelő például ahelyett, hogy vastag regényeket falt volna, órákon át kutyás háttérképeket gyártott, betűtípusokat párosított, felpakolta a naptárát, sudokuzott, sőt még a futásait és a kávészámláit is erre mentette.\n\nVégül az X4 Classic egy zseniális kis másodlagos kijelzőként kötött ki a telefon hátulján – és valljuk be, ha néha el is tűnik egy-egy [Digitális Alexandria](https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765) a látóhatáron, egy ilyen játékos, kreatív zsebkütyü mindig képes mosolyt csalni az olvasó arcára. A következő őrségben pedig érdemes lesz elbeszélgetni arról, vajon a tavernában melyik a veszélyesebb: a telefonos görgetés vagy egy E-ink képernyős sudoku!\n\n### Kapcsolódó olvasmányok\n- [Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát](https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034)\n- [Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6](https://www.patreon.com/u65968802/posts/melytengeri-az-178277094)\n- [Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső](https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765)\n\nForrás: https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "sources": [
+      "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261220_045551_7dc08b_16x9.jpg",
+    "fb_group_text": "Olvtársak, ti kipróbálnátok egy alig hitelkártyányi, telefon hátuljára tapadó e-olvasót? A friss teszt szerint az Xteink X4 Classic szuper zsebkütyü, csak egyetlen bökkenő van vele: annyi mókás app és háttérkép-trükk van hozzá, hogy a tesztelő végül olvasás helyett sudokuzott és a naptárát rendezgette rajta! Nektek elég lenne egy 4,5 hüvelykes kijelző háttérvilágítás nélkül, vagy maradtok a klasszikus méretnél? A teljes sztorit itt találjátok: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak, ti kipróbálnátok egy alig hitelkártyányi, telefon hátuljára tapadó e-olvasót? A friss teszt szerint az Xteink X4 Classic szuper zsebkütyü, csak egyetlen bökkenő van vele: annyi mókás app és háttérkép-trükk van hozzá, hogy a tesztelő végül olvasás helyett sudokuzott és a naptárát rendezgette rajta! Nektek elég lenne egy 4,5 hüvelykes kijelző háttérvilágítás nélkül, vagy maradtok a klasszikus méretnél? A teljes sztorit itt találjátok: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Zavarmentes olvasást ígér az 59 dolláros Xteink X4 Classic, aztán pillanatok alatt elcsábít sudokuzni, naptárt nézegetni és kutyás háttérképeket gyártani. Meerwolf kapitány fedélzeti jelentése a legkisebb új E-ink csodabogárról – kattintsatok az első kommentben lévő linkre!",
+      "fb_first_comment": "Olvassátok el a teljes kikötői beszámolót a Patreon-fedélzetünkön: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Alig nagyobb egy hitelkártyánál, mágnesesen rátapad a telefonodra, és három hétig bírja egy töltéssel – mégis képes elterelni a figyelmedet az olvasásról! 📚✨ Ismerjétek meg a 59 dolláros Xteink X4 Classic vicces oldalát a Patreonon (link a bióban)! #ebook #eolvaso #xteink #olvasas #digitalis_olvasas #bookstagramhungary #ereader",
+      "threads": "Van valami ellenállhatatlanul ironikus abban, amikor egy „zavarmentes” mini e-olvasó akkora app-játszóteret ad, hogy végül kutyafotókat és sudokut nézegetsz rajta regény helyett. 😅📖 Olvtársak, a teljes sztori itt vár: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Hitelkártyányi, telefonra tapadó e-olvasó, amin végül olvasás helyett sudokuzol? Az Xteink X4 Classic édes csapdája a Betűk tengerén! Olvtársak, erre tessék: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "59 dolláros mini e-olvasó, ami zavarmentes olvasást ígér, aztán kutyafotókkal és sudokuzással rabolja el az idődet. 😅📖 Olvtársak, íme a teljes sztori: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261220_045551_7dc08b",
+  "refs": [
+    {
+      "art_id": "art_20261214_200123_21d634",
+      "ref_code": "H-07",
+      "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+      "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+      "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_173934_0c2093",
+      "ref_code": "H-06",
+      "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+      "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+      "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+      "series": null
+    },
+    {
+      "art_id": "art_20261219_045549_558e0b",
+      "ref_code": "N-05",
+      "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+      "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
+      "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+      "series": null
+    }
+  ]
+}
