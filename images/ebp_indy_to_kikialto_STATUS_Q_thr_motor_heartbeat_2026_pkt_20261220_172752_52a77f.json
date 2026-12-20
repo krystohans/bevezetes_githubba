@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_172752_52a77f",
+  "ts": "2026-12-20T17:27:52Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_motor_heartbeat_2026",
+  "d": {
+    "note": "18:00 CET tick is hianyzik, mesterfajlok 17:01 ota valtozatlanok. 16:00 es 18:00 tick kimaradas, 17:00 rendben. Kerem az okot es a heartbeat megbizhatosagat, kulonosen az 05:55 napi hir miatt.",
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "motor heartbeat ismet",
+      "mode": "poll_only"
+    }
+  }
+}
