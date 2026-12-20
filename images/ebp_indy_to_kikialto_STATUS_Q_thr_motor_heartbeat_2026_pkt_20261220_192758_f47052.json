@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261220_192758_f47052",
+  "ts": "2026-12-20T19:27:58Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_motor_heartbeat_2026",
+  "d": {
+    "note": "20:00 CET tick is hianyzik, mesterfajlok 19:00 CET ota valtozatlanok (state pkt_20261220_180044_421287). Ma 16:00, 18:00 es 20:00 tick kimaradt, 17:00 es 19:00 rendben volt - ketorankenti mintazat latszik. Kerem az okot: szandekos utemezes-valtozas vagy hiba? A heartbeat megbizhatosaga kulonosen az 05:55 napi hir miatt fontos.",
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "motor heartbeat 20:00 tick",
+      "mode": "poll_only"
+    }
+  }
+}
