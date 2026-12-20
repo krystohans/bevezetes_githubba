@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_200113_5d83f6",
-  "ts": "2026-12-20T20:01:13+00:00",
+  "id": "pkt_20261220_220034_84be5a",
+  "ts": "2026-12-20T22:00:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7dd9d3df",
+  "h": "6b44e9ad",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T20:01:13+00:00",
+    "updated_at": "2026-12-20T22:00:34+00:00",
     "series_count": 1,
     "article_count": 34,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul létezői mind elmúlnak egyszerNayan vágyja csak az örök testi létezéstRam erejével az elmúlás egy tanításKözelebb vezet az őserő forrásáhozOlyan, mint úton járónak az elágazásKövetőknek a szabadság tapasztalásaFölös terheiktől szabadulnak.\n\n---\n\n[Alomba ebredve(munka).docx]\nKart karba öltve indultak sétára. Anne úgy érezte, mintha valami protokoll kísérő lenne egy nagyszabású politikai rendezvényen. Még véletlenül sem tudott felengedni, agyába szüntelenül hullottak a megjegyzendő apróságok. Idegenvezetője folyamatosan beszélt. Megmutatta az épület arab stílusjegyeit, a modern elrendezésű, csupaüveg termeket, beavatta a lift használatának titkaiba. Nem volt könnyű eligazodni az arab feliratozású gombok között. Külön felhívta a figyelmét a biztonsági rendszerre, a diszkréten elhelyezett kamerákból is megmutatott néhányat.\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nVégcélunk a legmagasabb szintű létezésRam áramlása erre sodorja világunkEgyütt úszni a Ram erejével áldásosKínokat szül magának, ki ellene feszülKinek szemét rányitod eme igazságraTeljes valóságában követővé válikEzért kötelesség tanítanod!\n\n---\n\n[Alomba ebredve(munka).docx]\n– Így frissen még a benzin is leszedi. De van nekem a műhelyben más is. Nem autószerelő vagyok amúgy sem, hanem karosszériás, ha mást nem, kivágom, aztán hegesztek a helyére egy kis rozsdamentes acéllemezt. Na, ahhoz mit szólna? Reggelre egy golyóálló furgonnal mehet tovább."
       }
     },
     "series": {
