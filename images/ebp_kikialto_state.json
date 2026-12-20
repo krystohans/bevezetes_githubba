@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261219_230057_7498d7",
-  "ts": "2026-12-19T23:00:57+00:00",
+  "id": "pkt_20261220_045639_599df2",
+  "ts": "2026-12-20T04:56:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "52ddfcff",
+  "h": "9e893074",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261220_045551_7dc08b",
+        "t": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csá",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261219_200055_02d6fe",
         "t": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/tunderek-ellen-178590261",
-        "sc": ""
-      },
-      {
-        "id": "art_20261216_030129_619f44",
-        "t": "Szürke matróz vagy alumínium admirális? A 2026-os Kindle Paperwhite re",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
         "sc": ""
       }
     ]
