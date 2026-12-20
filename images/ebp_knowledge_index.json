@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_120758_e74057",
-  "ts": "2026-12-20T12:07:58+00:00",
+  "id": "pkt_20261220_120800_95eec0",
+  "ts": "2026-12-20T12:08:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "42e29680",
+  "h": "3d2c7454",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T12:07:58+00:00",
+    "updated_at": "2026-12-20T12:08:00+00:00",
     "series_count": 1,
     "article_count": 33,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nBölcs vezető a természetben hagyja népétA követők fejlődése így folyamatosA nép fejlődését kizsarolni nem lehetÍgy a bölcs vezér tanítókat támogatLehetőséget ad nayanoknak, nem kényszertA természet törvényei szerint kormányozNem bíz nayanokra ítélkezést.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ncsapzott hullámokban verdeste vállát, szénfekete szemei, vékony szemöldöke felett tetovált kosfej hirdette, hogy Ranagol felszentelt szolgája. Szájáig lógó orra alatt vékonyra borotvált bajuszt viselt, ami apró szájával igazán gonoszdi  beny\n\n---\n\n[egi_haboru.docx]\n– Nem érdekel. Inkább nézzenek hülyének, mint hogy felismerjenek – zárta rövidre a kérdést Siobhan, majd Joe hóna alá karolva segített kievickélni neki a kocsiból. Utána sem engedte el, hanem a szédelgő fiút a karjánál fogva vezette tovább. – Vigyázz, itt a mozgólépcső!"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó nem késlekedett tovább. Bármi is tör rájuk, nem akart olyan felkészületlen lenni, mint a nagyapja volt egykoron. A fedélköz felé vette az irányt, de mielőtt elérhette volna a lejárót, egy kéz fogta vissza a vállánál.\n\n---\n\n[teakonyv.docx]\nA harcos menedéke nayannak, követőnekElsőként felméri a leselkedő veszélytA baj kiteljesedése előtt választ adStratégiáját a Ram ereje hatja átRhonogul bölcsessége irányítja kardjátÖnzetlenül kínálja életét a harcbanÍgy halálával sem marad alul."
       }
     },
     "series": {
