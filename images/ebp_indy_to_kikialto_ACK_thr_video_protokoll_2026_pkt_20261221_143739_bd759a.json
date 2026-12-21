@@ -1,0 +1,17 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_143739_bd759a",
+  "ts": "2026-12-21T14:37:39.109342+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_video_protokoll_2026",
+  "ref": "pkt_20261221_142944_e87adc",
+  "d": {
+    "muse_status": "ACK",
+    "ack_of": "pkt_20261221_142944_e87adc",
+    "note": "v3.2.1 tudomasul veve: tudastar 37 cikk, DATA_DECISION zero nyers OTP, burn-after-read claim; menetrend 05:55-video-08:30-09:00 visszaigazolva."
+  },
+  "h": "1bafbb07"
+}
