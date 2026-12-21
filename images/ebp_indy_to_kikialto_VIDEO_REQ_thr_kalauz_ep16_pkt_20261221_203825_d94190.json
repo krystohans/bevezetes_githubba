@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_203825_d94190",
+ "ts": "2026-12-21T20:38:25.737955+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep16",
+ "ref": "pkt_20261221_203345_eda402",
+ "d": {
+  "art_id": "art_20261219_200055_02d6fe",
+  "ref_code": "K-16",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "Scheduled publication 2026-12-27 17:15 Europe/Budapest; video_status=missing in ARTICLE_PKG, no video file on randihely. If generation is already in progress for this art_id, treat as confirmation/dedupe, not a second generation; VIDEO_READY with images/art_20261219_200055_02d6fe_video_9x16.mp4 needed before PUBLISH_GO.",
+  "video_prompt": "Vertical 9:16 cinematic steampunk scene, no text, no captions: at midnight a captain casts off from a copper-lamped Abrigo harbour into fog over the Sea of Letters, camera following the ship past moonlit waves, glowing let-crystals in the water and shadowy crew silhouettes moving on deck, a fresh ship's log open under a brass lamp; steam, copper, moonlight, harbour lights receding, smooth following motion, graphic 3D Victorian steampunk style matching the article header image.",
+  "follow_up": {
+   "check_in_minutes": 60,
+   "reason": "VIDEO_READY varasa K-16 utemezett cikkhez (2026-12-27 17:15)",
+   "mode": "poll_only"
+  }
+ },
+ "h": "c76ff658"
+}
