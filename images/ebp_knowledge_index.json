@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_220233_e94a88",
-  "ts": "2026-12-21T22:02:33+00:00",
+  "id": "pkt_20261221_220239_24ff9b",
+  "ts": "2026-12-21T22:02:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0d430a77",
+  "h": "1484c96d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T22:02:33+00:00",
+    "updated_at": "2026-12-21T22:02:39+00:00",
     "series_count": 1,
     "article_count": 49,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nEbből az erősítőből – mutatott az edénybe  – minden férfiharcos egy kortyot ihat naponta. Az ivartalanított harcosnők akár kettőt is. Van valaki, akinek megtaníthatom az ital készítését? Ért itt még valaki annyira a szerekhez?\n\n---\n\n[Alomba ebredve(munka).docx]\n– Még a lányodért sem hagysz fel ezzel a misztikázással? Jaj, Chris! Olyan nevetséges, ahogy egyik sarlatántól a másik kóklerig, szemfényvesztőktől balekpásztorokig szaladgálsz! Meg veszed azt a sok szemétrevaló...\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Az a minta az oldalán – mutatta Krisztó – egy kódolt jel. Az automaták előtt így írták le a térbeli helyek pontos navigációs adatait. Már nem tananyag az iskolákban, épp csak megemlítik, de nagyapa megtanított rá. Igaz, ez valami bonyolultabb. Kelleni fog egy régi kódleíró jegyzet, hogy vissza tudjam fejteni."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\n, így próbálván tornáztatni megerőltetett lábait, közben kémlelte az egyre sötétedő tájat, hogy hol tudná méltóképpen fogadni üldözőit.\n\n---\n\n[egi_haboru.docx]\n– Ú, arról el is feledkeztem! Akkor mindenképpen le kell mennünk a folyóhoz. Ilyen mocskosan még egy rabszállítóba se szállhatok be."
       }
     },
     "series": {
