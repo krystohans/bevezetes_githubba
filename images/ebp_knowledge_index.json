@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_205919_af1bb5",
-  "ts": "2026-12-21T20:59:19+00:00",
+  "id": "pkt_20261221_205928_29c984",
+  "ts": "2026-12-21T20:59:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fdc8ffa2",
+  "h": "f9ff237c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:59:19+00:00",
+    "updated_at": "2026-12-21T20:59:28+00:00",
     "series_count": 1,
     "article_count": 45,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nnám, hogy inkább foglalkozzunk azokkal a dolgokkal, amik hatalmunkban állnak. – Laza mozdulattal  az ajtó mellett ácsorgó őrparancsnok felé intett. – A kránvérű tudja már, miféle dicsőség vár rá?\n\n---\n\n[feltoltesek1.docx]\n- Itt nincs semmilyen kisérleti eszköz! - az orvosprogramozó úgy meredt az aggódó üzletvezetőre, mintha a puszta akaratával szeretné átprogramoznia a fejében futkározó biobitek útvonalait. - Ha csak el nem baszod itt nekem, semmiféle tüntetés nem lesz a bolt előtt. Egyszerű baleset történt, váratlan szívroham, vagy mi. Majd küldünk hivatalos jelentést. Okés?!"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA jelentését rendben letette az asszisztens konzolnál, bőven tarkítva a szöveget az ide vágó latin szakkifejezésekkel. Kis gonoszdi játéka volt ez: olyan sűrűn tarkította a jelentéseit a terminuszokkal, hogy néha már látható megtorpanásra késztette az aszisztáló programot, amíg elválasztotta az orvosi latint a programozási nyelv szavaitól, megfelelően burkolva azokat, nehogy zavart okozzanak a feldolgozásuk során más programoknál. Péter szerint veszélyes dolog volt a latint választani a trinális programozás alapjául, de hát ugye az angolt még rosszabb lett volna, a kínai meg túl bonyolult ehhez."
       }
     },
     "series": {
