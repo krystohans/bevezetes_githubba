@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_233843_32487b",
-  "ts": "2026-12-21T23:38:43+00:00",
+  "id": "pkt_20261221_235139_fbb271",
+  "ts": "2026-12-21T23:51:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "928472ec",
+  "h": "98807a33",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T23:38:43+00:00",
+    "updated_at": "2026-12-21T23:51:39+00:00",
     "series_count": 1,
-    "article_count": 53,
+    "article_count": 54,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKiáltására többen is felbukkantak. Fentről az öreg kapitány dübörgött le, de a fedélközből és a gépházból is bukkantak fel matróztársak.\n\n---\n\n[egi_haboru.docx]\n– Ja, Billy bácsi már nem bírja a bulizást? –  heccelte Joe a sofőrt, de azért érezte, hogy tényleg komoly hiba volt a tegnap este. Végzetes hiba. Joe csontjaiban szétáradt a rettegés. Hirtelen már nem csak úgy gondolta, hanem tudta: ez egy rossz álom. A busz éles rándulással kitért oldalra. – Hé! Csúszik az út?\n\n---\n\n[Olmudreg_hu.docx]\n– Csodálkozom rajtatok – jegyezte meg a fehér ruhás. – A társaitok nem kérdezősködtek ennyit. Úgy hiszem, azóta már rég át is jutottak."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nTermészetesen itt nem szabad figyelmen kívül hagyni azt sem, hogy a legtöbb gorviki csakis a „nemes” őseit ismeri el, így szinte lehetetlen felmérni, milyen mértékű volt a keveredés a meghódított  dzsad törzsekkel. Azok a családok, akik még felismerhetően\n\n---\n\n[egi_haboru.docx]\n– Csssst! Ugye nem akarod felébreszteni a rendőrbácsikat odakint? Tudod, egy éjszakás nővér tud csendben maradni, ha akar."
       }
     },
     "series": {
@@ -481,12 +481,34 @@
             "subtopic": "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_235047_f39f67",
+            "ref_code": "K-31",
+            "ep": 31,
+            "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
+            "chapter_id": "hajomuhely_hajoepites",
+            "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 31
+        "next_ep": 32
       }
     },
     "hypertext_graph": {
+      "K-31": {
+        "art_id": "art_20261221_235047_f39f67",
+        "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-30"
+        ]
+      },
       "K-30": {
         "art_id": "art_20261221_233106_96bd7d",
         "title": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mester hajóműhelyébe",
@@ -1291,9 +1313,10 @@
           "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)"
         ],
         "covered_articles": [
+          "art_20261221_235047_f39f67",
           "art_20261221_233106_96bd7d"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 8,
@@ -1522,6 +1545,90 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_235047_f39f67",
+        "ref_code": "K-31",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
+        "lead": "Amikor a könyvhártyák ködös vadászatáról megviselt bordákkal tér vissza a hajónk, a kikötő mélyén egy fűrészpor-szagú menedék vár. Holckopf mester műhelyében nemcsak a törött palánkok forrnak össze újra, hanem új utazáso",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep31",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 31,
+          "chapter_id": "hajomuhely_hajoepites",
+          "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
+          "prev_art_id": "art_20261221_233106_96bd7d",
+          "prev_ref_code": "K-30",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "hajomuhely_hajoepites",
+        "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "tortenetmeseles",
+          "fantasztikum",
+          "jatek"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-30"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T23:50:47+00:00"
+      },
       {
         "id": "art_20261221_233106_96bd7d",
         "ref_code": "K-30",
