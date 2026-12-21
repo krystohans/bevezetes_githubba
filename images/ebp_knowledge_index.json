@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_204941_6a59a8",
-  "ts": "2026-12-21T20:49:41+00:00",
+  "id": "pkt_20261221_205015_5745e1",
+  "ts": "2026-12-21T20:50:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "98d94f06",
+  "h": "2901b07e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:49:41+00:00",
+    "updated_at": "2026-12-21T20:50:15+00:00",
     "series_count": 1,
     "article_count": 45,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nJoe fancsali képpel fogadta osztálytársai erőltetetten előadott jó kívánságait, az osztályfőnök váll-lapogatását, amik után ugyanolyan szégyenlős csoszogással távoztak, mint ahogy jöttek.\n\n---\n\n[Alomba ebredve(munka).docx]\nA fiú még békésen aludt, arca sima volt és ránctalan, hosszú hajából egy kósza tincs a szája elé hullott és lélegzetének ritmusára emelkedett.\n\n---\n\n[teakonyv.docx]\nA kiemelkedés útja az erény magaMinden más silány, önpusztító vágykép csupánA degenerált ösztönökre hallgatni kínA természet törvényei mutatnak iránytAzt követve a kínok másokra maradnakAki nem képes követni, mind a rabszolgádSzolgálják kiemelkedésedet."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nNégyen voltak a szobában, két férfi, két nő. Hárman az egész falat betöltő képernyő előtt ültek, a negyedik állt, pálcával a kezében.\n\n---\n\n[Olmudreg_hu.docx]\n– Viepa újítását én is hasznosítom majd. Nagyon jó. Viszont még ki kell próbálni. Ez a soha vissza nem térő alkalom rá! – válaszolta.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki."
       }
     },
     "series": {
@@ -370,7 +370,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_200110_fd3a47",
@@ -450,7 +450,7 @@
       "K-19": {
         "art_id": "art_20261221_194110_004974",
         "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1610,7 +1610,7 @@
         "priority": 3,
         "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
         "lead": "Vajon mi történik, ha egy lelkes újonc először súrolja meg a Betűk tengerének egyik zátonyát? Nem kapitányi letolás, hanem vidám koccanás, jó társaság és ingyenes csónakjavítás.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep19",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
