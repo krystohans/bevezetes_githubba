@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_190203_d92191",
-  "ts": "2026-12-21T19:02:03+00:00",
+  "id": "pkt_20261221_190210_bc7c12",
+  "ts": "2026-12-21T19:02:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "62050c5c",
+  "h": "f1e80c6f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:02:03+00:00",
+    "updated_at": "2026-12-21T19:02:10+00:00",
     "series_count": 1,
     "article_count": 40,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nMióta   acorga nélkül maradt a falu, kénytelenek voltak maguk beszerezni a napi betevőt. Vadásztak, halásztak, kibővítették a házak mögötti kiskerteket, de a legtöbbet mégis a férfiak fosztogató hadjáratai hozták a konyhára. A környező falvakba indított ,,\n\n---\n\n[egi_haboru.docx]\nEkkor már egészen gyorsan haladt. Végül elért egy kényelmes, föld alatti üregig, amiben, mit a strandok óriáscsúszdáján, hirtelen még gyorsabb iramra lódult. Hamarosan úgy száguldott, mint egy gyorsvonat. Érezte is a benne ülő embereket, és immár tudta, hogy a száguldás élményét nekik köszönheti. Ők táplálják megunt, kiélt, elhagyott álmaikkal, hogy aztán majd újakat szerezzenek helyette…"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos ellenfele erejét veszi elElőbb harc nélküli győzelemre törekszikDe ha támad, csattan a lég mozdulatátólCélja onnantól az ellenség levágásaFegyvert, páncélt elkerülve puha húsba szúrSzükség szoríthatja csak hosszas küzdelemreKész cselt vetni a gyors győzelemért.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrákogás, szipogás, majd éles sercintés hangja rángatta vissza Krisztót a valóságba. Hatrafordulva látta, hogy Tenri, a fedélzetmesternek kinevezett, öreg szeszkazán jött előre. Szó nélkül az orrnyíláshoz lépett, és kényelmesen belevizelt a tengerbe. Utána vigyorogva fordult a fiú felé:"
       }
     },
     "series": {
