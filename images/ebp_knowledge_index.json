@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_143940_a2571f",
-  "ts": "2026-12-21T14:39:40+00:00",
+  "id": "pkt_20261221_144839_827d26",
+  "ts": "2026-12-21T14:48:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "75b1379c",
+  "h": "5f6a3508",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T14:39:40+00:00",
+    "updated_at": "2026-12-21T14:48:39+00:00",
     "series_count": 1,
-    "article_count": 37,
+    "article_count": 38,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nŐ azért újra kocogásba csapott fel. Olmud nyöszörgését elfojtva eredt utána. Nem hibáztatta a másikat, amiért fel sem merül benne, hogy az ő csodálatos futóképessége most igen csak visszafogott.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Nem fogom fegyvertelenül várni, hogy ez a valaki beérjen minket és gyújtóbombát dobjon ránk, vagy fentről kezdjen lövöldözni, vagy bármi!"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Vannak, csak elrejtettük őket. Azok is azt az utat járják, mint a Nagy Öregek. Ha szem előtt maradnának, akkor az egyszerű emberek csak a káros oldalukat látnák; azt, hogy ragadozók. Pedig az igazi ragadozók a Pusztítók. Az éhségükön nem tudnak úrrá lenni.\n\n---\n\n[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé."
       }
     },
     "series": {
@@ -360,7 +360,7 @@
       "H-11": {
         "art_id": "art_20261221_134110_e17e80",
         "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1191,13 +1191,68 @@
     ],
     "articles": [
       {
+        "id": "art_20261221_144108_d7ec42",
+        "ref_code": "H-12",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Tengerüveg-páncél és hívó lapozás: trónfosztás történt a 2026-os Kindle-ök mélytengerén",
+        "lead": "Hosszú évekig a szerényebb alapmodell ült a digitális olvasók trónján, ám 2026 őszén egy hűvös alumíniumba öltözött, tengerüveg-zöld ereklye átvette a kormánykereket. Nézzük meg közelebbről, mitől lett olyan csábító az ú",
+        "status": "USER_VETOED",
+        "tid": "thr_rss_the_best_kindles_of_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "kindle",
+          "konyv",
+          "digitalis_olvasas",
+          "olvasas",
+          "krystohans"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+            "series": null
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T14:41:08+00:00"
+      },
+      {
         "id": "art_20261221_134110_e17e80",
         "ref_code": "H-11",
         "category": "breaking_rss",
         "priority": 2,
         "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
         "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épülő fordítószolgáltatása, a Kindle Translate most újabb merés",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_kindle_translate_ama",
         "series": null,
         "chapter_id": "",
