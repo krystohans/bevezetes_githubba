@@ -1,0 +1,104 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_233145_dc7ce1",
+  "ts": "2026-12-21T23:31:45+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep30",
+  "ref": "",
+  "h": "282a5211",
+  "d": {
+    "id": "art_20261221_233106_96bd7d",
+    "ref_code": "K-30",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mester hajóműhelyébe",
+    "lead": "Kedves Olvtársak! Minden nagy tengeri vagy légi kaland egy gyanúsan szikrázó műhelyben kezdődik, ahol a kávé keserű, a fűrészpor viszont meglepően vendégszerető.",
+    "mood": "pratchett_krystohans",
+    "chars": 2195,
+    "article_markdown": "Kedves Olvtársak! Minden nagy tengeri vagy légi kaland egy gyanúsan szikrázó műhelyben kezdődik, ahol a kávé keserű, a fűrészpor viszont meglepően vendégszerető.\n\nEgy hajó nélküli kalóz a Kikötőben pontosan úgy fest, mint egy túlöltözött turista, aki gyanúsan sokat bámulja az árapályt. Az [Előző rész [K-29]](https://www.patreon.com/c/u65968802#ref=K-29) után benyitottunk oda, ahol az álmok deszkát és szegecseket kapnak: a **Holckopf és Fiai Hajóműhelybe**.\n\n### Ahol a szikra nem csak metafora\n\nRitka jó érzés, amikor egy történetben körbe is lehet sétálni. A műhely interaktív 3D tere pontosan ezt adja: nyugodtan közelebb léphetünk, bekukkanthatunk a sarkokba, és szemügyre vehetjük a hajótest minden ívét.\n\nA sarokban vidáman pattog a **szikrázó hegesztőtrafó** *(Holckopf mester szerint hangulatvilágítás; a tűzoltók véleménye ettől udvariasan eltér)*, mellette pedig az animált **Holckopf Mester** sürög-forog. Úgy bánik a csónakokkal, búvárhajókkal és léghajókkal, mint egy zsémbes, de szerethető zseni a szomszéd garázsban.\n\n### Egy fotel, meg egy kis propeller\n\nAz olvasók évszázadokig elvoltak egy könyvjelzővel. Mégis egészen más íze van a kikapcsolódásnak, amikor az eBookPirates világában [kézirathalászatra](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571) indulva nemcsak jó olvasmányokat, hanem jó társaságot és véget nem érő kalandokat is találunk — gumikacsa helyett igazi hajóval.\n\nHa pedig megvan a jármű, hamar felmerül a nagy kérdés: merre induljunk? Erről már meséltünk a [Tizenhat vidék egyetlen zsebben](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241) című írásunkban.\n\n### Egy pillantás a sarokba\n\nOtt áll szerényen a **Műhely Irányítópult** is — afféle csendes ügyintéző, aki a káosz közepén is tudja, hol a csavarkulcs. Hogy mit tart számon, azt hagyjuk meg egy későbbi sétára.\n\nLegközelebb közelebbről is megnézzük, mitől lesz egy csónakból igazi otthon a habokon. Addig is, Olvtársak, ugorjatok be Holckopf mesterhez — csak a szemöldökötökre vigyázzatok!\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-29]](https://www.patreon.com/c/u65968802#ref=K-29)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n- [Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate](https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536)\n\nForrás: eBookPirates saját témakép – Holckopf és Fiai Hajóműhely (a cikk illusztrációja).",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_233106_96bd7d_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 77,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Kedves Olvtársak! Minden nagy kaland egy szikrázó műhelyben kezdődik — ezúttal bekukkantottunk a Kikötőből nyíló Holckopf és Fiai Hajóműhelybe, ahol az interaktív 3D térben csónakok, búvárhajók és léghajók születnek egy elég sajátos humorú mester felügyelete alatt. Ti melyikkel indulnátok először könyvvadászatra: csónakkal a felszínen, búvárhajóval a mélyben vagy léghajóval a felhők fölött? A teljes cikk itt olvasható: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Minden nagy kaland egy szikrázó műhelyben kezdődik — ezúttal bekukkantottunk a Kikötőből nyíló Holckopf és Fiai Hajóműhelybe, ahol az interaktív 3D térben csónakok, búvárhajók és léghajók születnek egy elég sajátos humorú mester felügyelete alatt. Ti melyikkel indulnátok először könyvvadászatra: csónakkal a felszínen, búvárhajóval a mélyben vagy léghajóval a felhők fölött? A teljes cikk itt olvasható: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Szikrázó hegesztőtrafó, fűrészpor és egy animált öreg hajóács — megnyílt előttünk Holckopf és Fiai Hajóműhely ajtaja az eBookPirates Kikötőjében! Könnyed, ironikus séta egy olyan 3D világba, ahol az olvasás igazi kalanddal találkozik. A linket megtaláljátok az első kommentben!",
+      "fb_first_comment": "Olvtársak, itt ugorhattok be a hajóműhelybe — csak a szemöldökötökre vigyázzatok a trafó mellett: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Szikrázó hegesztőtrafó, fűrészpor és egy kicsit zsémbes, de szerethető mester — ez a Holckopf és Fiai Hajóműhely az eBookPirates Kikötőjében! ⚙️⛵\n\nEgy hely, ahol a történeteket nemcsak lapozni lehet, hanem körbe is sétálhatod őket 3D-ben, mielőtt csónakkal, búvárhajóval vagy léghajóval nekivágsz a következő kalandnak. Te melyiket választanád?\n\nA teljes cikket megtalálod a Patreon-oldalunkon (a link a bióban)! 📖\n\n#ebookpirates #ekonyv #olvasnijo #digitalisolvasas #fantasia #kaland #bookstagramhu",
+      "threads": "Belegondoltatok már, milyen lenne, ha a kedvenc olvasmányaitok előtt egy 3D hajóműhelyben is körülsétálhatnátok? A Holckopf és Fiai Hajóműhely pontosan ezt a jóindulatú káoszt adja — csónakkal, búvárhajóval és léghajóval. Részletek: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Szikrázó hegesztőtrafó, csónakok, léghajók és a zsémbes Holckopf mester — bekukkantottunk a Kikötő 3D hajóműhelyébe! Csak a szemöldökötökre vigyázzatok. https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Minden kaland egy szikrázó műhelyben indul: benéztünk Holckopf mester 3D hajóműhelyébe! Csónak, búvárhajó vagy léghajó jöhet? https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_233106_96bd7d",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 30,
+    "chapter_id": "hajomuhely_hajoepites",
+    "subtopic": "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
+    "prev_art_id": "art_20261221_231108_e73827",
+    "prev_ref_code": "K-29",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    },
+    {
+      "art_id": "art_20261221_134110_e17e80",
+      "ref_code": "H-11",
+      "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+      "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
+      "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+      "series": null
+    }
+  ]
+}
