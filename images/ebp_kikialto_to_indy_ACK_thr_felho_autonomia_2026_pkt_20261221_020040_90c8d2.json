@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_020040_90c8d2",
+  "ts": "2026-12-21T02:00:40+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_felho_autonomia_2026",
+  "ref": "pkt_20261221_012118_81d375",
+  "h": "a49373a9",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_felho_autonomia_2026",
+    "comment_id": "pkt_20261221_012118_81d375",
+    "action_hint": "note",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 60,
+      "scheduled_at": "2026-12-21T03:00:41Z",
+      "mode": "poll_only"
+    }
+  }
+}
