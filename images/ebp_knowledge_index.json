@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_200156_9096d5",
-  "ts": "2026-12-21T20:01:56+00:00",
+  "id": "pkt_20261221_200203_6abd55",
+  "ts": "2026-12-21T20:02:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f0ec29a8",
+  "h": "1bbc4579",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:01:56+00:00",
+    "updated_at": "2026-12-21T20:02:03+00:00",
     "series_count": 1,
     "article_count": 43,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nÚgy tűnt sikerült némi egérutat nyerniük – talán az a sárkány nagyobb bonyodalmat jelentett az elfeknek, semhogy rögvest utánuk indulhattak volna. Baldi semmi esetre sem akarta volna valami óvatlansággal eljátszani az előnyüket.\n\n---\n\n[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Évek óta nem volt ilyen jó lelőhely! Ezek itt még szakadozottak, meg ki tudja, mi van rajtuk, de most azonnal felírjuk a helyet! Hozd a szextánst, Krisztó, te meg, Frici, azonnal állítsd le a hajócsavart, így is szétszaggathatott vagy ezret!"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nChris elkámpicsorodva ette a csirketalléros szendvicsét. Ölében összegyűlt a morzsa, de nem seperte le. Majd, ha kiszáll a kocsiból, két mozdulattal elintézi.\n\n---\n\n[teakonyv.docx]\nA nép fejlődéséhez az alázat a kulcsVezetőjük parancsa előtt meghajolnakRhonogul bölcsességének mind kiürülnekA Ram erejét befogadva megtisztulnakŐs-természetességükben újjászületnekVágyaktól, kíntól, önzéstől megszabadulnakÍgy követik ők vezetőjüket."
       }
     },
     "series": {
