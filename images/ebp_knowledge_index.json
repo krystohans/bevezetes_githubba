@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_121022_a0717b",
-  "ts": "2026-12-21T12:10:22+00:00",
+  "id": "pkt_20261221_122030_9ad437",
+  "ts": "2026-12-21T12:20:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "085f1ef3",
+  "h": "48fc725b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T12:10:22+00:00",
+    "updated_at": "2026-12-21T12:20:29+00:00",
     "series_count": 1,
     "article_count": 35,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nek.  A köznép – a goradin – azonban örült, hogy a mindennapi élet, és néhány különleges élvezeti áru szinte az egyik napról a másikra olcsóbbá lett, így aztán hallani sem akart azokról a lázító hangokról,\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa önzetlen célokért küzdNem önmagáért harcol, így nem vetélkedikIsmeretlen számára a bajvívó versenyGyőzelme úgy teljes, ha ellenfele átállAz is megfelelő, ha ellensége meghalTörhetetlen védelme nehéz küzdelmet szülCsak a halálba tud visszavonulni.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Látom. Nemes a véred. A vörös bőr, lapított arcvonások, széles orr; mind azt mutatják, hogy tiszta vérű maja leszármazott lehetsz."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nől, amikor újabb probléma adódott. Keskeny fahíd előtt egy keseszín ló körül újabb fejvadászok ácsorogtak, s meglepetten bámulták a feléjük rohanókat – de csak egy szívdobbanásnyi ideig. A következő pillanatban már kivont fegyverekkel álltak a híd elé, lát\n\n---\n\n[Olmudreg_hu.docx]\nEkkor újabb kiáltozás kélt az asszonyok között. Bajt sejtve siettek oda. Szerencsére nem egy újabb szörnyűség várta őket. Csupán egy idegen érkezett.\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán az emlékektől, talán a metszően hideg tengeri széltől, végigborzongott. Remegő kézzel húzta össze magán a bő szabású utazóköpenyt, de nem használt: foga vacogott, szemébe könnyek gyűltek."
       }
     },
     "series": {
@@ -350,7 +350,7 @@
       "N-07": {
         "art_id": "art_20261221_045550_81137d",
         "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
-        "status": "ARTICLE_READY",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
@@ -1182,7 +1182,7 @@
         "priority": 1,
         "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
         "lead": "Kedves Olvtársak! Mit szólnátok egy kétszáznégy grammos útitárshoz, amely egyszerre csillan alumíniumfényben, bírja a vízpermetet, és ha eljön az ideje, még egy apró csavarhúzó előtt sem hátrál meg?",
-        "status": "ARTICLE_READY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261221",
         "series": null,
         "chapter_id": "",
