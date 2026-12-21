@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_192853_427ef2",
+  "ts": "2026-12-21T19:28:53+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_kindle_year_in_readi",
+  "ref": "pkt_20261221_192829_d9c2a0",
+  "h": "dab99273",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20261221_192829_d9c2a0"
+  }
+}
