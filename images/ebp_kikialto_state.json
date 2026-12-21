@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_150214_454a42",
-  "ts": "2026-12-21T15:02:14+00:00",
+  "id": "pkt_20261221_151924_1fcd4e",
+  "ts": "2026-12-21T15:19:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "69c7b117",
+  "h": "3548d120",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -66,7 +66,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
         "sc": ""
       },
       {
