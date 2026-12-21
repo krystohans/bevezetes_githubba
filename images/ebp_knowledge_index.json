@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_190921_b93bbe",
-  "ts": "2026-12-21T19:09:21+00:00",
+  "id": "pkt_20261221_190942_750eed",
+  "ts": "2026-12-21T19:09:42+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5bc491f7",
+  "h": "79fe0788",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:09:20+00:00",
+    "updated_at": "2026-12-21T19:09:41+00:00",
     "series_count": 1,
     "article_count": 40,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Gyere, kölyök, elő kell készítened a merülőt, meg be is kell öltöznöd! Amint odaértünk, átemelünk téged a csörlővel, csobbansz, lesz úgy fél órára elég levegőd. Ha hamarabb jelzel, hamarabb kihúzunk, aztán hajnalig még lesz időnk odébbállni.\n\n---\n\n[Olmudreg_hu.docx]\n– Ha akarod, szívesen átveszem tőled az üldöző csapat vezetését – mondta Hessgeronnak. – Gondolom, nem könnyű ebben a bajban apád helyébe lépned, és éppen elég gondod van a szökött embereken kívül.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Ugyan, ne nézz már madárnak! Lassan fél évszázada hajózom ezeket a vizeket, azért nekem is van a tarsolyomban ez meg az! Na, indulj, tudod, hol a felszerelés, nekem dolgom van fönt!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ntartja az ősi mondás, s most Geri magán tapasztalhatta meg e bölcsességet. Izgalmának jutalmát, egy csúnya vágást a térde felett már az első, puhatolózó összecsapásban beszerezte. A halálba menők elszántságával küzdött tovább    ezért állt még mindig.\n\n---\n\n[egi_haboru.docx]\n– Tudom. A legtöbb szemsérült itt a klinikán csupa ilyesmiről álmodik. A legtöbbjüknek beteljesül. Remélem, ez már nálad is a gyógyulás jele!"
       }
     },
     "series": {
