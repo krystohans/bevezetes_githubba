@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_191856_12f1e8",
-  "ts": "2026-12-21T19:18:56+00:00",
+  "id": "pkt_20261221_192214_90d010",
+  "ts": "2026-12-21T19:22:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "2faaa189",
+  "h": "a9017d7a",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261221_192059_49b32c",
+        "t": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vito",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261221_190101_302c2e",
         "t": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját ta",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261219_045549_558e0b",
-        "t": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűni",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
         "sc": ""
       }
     ]
