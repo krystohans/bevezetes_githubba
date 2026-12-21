@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_123030_f39b2f",
-  "ts": "2026-12-21T12:30:30+00:00",
+  "id": "pkt_20261221_123129_3f647a",
+  "ts": "2026-12-21T12:31:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9ecc7b3c",
+  "h": "378e7b05",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261221_123100_fcfb81",
+        "t": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélysé",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261221_045550_81137d",
         "t": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261217_045549_2f1491",
-        "t": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebb",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/ajandekba-adott-178542608",
         "sc": ""
       }
     ]
