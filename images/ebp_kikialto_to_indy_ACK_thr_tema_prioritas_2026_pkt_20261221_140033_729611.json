@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_140033_729611",
+  "ts": "2026-12-21T14:00:33+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_tema_prioritas_2026",
+  "ref": "pkt_20261221_135820_c21dca",
+  "h": "57eba5a0",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20261221_135820_c21dca"
+  }
+}
