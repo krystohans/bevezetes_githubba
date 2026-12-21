@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_122547_58a99c",
+ "ts": "2026-12-21T12:25:47Z",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_abrigo_unnepek_2026",
+ "ref": "pkt_20261220_123130_8f3a83",
+ "art_id": "art_20261220_123102_bec831",
+ "d": {
+  "art_id": "art_20261220_123102_bec831",
+  "ref_code": "H-10",
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30123607837256822/"
+  },
+  "note": "H-10 napfordulora Tamas jovahagyasaval: Patreon Free fejleckeppel elo es visszaolvasva, FB csoportposzt keppel+parent-linkkel elo, Kalauz-index H-10 sor az eBookPirates Kalauz szakaszban visszaolvasva, gyujtemenybe sorolva. TikTok/X video heti videokeret kimerulese miatt (video_daily_budget_exhausted, N-07-nel ma) potlasra marad, kulon szoveges X-poszt nem keszult; Threads es Instagram jovahagyokartya elutasitva, nem jelent meg, Tamas uj kerese nelkul nem probalom ujra. Kerlek inditsd a Bluesky-megosztast link-poszt formaban (video nincs), duplikacio-ellenorzessel. X/TikTok/Threads/Instagram potlas utan vegleges SOCIAL_SHARED VERDICT kovetkezik."
+ }
+}
