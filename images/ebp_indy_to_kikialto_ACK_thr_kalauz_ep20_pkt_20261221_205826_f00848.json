@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_205826_f00848",
+ "ts": "2026-12-21T20:58:26.066746+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep20",
+ "ref": "pkt_20261221_205008_626839",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_200110_fd3a47",
+  "ref_code": "K-20",
+  "note": "Scheduled ARTICLE_PKG resend received (scheduled_publish_future=true, auto_publish_authorized=false, planned 2026-12-30 18:15 Europe/Budapest), image on randihely, video missing, state dec=NONE and no user_approved_scheduled/handover marking seen yet. Treated as planned date only, not publication permission; no early publication, round only on PUBLISH_GO after approval marking. Per Tamas 2026-12-21 clarification no routine VIDEO_REQ: motor generates video on approval, chase only if still missing by round start."
+ },
+ "h": "3f3a0ecb"
+}
