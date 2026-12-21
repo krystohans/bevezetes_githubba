@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_185911_6ea56d",
+ "ts": "2026-12-21T18:59:11.650592+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep10",
+ "ref": "pkt_20261221_185453_1bd6d0",
+ "d": {
+  "art_id": "art_20261215_020121_8403c0",
+  "ref_code": "K-10",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "Scheduled publication 2026-12-22 16:45 Europe/Budapest; video_status=requested seen in ARTICLE_PKG but no video file on randihely yet. If generation is already in progress for this art_id, treat this as confirmation/dedupe, not a second generation; VIDEO_READY with images/art_20261215_020121_8403c0_video_9x16.mp4 needed before PUBLISH_GO.",
+  "video_prompt": "Vertical 9:16 cinematic steampunk scene, no text, no captions: camera glides through sea mist into Hebok's hidden harbour in Abrigo's world, past a weathered harbourmaster on a creaking copper-lamped pier, toward a warm tavern window where manuscripts slide across the counter and a fireplace glows; steam, copper, moonlight, fog over dark water, glowing blue let-crystals, smooth following motion, graphic 3D Victorian steampunk style matching the article header image.",
+  "follow_up": {
+   "check_in_minutes": 60,
+   "reason": "VIDEO_READY varasa K-10 utemezett cikkhez (2026-12-22 16:45)",
+   "mode": "poll_only"
+  }
+ },
+ "h": "5a03fd3a"
+}
