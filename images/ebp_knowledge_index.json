@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_204912_f250f5",
-  "ts": "2026-12-21T20:49:12+00:00",
+  "id": "pkt_20261221_204941_6a59a8",
+  "ts": "2026-12-21T20:49:41+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a774362c",
+  "h": "98d94f06",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:49:11+00:00",
+    "updated_at": "2026-12-21T20:49:41+00:00",
     "series_count": 1,
     "article_count": 45,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAz első férjem mellett, még ifjú koromban, Abradoban. Ott az asszonyokkal sem kivételeznek, de nem is olyan védtelenek, mint mi.\n\n---\n\n[teakonyv.docx]\nVégcélunk a legmagasabb szintű létezésRam áramlása erre sodorja világunkEgyütt úszni a Ram erejével áldásosKínokat szül magának, ki ellene feszülKinek szemét rányitod eme igazságraTeljes valóságában követővé válikEzért kötelesség tanítanod!\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAlex torka összeszorult. Még egyszer sem mondta ki hangosan, pedig már két napja hivatalosan is értesítették az unokahúga és a sógora haláláról, déd unokaöccse eltűnéséről. Egyszerűen nem tudta elhinni."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nJoe fancsali képpel fogadta osztálytársai erőltetetten előadott jó kívánságait, az osztályfőnök váll-lapogatását, amik után ugyanolyan szégyenlős csoszogással távoztak, mint ahogy jöttek.\n\n---\n\n[Alomba ebredve(munka).docx]\nA fiú még békésen aludt, arca sima volt és ránctalan, hosszú hajából egy kósza tincs a szája elé hullott és lélegzetének ritmusára emelkedett.\n\n---\n\n[teakonyv.docx]\nA kiemelkedés útja az erény magaMinden más silány, önpusztító vágykép csupánA degenerált ösztönökre hallgatni kínA természet törvényei mutatnak iránytAzt követve a kínok másokra maradnakAki nem képes követni, mind a rabszolgádSzolgálják kiemelkedésedet."
       }
     },
     "series": {
@@ -360,7 +360,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_194110_004974",
@@ -463,7 +463,7 @@
       "K-18": {
         "art_id": "art_20261221_192059_49b32c",
         "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1701,7 +1701,7 @@
         "priority": 3,
         "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
         "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirates kikötőjében azonban még a habozásnak is humora van.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep18",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
