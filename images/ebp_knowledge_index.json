@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_223254_0b3fa1",
-  "ts": "2026-12-21T22:32:54+00:00",
+  "id": "pkt_20261221_223849_85f5b6",
+  "ts": "2026-12-21T22:38:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c0a2ec6a",
+  "h": "e8542969",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T22:32:54+00:00",
+    "updated_at": "2026-12-21T22:38:48+00:00",
     "series_count": 1,
     "article_count": 50,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nk fodrozni az asztrális felszínt, Henim gyorsan váltott hát; kenetteljes hangon folytatta: – A hosszú évezredek alatt kialakultak saját szokásaink, stílusunk. Ezek egy kráni számára merőben idegenek, furcsák, a mi dolgunk ezért az, hogy megmutassuk, képese\n\n---\n\n[egi_haboru.docx]\nJoe nem válaszolt. Lelki szemei előtt arcok tűntek fel. Azoké, akiknek az álmaiból kapta az erőt a száguldáshoz. Most talán mind halott. Nem mert rákérdezni az áldozatokra, de az uborka orrú anélkül is folytatta:\n\n---\n\n[Olmudreg_hu.docx]\nMásnap Hules szétküldte őket, hogy keressék meg Mejiméék nyomait. Olmud a keleti erdőszél irányába indult. Alig haladt azonban egy félórát, amikor a táborhely felől meghallotta az éles rikoltást. Ez azt jelentette, hogy találtak valamit. Öt perc alatt ért vissza."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Még a földutakon is kitetted az irányjelzőt, a városból kifelé meg nem győztem eléggé lassan menni, nehogy elveszíts minket.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Úristen! Én meg már fél órája zuhanyozom! - színpadiasan a homlokához nyúlt, de aztán rájött, hogy így túl mélyen nyílik ki a fürdőköpenye, ami a jelen szituációban egyáltalán nem előnyös, ezért aztán inkább csak gyorsan félresöpört egy pár vizes tincset a füle mögé. A fiatalember így is éhes tekintet lövellt a pillanatnyi látványosság után."
       }
     },
     "series": {
