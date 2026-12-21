@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_204753_b28472",
-  "ts": "2026-12-21T20:47:53+00:00",
+  "id": "pkt_20261221_204846_a99dfc",
+  "ts": "2026-12-21T20:48:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "11990271",
+  "h": "f4143002",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -174,9 +174,9 @@
       {
         "id": "art_20261221_123100_fcfb81",
         "t": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélysé",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
