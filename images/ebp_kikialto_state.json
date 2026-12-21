@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_141041_c2828b",
-  "ts": "2026-12-21T14:10:41+00:00",
+  "id": "pkt_20261221_142902_b78088",
+  "ts": "2026-12-21T14:29:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "3e5a9d91",
+  "h": "29f11f49",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,7 +16,7 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 10,
+    "cnt": 15,
     "arts": [
       {
         "id": "art_20261221_134110_e17e80",
@@ -176,6 +176,91 @@
         "t": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
         "st": "ARTICLE_READY",
         "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261217_150049_7619d2",
+        "t": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Koz",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261217_045549_2f1491",
+        "t": "Ajándékba adott horizont: amikor egy egész könyvtár befér a kabátzsebb",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/ajandekba-adott-178542608",
+        "sc": ""
+      },
+      {
+        "id": "art_20261217_000101_e70add",
+        "t": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland ",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261216_045554_5cbdcf",
+        "t": "Tündérek a tankönyvek ellen: miért szárnyaltak a történetek októberben",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/tunderek-ellen-178590261",
+        "sc": ""
+      },
+      {
+        "id": "art_20261216_030129_619f44",
+        "t": "Szürke matróz vagy alumínium admirális? A 2026-os Kindle Paperwhite re",
+        "st": "USER_VETOED",
+        "dec": "VETOED",
         "ms": "NOT_SENT",
         "tt": null,
         "tg": [
