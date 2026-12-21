@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_123014_c4835e",
+  "ts": "2026-12-21T12:30:14+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_abrigo_unnepek_2026",
+  "ref": "pkt_20261221_122547_58a99c",
+  "h": "6030e1b4",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261220_123102_bec831",
+    "links": true,
+    "hydrated_links": true
+  }
+}
