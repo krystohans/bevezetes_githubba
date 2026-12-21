@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_205928_29c984",
-  "ts": "2026-12-21T20:59:28+00:00",
+  "id": "pkt_20261221_205931_22f834",
+  "ts": "2026-12-21T20:59:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f9ff237c",
+  "h": "4d6e22b0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:59:28+00:00",
+    "updated_at": "2026-12-21T20:59:31+00:00",
     "series_count": 1,
     "article_count": 45,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA jelentését rendben letette az asszisztens konzolnál, bőven tarkítva a szöveget az ide vágó latin szakkifejezésekkel. Kis gonoszdi játéka volt ez: olyan sűrűn tarkította a jelentéseit a terminuszokkal, hogy néha már látható megtorpanásra késztette az aszisztáló programot, amíg elválasztotta az orvosi latint a programozási nyelv szavaitól, megfelelően burkolva azokat, nehogy zavart okozzanak a feldolgozásuk során más programoknál. Péter szerint veszélyes dolog volt a latint választani a trinális programozás alapjául, de hát ugye az angolt még rosszabb lett volna, a kínai meg túl bonyolult ehhez."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nMorceler látta, végre sikerült megfognia az úrnőt. Henim elgondolkozva feküdt az előkészített gyúrópadra, s az izmait dögönyöző masszázs ideje alatt nem is szólalt meg. Csak, amikor már illatos olajtól fénylő bőrrel ült a körmeit ápoló szolgálókat tűrve,  kérdezte, mintegy magától:\n\n---\n\n[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének.\n\n---\n\n[Olmudreg_hu.docx]\nOlmudnak beletellett néhány pillanatba, mire a fehér havon ki bírta venni a beszakadt részeket. Húsz, harmincméternyire voltak tőle, de majdnem ennyivel magasabban is. A meredeken leszakadó hágón az előző héten megolvadt hófelszín sima jéggé fagyott vissza. Az az óta esett havat a szél lefújta róla a mélybe. Lehetetlenségnek tűnt rámerészkedni. Hulesnek azonban volt ötlete:"
       }
     },
     "series": {
