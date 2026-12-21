@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_150210_c7b680",
-  "ts": "2026-12-21T15:02:10+00:00",
+  "id": "pkt_20261221_150217_42e1bd",
+  "ts": "2026-12-21T15:02:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3e857771",
+  "h": "6febd781",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T15:02:10+00:00",
+    "updated_at": "2026-12-21T15:02:17+00:00",
     "series_count": 1,
     "article_count": 39,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nElhagyták az utolsó házat is. A hosszú menet eleje ekkor lépett be az első várkapun, míg nekik most kellett ráfordulniuk a Várhegyre felvezető széles útra. Soumar végre egy kicsit lazíthatott figyelmén. Az út szélére szorított bámészkodók biztonságos távol\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztónak kellett pár másodperc, mire leesett neki, hogy nem egy segítőkész, mesebeli szörnyről van szó, hanem a nagy léghajók egyik kötelező tartozékáról, ami a tengerjáró hajók mentőcsónakjához hasonlóan azt a célt szolgálja, hogy menekülést biztosítson, ha nagy a baj. És persze felderítésre is lehet használni. Sokatmondó pillantást vetett Alex bácsira, aki inkább elkapta a tekintetét, és újra a távcsővel kezdte vizsgálni az eget. Eddig heteken át azt bizonygatta neki, hogy ha a Délibáb is volt, ami megtámadta a Cherubiont, a fiatal Robert akkor is talpig becsületes üzletember, aki biztosan nem küldene verőembereket egy köztiszteletben álló öregúrra."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Miután vége volt a fogócskának, visszalopakodtam. Nem is számítottak rá, hogy lesz, aki meg meri tenni, így jól szétnézhettem. Egy ligetes részen lelombozták a fákat és az ágakon lógva pihentek. Legfeljebb ötvenen lehetnek. Nem hiszem ugyanis, hogy kettőnél többet elbírnának azok a nagy fák belőlük. A leszaggatott lombok még zöldelltek a fák alatt, úgyhogy nem rég érkezhettek. Ahhoz viszont elég korán, hogy Mejiméék már beléjük futhassanak.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nMinthogy a fejét hasogató fájdalmat is enyhülni érezte, semmi oka nem maradt rá, hogy továbbra is gyíkként napozzon ezen a csupasz sziklán. Csendben osont le a falut övező fák közé, miközben gondosan elkerülte a nyomai után kutató fejvadászokat. Azok valós"
       }
     },
     "series": {
