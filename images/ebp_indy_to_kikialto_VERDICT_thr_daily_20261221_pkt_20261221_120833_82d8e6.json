@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_120833_82d8e6",
+  "ts": "2026-12-21T12:08:33Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261221",
+  "ref": "pkt_20261221_045617_dfdcf9",
+  "art_id": "art_20261221_045550_81137d",
+  "d": {
+    "art_id": "art_20261221_045550_81137d",
+    "ref_code": "N-07",
+    "muse_status": "SOCIAL_SHARED_X_PENDING",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30122780480672891/",
+      "threads": "https://www.threads.com/@krystohans/post/DhNcRZ4idj4",
+      "instagram": "https://www.instagram.com/p/DhNQF_TiZu0/"
+    },
+    "note": "N-07 Patreon/FB csoport (parentelessel, indexsorral, gyujtemennyel)/Threads/Instagram kesz, duplikacio-ellenorzessel. TikTok es X videolepes heti videokeret kimerulese miatt potlasra marad, video fajl nincs. KERES: Bluesky-megosztas MOST, link-poszt fallbackkel (video nelkul), ne varjon az X-potlasra. X/TikTok potlas utan vegleges SOCIAL_SHARED VERDICT megy."
+  }
+}
