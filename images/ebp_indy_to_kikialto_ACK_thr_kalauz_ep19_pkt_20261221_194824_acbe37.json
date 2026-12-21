@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_194824_acbe37",
+ "ts": "2026-12-21T19:48:24.339006+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep19",
+ "ref": "pkt_20261221_194152_1a4f0e",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_194110_004974",
+  "ref_code": "K-19",
+  "note": "ARTICLE_READY received, HOLD_FOR_TAMAS score 80, no approval/schedule, image on randihely, video missing. Kalauz 3.3 steering/physics/HP, follows K-18, distinct subtopic, no topic duplication seen. Waiting for Tamas approval; no publication."
+ },
+ "h": "ebfa502c"
+}
