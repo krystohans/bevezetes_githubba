@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_191900_064bdf",
-  "ts": "2026-12-21T19:19:00+00:00",
+  "id": "pkt_20261221_192217_39317c",
+  "ts": "2026-12-21T19:22:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "928ec968",
+  "h": "377c1276",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:19:00+00:00",
+    "updated_at": "2026-12-21T19:22:17+00:00",
     "series_count": 1,
-    "article_count": 40,
+    "article_count": 41,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nRaun újonnan támadt tisztelettel mérte végig a boncmestert. A szavai mögött igazi bölcsesség húzódott: egy igazi boncmester sosem gondolkodna úgy, mint ezek a gorwickiak.\n\n---\n\n[egi_haboru.docx]\n– Például nagyon jót tenne, ha többet beszélgethetnék a barátaimmal, ha nem lennék lekötözve, ha kaphatnék végre valami normális innivalót…\n\n---\n\n[Olmudreg_hu.docx]\n– Tegnap még úgy beszéltél, mint aki szívesen apámmal tartana. Én örülök, hogy te maradsz. – Olmud felemelte a lány fejét és a szemébe nézett. – Én nem félek a változástól."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Nem, valahogy a szolgaszállásra csalhatták az öreget. Át kellett vánszorognom vele a házig, közben mondta el, hogy szerinte ki van az egész mögött, meg, hogy régen a Cherubionon szolgált tengerészként, és neki kellett elmenekítenie egy táskányi kincset…\n\n---\n\n[feltoltesek1.docx]\nPéter már most biztos volt benne, hogy a bájgúnár ügynök nem ölte meg a kémet, sőt, a valóság még sokkal rosszabb is lehet, mint amit el tudnak képzelni."
       }
     },
     "series": {
@@ -351,12 +351,34 @@
             "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_192059_49b32c",
+            "ref_code": "K-18",
+            "ep": 18,
+            "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+            "chapter_id": "tutorial_matrozkepzes",
+            "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 18
+        "next_ep": 19
       }
     },
     "hypertext_graph": {
+      "K-18": {
+        "art_id": "art_20261221_192059_49b32c",
+        "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17"
+        ]
+      },
       "H-14": {
         "art_id": "art_20261221_190101_302c2e",
         "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
@@ -893,10 +915,11 @@
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
         "covered_articles": [
+          "art_20261221_192059_49b32c",
           "art_20261221_123100_fcfb81",
           "art_20261214_024300_e8efc6"
         ],
-        "covered_count": 2
+        "covered_count": 3
       },
       {
         "num": 4,
@@ -1210,6 +1233,99 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_192059_49b32c",
+        "ref_code": "K-18",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+        "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirates kikötőjében azonban még a habozásnak is humora van.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep18",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 18,
+          "chapter_id": "tutorial_matrozkepzes",
+          "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+          "prev_art_id": "art_20261221_123100_fcfb81",
+          "prev_ref_code": "K-17",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+        "tags": [
+          "ebookpirates",
+          "matrozkepzes",
+          "ebook",
+          "digitalis_olvasas",
+          "konyv",
+          "jatek",
+          "kaland",
+          "krystohans"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024300_e8efc6",
+            "ref_code": "K-05",
+            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 5,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "tutorial matrózképzés",
+              "prev_art_id": "art_20261214_024150_b28d32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T19:20:59+00:00"
+      },
       {
         "id": "art_20261221_190101_302c2e",
         "ref_code": "H-14",
