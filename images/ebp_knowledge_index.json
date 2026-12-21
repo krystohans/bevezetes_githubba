@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_133031_07feeb",
-  "ts": "2026-12-21T13:30:31+00:00",
+  "id": "pkt_20261221_134213_02d4b2",
+  "ts": "2026-12-21T13:42:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7ad277fe",
+  "h": "30daab16",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T13:30:30+00:00",
+    "updated_at": "2026-12-21T13:42:13+00:00",
     "series_count": 1,
-    "article_count": 36,
+    "article_count": 37,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Mégis, mi az oka, hogy ennyire kímélnünk kell a fajtájukat? – dőlt előrébb ültében Misszerdon. – Rosszabbak a veszett farkasnál!\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó közben elérte a rozzant ajtót, amit be sem lehetett csukni, csak úgy félig-meddig takarta az ajtónyílást, így Karassal együtt beosont.\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán a harmadik nap végén nyílt a fogda ajtaja. Anne sokáig semmit se látott a folyosókból, ahol két gépfegyveres, turbános palotaőr karjára támaszkodva lépdelt, káprázó szeme nehezen viselte a világosságot, szédülő agya a mozgást."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Messzi, déli testvéreink kétféle ércből olvasztják eggyé. Külön-külön mindkét fém puha lenne és hajlékony. Így viszont keményebb a medve karmánál. Még talán a quetterekénél is.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Ajaj, ez komolynak hangzik! – próbálta meg Chris tréfával oldani asszonya szigorát. Sikertelenül. Kényszeredetten vonult utána a konyhába. Leült az asztalhoz. Az ablakon túl már éledezett a város. A hajnali napfény még csak szürkítette az eget, az utcán égtek a lámpák, de már mélyen dübörgött a new yorki autók tömege. Negyven perc múlva ő is egy lesz a többmillió autós között."
       }
     },
     "series": {
@@ -357,6 +357,16 @@
       }
     },
     "hypertext_graph": {
+      "H-11": {
+        "art_id": "art_20261221_134110_e17e80",
+        "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-17": {
         "art_id": "art_20261221_123100_fcfb81",
         "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
@@ -1189,6 +1199,61 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_134110_e17e80",
+        "ref_code": "H-11",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+        "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épülő fordítószolgáltatása, a Kindle Translate most újabb merés",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_kindle_translate_ama",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "kindle",
+          "magankiadás",
+          "konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_045550_81137d",
+            "ref_code": "N-07",
+            "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
+            "lead": "Kedves Olvtársak! Mit szólnátok egy kétszáznégy grammos útitárshoz, amely egyszerre csillan alumíniumfényben, bírja a vízpermetet, és ha eljön az ideje, még egy",
+            "url": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
+            "series": null
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T13:41:10+00:00"
+      },
       {
         "id": "art_20261221_123100_fcfb81",
         "ref_code": "K-17",
