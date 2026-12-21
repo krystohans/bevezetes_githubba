@@ -1,0 +1,112 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_194152_1a4f0e",
+  "ts": "2026-12-21T19:41:52+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep19",
+  "ref": "",
+  "h": "fc96c63f",
+  "d": {
+    "id": "art_20261221_194110_004974",
+    "ref_code": "K-19",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
+    "lead": "Vajon mi történik, ha egy lelkes újonc először súrolja meg a Betűk tengerének egyik zátonyát? Nem kapitányi letolás, hanem vidám koccanás, jó társaság és ingyenes csónakjavítás.",
+    "mood": "rejto_meerwolf",
+    "chars": 2193,
+    "article_markdown": "Vajon mi történik, ha egy lelkes újonc először súrolja meg a Betűk tengerének egyik zátonyát? Nem kapitányi letolás, hanem vidám koccanás, jó társaság és ingyenes csónakjavítás.\n\nKedves Olvtársak!\n\nMindig elmosolyodom a kikötőben, amikor a zöldfülű matróz úgy szorongatja a kormányt, mintha az lenne az utolsó kolbász a kantinban. Én csak szívtam a pipámat a mólón, és néztem, ahogy újoncunk kifut Zozó csónakjával.\n\nAhogy az [Előző rész [K-18]](https://www.patreon.com/c/u65968802#ref=K-18) után végre vízre szálltunk, rögtön kiderült a legjobb hír: itt a hajó is velünk drukkol. A vitorla magától a szélhez igazodik, úgyhogy nem kell polipként tíz kézzel kapkodni egy jóleső esti játékhoz.\n\n### A part nem harap\n\nPersze újoncunk azonnal kipróbálta a fizika törvényeit, és lendületből belekoccant a partba. Behúzta a nyakát, mintha legalábbis fél palánkot harapott volna ki a tenger — pedig a védett öböl partja csak megállít, finoman visszalök, és karcolás nélkül mehetsz tovább. Erről a barátságos tempóról meséltem már a [Matrózképzés akadálymentesen](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593) hajónaplóban is.\n\n### Viharlámpa és ingyen javítás\n\nEgy makacsabb szikla már lecsíp egyet a csónak tízes életerejéből, de pánikra semmi ok. Az úti tanácsok sem szaladnak el előled egy rossz mozdulatra: csak a szóköz lépteti tovább a szöveget, bármikor visszalapozhatsz, sőt Zozó fel is olvassa, ha közben a hullámokat nézed.\n\nAmikor pedig befutsz a viharlámpa 18 méteres fénykörébe a mólónál, a hártyák maguktól kirakodnak, Zozó pedig egy fitying nélkül, rögvest tízes erőre foltozza a csónakot. Nem csoda, hogy már a [Kék holdfényben születő történetek](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571) óta valljuk: olvasni és hártyát halászni itt igazi felüdülés.\n\nAki most nézegeti a térképet, annak ajánlom a [Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka [K-17]](https://www.patreon.com/c/u65968802#ref=K-17) írást is. Hogy mi vár a védett öblön túl? Hamarosan kihajózunk oda is!\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-18]](https://www.patreon.com/c/u65968802#ref=K-18)\n- [Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593)\n- [Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka [K-17]](https://www.patreon.com/c/u65968802#ref=K-17)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n\nForrás: Az eBookPirates generált témaképe – Zozó csónakja a viharlámpás mólónál.",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_194110_004974_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 80,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Olvtársak, őszintén: nálatok hogyan nézne ki az első próbaút egy vitorlás csónakkal? Óvatos körözés a kikötőben, vagy rögtön teljes gázzal a partnak? Az eBookPirates újabb fejezetében Meerwolf megmutatja, miért nem tragédia egy kis zátonykoccanás, és hogyan foltozza meg Zozó ingyen a csónakot a viharlámpánál. Ti melyik történetre hajóznátok el először? https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Olvtársak, őszintén: nálatok hogyan nézne ki az első próbaút egy vitorlás csónakkal? Óvatos körözés a kikötőben, vagy rögtön teljes gázzal a partnak? Az eBookPirates újabb fejezetében Meerwolf megmutatja, miért nem tragédia egy kis zátonykoccanás, és hogyan foltozza meg Zozó ingyen a csónakot a viharlámpánál. Ti melyik történetre hajóznátok el először? https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "A vitorla magától a szélhez igazodik, a part csak udvariasan visszalök, Zozó pedig egy fitying nélkül helyrepofozza a csónakodat a viharlámpa fényénél! Újabb könnyed, vidám hajónaplóval jelentkezik Meerwolf a Betűk tengeréről — olvass bele, és készülj az első vitorlabontásra!",
+      "fb_first_comment": "A teljes hajónaplót és a kapcsolódó fejezeteket itt tudod elolvasni: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Újabb vidám próbaút a Betűk tengerén! Ha véletlenül lekoccansz a zátonyra, ne ijedj meg: Zozó a viharlámpás mólónál ingyen helyrehozza a csónakod, közben pedig még a hártyák is maguktól kirakodnak. A teljes sztorit megtalálod a Patreon-oldalunkon (link a bióban)! #ebookpirates #ekonyv #olvasas #tortenetmeseles #digitalreading #bookcommunity #indiebooks",
+      "threads": "A legjobb játékos világok azok, ahol nem büntetnek az első ügyetlen kanyarért. Zozó csónakjában a vitorla magától igazodik a szélhez, a mólónál pedig ingyen javítás vár. Kalandra fel! https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Újabb próbaút a Betűk tengerén! A vitorla magától igazodik, a part nem harap, Zozó pedig ingyen megfoltozza a csónakodat a viharlámpánál. https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Zozó csónakjával még egy kis zátonykoccanás sem tragédia: a viharlámpás mólónál ingyen helyrepofozza! Gyere vitorlát bontani: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_194110_004974",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 19,
+    "chapter_id": "tutorial_matrozkepzes",
+    "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+    "prev_art_id": "art_20261221_192059_49b32c",
+    "prev_ref_code": "K-18",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_024300_e8efc6",
+      "ref_code": "K-05",
+      "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+      "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+      "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 5,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "tutorial matrózképzés",
+        "prev_art_id": "art_20261214_024150_b28d32",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261221_123100_fcfb81",
+      "ref_code": "K-17",
+      "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+      "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 17,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
+        "prev_art_id": "art_20261219_200055_02d6fe",
+        "prev_ref_code": "K-16",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    }
+  ]
+}
