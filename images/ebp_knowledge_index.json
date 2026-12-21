@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_231220_7fb581",
-  "ts": "2026-12-21T23:12:20+00:00",
+  "id": "pkt_20261221_231838_bb9044",
+  "ts": "2026-12-21T23:18:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2a6dc576",
+  "h": "d8138e99",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T23:12:20+00:00",
+    "updated_at": "2026-12-21T23:18:38+00:00",
     "series_count": 1,
     "article_count": 52,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nAz ügynök jelentése természetesen sokkal részletesebben szólt arról, hogy milyen hősies helytállással próbálta meg elfogni a kémet, de a heves harcoban végül kénytelen volt az utolsó aduját kijátszva megölni ellenfelét. Sajnálkozott egy sort, amiért az átélt sokk az élő testre is kihatott, és így késlelteti az ügy mihamarabbi felgöngyölítését, satöbbi, satöbbi...\n\n---\n\n[Olmudreg_hu.docx]\n– Nos, ezt akarom én elkerülni – nézett ismét Olmudra Hessgeron. – Ha ki bírjuk húzni egyetlen holdváltásig, akkor azalatt felépülnek a sebesültjeink, elkészülnek az új íjaink, és annyi nyílvesszőt csinálunk, hogy sündisznóvá varázsolhatunk minden quettert!\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Évek óta nem volt ilyen jó lelőhely! Ezek itt még szakadozottak, meg ki tudja, mi van rajtuk, de most azonnal felírjuk a helyet! Hozd a szextánst, Krisztó, te meg, Frici, azonnal állítsd le a hajócsavart, így is szétszaggathatott vagy ezret!"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost pedig már az egyik régi fűút mentén siklanak kifelé a városközpontból, a NAT központja felé. A kínai luxusjárgényban csak a gyorsulások és lassulások intenzitásából következtethetett arra, hogy igencsak komoly sebességekkel haladhatnak. Ablakot nem nyitottak neki, így a jármű falán kitekintve csupán békés tájakat láthatott elsuhanni, virágos mezőkkel, kanyargó patakokkal az út mindkét oldalán.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Egyre varázslatosabb helyekre megyünk, fiatalúr! Valóságos hártyatengerben úszunk, és a Kék Sirályt is követi egy kék sirály!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ny a pórnép számára ez volt az egyetlen hely, ahonnan betekintést nyerhettek a koronázási szertartásba, most jóformán az egész város ott libegett a vízen. Morceler gyakorlott szeme hamar meglátta, milyen szabályos karéjokban rendeződtek el a vártól távolodv"
       }
     },
     "series": {
