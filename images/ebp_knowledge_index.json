@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_214215_c00105",
-  "ts": "2026-12-21T21:42:15+00:00",
+  "id": "pkt_20261221_214818_d2624d",
+  "ts": "2026-12-21T21:48:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "36816760",
+  "h": "b07a886f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T21:42:15+00:00",
+    "updated_at": "2026-12-21T21:48:17+00:00",
     "series_count": 1,
     "article_count": 48,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[Alomba ebredve(munka).docx]\nÚgy döntött ezt a mesét majd máskor folytatja. Alkalom adtán. Feltelefonálta a házfelügyelőséget. Azonnal tudtak küldeni valakit. Letörölközött, elkészítette magát, odalökte a macskának a régen követelt kajáját, majd maga is megreggelizett. A fürdés ugyan hiányzott, de legalább megvolt, hogy mivel áll majd az apja elé.\n\n---\n\n[teakonyv.docx]\nRhonogul a végtelen kútforrásává teszIgéje az őseredetbe ad pillantástMinden hatalom eme hatalomból eredMinden rendszer ennek hiányos másolataMinden alkotásban a Ram ereje rezegKövetők felé mikor tanítást intézelFelelősséggel tartozol ezért."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nl utána küldött nyílvesszők még az állatot sem sebezték meg -, innen kigördülve pedig ina szakadtából rohanni kezdett. Nem sokáig, csupán egy pár métert. Az utána lódulók nem torpantak meg vele együtt, félelem űzte őket tovább, amint látták varázslásra eme\n\n---\n\n[feltoltesek1.docx]\nA Terrátlanítók még kegyetlenebb társadalmi szipolyok, hiszen nem csak a hiszékenyekre jelentenek veszélyt, de néhány radikálisabb bandájuk terracaffékat vernek szét, bugyuta vírusokkal csinálják a pluszmunkát a felügyeleti szerveknek, ha meg valami ügyesebb rombolást hajtanak végre, tucatjával történnek a balesetek és a halálozások a leálló rendszerek miatt. Amikor egy különösen jól sikerült akciójuk miatt két sinbusz szaladt egymásba, hetvennél több halottat eredményezve, a városi tanács kitagadta őket a kupolán kívülre. Akkor persze rögtön jöttek az emberi jogaikkal, de a városban fellángoló lincshangulat nem engedte az ítélet enyhítését. Ezreket toloncoltak ki akkor, bár sokan elmenekültek a külső perem gettóiba. Azóa avar alatt izzó parázsként lapulnak az aktivistáik, bár az eszméikkel sokakat fertőznek ma is. Vallják, hogy a megtestesült Antikrisztus maga a Terra, a se nem Isten te\n\n---\n\n[Olmudreg_hu.docx]\n– Most! – Mejime hangja kérlelhetetlen volt. Balját kissé feljebb emelve tudatosította; tényleg komolyan gondolja a vérig sértő gesztust. – Napok óta utolérhettük volna őket!"
       }
     },
     "series": {
