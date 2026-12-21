@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_134754_848d75",
+  "ts": "2026-12-21T13:47:54.890801+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_kindle_translate_ama",
+  "ref": "pkt_20261221_134207_5e31a4",
+  "h": "320f76e5",
+  "d": {
+    "art_id": "art_20261221_134110_e17e80",
+    "ref_code": "H-11",
+    "muse_status": "ARTICLE_READY",
+    "ack_of": "pkt_20261221_134207_5e31a4"
+  }
+}
