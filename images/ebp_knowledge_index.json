@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_080042_e6fde0",
-  "ts": "2026-12-21T08:00:42+00:00",
+  "id": "pkt_20261221_083030_ff8b69",
+  "ts": "2026-12-21T08:30:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "41c615e2",
+  "h": "c11c6a53",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T08:00:42+00:00",
+    "updated_at": "2026-12-21T08:30:30+00:00",
     "series_count": 1,
     "article_count": 35,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKiáltására többen is felbukkantak. Fentről az öreg kapitány dübörgött le, de a fedélközből és a gépházból is bukkantak fel matróztársak.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nSzédítő száguldással vágtak keresztül a városon, néhány kanyarnál csupán két keréken fordult a könnyű kis hintó, szikrát hánytak a vasalások. A lovak lobogó sörénnyel vágtattak, első riadalmuk után láthatóan élvezték az esti mozgást.  Tanult állatok voltak, valószínűleg nem egyszer üldöztek már vadat, terepen húzva a vadászhintót – most is nagyon érezték, mikor mennyire iramodhatnak bele egy-egy kanyarba.\n\n---\n\n[feltoltesek1.docx]\nPéter már most biztos volt benne, hogy a bájgúnár ügynök nem ölte meg a kémet, sőt, a valóság még sokkal rosszabb is lehet, mint amit el tudnak képzelni."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Igazából még nem mondtad el – állt meg Alex az utcasarkon, egy kifeszített árnyékoló ponyva alatt. Előttük a kikötői főút forgalma zsivajgott, ám ez a fogadóhoz vezető utcácska még szinte csöndesnek számított, ahol kiabálás nélkül beszélhettek. Kérdő tekintettel fordította maga felé Krisztót, aki mély sóhajjal a ház falának dőlve kezdett mesélni:\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nCsak sejtem – Morceler megunva az ácsorgást, fél fenékkel a díszes terem közepén végighúzódó ülésező asztalra ereszkedett. – A te törekvéseidet valamivel tisztábban látom, s mert ebben látom a saját jövőmet is, ezért téged választottalak. S ezért javasol\n\n---\n\n[teakonyv.docx]\nA harcos parancsa mint a mozdulatlan föld:Sziklába vésett napfény minden rendfokozatCsend és fegyelem tesz süketté ellenségetAki vét ez ellen, életével tartozikÁrulónak családja is halállal lakolA sereget Ram ereje tartja gyomtalanA Ram és föld parancsa egy törvény."
       }
     },
     "series": {
@@ -353,7 +353,7 @@
         "status": "ARTICLE_READY",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -1194,7 +1194,7 @@
           "digitalis_olvasas",
           "konyv"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
