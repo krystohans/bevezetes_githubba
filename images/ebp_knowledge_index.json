@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_195817_ada380",
-  "ts": "2026-12-21T19:58:17+00:00",
+  "id": "pkt_20261221_200156_9096d5",
+  "ts": "2026-12-21T20:01:56+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "55cf3e7a",
+  "h": "f0ec29a8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:58:16+00:00",
+    "updated_at": "2026-12-21T20:01:56+00:00",
     "series_count": 1,
-    "article_count": 42,
+    "article_count": 43,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\ntörtént. Ennek nem voltak káros mellékhatásai, csak az asszonyok jártak morgolódva a patakhoz, mikor az ágycihát vitték mosni…\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[egi_haboru.docx]\n– Ez a Pusztítók éhségének az ára. És ez az éhség mindig csak nagyobb lesz. Érted már? Ha ratifikálják azt a törvényt, és Dobkins akkor még a Waiki erdő törvényes ura, a tinta se szárad meg a papíron amikor az egész rengeteg égni fog. Előbb viszont nem, mert azzal a világi hatalmát tenné tönkre. – Nigas előre hajolt, majdnem a zöldes lángokba, úgy mondta Joe-nak: – Vidd hát el azt a papírt Howard Grant miniszterelnöknek, különben elszabadul a pokol!"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nÚgy tűnt sikerült némi egérutat nyerniük – talán az a sárkány nagyobb bonyodalmat jelentett az elfeknek, semhogy rögvest utánuk indulhattak volna. Baldi semmi esetre sem akarta volna valami óvatlansággal eljátszani az előnyüket.\n\n---\n\n[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Évek óta nem volt ilyen jó lelőhely! Ezek itt még szakadozottak, meg ki tudja, mi van rajtuk, de most azonnal felírjuk a helyet! Hozd a szextánst, Krisztó, te meg, Frici, azonnal állítsd le a hajócsavart, így is szétszaggathatott vagy ezret!"
       }
     },
     "series": {
@@ -371,12 +371,36 @@
             "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_200110_fd3a47",
+            "ref_code": "K-20",
+            "ep": 20,
+            "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
+            "chapter_id": "tutorial_matrozkepzes",
+            "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 20
+        "next_ep": 21
       }
     },
     "hypertext_graph": {
+      "K-20": {
+        "art_id": "art_20261221_200110_fd3a47",
+        "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18",
+          "K-19"
+        ]
+      },
       "K-19": {
         "art_id": "art_20261221_194110_004974",
         "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
@@ -938,12 +962,13 @@
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
         "covered_articles": [
+          "art_20261221_200110_fd3a47",
           "art_20261221_194110_004974",
           "art_20261221_192059_49b32c",
           "art_20261221_123100_fcfb81",
           "art_20261214_024300_e8efc6"
         ],
-        "covered_count": 4
+        "covered_count": 5
       },
       {
         "num": 4,
@@ -1257,6 +1282,100 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_200110_fd3a47",
+        "ref_code": "K-20",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
+        "lead": "Van az az áldott pillanat minden kezdő tengerész életében, amikor ráébred, hogy a vizeken nem a hullámok a legveszélyesebbek, hanem a jól irányzott tudáspróbák. Egy könnyed próbaút története, ahol még a léghajós üldözésb",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep20",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 20,
+          "chapter_id": "tutorial_matrozkepzes",
+          "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
+          "prev_art_id": "art_20261221_194110_004974",
+          "prev_ref_code": "K-19",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "matrozkepzes",
+          "jatek"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18",
+          "K-19"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024300_e8efc6",
+            "ref_code": "K-05",
+            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 5,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "tutorial matrózképzés",
+              "prev_art_id": "art_20261214_024150_b28d32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_192059_49b32c",
+            "ref_code": "K-18",
+            "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+            "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirate",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 18,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+              "prev_art_id": "art_20261221_123100_fcfb81",
+              "prev_ref_code": "K-17",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_123100_fcfb81",
+            "ref_code": "K-17",
+            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 17,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
+              "prev_art_id": "art_20261219_200055_02d6fe",
+              "prev_ref_code": "K-16",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T20:01:10+00:00"
+      },
       {
         "id": "art_20261221_194110_004974",
         "ref_code": "K-19",
