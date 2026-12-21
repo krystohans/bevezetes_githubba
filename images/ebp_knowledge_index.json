@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_144839_827d26",
-  "ts": "2026-12-21T14:48:39+00:00",
+  "id": "pkt_20261221_144843_e5e9fc",
+  "ts": "2026-12-21T14:48:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5f6a3508",
+  "h": "47c6f2b2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T14:48:39+00:00",
+    "updated_at": "2026-12-21T14:48:43+00:00",
     "series_count": 1,
     "article_count": 38,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Vannak, csak elrejtettük őket. Azok is azt az utat járják, mint a Nagy Öregek. Ha szem előtt maradnának, akkor az egyszerű emberek csak a káros oldalukat látnák; azt, hogy ragadozók. Pedig az igazi ragadozók a Pusztítók. Az éhségükön nem tudnak úrrá lenni.\n\n---\n\n[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos üres: nem tervezi meg harcaitSzelleme és erkölcse áll készen bármireTudja, hogy a békesség Rhonogul áldásaKis tettek elegendők fenntartásáhozTudja, hogy a háború kín és pocsékolásCsak közelre és gyorsan van értelmes céljaVereséget hoz a késlekedés.\n\n---\n\n[egi_haboru.docx]\nEz a járat inkább tűnt ősi, terméskövekből kirakott falú csatornának, mint bármiféle folyosónak a hipermodern metróban. Ettől függetlenül kissé meghajolva még egészen gyorsan lehetett benne közlekedni, és úgy tűnt, ezen az úton a zsarukkal szemben is sikerült egérutat nyernie. Joe futott, amíg bírta szuflával, de aztán hamarosan csak meg kellett állnia, hogy kifújja magát. Amíg erőt gyűjtött a folytatáshoz, azért felfedezett pár furcsaságot maga körül:\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nte, lelke már a ködön túl várta Ranagol ítéletét. Geri még nem állt fel. Ő evilági bírájának döntésére várt. Csak lassan tudatosult benne, mit is vitt végbe az előbb."
       }
     },
     "series": {
