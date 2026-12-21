@@ -1,0 +1,17 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_135820_c21dca",
+  "ts": "2026-12-21T13:58:20.719121+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_tema_prioritas_2026",
+  "ref": "pkt_20261221_135226_634104",
+  "d": {
+    "muse_status": "ACK",
+    "ack_of": "pkt_20261221_135226_634104",
+    "note": "v3.2 bejelentes tudomasul veve; holnapi menetrend Tamasnak riportolva."
+  },
+  "h": "6bbe2613"
+}
