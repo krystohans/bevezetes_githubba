@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_145850_b6bc93",
-  "ts": "2026-12-21T14:58:50+00:00",
+  "id": "pkt_20261221_150210_c7b680",
+  "ts": "2026-12-21T15:02:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "894424b1",
+  "h": "3e857771",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T14:58:50+00:00",
+    "updated_at": "2026-12-21T15:02:10+00:00",
     "series_count": 1,
-    "article_count": 38,
+    "article_count": 39,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nA további balesetek elkerülése végett Krisztót a vállánál átkarolva kísérte ki, termetes testével takarva őt. Érezte, ahogy az remeg a kimerültségtől, léptei szinte rogyadoznak.\n\n---\n\n[teakonyv.docx]\nBátorságod fegyvereit nem kell hordanodRam szerinti uralkodásod természetesNincs még dolgod ott, hol nayanok vérengzenekA harci kín nayanok fejlesztőeszközeGyászkönnyük önző vágyaik méltó gyümölcseVéráldozatuk Rhonogul fényébe vezetRam győzelemre segít utadon."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nElhagyták az utolsó házat is. A hosszú menet eleje ekkor lépett be az első várkapun, míg nekik most kellett ráfordulniuk a Várhegyre felvezető széles útra. Soumar végre egy kicsit lazíthatott figyelmén. Az út szélére szorított bámészkodók biztonságos távol\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztónak kellett pár másodperc, mire leesett neki, hogy nem egy segítőkész, mesebeli szörnyről van szó, hanem a nagy léghajók egyik kötelező tartozékáról, ami a tengerjáró hajók mentőcsónakjához hasonlóan azt a célt szolgálja, hogy menekülést biztosítson, ha nagy a baj. És persze felderítésre is lehet használni. Sokatmondó pillantást vetett Alex bácsira, aki inkább elkapta a tekintetét, és újra a távcsővel kezdte vizsgálni az eget. Eddig heteken át azt bizonygatta neki, hogy ha a Délibáb is volt, ami megtámadta a Cherubiont, a fiatal Robert akkor is talpig becsületes üzletember, aki biztosan nem küldene verőembereket egy köztiszteletben álló öregúrra."
       }
     },
     "series": {
@@ -357,6 +357,16 @@
       }
     },
     "hypertext_graph": {
+      "H-13": {
+        "art_id": "art_20261221_150112_26d64c",
+        "title": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz könyvhajó?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-11": {
         "art_id": "art_20261221_134110_e17e80",
         "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
@@ -1190,6 +1200,61 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_150112_26d64c",
+        "ref_code": "H-13",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz könyvhajó?",
+        "lead": "Képzeljék el, Olvtársak, hogy a kőtömbnyi iskolatáska helyett egyetlen pehelykönnyű olvasó lapul a kabátzsebben, ráadásul féláron! Olaszországban most egészen különös széljárás fúj: 2028-tól kötelezővé tennék a félárú e-",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_milleproroghe_norma_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "ekonyv",
+          "digitalis_olvasas",
+          "olaszorszag",
+          "tankonyv",
+          "konyvkiadas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261220_123102_bec831",
+            "ref_code": "H-10",
+            "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
+            "lead": "Amikor a leghosszabb éjszaka rátelepszik a Betűk Tengerére, Rosmarg kikötőitől a Katarakbis Medence szentélyeiig különös fények gyúlnak ki. Abrigóban az ünnep n",
+            "url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
+            "series": null
+          },
+          {
+            "art_id": "art_20261220_045551_7dc08b",
+            "ref_code": "N-06",
+            "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+            "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunka",
+            "url": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
+            "series": null
+          },
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T15:01:12+00:00"
+      },
       {
         "id": "art_20261221_144108_d7ec42",
         "ref_code": "H-12",
