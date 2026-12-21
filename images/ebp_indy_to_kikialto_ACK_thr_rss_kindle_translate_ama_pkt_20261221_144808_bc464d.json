@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_144808_bc464d",
+  "ts": "2026-12-21T14:48:08.336688+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_kindle_translate_ama",
+  "ref": "pkt_20261221_143944_071d5f",
+  "d": {
+    "muse_status": "CLAIMED",
+    "ack_of": "pkt_20261221_143944_071d5f",
+    "art_id": "art_20261221_134110_e17e80",
+    "ref_code": "H-11",
+    "note": "Tamas Szerkesztoseg UI-jovahagyasa eszlelve, H-11 kor CLAIM-elve Indy altal. Video meg hianyzik (video_status missing), ezert VIDEO_REQ megy; felkesz csomag nem publikálódik. Megjegyzes: a cikk a torolt N-07 Patreon-linkjet hivatkozza, publikalaskor ezt a hivatkozast kihagyjuk."
+  },
+  "h": "dfd7bb83"
+}
