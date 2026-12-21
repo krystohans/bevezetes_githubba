@@ -1,0 +1,112 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_192211_18bbd3",
+  "ts": "2026-12-21T19:22:11+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep18",
+  "ref": "",
+  "h": "b9e70750",
+  "d": {
+    "id": "art_20261221_192059_49b32c",
+    "ref_code": "K-18",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+    "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirates kikötőjében azonban még a habozásnak is humora van.",
+    "mood": "pratchett_krystohans",
+    "chars": 3072,
+    "article_markdown": "Kedves Olvtársak!\n\nRitka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirates kikötőjében azonban még a habozásnak is humora van.\n\n### Először is: ne szaladjunk fejjel a hullámnak\n\nVannak helyek a világban, ahol az új matrózt már a mólón megdobják egy vaskos szabálykönyvvel, majd elégedetten nézik, ahogy elsüllyed alatta. A mi vizeinken egészen más a széljárás. Ahogy az [Előző rész [K-17]](https://www.patreon.com/c/u65968802#ref=K-17) végén már sejtettük, Zozó csónakja mellé inkább egy csésze meleg teával és némi egészséges derűvel érdemes megérkezni.\n\nMég mielőtt bármelyikünk evezőt ragadna, a kikötő nyugodtan felajánlja a választást: hét kerek rézablakon át választhatunk nyelvet az Abrigó térképén *(erről az akadálymentes kalandból is ismerős megoldásról már meséltünk a [Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593) című cikkünkben)*, a zenét és a tenger zúgását pedig ízlésünk szerint halkíthatjuk vagy épp hangosíthatjuk. Mert lássuk be, kedves Olvtársak: egy jó történetet akkor élvez az ember igazán, ha ő dönti el, mennyire susogjon mellette a szél.\n\n### A nagy dráma, ami valójában mosolyogtat\n\nHa pedig végre vízre szálltunk, a felső sávban minden ott vár ránk, mint egy gondos hajósinas a fedélzeten: látjuk a csónakunk tízegységnyi kezdeti életerejét, a fedélzeten szállított hártyáinkat, és bármikor kitekerhetjük Zozó görgethető, hétnyelvű szabálytekercsét is – ha netán elfelejtettük volna, merre van a szárazföld. *(A tengeri babona szerint aki elsőre megtalálja a szünetgombot, az életben is mindig jókor tudja letenni a kávéscsészét.)*\n\nA kedvenc pillanatom mégis az, amikor valaki kilépne a kikötőből. A képernyő ilyenkor nem szid le és nem pánikol, hanem szinte teátrális sóhajjal megkérdezi: *„Ha most kilépsz, elveszíted a hajón levő hártyáidat. Biztosan kilépsz?”* A két válasz között pedig nehéz nem elvigyorodni: **Vesszenek a hártyák** vagy **Tovább halászok**.\n\nEgyetlen mondatban benne van minden, amiért jó itt időt tölteni. Az olvasó nyugodtan belemerülhet a különleges hangulatú, térképes világba, ahol a történeteket tényleg nem csak írják, hanem halásszák – ahogy a [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571) lapjain is láttuk. A játékos tét nélkül kísérletezhet és barátkozhat, a terjesztők és az írók pedig tudják: a fedélzeten senkit nem hagynak magára a kéziratrengetegben.\n\nEgy ilyen békés készülődés után pedig hamarosan eljön a pillanat, amikor a vitorla végre valóban belekap a szélbe – és talán még Meerwolf kapitány térképét is előszedjük majd a zsebből, hogy megnézzük, merre vezet az első igazi hártyavadászat.\n\n### Kapcsolódó olvasmányok\n\n- [Előző rész [K-17]](https://www.patreon.com/c/u65968802#ref=K-17)\n- [Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n\nForrás: eBookPirates Matrózképzés háttéranyag és a cikkhez készült témakép illusztráció (a bejegyzés kiemelt képe).",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_192059_49b32c_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 76,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Kedves Olvtársak! Nálatok is volt már olyan könyv vagy játék, amibe már az első gombnyomásnál belefélt egy nagy adag humor? Az eBookPirates kikötőjében a kilépésnél például két választás vár: „Vesszenek a hártyák” vagy „Tovább halászok”. 😂 Te melyiket nyomnád meg egy hosszú nap végén – és mi kell neked ahhoz, hogy igazán jól érezd magad egy digitális világban? A teljes, laza kikötői mesét itt találjátok: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Nálatok is volt már olyan könyv vagy játék, amibe már az első gombnyomásnál belefélt egy nagy adag humor? Az eBookPirates kikötőjében a kilépésnél például két választás vár: „Vesszenek a hártyák” vagy „Tovább halászok”. 😂 Te melyiket nyomnád meg egy hosszú nap végén – és mi kell neked ahhoz, hogy igazán jól érezd magad egy digitális világban? A teljes, laza kikötői mesét itt találjátok: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Ritka pillanat, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Krystohans legújabb magazincikkében bekukkantunk Zozó csónakjának nyugodt kikötőjébe, ahol még a kilépés is egy jó kedélyű kacsintással végződik. A teljes írás és a Patreon link az első kommentben vár! ⛵📖",
+      "fb_first_comment": "A teljes cikket itt olvashatjátok el, kedves Olvtársak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Vesszenek a hártyák, vagy tovább halászok? ⛵📖\n\nAz eBookPirates kikötőjében még az indulás előtti habozásnak is jó humora van. Hét kerek rézablak, Zozó szabálytekercse, és egy olyan nyugodt hangulat, ahová öröm megérkezni egy fárasztó nap végén.\n\nA teljes cikket megtalálod a bióban lévő Patreon-linken! 🌊\n\n#ebookpirates #digitalisolvasas #konyvimadok #konyvajanlo #kaland #magyarolvasok #bookstagramhungary",
+      "threads": "Van valami megnyugtató abban, amikor egy játék nem büntet, hanem összekacsint veled. Az eBookPirates kikötőjében a kedvenc mondatom: „Vesszenek a hártyák” helyett „Tovább halászok”. Olvasásnak és kikapcsolódásnak is ilyen lazaság kell. https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Vesszenek a hártyák, vagy tovább halászok? Zozó csónakjában még a kilépésnek is jó humora van. Nézz be a nyugodt kikötőbe: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "A legjobb gomb a tengeren? „Tovább halászok.” Az eBookPirates kikötőjében a kezdők sem esnek vízbe pánikból – mutatjuk, miért: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_192059_49b32c",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 18,
+    "chapter_id": "tutorial_matrozkepzes",
+    "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+    "prev_art_id": "art_20261221_123100_fcfb81",
+    "prev_ref_code": "K-17",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_024300_e8efc6",
+      "ref_code": "K-05",
+      "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+      "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+      "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 5,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "tutorial matrózképzés",
+        "prev_art_id": "art_20261214_024150_b28d32",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    },
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
