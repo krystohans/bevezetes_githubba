@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_190319_5801fb",
+  "ts": "2026-12-21T19:03:19+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "VIDEO_READY",
+  "tid": "thr_kalauz_ep11",
+  "ref": "",
+  "h": "ef07dcca",
+  "d": {
+    "art_id": "art_20261216_010106_e7404f",
+    "ref_code": "K-11",
+    "video_file": "images/art_20261216_010106_e7404f_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261216_010106_e7404f_video_9x16.mp4",
+    "source": "veo",
+    "model": "veo-3.1-fast-generate-001",
+    "aspect_ratio": "9:16",
+    "duration_seconds": 8,
+    "size_bytes": 4548538,
+    "status": "uploaded"
+  },
+  "art_id": "art_20261216_010106_e7404f"
+}
