@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_225852_833edf",
-  "ts": "2026-12-21T22:58:52+00:00",
+  "id": "pkt_20261221_231213_a018ec",
+  "ts": "2026-12-21T23:12:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8121aa5d",
+  "h": "828f1186",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T22:58:51+00:00",
+    "updated_at": "2026-12-21T23:12:13+00:00",
     "series_count": 1,
-    "article_count": 51,
+    "article_count": 52,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Nem, nem megyek többet ezekhez sem. Valami drogos antropológus koholmánya körül megy náluk valami újhullámos hisztéria. Több benne a drog, mint a misztérium, az biztos. A jaki kultúra egyfajta kiforgatása akar lenni az egész. Ráadásul rögtön le akartak gombolni rólam kétszáz dolcsit, és persze meg akarták vetetni velem azt a könyvet.\n\n---\n\n[egi_haboru.docx]\nA következő tűzlabdák már nem tudták elemészteni ezt a védelmet, miközben annak rejtekében egy újabb varázslatot készített elő. Joe iszonyúan fáradtnak érezte magát, mire az izmait túlfeszítő mutatványok végére ért. Ujjai között egy láthatatlan cső materializálódott, amin keresztül át kellett áramoltatnia azt az energiát, ami egyébként a sárkány vad tűztámadásai ellen felhúzott védelmét táplálta.\n\n---\n\n[Olmudreg_hu.docx]\n– És mi lenne – szólt közbe Mejime is -, ha mindannyian utánuk indulnánk? A sebesültjeink nagyrészt jól vannak, bírnák az egész estés gyaloglást, az emberek meg; ha jól hallottam, már reggel is ők akarták, hogy korábban induljunk. Talán ők is kibírnak pár napot alvás nélkül…"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nosan úgy reagáltak, ahogy azt a kiszámított mozdulatsor megkívánta. Raun első támadása után, akár egy előre megrendezett színdarabban, hajszálra kerülte el a felé küldött szúrásokat, vágásokat, a fejvadászok engedelmesen léptek surrogó ramierái halált oszt\n\n---\n\n[feltoltesek1.docx]\nMost pedig már az egyik régi fűút mentén siklanak kifelé a városközpontból, a NAT központja felé. A kínai luxusjárgényban csak a gyorsulások és lassulások intenzitásából következtethetett arra, hogy igencsak komoly sebességekkel haladhatnak. Ablakot nem nyitottak neki, így a jármű falán kitekintve csupán békés tájakat láthatott elsuhanni, virágos mezőkkel, kanyargó patakokkal az út mindkét oldalán.\n\n---\n\n[teakonyv.docx]\nRhonogul szellemében légy ura nayannakParancsod következménye így Ramból fakadTudni fogod, miként támadhatnak ellenedAkár a küzdelmeket is elkerülhetedNem kell feltárnod erődet és hatalmadatMegfelelő mértékben adod a kínokatUralkodsz a bátorságod felett."
       }
     },
     "series": {
@@ -461,12 +461,36 @@
             "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_231108_e73827",
+            "ref_code": "K-29",
+            "ep": 29,
+            "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+            "chapter_id": "fedelzet_flotta_hajonaplo",
+            "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 29
+        "next_ep": 30
       }
     },
     "hypertext_graph": {
+      "K-29": {
+        "art_id": "art_20261221_231108_e73827",
+        "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-16",
+          "K-27",
+          "K-28"
+        ]
+      },
       "K-28": {
         "art_id": "art_20261221_225058_78e191",
         "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
@@ -1220,11 +1244,12 @@
           "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)"
         ],
         "covered_articles": [
+          "art_20261221_231108_e73827",
           "art_20261221_225058_78e191",
           "art_20261221_223130_39c23d",
           "art_20261219_200055_02d6fe"
         ],
-        "covered_count": 3
+        "covered_count": 4
       },
       {
         "num": 7,
@@ -1473,6 +1498,93 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_231108_e73827",
+        "ref_code": "K-29",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+        "lead": "A Betűk Tengerének sötétkék vize nem nyílik meg bármelyik kósza szóra: az igazi kalandhoz jó társaság, bizalom és egy meglepően barátságos kikötői rend kell. Kedves Olvtársak, álljunk ki egy percre a mólóra, ahol már hal",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep29",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 29,
+          "chapter_id": "fedelzet_flotta_hajonaplo",
+          "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+          "prev_art_id": "art_20261221_225058_78e191",
+          "prev_ref_code": "K-28",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "kalandjatek",
+          "olvasas",
+          "kozosseg"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-16",
+          "K-27",
+          "K-28"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261219_200055_02d6fe",
+            "ref_code": "K-16",
+            "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
+            "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBoo",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 16,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
+              "prev_art_id": "art_20261219_010044_167737",
+              "prev_ref_code": "K-15",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T23:11:08+00:00"
+      },
       {
         "id": "art_20261221_225058_78e191",
         "ref_code": "K-28",
