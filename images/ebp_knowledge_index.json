@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_223849_85f5b6",
-  "ts": "2026-12-21T22:38:49+00:00",
+  "id": "pkt_20261221_225231_eb3fb9",
+  "ts": "2026-12-21T22:52:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e8542969",
+  "h": "df539749",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T22:38:48+00:00",
+    "updated_at": "2026-12-21T22:52:31+00:00",
     "series_count": 1,
-    "article_count": 50,
+    "article_count": 51,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Még a földutakon is kitetted az irányjelzőt, a városból kifelé meg nem győztem eléggé lassan menni, nehogy elveszíts minket.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Úristen! Én meg már fél órája zuhanyozom! - színpadiasan a homlokához nyúlt, de aztán rájött, hogy így túl mélyen nyílik ki a fürdőköpenye, ami a jelen szituációban egyáltalán nem előnyös, ezért aztán inkább csak gyorsan félresöpört egy pár vizes tincset a füle mögé. A fiatalember így is éhes tekintet lövellt a pillanatnyi látványosság után."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét.\n\n---\n\n[feltoltesek1.docx]\nhogy oldja a feszültségét, Péter nekidőlt a bejárat melletti falnak, és mély lélegzeteket véve próbált ráhangolódni arra a nyugtató hullámra, amit az egész városban sugároztak több-kevesebb sikerrel, próbálva csillapítani a lakosok agresszív indulatait.\n\n---\n\n[egi_haboru.docx]\n– Ja, Billy bácsi már nem bírja a bulizást? –  heccelte Joe a sofőrt, de azért érezte, hogy tényleg komoly hiba volt a tegnap este. Végzetes hiba. Joe csontjaiban szétáradt a rettegés. Hirtelen már nem csak úgy gondolta, hanem tudta: ez egy rossz álom. A busz éles rándulással kitért oldalra. – Hé! Csúszik az út?"
       }
     },
     "series": {
@@ -451,12 +451,35 @@
             "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_225058_78e191",
+            "ref_code": "K-28",
+            "ep": 28,
+            "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
+            "chapter_id": "fedelzet_flotta_hajonaplo",
+            "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 28
+        "next_ep": 29
       }
     },
     "hypertext_graph": {
+      "K-28": {
+        "art_id": "art_20261221_225058_78e191",
+        "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-16",
+          "K-27"
+        ]
+      },
       "K-27": {
         "art_id": "art_20261221_223130_39c23d",
         "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
@@ -1197,10 +1220,11 @@
           "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)"
         ],
         "covered_articles": [
+          "art_20261221_225058_78e191",
           "art_20261221_223130_39c23d",
           "art_20261219_200055_02d6fe"
         ],
-        "covered_count": 2
+        "covered_count": 3
       },
       {
         "num": 7,
@@ -1449,6 +1473,83 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_225058_78e191",
+        "ref_code": "K-28",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
+        "lead": "Kedves Olvtársak! Van az a bizonyos pillanat, amikor a kikötő zaja elül, a kötélzet halkan pattog, és a kapitányi asztalon nyolc aprólékosan megrajzolt vezérlőjelvény várja az első érintést.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep28",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 28,
+          "chapter_id": "fedelzet_flotta_hajonaplo",
+          "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
+          "prev_art_id": "art_20261221_223130_39c23d",
+          "prev_ref_code": "K-27",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "jules_verne",
+          "kaland",
+          "irodalom"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-16",
+          "K-27"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261219_200055_02d6fe",
+            "ref_code": "K-16",
+            "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
+            "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBoo",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 16,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
+              "prev_art_id": "art_20261219_010044_167737",
+              "prev_ref_code": "K-15",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T22:50:58+00:00"
+      },
       {
         "id": "art_20261221_223130_39c23d",
         "ref_code": "K-27",
