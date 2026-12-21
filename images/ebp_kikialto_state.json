@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_145847_5c3d8e",
-  "ts": "2026-12-21T14:58:47+00:00",
+  "id": "pkt_20261221_150206_45539b",
+  "ts": "2026-12-21T15:02:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b00b7c4e",
+  "h": "69c7b117",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261221_150112_26d64c",
+        "t": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz köny",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261221_144108_d7ec42",
         "t": "Tengerüveg-páncél és hívó lapozás: trónfosztás történt a 2026-os Kindl",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261218_045548_c6dd78",
-        "t": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a ",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
         "sc": ""
       }
     ]
