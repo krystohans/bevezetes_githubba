@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_205112_252afd",
-  "ts": "2026-12-21T20:51:12+00:00",
+  "id": "pkt_20261221_205919_af1bb5",
+  "ts": "2026-12-21T20:59:19+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "98a680d0",
+  "h": "fdc8ffa2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:51:12+00:00",
+    "updated_at": "2026-12-21T20:59:19+00:00",
     "series_count": 1,
     "article_count": 45,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAzt csak heccelődésből mondtam. Tudod, a haverok mindent bevesznek. Hülye azért én se vagyok!  De erről egy szót se a többieknek, világos?\n\n---\n\n[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nnám, hogy inkább foglalkozzunk azokkal a dolgokkal, amik hatalmunkban állnak. – Laza mozdulattal  az ajtó mellett ácsorgó őrparancsnok felé intett. – A kránvérű tudja már, miféle dicsőség vár rá?\n\n---\n\n[feltoltesek1.docx]\n- Itt nincs semmilyen kisérleti eszköz! - az orvosprogramozó úgy meredt az aggódó üzletvezetőre, mintha a puszta akaratával szeretné átprogramoznia a fejében futkározó biobitek útvonalait. - Ha csak el nem baszod itt nekem, semmiféle tüntetés nem lesz a bolt előtt. Egyszerű baleset történt, váratlan szívroham, vagy mi. Majd küldünk hivatalos jelentést. Okés?!"
       }
     },
     "series": {
@@ -390,7 +390,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_204059_9241d9",
@@ -422,7 +422,7 @@
       "K-21": {
         "art_id": "art_20261221_202103_ad8908",
         "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1421,7 +1421,7 @@
         "priority": 3,
         "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
         "lead": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep21",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
