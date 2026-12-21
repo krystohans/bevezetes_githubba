@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261220_220034_84be5a",
-  "ts": "2026-12-20T22:00:34+00:00",
+  "id": "pkt_20261221_010023_a89e00",
+  "ts": "2026-12-21T01:00:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6b44e9ad",
+  "h": "654fbf06",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-20T22:00:34+00:00",
+    "updated_at": "2026-12-21T01:00:23+00:00",
     "series_count": 1,
     "article_count": 34,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nVégcélunk a legmagasabb szintű létezésRam áramlása erre sodorja világunkEgyütt úszni a Ram erejével áldásosKínokat szül magának, ki ellene feszülKinek szemét rányitod eme igazságraTeljes valóságában követővé válikEzért kötelesség tanítanod!\n\n---\n\n[Alomba ebredve(munka).docx]\n– Így frissen még a benzin is leszedi. De van nekem a műhelyben más is. Nem autószerelő vagyok amúgy sem, hanem karosszériás, ha mást nem, kivágom, aztán hegesztek a helyére egy kis rozsdamentes acéllemezt. Na, ahhoz mit szólna? Reggelre egy golyóálló furgonnal mehet tovább."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[egi_haboru.docx]\n– Jó. Kék fényű vizsgálólámpával szokták megvilágítani a szemet, mert az nem bántja annyira. – Wanda időközben eligazgatta a fiú ágyneműjét, most leült mellé az ágyára és megfogta a kezét. Hallgatott egy ideig, mielőtt megkérdezte: – Szeretnéd, hogy biztonságos helyre vigyelek?\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nKyr szavak szálltak fel az ajkáról, s maga elé tartott bal kezének ujjai boszorkányos mozdulatokkal kísérték beszéde ütemét. Hosszú percek után az igába fogott mana látható változást hozott; smar gdzöld fénnyel izzottak fel a padló rajzolatai. Csak ekkor l"
       }
     },
     "series": {
