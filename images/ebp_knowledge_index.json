@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_194003_8cb1be",
-  "ts": "2026-12-21T19:40:03+00:00",
+  "id": "pkt_20261221_194158_6bfea3",
+  "ts": "2026-12-21T19:41:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c70c1c37",
+  "h": "5f08aca9",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:40:03+00:00",
+    "updated_at": "2026-12-21T19:41:58+00:00",
     "series_count": 1,
-    "article_count": 41,
+    "article_count": 42,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Persze – válaszolta végül rekedten. – Tele vannak vele a hírek. Viszont azt nem tudták megmondani, hogy abban a leégett raktárban téged, vagy valamelyik másik gyanúsítottat találták-e.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik.\n\n---\n\n[Alomba ebredve(munka).docx]\nA fülsiketítő ar riyádi reptéren még hamar sikerült taxit fogniuk, de az autóbérléssel eltöltöttek egy fél napot. A rozzant tragacs négy kanna benzint evett meg alattuk, mire elvitte őket a háromszáz kilométerre fekvő Harad városába. A sivatagi koszfészek volt az utolsó civilizált település, amit maguk mögött hagytak. Innentől a helyi térképek is karavánutakat és oázisokat jelöltek. Hagyták a fenébe az olvashatatlan útjelző táblákat és inkább tájolóval, kilométerszámlálóval követték a térképen, hogy hol járhatnak épp. Végül csak rákényszerültek, hogy a sivatagban éjszakázzanak. Reggelre majdnem olyan rozzantak lettek, mint az autójuk."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Jó. Morek! Ehhez több fa kell. Menjetek! És nézzetek szét, vannak-e még más elfek is a környéken! Nem kéne, hogy zargassanak minket az éjszaka!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nhelyben kellett összeácsolni, mivel semmiképp sem fért volna fel egyben a csapóajtón, vagy a lőrésszerű ablakokon keresztül. Az asztalok lába közötti polcokon különböző dobozok, tégelyek folyadékokkal teli üvegflaskák zsúfolódtak    bizonyára a kráni főze\n\n---\n\n[teakonyv.docx]\nRhonogulról kiemelkedett szól igazatEgy nayan csupán ál-erkölcsökről papolhatÁl-erkölcsöknek értéke nayanok közt vanKiemelkedettnek sárnál értéktelenebbRhonogul bölcsességéhez közel sem vezetKínok, vágyak kielégítésére számítRam erejét nayan nem értheti."
       }
     },
     "series": {
@@ -361,12 +361,35 @@
             "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_194110_004974",
+            "ref_code": "K-19",
+            "ep": 19,
+            "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
+            "chapter_id": "tutorial_matrozkepzes",
+            "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 19
+        "next_ep": 20
       }
     },
     "hypertext_graph": {
+      "K-19": {
+        "art_id": "art_20261221_194110_004974",
+        "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18"
+        ]
+      },
       "K-18": {
         "art_id": "art_20261221_192059_49b32c",
         "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
@@ -382,7 +405,7 @@
       "H-14": {
         "art_id": "art_20261221_190101_302c2e",
         "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -915,11 +938,12 @@
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
         "covered_articles": [
+          "art_20261221_194110_004974",
           "art_20261221_192059_49b32c",
           "art_20261221_123100_fcfb81",
           "art_20261214_024300_e8efc6"
         ],
-        "covered_count": 3
+        "covered_count": 4
       },
       {
         "num": 4,
@@ -1234,6 +1258,97 @@
     ],
     "articles": [
       {
+        "id": "art_20261221_194110_004974",
+        "ref_code": "K-19",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
+        "lead": "Vajon mi történik, ha egy lelkes újonc először súrolja meg a Betűk tengerének egyik zátonyát? Nem kapitányi letolás, hanem vidám koccanás, jó társaság és ingyenes csónakjavítás.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep19",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 19,
+          "chapter_id": "tutorial_matrozkepzes",
+          "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+          "prev_art_id": "art_20261221_192059_49b32c",
+          "prev_ref_code": "K-18",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+        "tags": [
+          "ebook",
+          "ebookpirates",
+          "matrozkepzes",
+          "jatek",
+          "tortenetmeseles"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024300_e8efc6",
+            "ref_code": "K-05",
+            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 5,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "tutorial matrózképzés",
+              "prev_art_id": "art_20261214_024150_b28d32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_123100_fcfb81",
+            "ref_code": "K-17",
+            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 17,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
+              "prev_art_id": "art_20261219_200055_02d6fe",
+              "prev_ref_code": "K-16",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T19:41:10+00:00"
+      },
+      {
         "id": "art_20261221_192059_49b32c",
         "ref_code": "K-18",
         "category": "series_kalauz",
@@ -1333,7 +1448,7 @@
         "priority": 2,
         "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
         "lead": "Olvtársak, röviddel az ünnepek előtt újabb digitális vihar csapott le a német könyvkereskedő Hugendubelre és a Tolino-felhőre, ám ebből a meséből egy igazán nyugtató tanulság is kiderül az olvasók számára. Üljetek közele",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_hugendubel_offline_c",
         "series": null,
         "chapter_id": "",
