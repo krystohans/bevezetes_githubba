@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_194829_217ed1",
+ "ts": "2026-12-21T19:48:29.891749+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_rss_hugendubel_offline_c",
+ "ref": "pkt_20261221_194007_80eb63",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_190101_302c2e",
+  "ref_code": "H-14",
+  "note": "user_approved_scheduled received: APPROVED for 2026-12-26 17:15 Europe/Budapest, publish_now=false. No early publication; round only on PUBLISH_GO."
+ },
+ "h": "a12e73d1"
+}
