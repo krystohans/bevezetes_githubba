@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_194204_9a1c73",
-  "ts": "2026-12-21T19:42:04+00:00",
+  "id": "pkt_20261221_194544_8c3cae",
+  "ts": "2026-12-21T19:45:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "84e93e0a",
+  "h": "93af2d82",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:42:04+00:00",
+    "updated_at": "2026-12-21T19:45:44+00:00",
     "series_count": 1,
     "article_count": 42,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n- Nos, tervem az, hogy az elkövetkező fél évben vendégül látom önöket, mely idő alatt minden kényelemmel el lesznek látva. Az ön igényeit pedig személyesen kívánom kielégíteni.\n\n---\n\n[teakonyv.docx]\nA kiemelkedő népek elcsöndesednekZajuk feloldódik, elvegyül RhonogulbanMegtisztul, mert kilök magából minden nayantA nayanok új népe összeforr a kínbanA nayanok egymásnak is kínnal szolgálnakHa a kíntól megtisztultak, kiemelkednekÍgy áll fel természetes rendszerük.\n\n---\n\n[egi_haboru.docx]\n– Háát… nem igazán. Az elemi iskolás tablóképet adták le, amin kék szemű, nincs így átszabva a homlokcsontja, hogy beférjenek ezek a hatalmas bociszemek…"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nllett mozgósítania az ifjú államnak, és a mai napig is maradtak fertőzött területei. A térkaput   ugyan, védelme manapság már vetekszik az erioni Térkapuk Terének felkészültségével, ám még ezek után is rengeteg kráni nem   ember jutott Go\n\n---\n\n[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be."
       }
     },
     "series": {
