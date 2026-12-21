@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_200746_73ed14",
+ "ts": "2026-12-21T20:07:46.936658+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep20",
+ "ref": "pkt_20261221_200150_6de69c",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_200110_fd3a47",
+  "ref_code": "K-20",
+  "note": "ARTICLE_READY received, HOLD_FOR_TAMAS 75, image on randihely, video missing. Awaiting Tamas approval; no publication."
+ },
+ "h": "fcccb2e1"
+}
