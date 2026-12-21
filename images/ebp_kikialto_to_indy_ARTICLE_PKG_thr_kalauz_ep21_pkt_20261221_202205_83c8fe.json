@@ -1,0 +1,113 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_202205_83c8fe",
+  "ts": "2026-12-21T20:22:05+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep21",
+  "ref": "",
+  "h": "592eff94",
+  "d": {
+    "id": "art_20261221_202103_ad8908",
+    "ref_code": "K-21",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
+    "lead": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját csónak.",
+    "mood": "rejto_meerwolf",
+    "chars": 2910,
+    "article_markdown": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját csónak.\n\nKedves Olvtársak!\n\nMúltkor ott ültem a parti bakon, és épp egy langyos kikötői kávéval békéltem meg, amikor odasétált egy sápadt újonc.\n\n– Kapitány, én imádnék itt olvasni meg csavarogni, de ha egyetlen hullám még keresztbe fordul a szemem előtt, a kalapomat is itt hagyom!\n\n– Akkor jó helyen jársz, öcsém – vigyorogtam rá, és a csendes mellékstégre böktem. – Nálunk senkit sem kötözünk az árbocra csak azért, mert békésen akar hajózni.\n\n### Amikor a tenger nem himbál, hanem mesél\n\nAz **Akadálymentes Tutorial** pontosan azoknak készült, akik a látványos zűrzavar helyett tiszta, nyugodt élményre vágynak. Nincs forgó kamera, nincs hunyorgásra kényszerítő apró betű: nagy kontrasztú, szembarát írás fogad, és ha este már elfáradt a szemed, a rendszer hét nyelven, barátságos hangon fel is olvassa helyetted az egész útravalót.\n\nCsak hátradőlsz, és hagyod, hogy a mesélés vigyen. Ahogy már korábban a [Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593) című darabban is emlegettük, itt minden arra van kitalálva, hogy otthonosan érezd magad – és nyugodj meg, ahogy a [Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt [K-18]](https://www.patreon.com/c/u65968802#ref=K-18) részben ígértük, a kormányrúd továbbra sem harap.\n\n### A kvíz, ami nem dob a cápák közé\n\n– És vizsga is van? – sandított rám az újonc, mintha legalábbis ágyúgolyót akarnék a zsebébe tenni.\n\n– Ugyan, csak egy barátságos tízfordulós fejtörő! Ha egyet elvétesz, senki nem zavar le a pallóról. A kérdés csupán visszasétál a sor végére, mint egy türelmes sirály, amíg mind a tízet vidáman el nem találod.\n\nKözben pedig észrevétlenül megismered a világ apró varázsát: hogy miként kel életre egy történet térképpel és hanggal, és hogyan találja meg itt a helyét az olvasó éppúgy, mint a kincsvadász.\n\n### Név a csónakra, irány a kikötő!\n\nA legjobb rész a végén jön: aki a csendes ösvényt választja, semmivel sem kap kisebb útravalót! Nevet adsz a saját csónakodnak (ha épp alszik a múzsád, a kikötői írnok gyorsan összeüt egyet), és máris tiéd a teljes kezdőcsomag: **30 hártya**, **10 Kalózkredit**, **1 tekercs** és **1 térkép**. Aztán nincs más hátra, mint a jelszó: **Irány Hebok Kikötő!**\n\nHogy mi vár rád, amikor odakötöd a friss bárkádat, és először megütik a füledet a taverna pletykái? No, azt már a következő kikötői sétánkban mesélem el – ígérem, lesz benne jó társaság és pár gyanúsan csillogó térkép is.\n\n### Kapcsolódó olvasmányok\n- [Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal](https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593)\n- [Előző rész [K-20]](https://www.patreon.com/c/u65968802#ref=K-20)\n- [Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka [K-17]](https://www.patreon.com/c/u65968802#ref=K-17)\n\nForrás: eBookPirates szerkesztőségi kalauz és a cikkhez készült témakép – [Képek és friss hajónaplók a Patreonon](https://www.patreon.com/u65968802)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_202103_ad8908_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 72,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Kedves Olvtársak! Valljuk be: van, amikor az ember este csak hátradőlne egy jó kávéval vagy teával, és nem akar villogó, himbálódzó 3D-s tengereken egyensúlyozni. Az eBookPirates világában ezért kapott helyet a csendes, 3D-mentes, 7 nyelven felolvasó matrózképzés – barátságos kvízzel és teljes kezdőcsónakkal! Nektek melyik esik jobban egy fárasztó nap után: a szembarát, nagy kontrasztú olvasás, vagy ha inkább felolvassák a történetet? Gyertek, beszélgessünk róla: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Valljuk be: van, amikor az ember este csak hátradőlne egy jó kávéval vagy teával, és nem akar villogó, himbálódzó 3D-s tengereken egyensúlyozni. Az eBookPirates világában ezért kapott helyet a csendes, 3D-mentes, 7 nyelven felolvasó matrózképzés – barátságos kvízzel és teljes kezdőcsónakkal! Nektek melyik esik jobban egy fárasztó nap után: a szembarát, nagy kontrasztú olvasás, vagy ha inkább felolvassák a történetet? Gyertek, beszélgessünk róla: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Nem bírja a gyomrod a háborgó 3D-s hullámokat? Sebaj! Meerwolf kapitány megmutatja a csendes, hét nyelven mesélő akadálymentes matrózképzést – ahol a tévedés sem jár cápaveszéllyel, a végén pedig saját csónak és Hebok Kikötő vár. Olvasd el a friss eBookPirates magazincikket!",
+      "fb_first_comment": "A teljes történet és a csendes kikötő titkai itt várnak: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Csendes víz, jól olvasható betűk és hét nyelven mesélő hang – néha ennyi is elég, hogy szerelembe essünk egy új történettel. ⛵📖 Az eBookPirates akadálymentes matrózképzésén senki sem marad ki a kalandból, és a végén ugyanúgy saját csónakkal indulhatsz Hebok Kikötő felé! A teljes cikk linkjét a Patreonon és a bióban találod. #ebook #konyv #digitalis_olvasas #hangoskonyv #akadalymentesseg #magyarkonyv #ebookpirates",
+      "threads": "A jó kalandhoz nem kötelező tengeribetegnek lenni. Nagyon szeretem, hogy az eBookPirates 3D-mentes, 7 nyelven felolvasó matrózképzése pont ugyanolyan teljes élményt és saját csónakot ad, mint a nagy csinnadratta. https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Nem bírja a gyomrod a 3D-s tengert? Meerwolf kapitány mutat egy csendes, 7 nyelven felolvasó mellékutat – saját csónakkal! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Tengeribetegség nélkül is lehetsz kalóz! 3D-mentes, hangos matrózképzés, barátságos kvíz és saját csónak 30 hártyával. https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto #ebookpirates"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_202103_ad8908",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 21,
+    "chapter_id": "tutorial_matrozkepzes",
+    "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
+    "prev_art_id": "art_20261221_200110_fd3a47",
+    "prev_ref_code": "K-20",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_024300_e8efc6",
+      "ref_code": "K-05",
+      "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+      "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+      "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 5,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "tutorial matrózképzés",
+        "prev_art_id": "art_20261214_024150_b28d32",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261221_192059_49b32c",
+      "ref_code": "K-18",
+      "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+      "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirate",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 18,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+        "prev_art_id": "art_20261221_123100_fcfb81",
+        "prev_ref_code": "K-17",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261221_123100_fcfb81",
+      "ref_code": "K-17",
+      "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+      "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 17,
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
+        "prev_art_id": "art_20261219_200055_02d6fe",
+        "prev_ref_code": "K-16",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
