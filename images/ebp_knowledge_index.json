@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_134213_02d4b2",
-  "ts": "2026-12-21T13:42:13+00:00",
+  "id": "pkt_20261221_135019_1d5b2e",
+  "ts": "2026-12-21T13:50:19+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "30daab16",
+  "h": "bc9da4c4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T13:42:13+00:00",
+    "updated_at": "2026-12-21T13:50:19+00:00",
     "series_count": 1,
     "article_count": 37,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Messzi, déli testvéreink kétféle ércből olvasztják eggyé. Külön-külön mindkét fém puha lenne és hajlékony. Így viszont keményebb a medve karmánál. Még talán a quetterekénél is.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Ajaj, ez komolynak hangzik! – próbálta meg Chris tréfával oldani asszonya szigorát. Sikertelenül. Kényszeredetten vonult utána a konyhába. Leült az asztalhoz. Az ablakon túl már éledezett a város. A hajnali napfény még csak szürkítette az eget, az utcán égtek a lámpák, de már mélyen dübörgött a new yorki autók tömege. Negyven perc múlva ő is egy lesz a többmillió autós között."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime berontott az istállójukba, lehuppant az álmából felriadó Marduh mellé, majd sörényébe temetve arcát zokogni kezdett. Újból nyílt és csukódott az ajtó. A torokmély morgásból rögtön tudta, hogy Zova érkezett. Ő Nelejg mellé telepedett és csak morgott, morgott. Rossz volt hallgatni. Mejime összeszedte magát.\n\n---\n\n[Alomba ebredve(munka).docx]\nTel nélkül, egy idegen ágyában… Aztán arra gondolt, hátha egy rendes alvás után elérhetné végre. Mindenképpen tudnia kell… tanácsot kell kérnie…\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon."
       }
     },
     "series": {
@@ -378,16 +378,6 @@
         "pending_outbound_refs": [
           "K-16"
         ]
-      },
-      "N-07": {
-        "art_id": "art_20261221_045550_81137d",
-        "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
-        "status": "SOCIAL_SHARED",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30122780480672891/",
-        "pending_outbound_refs": []
       },
       "H-10": {
         "art_id": "art_20261220_123102_bec831",
@@ -1352,7 +1342,7 @@
         "priority": 1,
         "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
         "lead": "Kedves Olvtársak! Mit szólnátok egy kétszáznégy grammos útitárshoz, amely egyszerre csillan alumíniumfényben, bírja a vízpermetet, és ha eljön az ideje, még egy apró csavarhúzó előtt sem hátrál meg?",
-        "status": "SOCIAL_SHARED",
+        "status": "USER_VETOED",
         "tid": "thr_daily_20261221",
         "series": null,
         "chapter_id": "",
