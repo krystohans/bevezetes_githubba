@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_214818_d2624d",
-  "ts": "2026-12-21T21:48:18+00:00",
+  "id": "pkt_20261221_220233_e94a88",
+  "ts": "2026-12-21T22:02:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b07a886f",
+  "h": "0d430a77",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T21:48:17+00:00",
+    "updated_at": "2026-12-21T22:02:33+00:00",
     "series_count": 1,
-    "article_count": 48,
+    "article_count": 49,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nl utána küldött nyílvesszők még az állatot sem sebezték meg -, innen kigördülve pedig ina szakadtából rohanni kezdett. Nem sokáig, csupán egy pár métert. Az utána lódulók nem torpantak meg vele együtt, félelem űzte őket tovább, amint látták varázslásra eme\n\n---\n\n[feltoltesek1.docx]\nA Terrátlanítók még kegyetlenebb társadalmi szipolyok, hiszen nem csak a hiszékenyekre jelentenek veszélyt, de néhány radikálisabb bandájuk terracaffékat vernek szét, bugyuta vírusokkal csinálják a pluszmunkát a felügyeleti szerveknek, ha meg valami ügyesebb rombolást hajtanak végre, tucatjával történnek a balesetek és a halálozások a leálló rendszerek miatt. Amikor egy különösen jól sikerült akciójuk miatt két sinbusz szaladt egymásba, hetvennél több halottat eredményezve, a városi tanács kitagadta őket a kupolán kívülre. Akkor persze rögtön jöttek az emberi jogaikkal, de a városban fellángoló lincshangulat nem engedte az ítélet enyhítését. Ezreket toloncoltak ki akkor, bár sokan elmenekültek a külső perem gettóiba. Azóa avar alatt izzó parázsként lapulnak az aktivistáik, bár az eszméikkel sokakat fertőznek ma is. Vallják, hogy a megtestesült Antikrisztus maga a Terra, a se nem Isten te\n\n---\n\n[Olmudreg_hu.docx]\n– Most! – Mejime hangja kérlelhetetlen volt. Balját kissé feljebb emelve tudatosította; tényleg komolyan gondolja a vérig sértő gesztust. – Napok óta utolérhettük volna őket!"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nEbből az erősítőből – mutatott az edénybe  – minden férfiharcos egy kortyot ihat naponta. Az ivartalanított harcosnők akár kettőt is. Van valaki, akinek megtaníthatom az ital készítését? Ért itt még valaki annyira a szerekhez?\n\n---\n\n[Alomba ebredve(munka).docx]\n– Még a lányodért sem hagysz fel ezzel a misztikázással? Jaj, Chris! Olyan nevetséges, ahogy egyik sarlatántól a másik kóklerig, szemfényvesztőktől balekpásztorokig szaladgálsz! Meg veszed azt a sok szemétrevaló...\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Az a minta az oldalán – mutatta Krisztó – egy kódolt jel. Az automaták előtt így írták le a térbeli helyek pontos navigációs adatait. Már nem tananyag az iskolákban, épp csak megemlítik, de nagyapa megtanított rá. Igaz, ez valami bonyolultabb. Kelleni fog egy régi kódleíró jegyzet, hogy vissza tudjam fejteni."
       }
     },
     "series": {
@@ -431,12 +431,35 @@
             "subtopic": "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_220120_2385d2",
+            "ref_code": "K-26",
+            "ep": 26,
+            "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
+            "chapter_id": "taverna_rozsaszin_gyongy",
+            "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 26
+        "next_ep": 27
       }
     },
     "hypertext_graph": {
+      "K-26": {
+        "art_id": "art_20261221_220120_2385d2",
+        "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-15",
+          "K-25"
+        ]
+      },
       "K-25": {
         "art_id": "art_20261221_214056_7d8781",
         "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
@@ -1127,10 +1150,11 @@
           "5.2. Összes 3D Hotspot, 2D Gomb és Funkció"
         ],
         "covered_articles": [
+          "art_20261221_220120_2385d2",
           "art_20261221_214056_7d8781",
           "art_20261219_010044_167737"
         ],
-        "covered_count": 2
+        "covered_count": 3
       },
       {
         "num": 6,
@@ -1401,6 +1425,90 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_220120_2385d2",
+        "ref_code": "K-26",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
+        "lead": "Kedves Olvtársak! Vannak esték, amikor jólesik lehuppanni egy barátságos bokszba, ahol zsong a társaság, és a friss tinta helyett már a holnap történetei illatoznak. Ma este együtt lépünk be a Rózsaszín Gyöngybe!",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep26",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 26,
+          "chapter_id": "taverna_rozsaszin_gyongy",
+          "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
+          "prev_art_id": "art_20261221_214056_7d8781",
+          "prev_ref_code": "K-25",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "taverna_rozsaszin_gyongy",
+        "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "betaolvasas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-15",
+          "K-25"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261219_010044_167737",
+            "ref_code": "K-15",
+            "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+            "lead": "Kedves Olvtársak, kössétek ki a csónakot a mólónál, és lépjetek be a Rózsaszín Gyöngy meleg lámpafényébe! Ma este félretesszük a nagy hajszát, és megnézzük, hog",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 15,
+              "chapter_id": "taverna_rozsaszin_gyongy",
+              "subtopic": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+              "prev_art_id": "art_20261218_000110_09a619",
+              "prev_ref_code": "K-14",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_173934_0c2093",
+            "ref_code": "H-06",
+            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T22:01:20+00:00"
+      },
       {
         "id": "art_20261221_214056_7d8781",
         "ref_code": "K-25",
