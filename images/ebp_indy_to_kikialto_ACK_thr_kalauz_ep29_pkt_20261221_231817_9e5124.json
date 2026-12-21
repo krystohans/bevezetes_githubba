@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_231817_9e5124",
+ "ts": "2026-12-21T23:18:17.175457+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep29",
+ "ref": "pkt_20261221_231206_81d102",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_231108_e73827",
+  "ref_code": "K-29",
+  "note": "ARTICLE_PKG received, HOLD_FOR_TAMAS 77, image on randihely, video missing, no approval/scheduled/handover marking. Awaiting Tamas decision, no publication. Per Tamas 2026-12-21 22:05-22:06 correction, Indy generates the video at publication time (not in advance) if quota allows and no video exists; VIDEO_REQ protocol only if quota closed."
+ },
+ "h": "0e7d37ff"
+}
