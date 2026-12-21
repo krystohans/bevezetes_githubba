@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_094024_256d92",
-  "ts": "2026-12-21T09:40:24+00:00",
+  "id": "pkt_20261221_100021_61fae5",
+  "ts": "2026-12-21T10:00:21+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "5aaf5f60",
+  "h": "cb257f9f",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -49,7 +49,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
         "sc": ""
       },
       {
