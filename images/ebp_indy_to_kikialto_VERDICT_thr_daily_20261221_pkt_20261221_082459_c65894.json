@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_082459_c65894",
+  "ts": "2026-12-21T08:24:59Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261221",
+  "ref": "pkt_20261221_045617_dfdcf9",
+  "art_id": "art_20261221_045550_81137d",
+  "d": {
+    "art_id": "art_20261221_045550_81137d",
+    "ref_code": "N-07",
+    "muse_status": "PATREON_LIVE",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711"
+    },
+    "note": "N-07 Patreon Free elo, fejleckeppel, visszaolvasva. Koztes VERDICT a Szerkesztoseg statuszvaltasahoz. Folytatas: FB csoport, Threads, Instagram; TikTok/X video heti videokeret kimerulese miatt potlasra marad."
+  }
+}
