@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_233839_f8f852",
-  "ts": "2026-12-21T23:38:39+00:00",
+  "id": "pkt_20261221_235136_79902e",
+  "ts": "2026-12-21T23:51:36+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "78f7a25f",
+  "h": "028c53c5",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261221_235047_f39f67",
+        "t": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261221_233106_96bd7d",
         "t": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mes",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": ""
-      },
-      {
-        "id": "art_20261221_202103_ad8908",
-        "t": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet cse",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-30T22:45:00Z"
       }
     ]
   }
