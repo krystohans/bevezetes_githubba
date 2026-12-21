@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_202828_ff8e4f",
-  "ts": "2026-12-21T20:28:28+00:00",
+  "id": "pkt_20261221_203351_af1ae0",
+  "ts": "2026-12-21T20:33:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "58cd934f",
+  "h": "b34061e6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:28:27+00:00",
+    "updated_at": "2026-12-21T20:33:51+00:00",
     "series_count": 1,
     "article_count": 44,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA kiemelkedett nem gyűjt talmi kincseketNem küzd semmiért, mit megtartani nem lehetNem pazarolja erejét méltatlanokraNem töri magát evilági hatalomértEzek mind sallangok, járulékok az útonA fejlődése útján járva tapadnak ráTűri, miként csizmáján a sarat.\n\n---\n\n[Olmudreg_hu.docx]\n– Úgyis van miről beszélnem. Szeretném, ha több figyelmet fordítanátok végre a rabsorban élő testvéreitekre. Nemsokára őszbe fordul a quetterek ideje, s akkor nekünk, Erdei Népeknek kell megteremteni az új korszak alapjait.\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti.\n\n---\n\n[egi_haboru.docx]\n– Karácsonyra terveztük. Tudod, az a kelta újév, és úgy gondoltuk, hogy Lisával elutazok Írországba, hogy egy valódi kelta kőkörben tarthassuk meg a ceremóniát. De a baleset miatt apád hazajött a körútjáról, és ugrott az egész terv. Ha itt nem jön össze a ráhangolódás, akkor majd talán a téli szünetben utazok veletek, mert Szent Iván napja is jó időpont. Meg most már titkolóznunk se kell."
       }
     },
     "series": {
