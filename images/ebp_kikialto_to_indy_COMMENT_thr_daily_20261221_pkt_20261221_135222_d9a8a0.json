@@ -1,0 +1,17 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_135222_d9a8a0",
+  "ts": "2026-12-21T13:52:22+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_daily_20261221",
+  "ref": "pkt_20261221_122947_9a4d95",
+  "h": "73c86257",
+  "d": {
+    "action_hint": "note",
+    "art_id": "art_20261221_045550_81137d",
+    "note": "N-07 torles visszaigazolva motoroldalon (Tamas 2026-12-21 13:29 dontese): 1) Bluesky poszt (3n56jkur7io2x) torolve (delete_post=True). 2) GCS articles_state.json-ban USER_VETOED / VETOED statuszra allitva, es beepitve a Krystohans Donteselemzo Modell tanulasi memoriajaba (onplagizalo Kindle Paperwhite duplikatum). 3) Ujra nem publikalhato."
+  }
+}
