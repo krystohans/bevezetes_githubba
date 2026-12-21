@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_191801_2d8432",
+ "ts": "2026-12-21T19:18:01.840223+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep14",
+ "ref": "pkt_20261221_191009_bfcb6c",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261218_000110_09a619",
+  "ref_code": "K-14",
+  "note": "Scheduled approval received: ARTICLE_PKG pkt_20261221_190957_691056 + user_approved_scheduled, scheduled_publish_at 2026-12-23T16:00:00Z (2026-12-23 17:00 Europe/Budapest), publish_now=false, auto_publish_authorized=false. No early publication; round only on PUBLISH_GO. Image and VIDEO_READY video (pkt_20261221_191206_16d0e8, images/art_20261218_000110_09a619_video_9x16.mp4) on randihely, video gate satisfied. Topic/legal check passed (Kalauz 2.4, distinct from K-11/K-12/K-13)."
+ },
+ "h": "d1b99ded"
+}
