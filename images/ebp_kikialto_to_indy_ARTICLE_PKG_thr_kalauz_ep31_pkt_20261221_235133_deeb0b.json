@@ -1,0 +1,104 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_235133_deeb0b",
+  "ts": "2026-12-21T23:51:33+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep31",
+  "ref": "",
+  "h": "e1e30872",
+  "d": {
+    "id": "art_20261221_235047_f39f67",
+    "ref_code": "K-31",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
+    "lead": "Amikor a könyvhártyák ködös vadászatáról megviselt bordákkal tér vissza a hajónk, a kikötő mélyén egy fűrészpor-szagú menedék vár. Holckopf mester műhelyében nemcsak a törött palánkok forrnak össze újra, hanem új utazások álmai is testet öltenek.",
+    "mood": "lovecraft_krystohans",
+    "chars": 3019,
+    "article_markdown": "Amikor a könyvhártyák ködös vadászatáról megviselt bordákkal tér vissza a hajónk, a kikötő mélyén egy fűrészpor-szagú menedék vár. Holckopf mester műhelyében nemcsak a törött palánkok forrnak össze újra, hanem új utazások álmai is testet öltenek.\n\nKedves Olvtársak! A kikötő esti ködjében mindig könnyű megtalálni ezt a régi csarnokot: elnyomhatatlan kátrányillat szivárog a deszkák résein, bentről pedig lassú, ritmikus kalapácsütések hallatszanak, mintha egy ősi szívverés őrizné a könyvhalászok nyugalmát. Az [Előző rész [K-30]](https://www.patreon.com/c/u65968802#ref=K-30) után most beljebb lépünk a borostyánszínű lámpák alá, oda, ahol a sós emlékek és az acélbordák találkoznak.\n\n### Amikor a mélység kiharap egy darabot a hajótestből\n\nAki járt már az eBookPirates vizein — ahol, mint a [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571) című írásban is meséltük, a betűk és a hullámok eggyé válnak —, az jól tudja, hogy a vadászat nem mindig szelíd. Előfordul, hogy a vihar vagy a hártyák rejtélyes áramlása két életerő-pont alá koptatja a csónakot. Ilyenkor sincs pánik: Holckopf mester maga vontatja be a meggyengült járművet a dokkba, és bár a bajsza alatt el-elmorog egy félmondatot a fiatal hajósokról, mégis örömmel lát munkához.\n\n– A fa emlékszik a viharra, de az acél se felejti a mélységet – vallja az öreg hajóépítő. A dokkban minden egyes megerősített életerő-pont száz Kreditbe kerül, és van ebben valami különösen barátságos a közös játék szempontjából: nemcsak a tulajdonos, hanem a kinevezett kapitány is intézheti a javítást, hogy a csapat tovább szelhesse a ködöt anélkül, hogy az otthoni teendőkre kellene várni.\n\n### Használt relikviák és frissen ácsolt csodák\n\nA műhely félhomályos sarkában mindig akad néhány sokat látott, felújított hajó is. Száztíz Kredit életerő-pontonként egy olyan testbe szállhatunk, amelyen talán még ott rezeg az előző kalandok sója. Aki viszont inkább vadonatúj gerincre vésné saját hajója nevét, azt a tervezőasztal várja: három kategória huszonkét különféle típusa — csónakok, mélytengeri búvárhajók és felhők felett sikló léghajók — születik itt, életerő-pontonként százötven Kreditért. Nincsenek elzárt ranglétrák vagy titkos kiváltságok; aki fedezetet gyűjt a felfedezésekkel és kereskedéssel, az előtt nyitva áll a sólya.\n\nÉs hogy merre visz az út, miután ismét vízre vagy égre ereszkedik a hajó? Egyre messzebbre a [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241) lapjain rejtőző vidékek felé — legközelebb pedig talán abba is belesünk, milyen titkokat súg egy frissen elkészült hajó legelső kifutása.\n\nTi milyen nevet adnátok az első saját vízi vagy égi csodátoknak, Olvtársak?\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-30]](https://www.patreon.com/c/u65968802#ref=K-30)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n- [Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate](https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536)\n\nForrás: eBookPirates – belső világleírás és [témakép a kikötői hajóműhelyről](https://www.patreon.com/u65968802)",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_235047_f39f67_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 74,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Kedves Olvtársak! Gondoltatok már arra, milyen lenne egy olyan könyves kikötőbe betérni, ahol fűrészpor és kátrány illata lengi körül a mélytengeri kalandokra készülő csónakokat, búvárhajókat és léghajókat? Bekukkantottunk Holckopf mester sejtelmes műhelyébe, ahol nemcsak a megviselt bordák forrnak újra, hanem saját nevű hajót is álmodhatunk a következő felfedezőútra. Ti milyen hajótípust választanátok először, és mi lenne a neve? Részletek a cikkben: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Gondoltatok már arra, milyen lenne egy olyan könyves kikötőbe betérni, ahol fűrészpor és kátrány illata lengi körül a mélytengeri kalandokra készülő csónakokat, búvárhajókat és léghajókat? Bekukkantottunk Holckopf mester sejtelmes műhelyébe, ahol nemcsak a megviselt bordák forrnak újra, hanem saját nevű hajót is álmodhatunk a következő felfedezőútra. Ti milyen hajótípust választanátok először, és mi lenne a neve? Részletek a cikkben: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Fűrészpor, lámpafény és huszonkét különleges hajótípus a kikötő ködében: az eBookPirates világában Holckopf mester műhelyében újjászületnek a történetvadászok járművei. Ismerjétek meg a mélytengeri-kozmikus hangulatú kikötő egyik legbarátságosabb zugát, ahol bárki saját hajót ácsoltathat vagy felújított relikviára bukkanhat!",
+      "fb_first_comment": "A teljes cikk és a kapcsolódó hajóműhely-olvasmányok itt érhetők el: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "A kikötő ködén túl, fűrészpor és kátrány illatában őrködik Holckopf mester lámpája. Csónakok, búvárhajók és felhők felett sikló léghajók kelnek itt új életre — akár a csapatod kinevezett kapitánya is beugorhat egy gyors javításra, vagy új nevet véshetsz egy friss gerincre. ✨⚓ Olvasd el a teljes cikket a Patreonon (link a bióban)! #ebook #konyv #ebookpirates #digitalis_olvasas #fantasybooks #olvasnijó #kaland",
+      "threads": "Szerintem egy igazán jó játékos- és olvasói világ attól él, hogy még egy hajójavításnak is saját illata és hangulata van. Holckopf mester műhelye pontosan ilyen hely: barátságos, kicsit sejtelmes, és mindig új kaland felé fordítja az orrát. Te csónakot, búvárhajót vagy léghajót választanál? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Holckopf mester kátrányszagú dokkjában a törött bordákból újra álomhajó lesz — legyen az csónak, búvárhajó vagy léghajó. Te melyiket neveznéd el elsőre? https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Fűrészpor, mélytengeri kátrány és 22 különleges hajótípus: így kelnek életre a kalandok Holckopf mester műhelyében. Milyen nevet adnál az első hajódnak? https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_235047_f39f67",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 31,
+    "chapter_id": "hajomuhely_hajoepites",
+    "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
+    "prev_art_id": "art_20261221_233106_96bd7d",
+    "prev_ref_code": "K-30",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    },
+    {
+      "art_id": "art_20261221_134110_e17e80",
+      "ref_code": "H-11",
+      "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+      "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
+      "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+      "series": null
+    }
+  ]
+}
