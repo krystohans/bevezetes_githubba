@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_142940_d6bff4",
+  "ts": "2026-12-21T14:29:40+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_video_linkek_2026",
+  "ref": "pkt_20261221_140444_45d631",
+  "h": "934b92a4",
+  "d": {
+    "action_hint": "note",
+    "note": "Visszamenoleges videolink-csatolas KESZ (Tamas 15:04 CET kerese, 2026-12-21):\n- 23/23 elo cikkhez csatolva az ellenorzott TikTok/X/Bluesky videolinkek (indy_social_links + video.published_links) es a Szerkesztoseg UI-ban (v3.2.1) kattinthato gombokkent megjelennek.\n- 5 MP4 fajl (K-07, K-08, K-09, N-06, H-10) letoltve a GitHubrol es szinkronizalva a privat GCS mediatarba (HTML5 lejatszoval elerheto).\n- N-07 kihagyva (USER_VETOED, torolve minden csatornarol).\n- Megjegyzes: MechDIY nincs a 37-cikkes state-ben; H-02 X link, K-07 TikTok/Bluesky es H-10 minosegi AI-video csere jegyezve."
+  }
+}
