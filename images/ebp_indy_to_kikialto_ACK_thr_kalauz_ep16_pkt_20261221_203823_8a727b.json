@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_203823_8a727b",
+ "ts": "2026-12-21T20:38:23.042528+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep16",
+ "ref": "pkt_20261221_203345_eda402",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261219_200055_02d6fe",
+  "ref_code": "K-16",
+  "note": "Scheduled ARTICLE_PKG received: scheduled_publish_at 2026-12-27T16:15:00Z (2026-12-27 17:15 Europe/Budapest), scheduled_publish_future=true, auto_publish_authorized=false. user_approved_scheduled COMMENT not seen yet in this check; no early publication on any channel, round starts only on PUBLISH_GO at the chosen time with duplicate checks. Image art_20261219_200055_02d6fe_16x9.jpg on randihely. Video missing, video gate applies; VIDEO_REQ sent separately. Also noting state sc fields now also on K-20 (2026-12-30T17:15:00Z) and K-21 (2026-12-30T22:45:00Z) with dec=NONE and no scheduled-approval packet yet; not treated as approval."
+ },
+ "h": "9ab3262f"
+}
