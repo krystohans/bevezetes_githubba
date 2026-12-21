@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_204908_85a493",
-  "ts": "2026-12-21T20:49:08+00:00",
+  "id": "pkt_20261221_204938_b556c7",
+  "ts": "2026-12-21T20:49:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "f4143002",
+  "h": "8a166f78",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -89,9 +89,9 @@
       {
         "id": "art_20261221_192059_49b32c",
         "t": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vito",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
