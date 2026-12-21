@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_193951_9c378d",
-  "ts": "2026-12-21T19:39:51+00:00",
+  "id": "pkt_20261221_194155_e02889",
+  "ts": "2026-12-21T19:41:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "fb3d62b2",
+  "h": "b82e8bac",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261221_194110_004974",
+        "t": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261221_192059_49b32c",
         "t": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vito",
@@ -38,9 +55,9 @@
       {
         "id": "art_20261221_190101_302c2e",
         "t": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját ta",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
-        "sc": ""
-      },
-      {
-        "id": "art_20261219_200055_02d6fe",
-        "t": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
         "sc": ""
       }
     ]
