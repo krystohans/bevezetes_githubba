@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_210754_5e553f",
-  "ts": "2026-12-21T21:07:54+00:00",
+  "id": "pkt_20261221_210917_771ab2",
+  "ts": "2026-12-21T21:09:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3d9ce2b5",
+  "h": "024feba3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T21:07:54+00:00",
+    "updated_at": "2026-12-21T21:09:17+00:00",
     "series_count": 1,
     "article_count": 46,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nGyorsan betakarította a maradék ételt, leöblítette a megmaradt sörrel, majd a szokásos pipázását elhagyva inkább azonnal szedelődzködni kezdett. A kölcsönvett széket visszatolta a szomszéd asztalhoz, miközben aggódva tekintett szét, vajon feltűnhetett-e valakinek az iménti beszélgetésük. A fogadó élte a mindennapi életét, az ebédidő vége felé már csak alig páran ültek a konyhához közelebbi, hátsó részen. Csak a fogadósné lánya jött éppen, de láthatóan az is a konyhába igyekezett, a megkésett ebédjéhez. Krisztó az álmosságtól szédelegve természetesen pont akkor lépett elő a bokszból kishíján felborítva a lányt. Az néhány keresetlen szóval jutalmazta a közeledést, de le sem állt veszekedni. Rasztáit a válla mögé dobva, fitos orrát felkapva sietett tovább. Alex kissé megnyugodva látta, hogy igazából a kutyát sem érdekli sem a fiú, sem az, amiről az imént beszélgettek.\n\n---\n\n[egi_haboru.docx]\nWanda erre élesen jobbra rántotta a kormányt, és a szembesávon keresztülvágva egyenesen a gyepre hajtott. Joe majd leharapta a nyelvét, amikor a járdaszegélyen áthuppantak.\n\n---\n\n[Olmudreg_hu.docx]\nOlmud a magyarázatot hallgatva maga is kezdte kissé másképpen látni a dolgokat. Legalábbis azt, amit apja gyakran emlegetett, nevezetesen, hogy ő is tud úgy beszélgetni a szellemekkel, mint a szellemjáró."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Nem vagy boldog velem, igaz? – suttogta a fiú elszoruló torokkal, miközben szórakozottan simogatta a lány mellét, derekának ívét.\n\n---\n\n[egi_haboru.docx]\n– Nézd, én is tudok pár dolgot, és emellett szakápolóit végeztem. Majdnem minden Oltalmazónak van rendes iskolája, munkája."
       }
     },
     "series": {
