@@ -1,0 +1,105 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_231206_81d102",
+  "ts": "2026-12-21T23:12:06+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep29",
+  "ref": "",
+  "h": "eb8b021b",
+  "d": {
+    "id": "art_20261221_231108_e73827",
+    "ref_code": "K-29",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+    "lead": "A Betűk Tengerének sötétkék vize nem nyílik meg bármelyik kósza szóra: az igazi kalandhoz jó társaság, bizalom és egy meglepően barátságos kikötői rend kell. Kedves Olvtársak, álljunk ki egy percre a mólóra, ahol már hallatszik a vitorlák halk, várakozó csattogása.",
+    "mood": "lovecraft_krystohans",
+    "chars": 3511,
+    "article_markdown": "A Betűk Tengerének sötétkék vize nem nyílik meg bármelyik kósza szóra: az igazi kalandhoz jó társaság, bizalom és egy meglepően barátságos kikötői rend kell. Kedves Olvtársak, álljunk ki egy percre a mólóra, ahol már hallatszik a vitorlák halk, várakozó csattogása.\n\nAki belepillantott már az [Előző rész [K-28]](https://www.patreon.com/c/u65968802#ref=K-28) soraiba, az sejtheti, hogy egy hajó az eBookPirates világában soha nem csupán fa és vászon. A valódi életet azok lehelik bele, akik este a lámpák fényénél összedugják a fejüket, és közösen vetik bele magukat a következő nagy olvasmány vagy expedíció mélyébe. A [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet [K-27]](https://www.patreon.com/c/u65968802#ref=K-27) után talán mindannyian éreztük már azt a csábító bizsergést: jó lenne eloldani a köteleket.\n\n### Csendes magány a kis csónakban\n\nHa csak egy gyors, hajnali Hártyahalászatra vágyunk a part közelében, az aprócska csónak – a dingi – még legénységet sem kér. Elég hozzá egy csendes óra és a figyelem, amely meghallja a mélyből felúszó történetek rezdülését.\n\nA tenger azonban még a legkisebb járművel sem engedékeny. Ha a csónak állapota egyetlen életerő-pontra (1 HP) vagy az alá süllyed, a kikötő nem engedi kifutni. Előbb a Hajóműhely meleg lámpái alá kell vinni, ahol új erőre kapnak a palánkok — egy ilyen kis szünet pedig pont kapóra jön, hogy belelapozzunk valami friss olvasnivalóba, akár olyan különlegességbe, mint amilyenről a [Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár](https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967) is mesélt.\n\n### A nagy hajó társaságra született\n\nKalandjátékra és nagy könyvexpedícióra azonban már egészen más hajó kell, és itt jön a legszebb kikötői szokás: a köteleket csak a Kapitány oldozhatja el — vagy ha bérelt kapitány fogja a kormányt, akkor az őt megbízó hajótulajdonos adhatja ki a jelet.\n\nRáadásul a nagy hajó nem indul el félvállról összeszedett társasággal. A tiszti helyek pontos sorrendben telnek meg életre szóló cimborákkal: először a Kapitány, mellé a Navigátor, aztán a Kormányos, a Vitorlamester és a Fedélzetmester. Csak miután ez a mag biztosan a helyén áll, léphetnek a fedélzetre a specialisták és a matrózok. Jó kis csavar, hogy a potyázó vagy csak nézelődni érkező utasok bizony nem számítanak bele a legénységbe — hiába integetnek lelkesen a korlát mellől.\n\nÍgy válik a kihajózásból közös rituálé, nem pedig magányos kattintgatás. Nem véletlen, hogy a [Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére? [K-16]](https://www.patreon.com/c/u65968802#ref=K-16) is arról szólt, mennyire más élmény így nekilátni a véget nem érő kalandoknak: a fedélzeten valódi szerepek, új beszélgetések és izgalmas felfedezések várnak.\n\n### És amikor végre felcsapódik a hajónapló...\n\nAmint az utolsó tiszt is elfoglalja a helyét, a horgony csörrenve megindul felfelé, a köd pedig résnyire szétnyílik előttünk. Az ilyen estéknek saját, nyugodt varázsuk van — mintha az ősi betűk már a horizont túlsó oldaláról üdvözölnének. Hogy pontosan mi kerül a hajónapló első lapjaira, amikor már senki sem látja a kikötő fényeit? Erről majd a következő részben mesélünk a fedélzeti lámpás alatt.\n\n### Kapcsolódó olvasmányok\n- [Előző rész [K-28]](https://www.patreon.com/c/u65968802#ref=K-28)\n- [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet [K-27]](https://www.patreon.com/c/u65968802#ref=K-27)\n- [Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére? [K-16]](https://www.patreon.com/c/u65968802#ref=K-16)\n- [Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár](https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967)\n\nForrás: Témakép — Indulásra váró vitorlás és összeszokott legénység a Betűk Tengerének ködös kikötőjében (eBookPirates szerkesztőségi illusztráció).",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_231108_e73827_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 77,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Kedves Olvtársak! Gondoltátok volna, hogy a Betűk Tengerén a nagy hajó egyetlen lélek nélkül el sem hagyhatja a kikötőt? ⚓ Miért jó, amikor egy játékban nem magányosan bolyongasz, hanem valódi társaságot toborzol — a Kapitánytól a Kormányoson át a Fedélzetmesterig —, miközben a potyázó utasok csak integetnek a korlátnál? Ti milyen szerepet vállalnátok legszívesebben egy közös könyvexpedíción? Olvassátok el a friss mesénket itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Gondoltátok volna, hogy a Betűk Tengerén a nagy hajó egyetlen lélek nélkül el sem hagyhatja a kikötőt? ⚓ Miért jó, amikor egy játékban nem magányosan bolyongasz, hanem valódi társaságot toborzol — a Kapitánytól a Kormányoson át a Fedélzetmesterig —, miközben a potyázó utasok csak integetnek a korlátnál? Ti milyen szerepet vállalnátok legszívesebben egy közös könyvexpedíción? Olvassátok el a friss mesénket itt: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "A kis csónakkal elég egy csendes hajnali Hártyahalászat, de a nagy kalandhoz és a könyvexpedícióhoz összeszokott legénység kell! Új cikkünkben a kikötő ködös fényei között mutatjuk meg, hogyan lesz a kihajózásból az eBookPirates egyik legjobb közösségi élménye. A link az első kommentben vár! ⚓📚",
+      "fb_first_comment": "A teljes cikk itt olvasható a Patreonon: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "A Betűk Tengerére nem indul el egyedül a nagy hajó. ⚓📚 Kapitány, Navigátor, Kormányos, Vitorlamester és Fedélzetmester — csak ha összeáll a csapat, csörrenhet fel a horgony. Az utasok pedig? Nos, ők ilyenkor nem számítanak legénységnek. 😉 Új magazincikkünkben elmeséljük, miért olyan hívogató ez a közös kihajózás az eBookPirates világában. A teljes írást megtalálod a Patreon-oldalunkon (link a bióban)! #ebook #konyv #digitalisolvasas #ebookpirates #olvasnijo #kaland #bookstagram",
+      "threads": "Képzeld el, hogy egy könyves játékban nem egyedül kattintgatsz, hanem egy összeszokott hajós társasággal indultok útnak — a Kapitánytól a Fedélzetmesterig minden hely számít. Te hova állnál be először? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Nem indul el a nagy hajó egyedül: jó társaság, kapitány és legénység kell a Betűk Tengerén! Te melyik posztot vállalnád? https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Nagy hajóval a Betűk Tengerére? Csak összeszokott csapattal! Te melyik tiszti posztra állnál be? https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_231108_e73827",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 29,
+    "chapter_id": "fedelzet_flotta_hajonaplo",
+    "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+    "prev_art_id": "art_20261221_225058_78e191",
+    "prev_ref_code": "K-28",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261221_223130_39c23d",
+      "ref_code": "K-27",
+      "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+      "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 27,
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+        "prev_art_id": "art_20261221_220120_2385d2",
+        "prev_ref_code": "K-26",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261219_200055_02d6fe",
+      "ref_code": "K-16",
+      "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
+      "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBoo",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 16,
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
+        "prev_art_id": "art_20261219_010044_167737",
+        "prev_ref_code": "K-15",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261218_045548_c6dd78",
+      "ref_code": "N-04",
+      "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+      "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+      "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+      "series": null
+    }
+  ]
+}
