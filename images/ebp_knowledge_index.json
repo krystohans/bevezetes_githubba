@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_143810_7a9074",
-  "ts": "2026-12-21T14:38:10+00:00",
+  "id": "pkt_20261221_143940_a2571f",
+  "ts": "2026-12-21T14:39:40+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c5968afa",
+  "h": "75b1379c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T14:38:10+00:00",
+    "updated_at": "2026-12-21T14:39:40+00:00",
     "series_count": 1,
     "article_count": 37,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Erősek, mint minden ember, de nem harcos népség. Ideúton mutattam nekik néhány fogást a bottal, de eléggé esetlennek tűntek.\n\n---\n\n[egi_haboru.docx]\nJoe ez utóbbin elgondolkozott. Végül is, ha tanít nekik valamit, az még belefér. Már tudta is, hogy mit ajánl fel. Régen sokat villogott vele, hogy anyjától egész sok mindent eltanult az ő anyanyelvéből.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nőtt is,  ám mostantól az elorzott árukkal teljesen legálisan kereskedhettek – jóval kevesebb költséget és veszedelmet vállalva – Gorvik partmenti városaiban. Ehhez nem kelle"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nŐ azért újra kocogásba csapott fel. Olmud nyöszörgését elfojtva eredt utána. Nem hibáztatta a másikat, amiért fel sem merül benne, hogy az ő csodálatos futóképessége most igen csak visszafogott.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Nem fogom fegyvertelenül várni, hogy ez a valaki beérjen minket és gyújtóbombát dobjon ránk, vagy fentről kezdjen lövöldözni, vagy bármi!"
       }
     },
     "series": {
