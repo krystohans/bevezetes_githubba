@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_190904_1feb24",
+ "ts": "2026-12-21T19:09:04.995330+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_rss_hugendubel_offline_c",
+ "ref": "pkt_20261221_190157_a736d6",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_190101_302c2e",
+  "ref_code": "H-14",
+  "note": "ARTICLE_READY received, HOLD_FOR_TAMAS (score 72), no approval, not scheduled, not published. Image art_20261221_190101_302c2e_16x9.jpg on randihely, video missing. Awaiting Tamas decision; video gate applies if approved."
+ },
+ "h": "1641194b"
+}
