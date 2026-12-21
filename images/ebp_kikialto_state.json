@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_192716_0b341c",
-  "ts": "2026-12-21T19:27:16+00:00",
+  "id": "pkt_20261221_192902_265238",
+  "ts": "2026-12-21T19:29:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "bbbccb00",
+  "h": "fd950d40",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -55,9 +55,9 @@
       {
         "id": "art_20261221_150112_26d64c",
         "t": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz köny",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
