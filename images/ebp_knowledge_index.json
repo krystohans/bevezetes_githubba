@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_194930_b336c4",
-  "ts": "2026-12-21T19:49:30+00:00",
+  "id": "pkt_20261221_195817_ada380",
+  "ts": "2026-12-21T19:58:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b718b618",
+  "h": "55cf3e7a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:49:30+00:00",
+    "updated_at": "2026-12-21T19:58:16+00:00",
     "series_count": 1,
     "article_count": 42,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Tegnap súlyos hibát vétettünk – szólalt meg végül. – A völgykatlanba zárva őriztünk egy csapat területünkre tévedt embert. Vétettek a törvényeink ellen, ezért kellett foglyul ejtenünk őket. Azonban meglátogatott minket egy sárkány. Sokan pánikba estünk, köztünk az embereket őrző íjászok is. Az emberek kitörtek a völgykatlanból, és magukkal hurcolták az ottmaradt elfeket. A ti testvéreitek is közöttük voltak. Apám, hogy újabb hibát ne vétsen, úgy döntött, megvárja a felderítőket, és csak ha megérkeztek, küld üldözőket a nyomukba. Sajnálom.\n\n---\n\n[teakonyv.docx]\nRhonogul létezői mind elmúlnak egyszerNayan vágyja csak az örök testi létezéstRam erejével az elmúlás egy tanításKözelebb vezet az őserő forrásáhozOlyan, mint úton járónak az elágazásKövetőknek a szabadság tapasztalásaFölös terheiktől szabadulnak."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\ntörtént. Ennek nem voltak káros mellékhatásai, csak az asszonyok jártak morgolódva a patakhoz, mikor az ágycihát vitték mosni…\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[egi_haboru.docx]\n– Ez a Pusztítók éhségének az ára. És ez az éhség mindig csak nagyobb lesz. Érted már? Ha ratifikálják azt a törvényt, és Dobkins akkor még a Waiki erdő törvényes ura, a tinta se szárad meg a papíron amikor az egész rengeteg égni fog. Előbb viszont nem, mert azzal a világi hatalmát tenné tönkre. – Nigas előre hajolt, majdnem a zöldes lángokba, úgy mondta Joe-nak: – Vidd hát el azt a papírt Howard Grant miniszterelnöknek, különben elszabadul a pokol!"
       }
     },
     "series": {
