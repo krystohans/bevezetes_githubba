@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_200816_47806f",
-  "ts": "2026-12-21T20:08:16+00:00",
+  "id": "pkt_20261221_202211_3abd48",
+  "ts": "2026-12-21T20:22:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "eebe34dd",
+  "h": "7570e92c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T20:08:16+00:00",
+    "updated_at": "2026-12-21T20:22:11+00:00",
     "series_count": 1,
-    "article_count": 43,
+    "article_count": 44,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\néről el sem tudta képzelni, miféle célt szolgálhatnak. Csak most értette meg, miért kellett napokig hallgatniuk a toronyból kiszűrődő kopácsolást:  az asztalokat itt\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAzzal választ se várva sarkon fordult a lépcső irányába. Krisztó határozottan úgy érezte, dédbácsikája direkt akarja távol tartani a fedélzettől. Talán attól fél, hogy újabb hullával gyarapodik a listája? Hát meg tudja érteni…"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nAz egyik repülő raj egészen közel húzott el a busz mellett, Joe jól megfigyelhette a szélvédőt éppen csak elkerülő lényeket.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA további balesetek elkerülése végett Krisztót a vállánál átkarolva kísérte ki, termetes testével takarva őt. Érezte, ahogy az remeg a kimerültségtől, léptei szinte rogyadoznak."
       }
     },
     "series": {
@@ -381,12 +381,36 @@
             "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261221_202103_ad8908",
+            "ref_code": "K-21",
+            "ep": 21,
+            "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
+            "chapter_id": "tutorial_matrozkepzes",
+            "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 21
+        "next_ep": 22
       }
     },
     "hypertext_graph": {
+      "K-21": {
+        "art_id": "art_20261221_202103_ad8908",
+        "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18",
+          "K-20"
+        ]
+      },
       "K-20": {
         "art_id": "art_20261221_200110_fd3a47",
         "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
@@ -962,13 +986,14 @@
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
         "covered_articles": [
+          "art_20261221_202103_ad8908",
           "art_20261221_200110_fd3a47",
           "art_20261221_194110_004974",
           "art_20261221_192059_49b32c",
           "art_20261221_123100_fcfb81",
           "art_20261214_024300_e8efc6"
         ],
-        "covered_count": 5
+        "covered_count": 6
       },
       {
         "num": 4,
@@ -1282,6 +1307,101 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_202103_ad8908",
+        "ref_code": "K-21",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
+        "lead": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep21",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 21,
+          "chapter_id": "tutorial_matrozkepzes",
+          "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
+          "prev_art_id": "art_20261221_200110_fd3a47",
+          "prev_ref_code": "K-20",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "akadalymentesseg",
+          "hangoskonyv",
+          "ebookpirates",
+          "kaland"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18",
+          "K-20"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024300_e8efc6",
+            "ref_code": "K-05",
+            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 5,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "tutorial matrózképzés",
+              "prev_art_id": "art_20261214_024150_b28d32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_192059_49b32c",
+            "ref_code": "K-18",
+            "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+            "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirate",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 18,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+              "prev_art_id": "art_20261221_123100_fcfb81",
+              "prev_ref_code": "K-17",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_123100_fcfb81",
+            "ref_code": "K-17",
+            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 17,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
+              "prev_art_id": "art_20261219_200055_02d6fe",
+              "prev_ref_code": "K-16",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T20:21:03+00:00"
+      },
       {
         "id": "art_20261221_200110_fd3a47",
         "ref_code": "K-20",
