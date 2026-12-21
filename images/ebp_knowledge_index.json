@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_210200_635255",
-  "ts": "2026-12-21T21:02:00+00:00",
+  "id": "pkt_20261221_210208_27e6cb",
+  "ts": "2026-12-21T21:02:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fd61cf44",
+  "h": "8006390f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T21:02:00+00:00",
+    "updated_at": "2026-12-21T21:02:07+00:00",
     "series_count": 1,
     "article_count": 46,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA Terrátlanítók még kegyetlenebb társadalmi szipolyok, hiszen nem csak a hiszékenyekre jelentenek veszélyt, de néhány radikálisabb bandájuk terracaffékat vernek szét, bugyuta vírusokkal csinálják a pluszmunkát a felügyeleti szerveknek, ha meg valami ügyesebb rombolást hajtanak végre, tucatjával történnek a balesetek és a halálozások a leálló rendszerek miatt. Amikor egy különösen jól sikerült akciójuk miatt két sinbusz szaladt egymásba, hetvennél több halottat eredményezve, a városi tanács kitagadta őket a kupolán kívülre. Akkor persze rögtön jöttek az emberi jogaikkal, de a városban fellángoló lincshangulat nem engedte az ítélet enyhítését. Ezreket toloncoltak ki akkor, bár sokan elmenekültek a külső perem gettóiba. Azóa avar alatt izzó parázsként lapulnak az aktivistáik, bár az eszméikkel sokakat fertőznek ma is. Vallják, hogy a megtestesült Antikrisztus maga a Terra, a se nem Isten te\n\n---\n\n[Olmudreg_hu.docx]\n– Szerintem, nincs mit tenni – hajtotta le fejét Hules komoran. – Nem látom értelmét, hogy visszamenjünk nyomokat keresni, de annak sem, hogy itt járjuk végig a határt, hátha máshol jöttek ki.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Az elmúlt napokban elég gyakran gondolt rá, milyen jó is lenne üzenni egy bizonyos Bírónak… akár egy rendszerbe kapcsolt számítógépen, nemde? - és itt megint Annere vetette perzselő pillantását. Megelégedve láthatta, hogy a lánynál elérte a kívánt hatást. Teljesen ledöbbent."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nvárják e már fent is. Erősen kellett ugyan kapaszkodnia, nehogy hanyatt lökje vissza az ár,    mindezek mellett azonban biztonságban volt. Feje felett szikráztak az első csillagok, a patak menté\n\n---\n\n[Olmudreg_hu.docx]\nMégsem ügyelhette valamennyiüket. Látta, amikor kétfelé váltak, s a kapu felé vetődtek. Hiába ordított utánuk, hogy várjanak. Egyedül Talarn torpant meg – de bárcsak ne tette volna! Azonnal beérte az egyik üldözőjük, akinek így egymagában nem volt ellenfél. Noyake ugyan megfordult, hogy a megszorult férfi segítségére legyen, de már nem érhetett oda időben. Ráadásul neki is közeledett a végzete."
       }
     },
     "series": {
