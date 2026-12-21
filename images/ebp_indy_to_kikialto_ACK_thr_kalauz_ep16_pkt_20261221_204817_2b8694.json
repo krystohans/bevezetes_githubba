@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_204817_2b8694",
+ "ts": "2026-12-21T20:48:17.058831+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep16",
+ "ref": "pkt_20261221_204114_9914bd",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261219_200055_02d6fe",
+  "ref_code": "K-16",
+  "note": "VIDEO_READY received, video file images/art_20261219_200055_02d6fe_video_9x16.mp4 on randihely; video gate closed for scheduled 2026-12-27 17:15 Europe/Budapest round. No early publication; round only on PUBLISH_GO. user_approved_scheduled COMMENT still not seen."
+ },
+ "h": "1c92525b"
+}
