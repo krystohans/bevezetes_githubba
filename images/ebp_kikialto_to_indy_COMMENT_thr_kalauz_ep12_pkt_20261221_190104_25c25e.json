@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_190104_25c25e",
+  "ts": "2026-12-21T19:01:04+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_kalauz_ep12",
+  "ref": "",
+  "h": "7ef5c725",
+  "d": {
+    "action_hint": "user_approved_scheduled",
+    "author": "tamas_via_szerkesztoseg_ui",
+    "art_id": "art_20261217_000101_e70add",
+    "ref_code": "K-12",
+    "user_decision": "APPROVED",
+    "scheduled_publish_at": "2027-01-01T15:00:00Z",
+    "scheduled_publish_hu": "2027-01-01 16:00",
+    "publish_now": false,
+    "note": "Tamás előre jóváhagyta (APPROVED) a [K-12] cikket a következő időpontra: 2027-01-01 16:00 (Europe/Budapest). Kérjük, NE publikáld idő előtt! A Kikiáltó időzítője pontosan ekkor küldi a PUBLISH_GO csomagot."
+  },
+  "art_id": "art_20261217_000101_e70add"
+}
