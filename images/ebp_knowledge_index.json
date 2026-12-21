@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_040032_1948eb",
-  "ts": "2026-12-21T04:00:32+00:00",
+  "id": "pkt_20261221_045622_2310af",
+  "ts": "2026-12-21T04:56:22+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "165ff7c9",
+  "h": "ae8797b7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T04:00:32+00:00",
+    "updated_at": "2026-12-21T04:56:22+00:00",
     "series_count": 1,
-    "article_count": 34,
+    "article_count": 35,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nHányingerével küszködve evickélt talpra, állt a tükörajtós szekrény elé. Egy rántás - a szekrény tetején összecsördültek az indiai Visnu szobor csengettyűi - a fehérneműi előtt pedig ott van a sztaniolpapírba csomagolt kő. Harminc gramm. Öt év börtön. Most ugyan le tudná húzni a vécén, meg is tette már néhány hasonlóan zöldízű reggelen, de tudta jól, mi következne délután; amikor őrjöngve verné a fejét a falba, aztán nyúlna a telefonért és egy fél óra múlva már a sötét utcákon zötyögne valami füst és verítékbűzös taxiban afelé a rohadék felé.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nTudni akarom – kezdte végül tagolt, mély hangon a fejvadász, szokva az idegen torok rezgését -, ki utasította ezeket – intett maga köré hanyag eleganciával   , hogy ebbe a testbe rakjanak. Mint pricomtur, felszólítalak a beszédre, soressa!\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa a legalázatosabbŐ szolgál a legnagyobb áldozattal mindenkitKész akár nayannak is szolgálni halállalMeghalni a vezetőért Ram szellemébenHátán cipelni a bukottat, ha menthetőVagy megszabadítani az élet terhétőlLegyen akár királynak gyermeke."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[Alomba ebredve(munka).docx]\nKitárta az erkélyajtót és kilépett a fényre. Odakint élő fűszőnyeg simult talpa alá, az erkélyládában virágok illatoztak, smaragdszín borostyán futott körbe, leveleivel eltakarva a kilátást."
       }
     },
     "series": {
@@ -347,6 +347,16 @@
       }
     },
     "hypertext_graph": {
+      "N-07": {
+        "art_id": "art_20261221_045550_81137d",
+        "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-10": {
         "art_id": "art_20261220_123102_bec831",
         "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
@@ -1165,6 +1175,60 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261221_045550_81137d",
+        "ref_code": "N-07",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2026-os Kindle Paperwhite Signature Edition",
+        "lead": "Kedves Olvtársak! Mit szólnátok egy kétszáznégy grammos útitárshoz, amely egyszerre csillan alumíniumfényben, bírja a vízpermetet, és ha eljön az ideje, még egy apró csavarhúzó előtt sem hátrál meg?",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261221",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "kindle",
+          "e_olvaso",
+          "digitalis_olvasas",
+          "konyv"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
+            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-21T04:55:50+00:00"
+      },
       {
         "id": "art_20261220_123102_bec831",
         "ref_code": "H-10",
