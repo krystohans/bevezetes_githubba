@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_143937_16d157",
-  "ts": "2026-12-21T14:39:37+00:00",
+  "id": "pkt_20261221_144836_98a141",
+  "ts": "2026-12-21T14:48:36+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "3e5a9d91",
+  "h": "b00b7c4e",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -19,11 +19,28 @@
     "cnt": 10,
     "arts": [
       {
+        "id": "art_20261221_144108_d7ec42",
+        "t": "Tengerüveg-páncél és hívó lapozás: trónfosztás történt a 2026-os Kindl",
+        "st": "USER_VETOED",
+        "dec": "VETOED",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
         "id": "art_20261221_134110_e17e80",
         "t": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bo",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
-        "sc": ""
-      },
-      {
-        "id": "art_20261218_000110_09a619",
-        "t": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
         "sc": ""
       }
     ]
