@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_235139_fbb271",
-  "ts": "2026-12-21T23:51:39+00:00",
+  "id": "pkt_20261221_235146_d80686",
+  "ts": "2026-12-21T23:51:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "98807a33",
+  "h": "e7dc8ac8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T23:51:39+00:00",
+    "updated_at": "2026-12-21T23:51:46+00:00",
     "series_count": 1,
     "article_count": 54,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nTermészetesen itt nem szabad figyelmen kívül hagyni azt sem, hogy a legtöbb gorviki csakis a „nemes” őseit ismeri el, így szinte lehetetlen felmérni, milyen mértékű volt a keveredés a meghódított  dzsad törzsekkel. Azok a családok, akik még felismerhetően\n\n---\n\n[egi_haboru.docx]\n– Csssst! Ugye nem akarod felébreszteni a rendőrbácsikat odakint? Tudod, egy éjszakás nővér tud csendben maradni, ha akar."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n\"A lélek súlya\" - hirdette mindkét szekta teljes meggyőződéssel, és Péter torkában keserű harag gyűlt, bármelyik eszme képviselőjével is hozta össze a sors.\n\n---\n\n[teakonyv.docx]\nA harcos támadása, mint a tűz csapása:Gyors és váratlan, elemészti környezetétMegrémít, felperzseli a tartalékokatKiégeti az ellenség harci szellemétEltiporja a visszatámadás csírájátA pusztítás eszköze az ellenség felettA Ram és tűz ereje egy törvény."
       }
     },
     "series": {
