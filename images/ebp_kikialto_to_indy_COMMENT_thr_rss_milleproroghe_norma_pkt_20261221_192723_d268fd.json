@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_192723_d268fd",
+  "ts": "2026-12-21T19:27:23+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_rss_milleproroghe_norma_",
+  "ref": "",
+  "h": "2a30a3e8",
+  "d": {
+    "action_hint": "user_approved_scheduled",
+    "author": "tamas_via_szerkesztoseg_ui",
+    "art_id": "art_20261221_150112_26d64c",
+    "ref_code": "H-13",
+    "user_decision": "APPROVED",
+    "scheduled_publish_at": "2026-12-25T15:00:00Z",
+    "scheduled_publish_hu": "2026-12-25 16:00",
+    "publish_now": false,
+    "note": "Tamás előre jóváhagyta (APPROVED) a [H-13] cikket a következő időpontra: 2026-12-25 16:00 (Europe/Budapest). Kérjük, NE publikáld idő előtt! A Kikiáltó időzítője pontosan ekkor küldi a PUBLISH_GO csomagot."
+  },
+  "art_id": "art_20261221_150112_26d64c"
+}
