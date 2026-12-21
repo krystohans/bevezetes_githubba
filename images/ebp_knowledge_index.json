@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_192909_47a049",
-  "ts": "2026-12-21T19:29:09+00:00",
+  "id": "pkt_20261221_192913_0c67d3",
+  "ts": "2026-12-21T19:29:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c12ebee5",
+  "h": "bd29f021",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:29:09+00:00",
+    "updated_at": "2026-12-21T19:29:13+00:00",
     "series_count": 1,
     "article_count": 41,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kezelések persze sokat segítettek, Péter hamarosan a munkájához is visszatérhetett, de az amúgy is zárkózott orvosból végképp kiégett valami. Élte a pedantériás életét, aminek egyetlen értelme a laborban végzett munkája lett. Se család, se barátok, csak az egymás utáni kisérletek, és a rájuk kidolgozott ellenőrző kísérletek, fejlesztések és bétázások. Valahol a tudata peremén érzékelte, hogy miért teszi tönkre az életét, de megnevezni soha nem volt mersze.\n\n---\n\n[teakonyv.docx]\nKiemelkedésünk lépcsőfokai kínokAddig kín a kín, amíg fejlődünk általaElhagyott kínjaink erényeinkké válnakEzért bízhatunk csakis az erényeinkbenEzért bízhatunk vezetést erényesekreCsak így juthatunk Rhonogul bölcsességébeMinden más nayanok útvesztője."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nÉpp egy egyenes útszakaszhoz értek, amin a BMW hörgő motorral száguldott lefelé, ám a végzetük így is elkerülhetetlennek látszott: A szikla mögül előbukkanó drónon még két kilövésre kész rakéta függött. Joe immár nem bukott a háttámla mögé. Látta, mit művelt a sziklával az előző robbanás, egyértelművé vált számára, hogy semmi védelmet sem jelentene a műbőr huzatolású ülés, ha az autót találat éri. Meredten nézte hát, ahogy egy újabb kis füstcsíkot hagyva elindul a következő rakéta. Tudata kiürült, és egy idegen erőnek adta át magát…\n\n---\n\n[Olmudreg_hu.docx]\nHiába szerette volna, ha katonás fegyelem uralkodik körülötte, nem kívánhatott túl sokat. Végtére az alá beosztottak mindegyike pásztorszolga volt csupán. Olyan messze voltak a katonáktól, mint fecske a sastól."
       }
     },
     "series": {
