@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_191504_85f291",
-  "ts": "2026-12-21T19:15:04+00:00",
+  "id": "pkt_20261221_191850_9c16ba",
+  "ts": "2026-12-21T19:18:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "1a303a91",
+  "h": "7b379759",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:15:03+00:00",
+    "updated_at": "2026-12-21T19:18:49+00:00",
     "series_count": 1,
     "article_count": 40,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nDraudan pislogva nézte, ahogy az elhajló ágak, a megdőlő dudva és fű lassan kiér a nyílt terepre, aztán eltávolodik a város felé. Amennyire csak mert, előrébb kúszott.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[egi_haboru.docx]\nVárakozás közben Joe egyszerre csak megérezte, hogy figyelik. Önkéntelenül behúzta a nyakát, és lopva körbekémlelt. Majd meghűlt a vér az ereiben, amikor meglátta, ki mered rá szúrós szemekkel. A lény a szemközti alagút felől közeledett. Alig magasodott az utasok derekáig, ám két hegyes füle között egy magas cilindert hordott. Hegyes állba összefutó arca, ráncos, majdnem fekete bőre igazán gonosz kinézetet kölcsönzött neki. Amikor észrevette Joe döbbenetét, szemöldöke összeszaladt, elővillantotta hegyes, sárgás fogsorát, és immár kimondottan tülekedve igyekezett a leérkező vendégek között utat törni hozzájuk."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Tisztelt képviselő társaim! A törvénytervezet mai tárgyalását holnapra halasztom, és előtte tanácsülést tartunk, amin megtárgyaljuk az új információkat. Plenáris ülésen hozzuk meg a döntést, a mai munkánk az alacsony részvétel miatt amúgy sem lehetne eredményes. Kérem szíves megértésüket, és beleegyezésüket!\n\n---\n\n[Alomba ebredve(munka).docx]\nKonkrét bizonyítékot eddig még nem talált, de egyre biztosabbnak látszott a Bíró feltevésének igaza: a sejk semmibe veszi az Egyezmény nemzetközi törvényeit. Mindezeket alátámasztja a férfiból áradó megalománia már-már őrületbe átcsapó kisugárzása."
       }
     },
     "series": {
@@ -568,7 +568,7 @@
       "H-08": {
         "art_id": "art_20261215_000039_d3c263",
         "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2639,7 +2639,7 @@
         "priority": 2,
         "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
         "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olvasókedv 2026-ban! Kukkantsunk be a ködös Albion kabinjaiba, é",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_kindle_year_in_readi",
         "series": null,
         "chapter_id": "",
