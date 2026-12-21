@@ -1,0 +1,105 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_214154_ed0f67",
+  "ts": "2026-12-21T21:41:54+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep25",
+  "ref": "",
+  "h": "3e7f0368",
+  "d": {
+    "id": "art_20261221_214056_7d8781",
+    "ref_code": "K-25",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
+    "lead": "Ha azt hitted, az olvasás magányos sport, még nem léptél be a kikötő legbarátságosabb 3D Tavernájába. Kedves Olvtársak, tegyük félre egy percre a könyvjelzőt, és nézzünk körül a Rózsaszín Gyöngyben!",
+    "mood": "pratchett_krystohans",
+    "chars": 3254,
+    "article_markdown": "Ha azt hitted, az olvasás magányos sport, még nem léptél be a kikötő legbarátságosabb 3D Tavernájába. Kedves Olvtársak, tegyük félre egy percre a könyvjelzőt, és nézzünk körül a Rózsaszín Gyöngyben!\n\n## Ahol még a pattogó kandalló is figyelmesen hallgat\n\nAz olvasókról szóló legenda szerint békés, csöndes lények, akiket leginkább egy jó fotel és a zavartalan nyugalom vonz — egészen addig, amíg meg nem hallják, hogy a szomszéd asztalnál valaki épp egy gyanúsan ismerős regényfordulaton vitatkozik. Miután az [Előző rész [K-24]](https://www.patreon.com/c/u65968802#ref=K-24) végén még épphogy megérkeztünk a kikötő környékére, ideje betérni a legmelegebb zugba.\n\nA Rózsaszín Gyöngy nem a poros, némán üldögélős várótermek rokona. Olyan ez, mint amikor a nagy felfedezés után — miután az ember már végigböngészte, mit ígér a [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241) — végre leteszed az iránytűt, és egy barátságos társaságban kipihened a napot. Itt nem kell suttogni, sőt: kifejezetten ajánlott megszólítani másokat.\n\n## Séta a körpult körül, lábnyomok nélkül\n\nA legszebb az egészben, hogy a látogatáshoz még a papucsodat sem kell lecserélned. A nyilakkal vagy a jó öreg WASD billentyűkkel saját tempódban sétálhatsz végig a termen, az egérrel körülnézhetsz, a görgővel pedig közelebb hajolhatsz a részletekhez. Ha pedig kíváncsi természetű vagy, a Space megnyomásával akár finoman meg is emelkedhetsz — amolyan udvarias madártávlatból szemlélve a nyüzsgést.* (*Természetesen kalóz-bútorzat megrongálása nélkül, mert a csapos tekintete élesebb a tintánál.)\n\nKözépen ott csillog a steampunk körpult, a sarokban barátságosan duruzsol a kandalló, és ha jó hangulatra vágysz, vár az interaktív 3D Zenegép (Jukebox), amely Abrigó saját dalait játssza. Szóval miközben egy pillanatra pihenteted a szemed a zsebedben lapuló olvasmánytól — legyen az akár egy friss darab, mint amiről a [Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát](https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034) is szólt —, itt tényleg van mibe belehallgatni és beleveszni.\n\n## Barátok, éles szemű bétázók és a hűséges sarok\n\nMit keres itt egy olvasó, ha épp nem a dallamot figyeli? Jó társaságot, valódi beszélgetéseket és olyan barátokat, akik ugyanúgy lelkesednek egy jól eltalált mondatért, mint te. Azok a türelmes, sas-szemű *bétázók* pedig, akik már egy fél fejezetből kiszúrják a döccenőt, nemcsak a közösség háláját nyerik el: itt akár kreditet is kereshetnek a segítő szándékukkal.\n\nÉs ha esetleg az első kör séta után úgy érzed, kissé eltévedtél a kandalló és a zenegép bűvöletében, semmi gond. A képernyő sarkában mindig udvariasan ott vár a **Taverna Irányítópult** és az **Infó** gomb — amolyan láthatatlan, de mindig segítőkész házigazdaként. Hogy aztán mi minden rejtőzik mögötte, és mi történik, ha egy esti beszélgetésből közös kaland lesz? Erről már a következő alkalommal mesélünk — addig is foglalj egy helyet a körpultnál!\n\n## Kapcsolódó olvasmányok\n- [Előző rész [K-24]](https://www.patreon.com/c/u65968802#ref=K-24)\n- [Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság [K-15]](https://www.patreon.com/c/u65968802#ref=K-15)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n- [Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát](https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034)\n\nForrás: eBookPirates szerkesztőségi témakép – a Rózsaszín Gyöngy 3D Tavernájának hangulatképe.",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_214056_7d8781_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 59,
+    "krystohans_model_approved": false,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Kedves Olvtársak! Ti is éreztétek már olvasás közben, milyen jó lenne azonnal átbeszélni valakivel egy friss fejezetet egy pattogó kandalló mellett? Most bepillantunk a Rózsaszín Gyöngy 3D Tavernájába, ahol steampunk körpult, zenegép és jó társaság vár — sőt, a figyelmes bétázók kreditet is kereshetnek. Ti hova ülnétek le először: a kandallóhoz vagy a zenegép mellé? Részletek: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Kedves Olvtársak! Ti is éreztétek már olvasás közben, milyen jó lenne azonnal átbeszélni valakivel egy friss fejezetet egy pattogó kandalló mellett? Most bepillantunk a Rózsaszín Gyöngy 3D Tavernájába, ahol steampunk körpult, zenegép és jó társaság vár — sőt, a figyelmes bétázók kreditet is kereshetnek. Ti hova ülnétek le először: a kandallóhoz vagy a zenegép mellé? Részletek: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Pattogó kandalló, steampunk körpult és egy interaktív 3D Zenegép Abrigó dalaival: így fest egy igazán hangulatos esti séta a Rózsaszín Gyöngy Tavernájában! Nézd meg, hogyan találhatsz itt barátokra olvasóként, vagy akár kreditre bétázóként.",
+      "fb_first_comment": "A teljes esti sétát és a Rózsaszín Gyöngy minden apró részletét itt találod, Olvtárs: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Esti séta a Rózsaszín Gyöngyben: steampunk körpult, pattogó kandalló és Abrigó dalai a 3D Zenegépből. Ahol az olvasók barátokra, a sasszemű bétázók pedig kreditre találhatnak! ☕🔥 A teljes cikket keresd a Patreon linknél a bioban. #ebookpirates #olvasas #konyvkozoseg #ebook #betazas #digitalisolvass #bookcommunity",
+      "threads": "Néha a legjobb olvasási élmény egy jó könyv utáni beszélgetés. A Rózsaszín Gyöngy 3D Tavernájában körbesétálhatsz, zenét hallgathatsz, és bétázóként még kreditet is kereshetsz. Te csatlakoznál egy esti körre? https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Pattogó kandalló, steampunk körpult és Abrigó dalai a 3D Zenegépből: vár a Rózsaszín Gyöngy Taverna, ahol az olvasók barátokra, a bétázók kreditre lelhetnek! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Esti séta a Rózsaszín Gyöngy 3D Tavernájában: kandalló, körpult, Abrigó zenegépe és jó társaság! Olvasóként barátokat, bétázóként kreditet is találhatsz. https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261221_214056_7d8781",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 25,
+    "chapter_id": "taverna_rozsaszin_gyongy",
+    "subtopic": "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
+    "prev_art_id": "art_20261221_212125_f46a34",
+    "prev_ref_code": "K-24",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261219_010044_167737",
+      "ref_code": "K-15",
+      "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+      "lead": "Kedves Olvtársak, kössétek ki a csónakot a mólónál, és lépjetek be a Rózsaszín Gyöngy meleg lámpafényébe! Ma este félretesszük a nagy hajszát, és megnézzük, hog",
+      "url": "",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 15,
+        "chapter_id": "taverna_rozsaszin_gyongy",
+        "subtopic": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+        "prev_art_id": "art_20261218_000110_09a619",
+        "prev_ref_code": "K-14",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_173934_0c2093",
+      "ref_code": "H-06",
+      "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+      "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+      "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+      "series": null
+    }
+  ]
+}
