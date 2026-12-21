@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_194158_6bfea3",
-  "ts": "2026-12-21T19:41:58+00:00",
+  "id": "pkt_20261221_194204_9a1c73",
+  "ts": "2026-12-21T19:42:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5f08aca9",
+  "h": "84e93e0a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T19:41:58+00:00",
+    "updated_at": "2026-12-21T19:42:04+00:00",
     "series_count": 1,
     "article_count": 42,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Jó. Morek! Ehhez több fa kell. Menjetek! És nézzetek szét, vannak-e még más elfek is a környéken! Nem kéne, hogy zargassanak minket az éjszaka!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nhelyben kellett összeácsolni, mivel semmiképp sem fért volna fel egyben a csapóajtón, vagy a lőrésszerű ablakokon keresztül. Az asztalok lába közötti polcokon különböző dobozok, tégelyek folyadékokkal teli üvegflaskák zsúfolódtak    bizonyára a kráni főze\n\n---\n\n[teakonyv.docx]\nRhonogulról kiemelkedett szól igazatEgy nayan csupán ál-erkölcsökről papolhatÁl-erkölcsöknek értéke nayanok közt vanKiemelkedettnek sárnál értéktelenebbRhonogul bölcsességéhez közel sem vezetKínok, vágyak kielégítésére számítRam erejét nayan nem értheti."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n- Nos, tervem az, hogy az elkövetkező fél évben vendégül látom önöket, mely idő alatt minden kényelemmel el lesznek látva. Az ön igényeit pedig személyesen kívánom kielégíteni.\n\n---\n\n[teakonyv.docx]\nA kiemelkedő népek elcsöndesednekZajuk feloldódik, elvegyül RhonogulbanMegtisztul, mert kilök magából minden nayantA nayanok új népe összeforr a kínbanA nayanok egymásnak is kínnal szolgálnakHa a kíntól megtisztultak, kiemelkednekÍgy áll fel természetes rendszerük.\n\n---\n\n[egi_haboru.docx]\n– Háát… nem igazán. Az elemi iskolás tablóképet adták le, amin kék szemű, nincs így átszabva a homlokcsontja, hogy beférjenek ezek a hatalmas bociszemek…"
       }
     },
     "series": {
