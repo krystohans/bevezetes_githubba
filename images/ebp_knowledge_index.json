@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_094026_7b4e7c",
-  "ts": "2026-12-21T09:40:26+00:00",
+  "id": "pkt_20261221_100025_de428f",
+  "ts": "2026-12-21T10:00:25+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "15e62577",
+  "h": "a42dcd4d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T09:40:26+00:00",
+    "updated_at": "2026-12-21T10:00:24+00:00",
     "series_count": 1,
     "article_count": 35,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nHa az anyja látja odaátról, biztosan szégyenkezik miatta. A szégyen ismét felhozta a régi képet: anyját, ahogy a korházban lekapcsolják a gépről. Az élettelen arcra mintha a keserű megbántottság maszkját fagyasztotta volna a halál.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett a természetbe olvadElkerüli a természetes ártalmakatTökéletesen uralja anyagi testétTávol tartja testi, lelki szélsőségeitIrányítója anyagi szükségeinekA természet kiszolgálja őt kincseivelA Ram erejével uralja azt.\n\n---\n\n[Alomba ebredve(munka).docx]\nAzon vette észre magát, hogy sikerült ellazulnia. A repülés miatti feszültség valami másnak adta át magát. Megkívánta Telt."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Úgyis van miről beszélnem. Szeretném, ha több figyelmet fordítanátok végre a rabsorban élő testvéreitekre. Nemsokára őszbe fordul a quetterek ideje, s akkor nekünk, Erdei Népeknek kell megteremteni az új korszak alapjait.\n\n---\n\n[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nHárom lépéssel az ellenfelei előtt torpant meg, teste furcsa helyzetet vett fel. Kis terpeszben, előre döntött felső testtel, behajlított, nyakmagasságba emelt kezeivel sáskára hasonlított.  A fejvadászok kellő óvatossággal kezdték körbe venni. Raun lassan lépett oldalt, talpai szinte csak csúsztak a nedves levelek felszínén. Bár ellenfelei még nem tudták, máris az ő kezében volt a kezdeményezés. Pattanásig feszült idegeikkel pont"
       }
     },
     "series": {
@@ -363,7 +363,7 @@
         "status": "ARTICLE_READY",
         "category": "breaking_rss",
         "priority": 2,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-09"
@@ -1250,7 +1250,7 @@
           "krystohans",
           "olvasas_unnepe"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
