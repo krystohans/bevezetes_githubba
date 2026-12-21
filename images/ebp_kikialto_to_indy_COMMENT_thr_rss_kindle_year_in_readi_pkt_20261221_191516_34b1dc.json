@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_191516_34b1dc",
+  "ts": "2026-12-21T19:15:16+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_rss_kindle_year_in_readi",
+  "ref": "",
+  "h": "09140846",
+  "d": {
+    "action_hint": "user_approved_scheduled",
+    "author": "tamas_via_szerkesztoseg_ui",
+    "art_id": "art_20261215_000039_d3c263",
+    "ref_code": "H-08",
+    "user_decision": "APPROVED",
+    "scheduled_publish_at": "2026-12-24T13:45:00Z",
+    "scheduled_publish_hu": "2026-12-24 14:45",
+    "publish_now": false,
+    "note": "Tamás előre jóváhagyta (APPROVED) a [H-08] cikket a következő időpontra: 2026-12-24 14:45 (Europe/Budapest). Kérjük, NE publikáld idő előtt! A Kikiáltó időzítője pontosan ekkor küldi a PUBLISH_GO csomagot."
+  },
+  "art_id": "art_20261215_000039_d3c263"
+}
