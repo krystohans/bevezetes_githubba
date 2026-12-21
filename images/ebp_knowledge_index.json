@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_141044_186eb7",
-  "ts": "2026-12-21T14:10:44+00:00",
+  "id": "pkt_20261221_142847_2ed23c",
+  "ts": "2026-12-21T14:28:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7b235b7d",
+  "h": "54bafd50",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T14:10:43+00:00",
+    "updated_at": "2026-12-21T14:28:47+00:00",
     "series_count": 1,
     "article_count": 37,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nKözben a politikusok egy része fejvesztve kirohant a teremből, és már a folyosók irányából hallotta Joe, hogy mentőért kiabálnak. A házelnök viszont Wanda mellett térdelt, és a sápadt, gyöngyözve izzadó nő felkarján lüktetve vérző sebet igyekezett elszorítani a sebtében kioldott nyakkendőjével.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Na, mit mondott? – kérdezte egy jóval öblösebb, nyöszörgő hang. Krisztó nem láthatta a beszélgetőket, mert a bejárat mellett egy nagy bála szalma magasodott, a szagából ítélve már évek óta ottfelejtve.\n\n---\n\n[Olmudreg_hu.docx]\nOlmud gyanakodva szagolta meg a bizonytalan színű pürét, majd óvatosan kimert az ujjával egy kicsit és megkóstolta. A következő pillanatban eltűntek arcáról a gyanakvó ráncok, és marékkal kezdte falni. Egy perc alatt eltűntette, még a tálat is kinyalta."
+        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\nIzzott a kis terményszállító motorja, amikor Krisztó leugrott a nyeregből. Izzott a szeme, amikor a nyereg mögüli platóról kiemelte nagyapja nyílköpőjét. Innen már látta a siklóját, amit az a rohadék nyúlt le a meneküléshez, de jóval előbb állt meg, nem akarta, hogy meghallja. Nem akart esélyt adni rá, hogy újra meglépjen előle. Karas a sebesült hátsó lábát megemelve, bicegve követte. Mostanra néma árnyékává lett ő is, megértette, mi a gazdája szándéka: most nem menteni, hanem vadászni fognak.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[Olmudreg_hu.docx]\n– Vidámkodj csak! – morogta a nő. – Lehet, nemsokára találkozol vele, aztán akkor majd magyarázkodhatsz, minek is röhögtél a baján!"
       }
     },
     "series": {
