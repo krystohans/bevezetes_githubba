@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_152014_b43be5",
-  "ts": "2026-12-21T15:20:14+00:00",
+  "id": "pkt_20261221_154018_83c54c",
+  "ts": "2026-12-21T15:40:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "3548d120",
+  "h": "cbd76b7e",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -55,10 +55,10 @@
       {
         "id": "art_20261221_134110_e17e80",
         "t": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bo",
-        "st": "SENT_TO_MUSE",
+        "st": "SOCIAL_SHARED",
         "dec": "APPROVED",
         "ms": "PENDING",
-        "tt": null,
+        "tt": "BUSY",
         "tg": [
           "patreon",
           "fb_page",
