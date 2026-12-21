@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261221_135019_1d5b2e",
-  "ts": "2026-12-21T13:50:19+00:00",
+  "id": "pkt_20261221_135029_50d10e",
+  "ts": "2026-12-21T13:50:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bc9da4c4",
+  "h": "6adf255e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-21T13:50:19+00:00",
+    "updated_at": "2026-12-21T13:50:29+00:00",
     "series_count": 1,
     "article_count": 37,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime berontott az istállójukba, lehuppant az álmából felriadó Marduh mellé, majd sörényébe temetve arcát zokogni kezdett. Újból nyílt és csukódott az ajtó. A torokmély morgásból rögtön tudta, hogy Zova érkezett. Ő Nelejg mellé telepedett és csak morgott, morgott. Rossz volt hallgatni. Mejime összeszedte magát.\n\n---\n\n[Alomba ebredve(munka).docx]\nTel nélkül, egy idegen ágyában… Aztán arra gondolt, hátha egy rendes alvás után elérhetné végre. Mindenképpen tudnia kell… tanácsot kell kérnie…\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter már most biztos volt benne, hogy a bájgúnár ügynök nem ölte meg a kémet, sőt, a valóság még sokkal rosszabb is lehet, mint amit el tudnak képzelni.\n\n---\n\n[egi_haboru.docx]\n...de nem jutott eszébe a szöveg. A dallam ott szaladgált a fejében, de a szavakat elfelejtette. Sőt! Hirtelen semmi, még az anya szó sem jött a nyelvére, pedig éveken át így szólította az édesanyját!\n\n---\n\n[Olmudreg_hu.docx]\n– Menjünk! – ugrott el az ablaktól a félelf, és szinte ugyanazzal a mozdulattal már fel is markolta kéthegyű dárdáját. – Ez elkezdődött. Ha nem segítünk, és riasztják a többit…"
       }
     },
     "series": {
