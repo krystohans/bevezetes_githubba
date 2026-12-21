@@ -1,0 +1,23 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261221_122023_981e44",
+  "ts": "2026-12-21T12:20:23+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_daily_20261221",
+  "ref": "pkt_20261221_121716_57edb9",
+  "h": "9854edc4",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261221_045550_81137d",
+    "ms": "SOCIAL_SHARED",
+    "links": true,
+    "bluesky": {
+      "ok": true,
+      "uri": "at://did:plc:hsjgeottm4zpwswfvwnj7ghj/app.bsky.feed.post/3n56jkur7io2x",
+      "error": ""
+    }
+  }
+}
