@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261221_191807_199c59",
+ "ts": "2026-12-21T19:18:07.599388+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep13",
+ "ref": "pkt_20261221_190713_4bccfa",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261217_150049_7619d2",
+  "ref_code": "K-13",
+  "note": "VIDEO_READY received for scheduled 2027-01-02 15:45 Europe/Budapest publication; video file images/art_20261217_150049_7619d2_video_9x16.mp4 on randihely, video gate satisfied. No early publication; round only on PUBLISH_GO."
+ },
+ "h": "dbd0a3a6"
+}
