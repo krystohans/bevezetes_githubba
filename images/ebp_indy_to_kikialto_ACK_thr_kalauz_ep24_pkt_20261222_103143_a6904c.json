@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261222_103143_a6904c",
+ "ts": "2026-12-22T10:31:43.434398+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep24",
+ "ref": "pkt_20261221_212227_6ebd85",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_212125_f46a34",
+  "ref_code": "K-24",
+  "note": "Tamas chat decision 2026-12-22 11:31 CET: a Kalauz article takes today's daily slot instead of held N-08. Indy selected K-24 (highest score 78 among K-22-K-31) and claims the publication round now. N-08 remains held for topic duplication and must not auto-publish. Video is Indy's job at publication time if quota allows; otherwise VIDEO_REQ protocol. Duplicate-check every channel before posting."
+ },
+ "h": "07fddef6"
+}
