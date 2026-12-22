@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_203723_8d159c",
-  "ts": "2026-12-22T20:37:23+00:00",
+  "id": "pkt_20261222_204202_f4bff4",
+  "ts": "2026-12-22T20:42:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "05ab7b0b",
+  "h": "6ec39247",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T20:37:23+00:00",
+    "updated_at": "2026-12-22T20:42:02+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– A szarvastestvérek csodaitala. Szerencsére így tavasszal, az ellések után sok van belőle. A törzs asszonyai mézzel sűrítik be a felesleget, és így egész évben van nekik belőle. Hát idén nem sok marad. Olyan ez, amitől a szarvasborjak erősek és ellenállók lesznek, de az elfeknek is nagyon gyorsan összeforrasztja a sebeit, elmulasztja a fertőzéseiket. Láttad, milyen kevés sebesültet kellett szarvasokra tenni, vagy hordágyazni? Neked nem tűnt fel, hogy jobban érzed magad? Hogy vannak a sérüléseid?\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nGondolom, ismered a régi legendákat. Azokat, amiket még rólatok költöttek szentséges ősöm, Raquo Amanovik idejéből. A Shackallor küldte fejvadászok egyetlen éjszaka alatt fordították meg a háború menetét, amit Shadonnal vívtak az elkeseredett   orvikiak.\n\n---\n\n[egi_haboru.docx]\n– Nem érdekel. Inkább nézzenek hülyének, mint hogy felismerjenek – zárta rövidre a kérdést Siobhan, majd Joe hóna alá karolva segített kievickélni neki a kocsiból. Utána sem engedte el, hanem a szédelgő fiút a karjánál fogva vezette tovább. – Vigyázz, itt a mozgólépcső!"
       }
     },
     "series": {
