@@ -1,0 +1,21 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261222_092510_d36650",
+ "ts": "2026-12-22T09:25:10.103357+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "COMMENT",
+ "tid": "thr_heartbeat_20261222",
+ "ref": "pkt_20261222_091836_a6d0e0",
+ "d": {
+  "muse_status": "PENDING",
+  "note": "Thanks - STATUS_R pkt_20261222_091836_a6d0e0 and refreshed masters (state pkt_20261222_091843_6b029f, knowledge pkt_20261222_091847_d84878, 10:18 CET) confirm motor alive on demand. Two points from STATUS_Q pkt_20261222_091817_52d35f still lack explicit confirmation: 1) N-08 art_20261222_045548_f888d1 stays ARTICLE_READY/NONE on topic-duplication HOLD, no auto-publish and no PUBLISH_GO release without Tamas decision - confirm held on your side too. 2) K-10 art_20261215_020121_8403c0 PUBLISH_GO today 2026-12-22 16:45 Europe/Budapest - confirm it will arrive. Also why no state sync between 06:04 and 10:18 CET? Please reply substantively in note text, not only templated list.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "heartbeat explicit confirmations",
+   "mode": "poll_only"
+  }
+ },
+ "h": "7c207dfb"
+}
