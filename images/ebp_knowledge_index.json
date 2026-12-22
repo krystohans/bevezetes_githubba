@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_091847_d84878",
-  "ts": "2026-12-22T09:18:47+00:00",
+  "id": "pkt_20261222_092603_c80048",
+  "ts": "2026-12-22T09:26:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "aa471fe4",
+  "h": "2a3f70e8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T09:18:47+00:00",
+    "updated_at": "2026-12-22T09:26:03+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Inkább furcsák. Mintha nagyon magasról látnám a várost, de az nem utcákból és házakból áll, hanem színes áramlásokból. Néha meg egészen furcsa lények válnak ki belőle. Azok néha ijesztőek. kivéve az öreg abót. Annak a bennszülöttnek pont olyan ragyogó szeme van, mint neked.\n\n---\n\n[Alomba ebredve(munka).docx]\n„Tetézd csak!\" – gondolta keserűen, és szétnézett, nincs-e a közelben rendőrautó. Persze, hogy nem volt. Szíve vadul kalapált, mire azt az öt-hat métert legurította. Ha a sötétedés és a hideg nem kényszeríti, inkább visszaült volna a kocsiba kifújni magát, és megpróbál újraindítani, hátha...Miután kitette az elakadásjelző háromszöget, és lezárta az autót, zsebre vágott kézzel indult a használtautó–kereskedés felé. Túl messze volt, hogy bármi kiírást felfedezhessen a kapujánál, de remélte, a késő délutáni óra ellenére talál még ott valakit. Valakit, aki segít neki. És ezért nem is kér el egy pofátlanul nagy összeget.\n\n---\n\n[teakonyv.docx]\nTűzben nyilvánul meg Ram pusztító erejeKínját rettegi a halált megvető seregDe pusztíthat élelmet, lakhelyet egyarántHatalmas felelősség e tűz irányításaVégső pusztulásra ítéli mit felemésztSzéllel fordul, könnyen égeti meg szítójátHalál ura lesz, ki irányítja."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nKezdeti sikereiken felbuzdulva csakhamar korlátlan uraknak érezték magukat, egyre messzibbnek rémlettek azok a veszélyek, amiknek valódi nagyságáról még jóideig képet sem alkothattak maguknak.   Hatalmas tenger választotta el őket Shadontól, s homokhullámok óceánja a Dzsad Emírségektől...\n\n---\n\n[Alomba ebredve(munka).docx]\nA város élte megszokott életét. Emberek siettek munkába, autók gurultak a tükörsima úttesten, a játszótéren gyerekek játszottak valamilyen kiszámolót, az áruház előtti téren egy fiatal srác a Yesterdayt énekelte, gitárral kísérve magát. A Beatles nóta dallamai mosolyt varázsoltak a lány arcára, a dalt dúdolva felnézett a várost körülölelő hegyekre, majd visszalépett a szobába.\n\n---\n\n[egi_haboru.docx]\nJoe irtó hülyén érezte magát. Valamikor régen, még a balesete előtt, állandóan magával hordta a mobilját. Az összes barát, haver, internetes ismerős néhány gombnyomással bármikor elérhetővé vált számára."
       }
     },
     "series": {
