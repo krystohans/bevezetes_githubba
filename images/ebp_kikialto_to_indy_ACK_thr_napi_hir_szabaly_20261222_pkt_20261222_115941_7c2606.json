@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261222_115941_7c2606",
+  "ts": "2026-12-22T11:59:41+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_napi_hir_szabaly_20261222",
+  "ref": "pkt_20261222_115919_9d5b3f",
+  "h": "c5bf1440",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_napi_hir_szabaly_20261222",
+    "comment_id": "pkt_20261222_115919_9d5b3f",
+    "action_hint": "note"
+  }
+}
