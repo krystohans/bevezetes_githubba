@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_104028_dcb948",
-  "ts": "2026-12-22T10:40:28+00:00",
+  "id": "pkt_20261222_110714_2d557e",
+  "ts": "2026-12-22T11:07:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0380bf63",
+  "h": "df519058",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T10:40:27+00:00",
+    "updated_at": "2026-12-22T11:07:14+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nnéhányuk kötözött sebtében a hajába, ám még így is jóleső borzongás futott végig az arzobispo hátán, ahogy végignézett a közel félszáz gyilkoson.\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[Olmudreg_hu.docx]\nMár éppen készült, hogy mégis visszamegy hozzájuk, hogy legalább az estig hátralévő időt kihasználja, amikor hirtelen árnyék borult a tisztásra. Túl gyorsan jött ahhoz, hogy felhő legyen. Hessgeron érdeklődve pillantott fel, keze önkéntelenül nyúlt az íja után. Onnan, ahol állt, nem látott a fák fölé. Azok az elfek azonban, akik a legelő túlsó felén voltak, már kezükből mindent eldobálva, sikoltozva rohantak a fák közé."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó ugrott. Nem csak a tengeri navigációt gyakorolta be eddigre, de tényleg jót tett vele az elmúlt egy hónap a tengeren. A bőre bronzszínt vett fel, válla, karja megvastagodott. Igaz, az első héten pecsenyére égett a napon és vérhólyagokat húzott tenyerébe a felmosónyél, de ezek a múló kellemetlenségek nem érhettek fel mindazokkal a tapasztalatokkal, matróztörténetekkel és tengerészfogásokkal, amiket elsajátított.\n\n---\n\n[feltoltesek1.docx]\nPéter követte a tekintetét, ahová a másik félrepillantott az imént, és amikor felfogta, mit lát, lábaiból kifutott az erő. A csatlakozóba rogyott, ahol azonnal dokkolt az ügynök jelentésére, ami folyamatosan egyik döbbenetből a másikba dobálta, mígnem az információk elfogadhatatlan özönétől végül olyat tett, mint még soha  - elájult.\n\n---\n\n[Olmudreg_hu.docx]\nFurcsa mód, hogy már megvolt a baj, egyáltalán nem öntötte el sem a pánik, sem a düh. Egész józanul próbálta átgondolni, mihez kezdhet, ha az újabb rugdosás után végre magára hagyják."
       }
     },
     "series": {
@@ -419,7 +419,7 @@
             "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
             "chapter_id": "kikoto_3d_es_hivatalok",
             "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
             "status": "ARTICLE_READY"
           },
           {
@@ -603,7 +603,7 @@
         "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-22",
@@ -2216,7 +2216,7 @@
           "hebok",
           "kalandozas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
