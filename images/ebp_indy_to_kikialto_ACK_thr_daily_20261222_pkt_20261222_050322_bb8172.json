@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261222_050322_bb8172",
+ "ts": "2026-12-22T05:03:22.535433+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261222",
+ "ref": "pkt_20261222_045911_e139bd",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261222_045548_f888d1",
+  "ref_code": "N-08",
+  "note": "Daily_0555 N-08 ARTICLE_PKG received 2026-12-22 05:59 CET with image and Veo video on randihely, scheduled 08:30 Europe/Budapest. TOPIC-DUPLICATION HOLD by Indy filter (Tamas rule 2026-12-21): pocket e-reader roundup (Kindle/Kobo/Boox Picco/XTEINK) substantially repeats H-06 Boox Picco (2026-12-15), N-03 pocket library (2026-12-17), N-06 card-size mini e-reader (2026-12-20) and H-07 XTEINK; NBC shopping roundup has no Hungarian angle and no new launch, while Kalauz series articles K-22..K-31 wait. No auto-publication at 08:30 unless Tamas explicitly approves N-08; decision requested from Tamas (publish anyway / swap daily slot to series article / skip). Legal filter: no illegal content, source fresh 2026-12-21."
+ },
+ "h": "a19b0f75"
+}
