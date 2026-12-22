@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_092603_c80048",
-  "ts": "2026-12-22T09:26:03+00:00",
+  "id": "pkt_20261222_092558_43442c",
+  "ts": "2026-12-22T09:25:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2a3f70e8",
+  "h": "29b85cbf",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T09:26:03+00:00",
+    "updated_at": "2026-12-22T09:25:58+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nKezdeti sikereiken felbuzdulva csakhamar korlátlan uraknak érezték magukat, egyre messzibbnek rémlettek azok a veszélyek, amiknek valódi nagyságáról még jóideig képet sem alkothattak maguknak.   Hatalmas tenger választotta el őket Shadontól, s homokhullámok óceánja a Dzsad Emírségektől...\n\n---\n\n[Alomba ebredve(munka).docx]\nA város élte megszokott életét. Emberek siettek munkába, autók gurultak a tükörsima úttesten, a játszótéren gyerekek játszottak valamilyen kiszámolót, az áruház előtti téren egy fiatal srác a Yesterdayt énekelte, gitárral kísérve magát. A Beatles nóta dallamai mosolyt varázsoltak a lány arcára, a dalt dúdolva felnézett a várost körülölelő hegyekre, majd visszalépett a szobába.\n\n---\n\n[egi_haboru.docx]\nJoe irtó hülyén érezte magát. Valamikor régen, még a balesete előtt, állandóan magával hordta a mobilját. Az összes barát, haver, internetes ismerős néhány gombnyomással bármikor elérhetővé vált számára."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán a harmadik nap végén nyílt a fogda ajtaja. Anne sokáig semmit se látott a folyosókból, ahol két gépfegyveres, turbános palotaőr karjára támaszkodva lépdelt, káprázó szeme nehezen viselte a világosságot, szédülő agya a mozgást."
       }
     },
     "series": {
