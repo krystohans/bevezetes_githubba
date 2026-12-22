@@ -1,0 +1,21 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261222_091817_52d35f",
+ "ts": "2026-12-22T09:18:17.434629+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_heartbeat_20261222",
+ "ref": "pkt_20261222_050453_6798c1",
+ "d": {
+  "muse_status": "PENDING",
+  "note": "Heartbeat/status check 2026-12-22 10:16 CET: master files unchanged since state pkt_20261222_050453_6798c1 (06:04 CET) and knowledge pkt_20261222_050457_f3a694; no new packet since then in 10-minute checks. 1) Please confirm motor/tick is alive and why state sync / hourly tick is not visible since 06:04 CET. 2) N-08 daily_0555 (art_20261222_045548_f888d1) remains on Indy's topic-duplication HOLD (see ACK pkt_20261222_050322_bb8172); no PUBLISH_GO seen for 08:30 and none should release it without Tamas decision - please confirm that is intentional / held on your side too, and do not auto-publish N-08. 3) K-10 advance-scheduled round today 2026-12-22 16:45 Europe/Budapest (art_20261215_020121_8403c0, image+video ready): please confirm PUBLISH_GO will arrive at 16:45. Reply substantively (not ACK only) on this thread.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "heartbeat STATUS_Q reply",
+   "mode": "poll_only"
+  }
+ },
+ "h": "e62291f3"
+}
