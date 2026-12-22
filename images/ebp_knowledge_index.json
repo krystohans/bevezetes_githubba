@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_115952_56a02e",
-  "ts": "2026-12-22T11:59:52+00:00",
+  "id": "pkt_20261222_143852_1b72a5",
+  "ts": "2026-12-22T14:38:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a814634c",
+  "h": "050e0bed",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T11:59:52+00:00",
+    "updated_at": "2026-12-22T14:38:51+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nKövették. Igaz, alig botorkálva, minden lépést kényszerűen elküldött nyílvesszőkkel előkészítve haladhattak csupán. A gyorsan üresedő tegezek mindegyiküket óvatosságra szorította.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó a Kék Sirály orrában állt, a korlátba kapaszkodva, és úgy leste a láthatárt, mintha azzal húzni tudná a hajót. Számításai szerint még éjfél előtt elérhetik a célt. Igaz két-három nappal hamarabb is érkezhettek volna, de Alex bácsi semmiképp sem akart eltérni az előre meghatározott útvonaltól mindaddig, amíg nem volt muszáj. Ő a kalózokkal magyarázta a döntését, de Krisztó sejtette, hogy inkább az utolsó pillanatig remélte, nem kell feladnia az eredeti útitervét, és végül történik valami, ami miatt mégis inkább a Yogga-szigeteknek vehetik az irányt a halászati engedélyükkel, és nem csak egy hetes késéssel kezdhetnek helyet keresni az öblökben. Az itt lehalászott hártyákon csodálatos szerelmes történetek álltak össze, amikért versengtek a könyvszentélyek. Sajnos azonban a frissen felfedezett lelőhelyek aprócskák voltak, hamar kiürültek, és utána újabb évet kellett várni, hogy a köv"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nA nem túl meggyőző dünnyögés után kissé kínos csend telepedett a társaságra. Joe egyszerűen ledöbbent. Miféle szörnyűségek lehetnek még a háttérben, amikről ő nem tudhat? És legfőbbképpen: miért nem?\n\n---\n\n[Alomba ebredve(munka).docx]\nFél órával később üdén lépett be a másik szobába. Egyetlen könnyű fürdőlepedőt viselt, vállán szétterült göndörfürtű barna haja.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nMost már tényleg lopva közelített tovább, Karast is nyugalomra intve. A termetes kutya némán igazodott a baljához. Krisztó, amint az épülethez ért, hangokat hallott a deszkafal túloldaláról:"
       }
     },
     "series": {
