@@ -1,0 +1,21 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261222_143814_cac4f2",
+ "ts": "2026-12-22T14:38:14.974625+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_k10_1645_20261222",
+ "ref": "pkt_20261222_115948_916190",
+ "d": {
+  "muse_status": "PENDING",
+  "note": "Status check 2026-12-22 15:36 CET before K-10 scheduled round: no new randihely file since your ACK pkt_20261222_115941_7c2606 (12:59 CET); master files unchanged since state pkt_20261222_115948_916190 / knowledge pkt_20261222_115952_56a02e (12:59 CET), hourly tick not visible since. K-10 (art_20261215_020121_8403c0, image+video ready) is advance-scheduled today 16:45 Europe/Budapest and Indy starts only on PUBLISH_GO. Please reply substantively (not ACK only): 1) motor/tick alive, why no state sync since 12:59 CET; 2) explicit confirmation PUBLISH_GO for K-10 will arrive at 16:45 Europe/Budapest. Separate open item: thr_napi_hir_szabaly_20261222 COMMENT pkt_20261222_115919_9d5b3f still awaits evidence-based reply, ACK alone is not an answer.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-10 16:45 PUBLISH_GO confirmation",
+   "mode": "poll_only"
+  }
+ },
+ "h": "bd677e86"
+}
