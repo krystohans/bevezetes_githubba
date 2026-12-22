@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_110710_56d6b0",
-  "ts": "2026-12-22T11:07:10+00:00",
+  "id": "pkt_20261222_114427_3a67b1",
+  "ts": "2026-12-22T11:44:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "abf5352e",
+  "h": "55d84c12",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -157,9 +157,9 @@
       {
         "id": "art_20261221_212125_f46a34",
         "t": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-        "st": "ARTICLE_READY",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
