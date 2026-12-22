@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_154819_74deb0",
-  "ts": "2026-12-22T15:48:19+00:00",
+  "id": "pkt_20261222_155512_543918",
+  "ts": "2026-12-22T15:55:12+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "64e63cbf",
+  "h": "d93f10be",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T15:48:19+00:00",
+    "updated_at": "2026-12-22T15:55:12+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nAlex megmeredt ültében. Súlyos szavak voltak ezek, nem ilyennek ismerte eddig a fiút. Igaz, még soha nem is látta ilyen ágrólszakadt állapotban. Az ő fejében Krisztó mindig az unokanővére vidám, jól nevelt fia volt, aki minden egyes alkalommal, amikor találkoztak, megfogadta, hogy amint végez az iskolával, Rosemargba jön és felcsap tengerésznek. Hát, nem így képzelte el ezt a napot. Most ébredt rá, hogy nemcsak igaz, amit hallott, de hirtelen a részesévé is vált az eseményeknek. Amikről alig tudott valamit.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Jóestét! – nyitott be túlkiabálva az odabent zajongó rádióreklámot. Egy kék Ford állt odabent a szerelőakna fölött, ahonnan most villáskulcs csörrenése hallatszott, majd kisvártatva felbukkant egy bajuszos arc. Olyan visszafogott hangon szólt, hogy Alex éppen csak értette – vagy inkább csak kitalálta – mit mond:"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Tényleg farkaséhes vagyok. Egy vadbarom ébresztett. Igaz, hamarabb is ébren voltam már, de el akartam kerülni Cincogit, úgyhogy ki sem nyitottam a… izé, szóval meg se moccantam.\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Vannak irataim. A Louisnak lettek kiállítva, Sbastiaaen Coster néven, határátlépő és a hozzá tartozó pilótaengedély a siklóhoz. Ha te viszed be regisztrálni, akkor nem is érdekes, hogy az arckép nem hasonlít. És most végeztem navigációs technikusként."
       }
     },
     "series": {
@@ -888,12 +888,7 @@
         "priority": 3,
         "patreon_live_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-01",
-          "K-06",
-          "K-08",
-          "K-09"
-        ]
+        "pending_outbound_refs": []
       },
       "H-08": {
         "art_id": "art_20261215_000039_d3c263",
@@ -4186,12 +4181,7 @@
         "patreon_live_url": "",
         "patreon_draft_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-01",
-          "K-06",
-          "K-08",
-          "K-09"
-        ],
+        "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
           {
