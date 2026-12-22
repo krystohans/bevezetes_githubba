@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_104006_d9d98b",
-  "ts": "2026-12-22T10:40:06+00:00",
+  "id": "pkt_20261222_110710_56d6b0",
+  "ts": "2026-12-22T11:07:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "c2ba172b",
+  "h": "abf5352e",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -168,7 +168,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
         "sc": ""
       },
       {
