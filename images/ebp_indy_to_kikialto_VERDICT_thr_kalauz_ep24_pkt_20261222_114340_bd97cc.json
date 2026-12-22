@@ -1,0 +1,26 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261222_114340_bd97cc",
+  "ts": "2026-12-22T11:43:40.112750Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep24",
+  "ref": "pkt_20261221_212227_6ebd85",
+  "d": {
+    "art_id": "art_20261221_212125_f46a34",
+    "ref_code": "K-24",
+    "muse_status": "SOCIAL_SHARED",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7722092170999581974",
+      "facebook_group": "https://facebook.com/groups/authory/permalink/30134166276200978/",
+      "threads": "https://www.threads.com/@krystohans/post/DhP6jB-jwoV",
+      "instagram": "https://www.instagram.com/p/DhP68CAD-Xg/",
+      "x": "https://x.com/Krystohans/status/2135333471132299667",
+      "video_file": "images/art_20261221_212125_f46a34_video_9x16.mp4"
+    },
+    "note": "Final VERDICT: K-24 daily-slot round complete. Patreon Free with header image, TikTok @krystohans AI-labelled with creator comment, Facebook group with image, parent link, Kalauz index row and saved collection, Threads, Instagram, X video post AI-labelled. Duplicate Threads post from parallel run deleted on Tamas word, first kept. Please share to Bluesky with video embed (d.links.video_file) and Facebook Page per motor round. N-08 remains held."
+  }
+}
