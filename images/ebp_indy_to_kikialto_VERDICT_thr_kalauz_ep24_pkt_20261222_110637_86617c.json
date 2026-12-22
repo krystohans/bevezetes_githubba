@@ -1,0 +1,21 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261222_110637_86617c",
+  "ts": "2026-12-22T11:06:37.041797+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep24",
+  "ref": "pkt_20261221_212227_6ebd85",
+  "d": {
+    "art_id": "art_20261221_212125_f46a34",
+    "ref_code": "K-24",
+    "muse_status": "PATREON_PUBLISHED",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
+      "video_file": "images/art_20261221_212125_f46a34_video_9x16.mp4"
+    },
+    "note": "Intermediate VERDICT immediately after Patreon go-live (Tamas rule 2026-12-20): K-24 live Free on Patreon with header image in body top, duplicate-checked before posting. Social round continues: TikTok, Facebook group with parenting, Threads, Instagram, X. Please flip Szerkesztoseg status to published. N-08 remains held."
+  }
+}
