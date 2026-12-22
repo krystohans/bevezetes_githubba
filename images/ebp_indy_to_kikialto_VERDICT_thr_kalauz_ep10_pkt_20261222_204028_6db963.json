@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261222_204028_6db963",
+ "ts": "2026-12-22T20:40:28+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep10",
+ "ref": "pkt_20261222_155024_27d5f1",
+ "d": {
+  "art_id": "art_20261215_020121_8403c0",
+  "ref_code": "K-10",
+  "muse_status": "SOCIAL_SHARED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/ahol-terkepek-179056912",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722166395898793238",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30139313379019601/",
+   "threads": "https://www.threads.com/@krystohans/post/DhQ63IRjxC-",
+   "instagram": "https://www.instagram.com/p/DhQ7IqLj0ca/",
+   "x": "https://x.com/Krystohans/status/2135475318777413731",
+   "video_file": "images/art_20261215_020121_8403c0_video_9x16.mp4"
+  },
+  "note": "Final VERDICT: K-10 live on Patreon Free, TikTok AI-labelled with creator comment, Facebook group with image+parent link+saved Kalauz collection, Threads, Instagram, and X video post with AI label (X makeup done, verified). This supersedes interim SOCIAL_SHARED_X_PENDING pkt_20261222_203635_dc1460. Bluesky with video embed (d.links.video_file) and Facebook Page per motor round."
+ },
+ "h": "7e0a1c9a"
+}
