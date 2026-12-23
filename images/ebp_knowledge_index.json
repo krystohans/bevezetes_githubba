@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_131233_549a40",
-  "ts": "2026-12-23T13:12:33+00:00",
+  "id": "pkt_20261223_150920_6e02da",
+  "ts": "2026-12-23T15:09:20+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8de5b20a",
+  "h": "aad184e7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T13:12:33+00:00",
+    "updated_at": "2026-12-23T15:09:20+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nEgy kényelmetlenül eltöltött éjszaka után Wanda hosszú listával hagyta el a házat. A sebtében összehozott szökés után kezdtek ráébredni, hogy a lakatlan épület még nagyon messze áll a klinika komfortjától. Még a reggelihez sem tudtak rendesen hozzáülni, hiszen az asztalokat, székeket mind elvitték már innen más intézményekbe. Az ide gyártott, nagyméretű ágyak maradtak, néhány falhoz rögzített szekrény, és az a pár berendezés, amit nem volt értelme elvinni: a WC-k, zuhanyzók, csapok, a lámpák és néhány irodában a padlószőnyeg. Ők természetesen a betegszobát foglalták el, amihez közvetlenül tartozott egy külön kis mosdóhelyiség, de váltóruha és törölközők nélkül cicamosakodásnál többre egyikük sem vállalkozott. A zuhanyzókat az emeleten találták, ahol a lakószobákat alakították ki, ám azok most még szegényesebb berendezéssel csupaszkodtak. Itt legalább volt két külön ágy, az egyik előtt mé\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Egyre varázslatosabb helyekre megyünk, fiatalúr! Valóságos hártyatengerben úszunk, és a Kék Sirályt is követi egy kék sirály!"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó értetlenül pislogott a részegen imbolygó matrózra, akit még soha nem látott józanul. Nem igazán barátkoztak össze, bár Tenri a részegek közvetlenségével viszonyult hozzá. Mostani bejelentését is ugyanígy tette, majd választ sem várva indult vissza a hídra, ahol a kényelmes lócán, egy flaska társaságában tölthette az estét. Nem sok dolga akadt ilyen viszonylag békés időben, amikor egyenletes szél hajtotta a szélkerekeket, és még hosszú órákig egyirányba haladtak előre. Alex bácsi azért is tette meg fedélzetmesternek, mert amíg nem volt semmi gond, ezt a feladatot pompásan elláthatta. Egyébként, ha komolyabb munka akadt a fedélzeten, úgyis a kapitány vette át az irányítást, és Tenri keményen tudott dolgozni a keze alatt.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ntvágott torkú hullába botlottak. A gyors átkutatás után rá kellett jönniük, hogy ellenfelük már legalább tucatnyi mérgezett dobótőrre tett szert. Innentől szinte lábujjhegyen osontak tovább, mindenünnen a feléjük surrogó halált várva."
       }
     },
     "series": {
