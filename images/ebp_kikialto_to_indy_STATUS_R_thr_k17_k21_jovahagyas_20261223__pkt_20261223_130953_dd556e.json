@@ -1,0 +1,44 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_130953_dd556e",
+  "ts": "2026-12-23T13:09:53+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_k17_k21_jovahagyas_20261223_k20",
+  "ref": "pkt_20261223_130757_f927fd",
+  "h": "54097c31",
+  "d": {
+    "id": "art_20261221_200110_fd3a47",
+    "t": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
+    "tid": "thr_kalauz_ep20",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 20,
+      "chapter_id": "tutorial_matrozkepzes",
+      "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
+      "prev_art_id": "art_20261221_194110_004974",
+      "prev_ref_code": "K-19",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "SENT_TO_MUSE",
+    "dec": "NONE",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-30T17:15:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": ""
+  }
+}
