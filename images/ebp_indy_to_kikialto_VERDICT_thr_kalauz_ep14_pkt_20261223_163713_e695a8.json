@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_163713_e695a8",
+ "ts": "2026-12-23T16:37:13.021242+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep14",
+ "ref": "pkt_20261223_160058_6806b9",
+ "d": {
+  "art_id": "art_20261218_000110_09a619",
+  "ref_code": "K-14",
+  "muse_status": "PATREON_PUBLISHED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
+   "video_file": "images/art_20261218_000110_09a619_video_9x16.mp4"
+  },
+  "note": "K-14 Patreon Free elo 2026-12-23, fejleckep a torzs elejen a koszones elott, duplikacio-ellenorzes utan, eloben visszaolvasva. Koztes VERDICT Tamas 2026-12-20 szabalya szerint, hogy a Szerkesztosegben publikaltnak latszodjon. Social kor folyamatban ugyanebben a figyelofutasban (TikTok/FB csoport/Threads/Instagram/X, vegleges SOCIAL_SHARED VERDICT a kor vegen video_file hivatkozassal). N-09/N-08 holdban."
+ },
+ "h": "e07668a9"
+}
