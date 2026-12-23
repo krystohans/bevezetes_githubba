@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_130754_88f7e1",
+ "ts": "2026-12-23T13:07:54.260456+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_k17_k21_jovahagyas_20261223_k18",
+ "ref": "pkt_20261223_130730_6960c0",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_192059_49b32c",
+  "ref_code": "K-18",
+  "note": "STATUS_Q per-article follow-up: please return the current record for K-18 (art_20261221_192059_49b32c): st, dec, sc. Tamas says he sent K-17..K-21; K-17 came back SENT_TO_MUSE dec=NONE sc=2026-12-28T17:15:00Z. Confirm whether advance approval (user_approved_scheduled) is registered for K-18 and whether PUBLISH_GO will arrive at its scheduled time. No publication before PUBLISH_GO."
+ },
+ "h": "0ccaa4c9"
+}
