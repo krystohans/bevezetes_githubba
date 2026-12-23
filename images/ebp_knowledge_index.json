@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_130751_5a1953",
-  "ts": "2026-12-23T13:07:51+00:00",
+  "id": "pkt_20261223_131051_b736a5",
+  "ts": "2026-12-23T13:10:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ca8f4a5a",
+  "h": "39f12bcf",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T13:07:50+00:00",
+    "updated_at": "2026-12-23T13:10:51+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHiába spricceltek szét, ekkorra már megvolt az áldozata. Olmud elkeseredetten engedte útjára a következő nyílvesszőt, de Hulesen már nem segíthetett. A megsebzett quetter rongyként dobta arrébb a kitört nyakú elfet és máris a nekirontó Húhózt csapta meg. A lány vérpermetet fröccsentve csapódott egy fának, majd csuklott élettelenül a tövébe. A látottakon ledermedő elfek saját végzetüket nézhették végig. A következő pillanatban ugyanis a vérgőzös quetter szörnyű ordítással vetette magát közéjük. Két mancsával csapkodva osztotta a halált maga körül.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nték, hiszen ruhaként nem hordott mást a köpeny alatt, mint néhány megfelelően kialakított bőrszíjat, amik épphogy csak szemérmét takarták, s tartották jól fejlett, kerek melleit.  A rajzolatok egyedül a homlokán álltak össze egy jól kivehető szimbólummá – egy fekete kosfejjé. A kosfej alatt hidegzöld szempár villant gőgös-érdektelenül az ek"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nzínűleg létszámukban bízva oly' felelőtlen könnyelműséggel járkáltak az általuk ismert terepen, hogy Raun nem állhatta meg, hogy néha egyet-egyet le ne vadásszon közülük.     Ha valamelyik nyikkant is, még a közelében sem akadt olyan társa, aki meghallhatta volna. Tucatnál\n\n---\n\n[teakonyv.docx]\nNayan sereg felett kémekkel könnyű győzniLegyenek kémeid mind kiemelkedettek!Küldj tanítókat, álcázzák magukat nayannak!Elfogott kémeket vágyaikkal kecsegtess!Ellenségedhez hű kémekre ossz jó halált!Megszerzett tudásoddal Ram szerint cselekedj!Használd eme eszközöd minden nap!"
       }
     },
     "series": {
