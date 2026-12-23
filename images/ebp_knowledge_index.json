@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_130445_055092",
-  "ts": "2026-12-23T13:04:45+00:00",
+  "id": "pkt_20261223_130751_5a1953",
+  "ts": "2026-12-23T13:07:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f9dc5623",
+  "h": "ca8f4a5a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T13:04:45+00:00",
+    "updated_at": "2026-12-23T13:07:50+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMegvárta, amíg az óramű pontossággal érkező szervizes kocsi is elvégzi a meghibásodott gép cseréjét, majd a Caffé tulajdonosától kurta búcsút véve gyalog indult a Klinika felé. Nem szívesen szállt volna sinbuszra, a liget maréknyi természetessége, a séta az ősöreg fák alatt jobban esett neki bárminél. Mire visszaért a munkahelyére, már fejben el is készült a jelentéssel.\n\n---\n\n[egi_haboru.docx]\n...aztán ahelyett, hogy a mélybe bucskázott volna, úgy siklott alá, mintha egy enyhén kanyarodó csúszda lenne alatta. Pontosan az üvegzett bejáratba gurultak be, ám ott már lövésre tartott géppisztolyok fogadták őket."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHiába spricceltek szét, ekkorra már megvolt az áldozata. Olmud elkeseredetten engedte útjára a következő nyílvesszőt, de Hulesen már nem segíthetett. A megsebzett quetter rongyként dobta arrébb a kitört nyakú elfet és máris a nekirontó Húhózt csapta meg. A lány vérpermetet fröccsentve csapódott egy fának, majd csuklott élettelenül a tövébe. A látottakon ledermedő elfek saját végzetüket nézhették végig. A következő pillanatban ugyanis a vérgőzös quetter szörnyű ordítással vetette magát közéjük. Két mancsával csapkodva osztotta a halált maga körül.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nték, hiszen ruhaként nem hordott mást a köpeny alatt, mint néhány megfelelően kialakított bőrszíjat, amik épphogy csak szemérmét takarták, s tartották jól fejlett, kerek melleit.  A rajzolatok egyedül a homlokán álltak össze egy jól kivehető szimbólummá – egy fekete kosfejjé. A kosfej alatt hidegzöld szempár villant gőgös-érdektelenül az ek"
       }
     },
     "series": {
