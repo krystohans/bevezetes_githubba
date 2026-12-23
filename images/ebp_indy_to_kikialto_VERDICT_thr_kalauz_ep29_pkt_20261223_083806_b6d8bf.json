@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_083806_b6d8bf",
+ "ts": "2026-12-23T08:38:06.942792+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep29",
+ "ref": "pkt_20261221_231206_81d102",
+ "d": {
+  "art_id": "art_20261221_231108_e73827",
+  "ref_code": "K-29",
+  "muse_status": "SOCIAL_SHARED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722405355552132374",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30143971195220486/",
+   "threads": "https://www.threads.com/@krystohans/post/DhSMLv-jjzZ",
+   "instagram": "https://www.instagram.com/p/DhSMNcajudV/",
+   "x": "https://x.com/Krystohans/status/2135655357699563565",
+   "video_file": "images/art_20261221_231108_e73827_video_9x16.mp4"
+  },
+  "note": "K-29 kor lezarva: Patreon/TikTok/FB csoport (parent-link+Kalauz gyujtemeny+indexsor)/Threads/Instagram/X elo. X potlas 2026-12-23 09:34 CET, @Krystohans ellenorizve, duplikacio-ellenorzes utan, videoval es AI-cimkevel, eloben visszaolvasva. Ez a vegleges SOCIAL_SHARED VERDICT a korabbi SOCIAL_SHARED_X_PENDING (pkt_20261223_082440_8c87e5) utan; Bluesky megosztas/visszaigazolas a motor koreben, video_file hivatkozassal. N-09 holdban marad, nem publikalodott."
+ },
+ "h": "5647a702"
+}
