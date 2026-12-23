@@ -1,0 +1,44 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_064004_88cbe5",
+  "ts": "2026-12-23T06:40:04+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_napi_helyettesites_20261223",
+  "ref": "pkt_20261223_063929_593c8d",
+  "h": "638b7492",
+  "d": {
+    "id": "art_20261221_231108_e73827",
+    "t": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+    "tid": "thr_kalauz_ep29",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 29,
+      "chapter_id": "fedelzet_flotta_hajonaplo",
+      "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+      "prev_art_id": "art_20261221_225058_78e191",
+      "prev_ref_code": "K-28",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "ARTICLE_READY",
+    "dec": "NONE",
+    "ms": "NOT_SENT",
+    "tt": null,
+    "tg": null,
+    "du": "",
+    "pu": "",
+    "sc": "",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-23T06:45:06Z",
+      "mode": "poll_only"
+    }
+  }
+}
