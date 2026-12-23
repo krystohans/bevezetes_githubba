@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_160058_6806b9",
+  "ts": "2026-12-23T16:00:58+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_kalauz_ep14",
+  "ref": "",
+  "h": "f22729b8",
+  "d": {
+    "art_id": "art_20261218_000110_09a619",
+    "ref_code": "K-14",
+    "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+    "video_file": "images/art_20261218_000110_09a619_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261218_000110_09a619_video_9x16.mp4",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 94,
+    "scheduled_publish_at": "2026-12-23T16:00:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + Krystohans Döntéselemző/Tamás jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261218_000110_09a619"
+}
