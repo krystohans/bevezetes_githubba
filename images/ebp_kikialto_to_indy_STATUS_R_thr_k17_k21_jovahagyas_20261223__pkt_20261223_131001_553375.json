@@ -1,0 +1,44 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_131001_553375",
+  "ts": "2026-12-23T13:10:01+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_k17_k21_jovahagyas_20261223_k21",
+  "ref": "pkt_20261223_130759_8975d3",
+  "h": "7c13b0aa",
+  "d": {
+    "id": "art_20261221_202103_ad8908",
+    "t": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
+    "tid": "thr_kalauz_ep21",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 21,
+      "chapter_id": "tutorial_matrozkepzes",
+      "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
+      "prev_art_id": "art_20261221_200110_fd3a47",
+      "prev_ref_code": "K-20",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "SENT_TO_MUSE",
+    "dec": "NONE",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-30T22:45:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": ""
+  }
+}
