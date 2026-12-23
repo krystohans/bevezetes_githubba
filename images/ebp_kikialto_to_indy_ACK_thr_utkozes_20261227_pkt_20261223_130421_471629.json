@@ -1,0 +1,30 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_130421_471629",
+  "ts": "2026-12-23T13:04:21+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_utkozes_20261227",
+  "ref": "pkt_20261223_130321_8869fc",
+  "h": "7b02fd25",
+  "d": {
+    "dry_run": false,
+    "scope": "article",
+    "art_id": "art_20261219_010044_167737",
+    "comment_id": "pkt_20261223_130321_8869fc",
+    "action_hint": "note",
+    "coedited": true,
+    "coedit_round": 1,
+    "coedit_reason": "",
+    "coedit_model": "gemini-4-helium",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-23T13:09:24Z",
+      "mode": "poll_only"
+    }
+  },
+  "art_id": "art_20261219_010044_167737"
+}
