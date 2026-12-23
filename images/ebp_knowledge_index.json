@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_131051_b736a5",
-  "ts": "2026-12-23T13:10:51+00:00",
+  "id": "pkt_20261223_131230_57c4eb",
+  "ts": "2026-12-23T13:12:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "39f12bcf",
+  "h": "26841d86",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T13:10:51+00:00",
+    "updated_at": "2026-12-23T13:12:30+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nzínűleg létszámukban bízva oly' felelőtlen könnyelműséggel járkáltak az általuk ismert terepen, hogy Raun nem állhatta meg, hogy néha egyet-egyet le ne vadásszon közülük.     Ha valamelyik nyikkant is, még a közelében sem akadt olyan társa, aki meghallhatta volna. Tucatnál\n\n---\n\n[teakonyv.docx]\nNayan sereg felett kémekkel könnyű győzniLegyenek kémeid mind kiemelkedettek!Küldj tanítókat, álcázzák magukat nayannak!Elfogott kémeket vágyaikkal kecsegtess!Ellenségedhez hű kémekre ossz jó halált!Megszerzett tudásoddal Ram szerint cselekedj!Használd eme eszközöd minden nap!"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Ne kezd a terelést! – koppantotta kávéját férje elé az asztalra. – Nem erről volt szó! Énekelni járok! Nahát! Ha tegnap méltóztattál volna hazajönni, akkor lehet, hogy nem lenne heti húsz dolcsi az, hogy énekelni járjak. Ugyanis tegnap nekem lett volna úgymond üzleti megbeszélésem! Van egy csapat, akik valami tanult énekest akarnak maguk elé egy csinibaba-tátika helyett. Tetszünk egymásnak, nekik jó a zenéjük, jók a szövegeik, és megfelel a stílus, ahogy én adom elő. Van egy lemezre való újdonságuk és van szerződésük is. Mi kell még?\n\n---\n\n[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó."
       }
     },
     "series": {
