@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_130417_2b1b3d",
-  "ts": "2026-12-23T13:04:17+00:00",
+  "id": "pkt_20261223_130445_055092",
+  "ts": "2026-12-23T13:04:45+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "4c0e747d",
+  "h": "f9dc5623",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T13:04:16+00:00",
+    "updated_at": "2026-12-23T13:04:45+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAz éji zivatar rövid volt és alapos; végigöntözte a hegyek hátán nyújtózó fákat, átsuhant a völgy fölött, nedves csillogást adott a feketén komorló kőtoronynak, százezer ujjával bekopogott minden ház tetején. Szelíd áldásából a reggel felékszerezéséhez hát\n\n---\n\n[egi_haboru.docx]\n– Wanda! én teljesen jól látom a leveleit! Épp ezt mondom neked, hogy minden egyes részletet ki tudok venni, és ráadásul még fénylik is!\n\n---\n\n[Olmudreg_hu.docx]\nAz előlépő vezíren Trritokk azonnal látta, hogy nem harcos fajta. Inkább valami varázstudó. Dobot hordott a nyakában, mellső és hátsó mancsai tövét pedig apró csengettyűk díszítették. Idegesítő hangon csörrentek minden mozdulatánál."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMegvárta, amíg az óramű pontossággal érkező szervizes kocsi is elvégzi a meghibásodott gép cseréjét, majd a Caffé tulajdonosától kurta búcsút véve gyalog indult a Klinika felé. Nem szívesen szállt volna sinbuszra, a liget maréknyi természetessége, a séta az ősöreg fák alatt jobban esett neki bárminél. Mire visszaért a munkahelyére, már fejben el is készült a jelentéssel.\n\n---\n\n[egi_haboru.docx]\n...aztán ahelyett, hogy a mélybe bucskázott volna, úgy siklott alá, mintha egy enyhén kanyarodó csúszda lenne alatta. Pontosan az üvegzett bejáratba gurultak be, ám ott már lövésre tartott géppisztolyok fogadták őket."
       }
     },
     "series": {
