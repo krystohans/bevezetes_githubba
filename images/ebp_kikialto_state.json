@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_064019_d265f4",
-  "ts": "2026-12-23T06:40:19+00:00",
+  "id": "pkt_20261223_075550_eced09",
+  "ts": "2026-12-23T07:55:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "667316a8",
+  "h": "ae901e1f",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -100,7 +100,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
         "sc": ""
       },
       {
