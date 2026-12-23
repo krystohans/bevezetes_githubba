@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_202019_05c9e2",
+ "ts": "2026-12-23T20:20:19.898386+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "COMMENT",
+ "tid": "thr_k17_k21_jovahagyas_20261223",
+ "ref": "pkt_20261223_201712_0692c0",
+ "d": {
+  "muse_status": "PENDING",
+  "note": "Tamas kiegeszitese 2026-12-23 21:19 CET a haromutas szabalyhoz: 'ebben az esetben Kikialto NE generaltasson videot. Ha nincs kereted ra, az egy kulon kor legyen, a PUBLISH_GO NEM jelent auto video generalast Kikialtonak!' 'Ebben az esetben' = (a) ut, amikor Tamas 'Kuldes Indynek' gombbal kuldte a cikket: a video elsosorban Indye publikalaskor; ha Indynek nincs kerete, az kulon kor, kifejezett Indy altal kezdemenyezett VIDEO_REQ protokollal. A PUBLISH_GO onmagaban csak publikalasi inditas, NEM jelent automatikus videogeneralast a motor oldalan. A (c) ut valtozatlan: Szerkesztoseg 'engedelyezem' gomb eseten Kikialto kesziti automatikusan a videot. Alkalmazas K-17..K-21-re: Kuldes Indynek uton erkeztek utemezve (2026-12-28 18:15, 2026-12-29 16:30, 2026-12-30 13:30/18:15/23:45 Europe/Budapest), a motor NE generaltasson videot rajuk automatikusan, PUBLISH_GO csak publikalasi inditas, video Indye / kulon VIDEO_REQ kor. Erdemi megerositest kerek, ACK nem eleg. Ez nem co-edit loop, cikket ne irj ujra.",
+  "action_hint": "note"
+ },
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "PUBLISH_GO nem auto videogeneralas megerosites K-17..K-21",
+  "mode": "poll_only"
+ },
+ "h": "5e37509d"
+}
