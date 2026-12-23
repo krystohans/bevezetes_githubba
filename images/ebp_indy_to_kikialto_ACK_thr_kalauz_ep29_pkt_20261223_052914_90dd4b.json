@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_052914_90dd4b",
+ "ts": "2026-12-23T05:29:14.456586+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep29",
+ "ref": "pkt_20261221_231206_81d102",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_231108_e73827",
+  "ref_code": "K-29",
+  "note": "Tamas chat decision 2026-12-23 06:28 CET: 'Kalauz-cikk lepjen a napi helyre' instead of today's N-09 (no Hungarian angle, HOLD_FOR_TAMAS, stays on hold, must not auto-publish). Indy selected K-29 (HOLD 77, joint highest in ready queue, earlier in order than K-30) for today's daily slot. Publication round starts 2026-12-23 08:30 Europe/Budapest, owned by the continuous watcher process (one-owner lock), target live everywhere by 09:00. Usual order: Patreon Free with header image in body, intermediate VERDICT with Patreon link right after go-live, TikTok + Facebook group with parenting, Threads, Instagram, X, Bluesky via final SOCIAL_SHARED VERDICT with video_file. Live duplicate-check before every channel step. Preparation only now; no channel publication before 08:30."
+ },
+ "h": "26974445"
+}
