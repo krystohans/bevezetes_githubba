@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_064026_c649c3",
-  "ts": "2026-12-23T06:40:26+00:00",
+  "id": "pkt_20261223_075555_77307f",
+  "ts": "2026-12-23T07:55:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "613a43f5",
+  "h": "dcf3143b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T06:40:26+00:00",
+    "updated_at": "2026-12-23T07:55:55+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nLassan csak sikerült a zuhany alá kerülni. A hideget nyitotta meg először, aztán amikor már rendesen vacogott, lassan a meleget is hozzá. A gőzben megint sikerült ellazulnia, szinte mint ébredéskor. Eszébe villant, hogy mintha álmodott is volna valami izgalmasat, de aztán csak legyintett gondolatban. Inkább azon kezdte törni a fejét, hogyan keríthetne pénzt.\n\n---\n\n[teakonyv.docx]\nHűség és engedelmesség a sereg lelkeAz a fél győz, hol e két erény erősebbNayanoknál használ jutalom és büntetésIgaz harcosoknál Rhonogul igazságaHogy meglegyen a vezér iránti bizalomA sereg hadereje mindezek után jönNélkülük győzni lehetetlenség."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Hát, gondolom, nem egy fiatalember halt meg… habár abból, hogy csak a feje jött, akár az is következhet, hogy valami baleset áldozata volt.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Na azt már nem! – csapott az asztalra az asszony, majd suttogva sziszegte férje arcába: – Azon a napon, amikor meghallom, hogy ezekkel a baromságokkal traktálod a lányunkat, elválok tőled! Megértetted? És teszek róla, hogy ne is lásd többet!\n\n---\n\n[teakonyv.docx]\nNayan sereg felett kémekkel könnyű győzniLegyenek kémeid mind kiemelkedettek!Küldj tanítókat, álcázzák magukat nayannak!Elfogott kémeket vágyaikkal kecsegtess!Ellenségedhez hű kémekre ossz jó halált!Megszerzett tudásoddal Ram szerint cselekedj!Használd eme eszközöd minden nap!"
       }
     },
     "series": {
@@ -469,7 +469,7 @@
             "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
             "chapter_id": "fedelzet_flotta_hajonaplo",
             "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
             "status": "ARTICLE_READY"
           },
           {
@@ -547,7 +547,7 @@
         "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-16",
@@ -1876,7 +1876,7 @@
           "olvasas",
           "kozosseg"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
