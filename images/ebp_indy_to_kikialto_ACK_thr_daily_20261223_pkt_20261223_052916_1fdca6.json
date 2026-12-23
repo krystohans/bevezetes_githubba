@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_052916_1fdca6",
+ "ts": "2026-12-23T05:29:16.799917+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261223",
+ "ref": "pkt_20261223_045944_ab397f",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261223_045621_18787d",
+  "ref_code": "N-09",
+  "note": "Tamas chat decision 2026-12-23 06:28 CET: a Kalauz series article (K-29) takes today's daily slot instead of N-09. N-09 remains on hold (no Hungarian angle, HOLD_FOR_TAMAS) and must not auto-publish at 08:30 or later without a new explicit decision from Tamas. K-29 round starts 08:30 Europe/Budapest under the continuous watcher."
+ },
+ "h": "f3745857"
+}
