@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_203400_b1db78",
-  "ts": "2026-12-23T20:34:00+00:00",
+  "id": "pkt_20261223_205110_63f396",
+  "ts": "2026-12-23T20:51:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f92f7dc0",
+  "h": "bdac1fb4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T20:34:00+00:00",
+    "updated_at": "2026-12-23T20:51:10+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nHarcolunk?! Háborúzunk! – Henim felpattant a karosszékből és szinte kiáltotta: – Háború van! Ma egyetlen ember ellen, de ha veszítünk, holnap egész Akvilona ellen, aztán ki tudja még! Ha egy egyszerű démon lenne a gondom, megoldanám magam, de ennél sokka\n\n---\n\n[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti.\n\n---\n\n[egi_haboru.docx]\n– Ugyan már, ne csacsiskodj – simított végig az arcán a lány, ahogy hozzálépett. Joe közben már hiába kereste az ősz abót, az eltűnt a szeme elől. – Értem én, hogy valami nagyon furcsán mész most keresztül. Ne félj, lassanként minden jobb lesz, hamarosan túl leszünk ezen az egészen!"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[Olmudreg_hu.docx]\n– Tudom, hogy sündisznóvá varázsoljátok valamennyit – intette le Madárkirály. – De mégis; hány igazi harcosod is van? Kétszáz? Háromszáz?\n\n---\n\n[egi_haboru.docx]\n– Azt meg ne is mondjam, hogy az egész világ tudja, hol keressen. Minden tudományos híradó beszámolt a Ashfield Szemészeti Klinika világszenzációjáról."
       }
     },
     "series": {
