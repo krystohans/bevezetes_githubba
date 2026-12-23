@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_160331_67a286",
-  "ts": "2026-12-23T16:03:31+00:00",
+  "id": "pkt_20261223_163827_116360",
+  "ts": "2026-12-23T16:38:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5a20108e",
+  "h": "cb897fe0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T16:03:31+00:00",
+    "updated_at": "2026-12-23T16:38:26+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nDraudan tompa nyögéssel fogta fel, mit is lát. A karóba húzott ember körül nem aludtak quetterek. Megigézve bámulta a szerencsétlent, miközben kóválygó fejjel a közelébe támolygott.\n\n---\n\n[Alomba ebredve(munka).docx]\nAz anyaszült meztelen hopi-maja indián férfi hangosan énekelve lépett elő a gőzsátorból. A wigwam félrehajtott bőrajtaja mögül sűrű felhőként szökött ki a forró vízpára. Egyszerű tánclépésekkel, magasra emelt kézzel közeledett a midéwigan felé, aminek belsejéből tűz fénye villogott elő, s ritmikusan püfögő dobok, csengettyűk zaja kísérte egyszerű dalát. Ponchóba tekert öregasszony sietett hozzá, hogy még mielőtt belépne a sámánavatás helyére, nyakába akassza vidrabőr zacskóját, amiben a gyógyító erejét hordozó mígiket tartotta."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nNégyen voltak a szobában, két férfi, két nő. Hárman az egész falat betöltő képernyő előtt ültek, a negyedik állt, pálcával a kezében.\n\n---\n\n[Olmudreg_hu.docx]\nMár azt sem tudta, merre jár, amikor újabb quetterre bukkant. Az gyilkos dühvel szaggatta a kardjaikkal rárontó elfeket, miközben csikorgó nyelvén üvöltött valamit. Olmud egyetlen nyílvesszőt lőhetett csak rá, mivel az a következő pillanatban felrúgta magát, és a sűrű lombok szaggatásától sem kímélve szárnyait, eltűnt fölöttük.\n\n---\n\n[feltoltesek1.docx]\nA klinikáéhoz hasonló zsiliprendszer fogadta őket, és Péter ismét növekvő nyugtalansággal vette tudomásul, hogy itt sem járt még."
       }
     },
     "series": {
@@ -319,7 +319,7 @@
             "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
             "status": "BUSY"
           },
           {
@@ -811,7 +811,7 @@
         "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -3661,7 +3661,7 @@
           "ebookpirates",
           "interaktiv_olvasas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
