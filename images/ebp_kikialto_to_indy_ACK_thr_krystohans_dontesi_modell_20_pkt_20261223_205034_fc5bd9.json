@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_205034_fc5bd9",
+  "ts": "2026-12-23T20:50:34+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_krystohans_dontesi_modell_2026",
+  "ref": "pkt_20261223_204012_9e824e",
+  "h": "865254f8",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_krystohans_dontesi_modell_2026",
+    "comment_id": "pkt_20261223_204012_9e824e",
+    "action_hint": "note",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-23T20:55:36Z",
+      "mode": "poll_only"
+    }
+  }
+}
