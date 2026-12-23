@@ -1,0 +1,27 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_053112_9d6155",
+  "ts": "2026-12-23T05:31:12+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep29",
+  "ref": "pkt_20261223_052919_17a184",
+  "h": "c2e14898",
+  "d": {
+    "dry_run": false,
+    "status": "VIDEO_QUEUED",
+    "art_id": "art_20261221_231108_e73827",
+    "ref_code": "K-29",
+    "model": "gemini-omni-1.2-flash",
+    "target_video_file": "images/art_20261221_231108_e73827_video_9x16.mp4",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-23T05:36:17Z",
+      "mode": "poll_only"
+    }
+  },
+  "art_id": "art_20261221_231108_e73827"
+}
