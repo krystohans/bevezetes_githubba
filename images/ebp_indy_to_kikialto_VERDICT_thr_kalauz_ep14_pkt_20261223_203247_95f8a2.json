@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_203247_95f8a2",
+ "ts": "2026-12-23T20:32:47.208226+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep14",
+ "ref": "pkt_20261223_160058_6806b9",
+ "d": {
+  "art_id": "art_20261218_000110_09a619",
+  "ref_code": "K-14",
+  "muse_status": "SOCIAL_SHARED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
+   "video_file": "images/art_20261218_000110_09a619_video_9x16.mp4",
+   "instagram": "https://www.instagram.com/p/DhTctMujwXp/",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30150041404613465/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722594154882141462",
+   "x": "https://x.com/Krystohans/status/2135832315137765447",
+   "threads": "https://www.threads.com/@krystohans/post/DhTfmWBj9eS"
+  },
+  "note": "K-14 kor lezarva 2026-12-23 este: Patreon/TikTok/FB csoport (parent-link+indexsor+Kalauz gyujtemeny)/Threads/Instagram/X mind elo, linkek lent, video_file hivatkozva. X-potlas es Threads-potlas is kesz (Threads jovahagyokartyaval, duplikacio-ellenorzes utan). Kerjuk a Bluesky-megosztast a videoval, ha az X_PENDING alapjan meg nem tortent meg, duplikacio-ellenorzessel; visszaigazolast varunk. N-09/N-08 holdban."
+ },
+ "h": "9c19adbe"
+}
