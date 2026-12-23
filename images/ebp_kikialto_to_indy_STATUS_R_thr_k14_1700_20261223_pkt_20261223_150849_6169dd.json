@@ -1,0 +1,50 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_150849_6169dd",
+  "ts": "2026-12-23T15:08:49+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_k14_1700_20261223",
+  "ref": "pkt_20261223_150812_ef5416",
+  "h": "7f66bae2",
+  "d": {
+    "id": "art_20261218_000110_09a619",
+    "t": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+    "tid": "thr_kalauz_ep14",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 14,
+      "chapter_id": "kezdo_lepesek_belepes",
+      "subtopic": "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)",
+      "prev_art_id": "art_20261217_150049_7619d2",
+      "prev_ref_code": "K-13",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "SENT_TO_MUSE",
+    "dec": "APPROVED",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-23T16:00:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-23T15:14:00Z",
+      "mode": "poll_only"
+    }
+  }
+}
