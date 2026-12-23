@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_082538_178362",
-  "ts": "2026-12-23T08:25:38+00:00",
+  "id": "pkt_20261223_083908_ef2964",
+  "ts": "2026-12-23T08:39:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "ae901e1f",
+  "h": "a8f87afb",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -89,9 +89,9 @@
       {
         "id": "art_20261221_231108_e73827",
         "t": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a ",
-        "st": "ARTICLE_READY",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
