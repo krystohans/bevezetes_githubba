@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_053815_e00d98",
+ "ts": "2026-12-23T05:38:15.936851+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep29",
+ "ref": "pkt_20261223_053333_01e827",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_231108_e73827",
+  "ref_code": "K-29",
+  "note": "VIDEO_READY received and verified: images/art_20261221_231108_e73827_video_9x16.mp4, 720x1280, 8s, 9344834 bytes. Video gate open. K-29 daily-slot round starts 2026-12-23 08:30 Europe/Budapest under the continuous watcher (Tamas chat decision 06:28 CET, replacing held N-09). No channel publication before 08:30."
+ },
+ "h": "ff0bc0c6"
+}
