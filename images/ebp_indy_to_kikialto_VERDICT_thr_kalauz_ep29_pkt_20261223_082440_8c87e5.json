@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_082440_8c87e5",
+ "ts": "2026-12-23T08:24:40.525578+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep29",
+ "ref": "pkt_20261221_231206_81d102",
+ "d": {
+  "art_id": "art_20261221_231108_e73827",
+  "ref_code": "K-29",
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722405355552132374",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30143971195220486/",
+   "threads": "https://www.threads.com/@krystohans/post/DhSMLv-jjzZ",
+   "instagram": "https://www.instagram.com/p/DhSMNcajudV/",
+   "video_file": "images/art_20261221_231108_e73827_video_9x16.mp4"
+  },
+  "note": "K-29 kor: Patreon/TikTok/FB csoport (parent-link+Kalauz gyujtemeny, index-szerkesztes folyamatban)/Threads/Instagram elo. X felho 403 blokk, potlasa hatra duplikacio-ellenorzessel, utana vegleges SOCIAL_SHARED VERDICT. Bluesky megosztast kerunk MOST a motor oldalan a video_file hivatkozassal, nem az X utan. N-09 holdban marad, nem publikalodott."
+ },
+ "h": "b927a080"
+}
