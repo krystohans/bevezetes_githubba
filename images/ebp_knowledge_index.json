@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_201728_1942a2",
-  "ts": "2026-12-23T20:17:28+00:00",
+  "id": "pkt_20261223_201846_461bc0",
+  "ts": "2026-12-23T20:18:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d3994dd5",
+  "h": "d8ab14e0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T20:17:28+00:00",
+    "updated_at": "2026-12-23T20:18:46+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n(Az ynevi Noír-pap különös álomból ébred. Istennője jóslatként adta ezt az álmot, amit az öreg Cwa Taaka számára kért., aki viszont a lánya felől akart valamit megtudni, aki egy vadászbalesetben eltűnt.)\n\n---\n\n[feltoltesek1.docx]\nPéter még így is irigyen nézett utánuk, amikor a halkan zümmögő mentő eltűnt a következő kanyarban. Ők legalább ennyi beavatkozás után felléphetnek a Terrára, elmehetnek karácsonyozni a családjukkal közösen, valami virtuális síparadicsomba, vagy akár a tópusi óceánpartra, neki viszont mi marad?"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[Olmudreg_hu.docx]\nDraudan érezte, hogy vörösödni kezd. Soha nem gondolta volna, hogy az a kis balhéja ilyen mélyen megmarad majd a város emlékezetében. Örült, hogy az alig ritkított homály fedi a szégyenét."
       }
     },
     "series": {
