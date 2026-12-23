@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261222_204202_f4bff4",
-  "ts": "2026-12-22T20:42:02+00:00",
+  "id": "pkt_20261223_042906_d9e92e",
+  "ts": "2026-12-23T04:29:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6ec39247",
+  "h": "520a844b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-22T20:42:02+00:00",
+    "updated_at": "2026-12-23T04:29:06+00:00",
     "series_count": 1,
     "article_count": 55,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nGondolom, ismered a régi legendákat. Azokat, amiket még rólatok költöttek szentséges ősöm, Raquo Amanovik idejéből. A Shackallor küldte fejvadászok egyetlen éjszaka alatt fordították meg a háború menetét, amit Shadonnal vívtak az elkeseredett   orvikiak.\n\n---\n\n[egi_haboru.docx]\n– Nem érdekel. Inkább nézzenek hülyének, mint hogy felismerjenek – zárta rövidre a kérdést Siobhan, majd Joe hóna alá karolva segített kievickélni neki a kocsiból. Utána sem engedte el, hanem a szédelgő fiút a karjánál fogva vezette tovább. – Vigyázz, itt a mozgólépcső!"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nOlmud kilépett az ajtón. Bent senki se szólt, senki se mozdult hosszú percekig. Kint elhaltak a távolodó lépések. Zova szólalt meg végül csendesen:\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKözben kis füttyentés jelezte, hogy a levegőtartály elzáródott, mert a nyomás kiegyenlítődött. Krisztó érezte az összes kellemetlen tünetet, amire Alex bácsi felkészítette; a nyomást a fülében, mellkasában, a bizsergést a tenyerében. A szemgolyói be akartak cuppanni az agyába, az orra teljesen eldugult. Elnehezült tagokkal húzta a fejére a maszkot, majd ügyetlenkedve a lábára szuszakolta a békauszonyokat. Magában megjegyezte, hogy legközelebb az uszonyokat kell előbb felvennie.\n\n---\n\n[egi_haboru.docx]\nEkkor robbant be az üvegajtón négy öltönyös, napszemüveges ügynök, akik közül az élen haladó szikár alak a kezében pisztollyal érkezett."
       }
     },
     "series": {
