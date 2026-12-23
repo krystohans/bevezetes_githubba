@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_202152_ffc43c",
-  "ts": "2026-12-23T20:21:52+00:00",
+  "id": "pkt_20261223_203400_b1db78",
+  "ts": "2026-12-23T20:34:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f54f6067",
+  "h": "f92f7dc0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T20:21:52+00:00",
+    "updated_at": "2026-12-23T20:34:00+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime jól tudta, Viepa azt szeretné, ha rendbe jönnének a dolgaik Olmuddal. Barátnője hosszan elbeszélgetett a fiúval, és amit lehetett elmondott a maguk történetéből is. Azóta Olmud egészen másképp áll hozzá. Úgy tűnt, tisztában van vele, hogy hibáinak következményeivel számolnia kell, de egy pillanatig sem tett le róla, hogy valamilyen úton mégis rendbe hozza a kapcsolatukat.\n\n---\n\n[Alomba ebredve(munka).docx]\nIszonyú gyorsan emésztette el a fiút ez az ismeretlen kórság, és Anne nem tudott segíteni rajta. Csak végignézte haldoklását."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nHarcolunk?! Háborúzunk! – Henim felpattant a karosszékből és szinte kiáltotta: – Háború van! Ma egyetlen ember ellen, de ha veszítünk, holnap egész Akvilona ellen, aztán ki tudja még! Ha egy egyszerű démon lenne a gondom, megoldanám magam, de ennél sokka\n\n---\n\n[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti.\n\n---\n\n[egi_haboru.docx]\n– Ugyan már, ne csacsiskodj – simított végig az arcán a lány, ahogy hozzálépett. Joe közben már hiába kereste az ősz abót, az eltűnt a szeme elől. – Értem én, hogy valami nagyon furcsán mész most keresztül. Ne félj, lassanként minden jobb lesz, hamarosan túl leszünk ezen az egészen!"
       }
     },
     "series": {
