@@ -1,0 +1,44 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_130929_5db9c8",
+  "ts": "2026-12-23T13:09:29+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_k17_k21_jovahagyas_20261223_k19",
+  "ref": "pkt_20261223_130756_8ff63e",
+  "h": "276d867d",
+  "d": {
+    "id": "art_20261221_194110_004974",
+    "t": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
+    "tid": "thr_kalauz_ep19",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 19,
+      "chapter_id": "tutorial_matrozkepzes",
+      "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+      "prev_art_id": "art_20261221_192059_49b32c",
+      "prev_ref_code": "K-18",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "SENT_TO_MUSE",
+    "dec": "NONE",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-30T12:30:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": ""
+  }
+}
