@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_053857_39de69",
-  "ts": "2026-12-23T05:38:57+00:00",
+  "id": "pkt_20261223_064026_c649c3",
+  "ts": "2026-12-23T06:40:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "778437d0",
+  "h": "613a43f5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T05:38:57+00:00",
+    "updated_at": "2026-12-23T06:40:26+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos ellenfele erejét veszi elElőbb harc nélküli győzelemre törekszikDe ha támad, csattan a lég mozdulatátólCélja onnantól az ellenség levágásaFegyvert, páncélt elkerülve puha húsba szúrSzükség szoríthatja csak hosszas küzdelemreKész cselt vetni a gyors győzelemért.\n\n---\n\n[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Olmudreg_hu.docx]\nA faluból kiérve a csikorgó havon követték Hulesék tegnap esti nyomait. Alig, hogy csak szürkülni kezdett azt éjszaka, mikorra elérték a törpefenyvest. Az apró fácskák még most is nyújtottak némi táplálékot, de mégsem széledtek szét éhüket csillapítani. Arra elment volna az egész nap. A hágó tetejénél álltak meg végül. Hules maga mellé intette Olmudot. Lemutatott:"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nLassan csak sikerült a zuhany alá kerülni. A hideget nyitotta meg először, aztán amikor már rendesen vacogott, lassan a meleget is hozzá. A gőzben megint sikerült ellazulnia, szinte mint ébredéskor. Eszébe villant, hogy mintha álmodott is volna valami izgalmasat, de aztán csak legyintett gondolatban. Inkább azon kezdte törni a fejét, hogyan keríthetne pénzt.\n\n---\n\n[teakonyv.docx]\nHűség és engedelmesség a sereg lelkeAz a fél győz, hol e két erény erősebbNayanoknál használ jutalom és büntetésIgaz harcosoknál Rhonogul igazságaHogy meglegyen a vezér iránti bizalomA sereg hadereje mindezek után jönNélkülük győzni lehetetlenség."
       }
     },
     "series": {
