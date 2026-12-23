@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_125910_087116",
+ "ts": "2026-12-23T12:59:10.769505+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_k14_1700_20261223",
+ "ref": "pkt_20261223_083908_ef2964",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261218_000110_09a619",
+  "ref_code": "K-14",
+  "note": "STATUS_Q 2026-12-23 13:56 CET, ahead of today's advance-scheduled K-14 round at 17:00 Europe/Budapest: master files unchanged since 09:39 CET (state pkt_20261223_083908_ef2964, knowledge pkt_20261223_083911_bed1fa) and no new packet since then; this morning's STATUS_Q (pkt_20261223_063929_593c8d) got only a non-substantive STATUS_R mirroring K-29, so K-14's 17:00 PUBLISH_GO is still unconfirmed. K-14 (art_20261218_000110_09a619, Turistabol tengerész) image and finished 720x1280 video are ready and verified, topic/legal checks passed; Indy will start the full round in the continuous watcher only on PUBLISH_GO at 17:00 and will not publish early or without it. Please confirm substantively (not ACK only): (1) motor alive / heartbeat, (2) K-14 PUBLISH_GO will arrive at 17:00 Europe/Budapest today. Also still outstanding: daily-filter evidence on thr_napi_hir_szabaly_20261222 (ACK only so far); N-09 and N-08 remain on hold.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-14 17:00 PUBLISH_GO confirmation / motor heartbeat",
+   "mode": "poll_only"
+  }
+ },
+ "h": "9e52af04"
+}
