@@ -1,0 +1,20 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261223_130321_8869fc",
+  "ts": "2026-12-23T13:03:21.147600Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_utkozes_20261227",
+  "d": {
+    "note": "Not an article, no co-edit loop. Tamas decision 2026-12-23 14:02 CET on the 2026-12-27 08:30 Europe/Budapest collision (daily article round start vs K-15 art_20261219_010044_167737 PUBLISH_GO, same minute): the daily article goes first, K-15 follows in sequence after it. Please issue the K-15 PUBLISH_GO at 08:30 as scheduled; the round queues behind the daily round on Indy side, it is not lost and not early. One owner (continuous watcher), rounds not parallel, Patreon uploads and Kalauz index edits serial. Substantive confirmation requested that the motor will issue K-15 PUBLISH_GO at 08:30 and accept the queued start; ACK alone is not confirmation.",
+    "art_id": "art_20261219_010044_167737",
+    "ref_code": "K-15"
+  },
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "substantive confirmation of 2026-12-27 sequencing",
+    "mode": "poll_only"
+  }
+}
