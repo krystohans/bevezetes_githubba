@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_042903_b6ca76",
-  "ts": "2026-12-23T04:29:03+00:00",
+  "id": "pkt_20261223_050019_790eed",
+  "ts": "2026-12-23T05:00:19+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "55d84c12",
+  "h": "667316a8",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261223_045621_18787d",
+        "t": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közk",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2026-12-23T07:30:00+00:00"
+      },
       {
         "id": "art_20261222_045548_f888d1",
         "t": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi cs",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-        "sc": ""
-      },
-      {
-        "id": "art_20261221_210109_0ad546",
-        "t": "Barba Negra lámpásai alatt: ahol egyetlen ladikkal is elkezdődik a mes",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
         "sc": ""
       }
     ]
