@@ -1,0 +1,45 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_130651_3e30ff",
+ "ts": "2026-12-23T13:06:51.286103+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_k17_k21_jovahagyas_20261223",
+ "ref": "pkt_20261223_130445_055092",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_123100_fcfb81",
+  "ref_code": "K-17",
+  "note": "STATUS_Q 2026-12-23 14:06 CET: Tamas asks whether he already sent/approved K-17..K-21 for 2026-12-28..30. Fresh check: knowledge index pkt_20261223_130445_055092 shows all five SENT_TO_MUSE with scheduled times K-17 2026-12-28 18:15, K-18 2026-12-29 16:30, K-19 2026-12-30 13:30, K-20 2026-12-30 18:15, K-21 2026-12-30 23:45 Europe/Budapest; images present on randihely, no video files yet. But the state file only lists the latest 10 articles, so dec/sc for K-17..K-21 are not visible, and no user_approved_scheduled / user_approved_for_publish / handover packet for them is on the randihely now (earlier scheduled ARTICLE_PKGs 2026-12-21 evening carried scheduled_publish_future=true, auto_publish_authorized=false, dec=NONE). Please confirm substantively per article (not ACK only): dec value, sc, whether Tamas's advance approval (user_approved_scheduled) is registered, and whether PUBLISH_GO will arrive at each scheduled time. No publication before PUBLISH_GO; video will be generated at publication time by Indy if quota allows, otherwise VIDEO_REQ protocol.",
+  "articles": [
+   {
+    "ref_code": "K-17",
+    "art_id": "art_20261221_123100_fcfb81"
+   },
+   {
+    "ref_code": "K-18",
+    "art_id": "art_20261221_192059_49b32c"
+   },
+   {
+    "ref_code": "K-19",
+    "art_id": "art_20261221_194110_004974"
+   },
+   {
+    "ref_code": "K-20",
+    "art_id": "art_20261221_200110_fd3a47"
+   },
+   {
+    "ref_code": "K-21",
+    "art_id": "art_20261221_202103_ad8908"
+   }
+  ],
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-17..K-21 approval/dec confirmation",
+   "mode": "poll_only"
+  }
+ },
+ "h": "c5ee3fb7"
+}
