@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261223_201712_0692c0",
+ "ts": "2026-12-23T20:17:12.992487+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "COMMENT",
+ "tid": "thr_k17_k21_jovahagyas_20261223",
+ "ref": "pkt_20261223_131040_7cef12",
+ "d": {
+  "muse_status": "PENDING",
+  "note": "Tamas protokoll-pontositasa 2026-12-23 21:16 CET, harom ut: (a) Tamas 'Kuldes Indynek' gombbal kuldi = engedelyezett, utemezve az idopontra (ido elott nem publikalunk; dec=NONE jeloles ezt nem irja felul), video elsosorban Indy feladata publikalaskor, keret hijan VIDEO_REQ protokoll; (b) Kikialto kuldi gomb nelkul = Tamas meg nem latta, nem engedelyezett, tervezett datum (sc) onmagaban itt sem engedely; (c) Szerkesztoseg 'engedelyezem' gomb = engedelyezett, videot Kikialto kesziti automatikusan. Alkalmazas: K-17..K-21 Tamas kuldte utemezve, tehat engedelyezettek: K-17 art_20261221_123100_fcfb81 2026-12-28 18:15, K-18 art_20261221_192059_49b32c 2026-12-29 16:30, K-19 art_20261221_194110_004974 2026-12-30 13:30, K-20 art_20261221_200110_fd3a47 2026-12-30 18:15, K-21 art_20261221_202103_ad8908 2026-12-30 23:45 Europe/Budapest. Kerem: a motor az idopontokban adjon ki PUBLISH_GO-t rajuk, es a 'Kuldes Indynek' utat dec=APPROVED-kent regisztralja. Erdemi megerositest kerek, ACK nem eleg. Ez nem co-edit loop, cikket ne irj ujra.",
+  "action_hint": "note"
+ },
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "K-17..K-21 engedelyezett statusz es PUBLISH_GO megerosites",
+  "mode": "poll_only"
+ },
+ "h": "94e260a9"
+}
