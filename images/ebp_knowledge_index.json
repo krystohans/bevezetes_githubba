@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_125959_6d05a7",
-  "ts": "2026-12-23T12:59:59+00:00",
+  "id": "pkt_20261223_130417_2b1b3d",
+  "ts": "2026-12-23T13:04:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fd7bff66",
+  "h": "4c0e747d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T12:59:58+00:00",
+    "updated_at": "2026-12-23T13:04:16+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Na, mit mondott? – kérdezte egy jóval öblösebb, nyöszörgő hang. Krisztó nem láthatta a beszélgetőket, mert a bejárat mellett egy nagy bála szalma magasodott, a szagából ítélve már évek óta ottfelejtve.\n\n---\n\n[teakonyv.docx]\nFő eszközöd fejlődésedben az értemMindenben lássad a természet logikájátLegyél óvatos, figyelmes a túlélésértHajlékony, szívós, igénytelen céljaidértSzerény, láthatatlan a függetlenségedértKiteljesedésedet a célhozérésigRam erejével alakíthatod.\n\n---\n\n[Olmudreg_hu.docx]\nOdabent újabb meglepetés fogadta. Arra számított, hogy négyen-öten indulnak majd Mejiméék után, a leggyorsabb, legkitartóbb ifjak közül. Ehelyett jó kéttucatnyi elfet látott maga körül. Döbbenten fedezte fel közöttük Húhózt, az egykori Huiava cserfes unokáját. Odalépett hozzá."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAz éji zivatar rövid volt és alapos; végigöntözte a hegyek hátán nyújtózó fákat, átsuhant a völgy fölött, nedves csillogást adott a feketén komorló kőtoronynak, százezer ujjával bekopogott minden ház tetején. Szelíd áldásából a reggel felékszerezéséhez hát\n\n---\n\n[egi_haboru.docx]\n– Wanda! én teljesen jól látom a leveleit! Épp ezt mondom neked, hogy minden egyes részletet ki tudok venni, és ráadásul még fénylik is!\n\n---\n\n[Olmudreg_hu.docx]\nAz előlépő vezíren Trritokk azonnal látta, hogy nem harcos fajta. Inkább valami varázstudó. Dobot hordott a nyakában, mellső és hátsó mancsai tövét pedig apró csengettyűk díszítették. Idegesítő hangon csörrentek minden mozdulatánál."
       }
     },
     "series": {
@@ -3578,7 +3578,7 @@
             }
           }
         ],
-        "comments_count": 0,
+        "comments_count": 1,
         "pending_amendments_count": 0,
         "created_at": "2026-12-19T01:00:44+00:00"
       },
