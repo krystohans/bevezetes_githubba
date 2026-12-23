@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_053123_9d7a94",
-  "ts": "2026-12-23T05:31:23+00:00",
+  "id": "pkt_20261223_053857_39de69",
+  "ts": "2026-12-23T05:38:57+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3da8fcb2",
+  "h": "778437d0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T05:31:23+00:00",
+    "updated_at": "2026-12-23T05:38:57+00:00",
     "series_count": 1,
     "article_count": 56,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n- Azért alakultunk, hogy mentsük a menthetőt. Gondoltuk, ha gyorsak vagyunk, és széthintjük a sámánok tudását a leszármazottak között, megelőzzük a teljes széthullást: talán a legjobbak megmenekülnek. De a világ sajnos még ennél is gyorsabb volt, s úgy megváltozott, hogy ma már csak holmi ősleletként vagyunk itt. - Nagyot szívott faragott pipáján, és a sárga füst vastag oszlopként tört fel szájából. - De talán hamarosan vége is lesz.\n\n---\n\n[teakonyv.docx]\nRhonogul bölcsessége új világot szülRhonogul bölcsességében minden elhallgatA kiemelkedett feloldódik a csöndbenA kínok, vágyak múltával megszűnik a testRhonogul áramlásává lényegül át mindÉrzékelhetetlenné válva nayan szemnekAnyagi durvaságtól védetten."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos ellenfele erejét veszi elElőbb harc nélküli győzelemre törekszikDe ha támad, csattan a lég mozdulatátólCélja onnantól az ellenség levágásaFegyvert, páncélt elkerülve puha húsba szúrSzükség szoríthatja csak hosszas küzdelemreKész cselt vetni a gyors győzelemért.\n\n---\n\n[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Olmudreg_hu.docx]\nA faluból kiérve a csikorgó havon követték Hulesék tegnap esti nyomait. Alig, hogy csak szürkülni kezdett azt éjszaka, mikorra elérték a törpefenyvest. Az apró fácskák még most is nyújtottak némi táplálékot, de mégsem széledtek szét éhüket csillapítani. Arra elment volna az egész nap. A hágó tetejénél álltak meg végül. Hules maga mellé intette Olmudot. Lemutatott:"
       }
     },
     "series": {
