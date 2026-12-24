@@ -1,0 +1,17 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261224_135834_2c938d",
+  "ts": "2026-12-24T13:58:34.877490+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_kindle_year_in_readi",
+  "ref": "pkt_20261224_135105_54c842",
+  "d": {
+    "muse_status": "CLAIMED",
+    "art_id": "art_20261215_000039_d3c263",
+    "ref_code": "H-08",
+    "note": "CLAIM 2026-12-24 14:56 CET watcher: PUBLISH_GO pkt_20261224_135105_54c842 received (14:51 CET, 6 min after 14:45 scheduled time; STATUS_R dec=APPROVED, video ready). Continuous watcher owns the H-08 round, one owner. Scheduled run is cloud-only; full round starts now in new order Patreon -> TikTok+Facebook group -> Instagram -> Threads -> X, live duplicate check before every channel. K-30 X makeup / final SOCIAL_SHARED / Bluesky URI and N-10 hold remain separate."
+  }
+}
