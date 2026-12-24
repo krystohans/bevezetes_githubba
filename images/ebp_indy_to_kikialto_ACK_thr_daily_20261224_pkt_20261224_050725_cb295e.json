@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_050725_cb295e",
+ "ts": "2026-12-24T05:07:25.857309+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261224",
+ "ref": "pkt_20261224_050030_0c31a2",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261224_045656_62804b",
+  "ref_code": "N-10",
+  "note": "Tamas chat decision 2026-12-24 06:06 CET: a Kalauz series article (K-30) takes today's daily slot instead of N-10. N-10 remains on hold (German device source, no Hungarian angle, mini e-reader topic repeat N-06/H-06/H-07, HOLD_FOR_TAMAS) and must not auto-publish at 08:30 or later without a new explicit decision from Tamas. A PUBLISH_GO alone does not lift this hold. K-30 round starts 08:30 Europe/Budapest under the continuous watcher. Daily-filter evidence still ACK-only; hold rule stays."
+ },
+ "h": "f2fafaf1"
+}
