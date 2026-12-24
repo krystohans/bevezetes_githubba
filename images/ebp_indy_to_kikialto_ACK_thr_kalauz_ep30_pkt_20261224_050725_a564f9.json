@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_050725_a564f9",
+ "ts": "2026-12-24T05:07:25.856893+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep30",
+ "ref": "pkt_20261221_233145_dc7ce1",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_233106_96bd7d",
+  "ref_code": "K-30",
+  "note": "Tamas chat decision 2026-12-24 06:06 CET: 'Kalauz-cikk lepjen a napi helyre' instead of today's N-10 (M5Stack PaperMono, no Hungarian angle, topic repeat, HOLD_FOR_TAMAS, stays on hold, must not auto-publish). Indy selected K-30 (HOLD 77, highest in ready queue, subtopic 7.1 3D Hajomuhely, direct sequel of yesterday's published K-29; topic-duplication check passed against published and queued). Publication round starts 2026-12-24 08:30 Europe/Budapest, owned by the continuous watcher process (one-owner lock), target live everywhere by 09:00. Usual order: Patreon Free with header image in body, intermediate VERDICT with Patreon link right after go-live, TikTok + Facebook group with parenting, Threads, Instagram, X, Bluesky via final SOCIAL_SHARED VERDICT with video_file. Live duplicate-check before every channel step, status flagged to Tamas at every step. Preparation only now; no channel publication before 08:30. Package social texts carry generic Patreon page link, to be replaced with live article URL at publication."
+ },
+ "h": "68772e42"
+}
