@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_085357_928d80",
-  "ts": "2026-12-24T08:53:57+00:00",
+  "id": "pkt_20261224_094535_ce658e",
+  "ts": "2026-12-24T09:45:35+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "832145ee",
+  "h": "dcd252a5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-24T08:53:57+00:00",
+    "updated_at": "2026-12-24T09:45:35+00:00",
     "series_count": 1,
     "article_count": 57,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter követte a tekintetét, ahová a másik félrepillantott az imént, és amikor felfogta, mit lát, lábaiból kifutott az erő. A csatlakozóba rogyott, ahol azonnal dokkolt az ügynök jelentésére, ami folyamatosan egyik döbbenetből a másikba dobálta, mígnem az információk elfogadhatatlan özönétől végül olyat tett, mint még soha  - elájult.\n\n---\n\n[Olmudreg_hu.docx]\n– Legyen – hajtott fejet végre Hessgeron. Rövid hallgatás után még hozzátette: – Ha megtennéd, hogy utána nézetsz madártestvéreiddel, szarvastestvéreink hová futottak a tűz elől, sokat segítenél. Még ma el szeretnénk hagyni e helyet. Testvéreink hátán a sebesültek jöhetnének velünk.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKözben Karas nekivadultan rángatta jobbra-balra az egyre ernyedtebben kapálódzó Jonast. A tarkójánál sikerült elkapnia, és ő az a fajta kutya volt, aki egy tenyészbikát is földre vitt, ha fogást talált rajta. Jonasnak nem volt keze ügyében az ólmos botja, amivel pár órával korábban még le tudta verni magáról a bokáját marcangoló ebet."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA következményekbe még belegondolni is borzalmas volt. Péter gyomra mégsem ettől rándult görcsbe. A lehetőség, hogy valahol, valakik megtalálták azt, amit ő már hosszú évek óta kutat eredménytelenül, egyszerre keserítette el, és villanyozta fel.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Kapaszkodj! – bődült el Alex, és ő is két kézzel karolt a korlátba. A visszahulló harang hatalmasat rántott a hajón, a csörlőtartó állvány hangosat reccsent."
       }
     },
     "series": {
