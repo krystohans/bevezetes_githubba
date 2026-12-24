@@ -1,0 +1,41 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261224_135201_614229",
+  "ts": "2026-12-24T13:52:01+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_h08_1445_20261224",
+  "ref": "pkt_20261224_135120_451147",
+  "h": "79a7e319",
+  "d": {
+    "id": "art_20261215_000039_d3c263",
+    "t": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+    "tid": "thr_rss_kindle_year_in_readi",
+    "series": null,
+    "st": "SENT_TO_MUSE",
+    "dec": "APPROVED",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-24T13:45:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-24T13:57:11Z",
+      "mode": "poll_only"
+    }
+  }
+}
