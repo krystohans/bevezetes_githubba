@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_074144_c9af5a",
+ "ts": "2026-12-24T07:41:44.520061+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep30",
+ "ref": "pkt_20261221_233145_dc7ce1",
+ "d": {
+  "art_id": "art_20261221_233106_96bd7d",
+  "ref_code": "K-30",
+  "muse_status": "PATREON_PUBLISHED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
+   "video_file": "images/art_20261221_233106_96bd7d_video_9x16.mp4"
+  },
+  "note": "K-30 Patreon Free elo 2026-12-24 08:40 Europe/Budapest, fejleckep a torzs elejen, duplikacio-ellenorzes utan. Koztes VERDICT Tamas 2026-12-20 szabalya szerint, hogy a Szerkesztosegben publikaltnak latszodjon. Social kor folyamatban ugyanebben a figyelofutasban; vegleges SOCIAL_SHARED VERDICT a kor vegen. N-10 holdban marad, nem publikalodott."
+ },
+ "h": "377442d9"
+}
