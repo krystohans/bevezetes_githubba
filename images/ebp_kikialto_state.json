@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_205105_6bb519",
-  "ts": "2026-12-23T20:51:05+00:00",
+  "id": "pkt_20261224_050039_2be6c0",
+  "ts": "2026-12-24T05:00:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "a8f87afb",
+  "h": "6f059cca",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261224_045656_62804b",
+        "t": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált a",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2026-12-24T07:30:00+00:00"
+      },
       {
         "id": "art_20261223_045621_18787d",
         "t": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közk",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261221_212125_f46a34",
-        "t": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
         "sc": ""
       }
     ]
