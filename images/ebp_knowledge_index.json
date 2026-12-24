@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_051130_9d257e",
-  "ts": "2026-12-24T05:11:30+00:00",
+  "id": "pkt_20261224_051944_bd28bc",
+  "ts": "2026-12-24T05:19:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "47657263",
+  "h": "8ce8596b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-24T05:11:30+00:00",
+    "updated_at": "2026-12-24T05:19:43+00:00",
     "series_count": 1,
     "article_count": 57,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter követte a tekintetét, ahová a másik félrepillantott az imént, és amikor felfogta, mit lát, lábaiból kifutott az erő. A csatlakozóba rogyott, ahol azonnal dokkolt az ügynök jelentésére, ami folyamatosan egyik döbbenetből a másikba dobálta, mígnem az információk elfogadhatatlan özönétől végül olyat tett, mint még soha  - elájult.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett nem gyűjt talmi kincseketNem küzd semmiért, mit megtartani nem lehetNem pazarolja erejét méltatlanokraNem töri magát evilági hatalomértEzek mind sallangok, járulékok az útonA fejlődése útján járva tapadnak ráTűri, miként csizmáján a sarat.\n\n---\n\n[egi_haboru.docx]\nJoe vigyorogva vette át, felbontotta és gyorsan átfutotta a pár sornyi szöveget. Utána fejét csóválva, nagy sóhajjal tette el a saját zsebébe."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nJelenleg egyáltalán nem érezte megtisztelőnek testőrparancsnoki szerepét. Jóval kevesebb embert tudhatott maga körül, mint amennyire legvisszafogottabb véleménye  szerint is szüksége lett volna. Ráadásul kipróbált emberein tú\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó ugyan minden gond nélkül visszafejtette a koordinátákat, de utána akárhány hajóstérképet is néztek át, egyetlen apró szigetet sem találtak a környéken. Néhány nagyobb sziklazátony volt ugyan a közelben, de mind a hibahatáron túli távolságban. Ami miatt Krisztó mégis reménykedett, az a minta által megadott Zé koordináta volt. Az ugyanis a tengerszint feletti magasságot mutatta, és kereken ötven métert jelzett lefelé. A Kék Sirálynak pedig volt egy láncon lecsörlőzhető búvárharangja, és egy öreg búvárruha is akadt a felszerelésben. Igaz, a lánc csak húsz méter hosszú…\n\n---\n\n[teakonyv.docx]\nMinden nayan lelkét kiemelni nem lehetA természet törvénye különbözőségünkA nayanok sorsa a kín és a szolgálatCsak az utat keresőknek mutathatsz utatA többi ragaszkodik kínzó vágyaihozHarcolnának a kiemelkedettség ellenAdj értelmet szolgaéletüknek!"
       }
     },
     "series": {
