@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_050051_a31f46",
-  "ts": "2026-12-24T05:00:51+00:00",
+  "id": "pkt_20261224_050358_6f21b2",
+  "ts": "2026-12-24T05:03:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "460474bc",
+  "h": "587cb4f5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-24T05:00:50+00:00",
+    "updated_at": "2026-12-24T05:03:58+00:00",
     "series_count": 1,
     "article_count": 57,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nGyorsan betakarította a maradék ételt, leöblítette a megmaradt sörrel, majd a szokásos pipázását elhagyva inkább azonnal szedelődzködni kezdett. A kölcsönvett széket visszatolta a szomszéd asztalhoz, miközben aggódva tekintett szét, vajon feltűnhetett-e valakinek az iménti beszélgetésük. A fogadó élte a mindennapi életét, az ebédidő vége felé már csak alig páran ültek a konyhához közelebbi, hátsó részen. Csak a fogadósné lánya jött éppen, de láthatóan az is a konyhába igyekezett, a megkésett ebédjéhez. Krisztó az álmosságtól szédelegve természetesen pont akkor lépett elő a bokszból kishíján felborítva a lányt. Az néhány keresetlen szóval jutalmazta a közeledést, de le sem állt veszekedni. Rasztáit a válla mögé dobva, fitos orrát felkapva sietett tovább. Alex kissé megnyugodva látta, hogy igazából a kutyát sem érdekli sem a fiú, sem az, amiről az imént beszélgettek.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Rosszindulatú egy fertőzés, az biztos. Pontos mibenlétét nem ismerem, végül is nem vagyok orvos. Viszont orvosokra bíztam, saját kórházamban. Minden bizalmam az övék, hiszen az én egészségemért is ők felelnek, de most mégis aggasztó hírekkel hívott fel az imént a főorvos. Azt ajánlanám, induljunk máris."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó elsőnek a kutyájához lépett. Végigsimított a beteg állat oldalán. Ujjai alatt érezte a kiálló bordákat, a nehezen szuszogó eb hálásan nyalta meg a kezét. Krisztó nagyon megbánta, hogy magával hozta. Ha bárkire rábízza a kikötőben, sokkal kevesebb szenvedést okoz neki. Még a lába sem gyógyult meg rendesen, de így, hogy egész nap émelyegve feküdt a folyton hintázó hajón, esélye sem volt, hogy újra erőre kapjon. A vize és a tálkában elé rakott étel szinte érintetlenül maradt ma is.\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Szívem, talán nem kéne az összes szomszédot a szirénázásoddal felverni! – ordította a törölközőbe csavart férfi kihajolva a nyitott fürdőszobából. Izmos teste, vörös bőre, fiatalos, kissé lapított arcvonásai mind indián véréről árulkodtak."
       }
     },
     "series": {
