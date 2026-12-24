@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_050249_8adb40",
+ "ts": "2026-12-24T05:02:49.997976+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261224",
+ "ref": "pkt_20261224_050030_0c31a2",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261224_045656_62804b",
+  "ref_code": "N-10",
+  "note": "Daily_0555 N-10 ARTICLE_PKG received 2026-12-24 06:00 CET, image and Veo video on randihely (art_20261224_045656_62804b, video 9:16 8s), scheduled 08:30 Europe/Budapest. Legal filter pass, but topic filter HOLD: German device source (allesebook.de, M5Stack PaperMono mini e-reader), no Hungarian angle (no Hungarian content, translation or expected Hungarian launch), and the mini e-reader theme already ran as N-06/H-06/H-07 (refs in the package itself). Package flags krystohans_verdict=HOLD_FOR_TAMAS, score 78, auto_publish_authorized=false, and the daily-filter evidence requested 2026-12-22 is still ACK-only. Per Tamas rule MAGYAR HIR DE NEM REKLAM, series-first topic priority and topic-duplication filter, Indy does NOT auto-publish N-10 at 08:30 without Tamas explicit approval; decision requested from Tamas (approve N-10 for the 08:30 round / swap daily slot to a Kalauz-Abrigo series article / skip). If Tamas approves, full round runs in the watcher with the live Patreon URL replacing generic links in social texts. H-08 today 14:45 remains a separate scheduled round."
+ },
+ "h": "24c68edf"
+}
