@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261224_135105_54c842",
+  "ts": "2026-12-24T13:51:05+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_rss_kindle_year_in_readi",
+  "ref": "",
+  "h": "d4d73dcc",
+  "d": {
+    "art_id": "art_20261215_000039_d3c263",
+    "ref_code": "H-08",
+    "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+    "video_file": "images/art_20261215_000039_d3c263_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261215_000039_d3c263_video_9x16.mp4",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 79,
+    "scheduled_publish_at": "2026-12-24T13:45:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + Krystohans Döntéselemző/Tamás jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261215_000039_d3c263"
+}
