@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_051940_cc0ac9",
-  "ts": "2026-12-24T05:19:40+00:00",
+  "id": "pkt_20261224_074309_557b2a",
+  "ts": "2026-12-24T07:43:09+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "6f059cca",
+  "h": "7c818790",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -100,7 +100,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
         "sc": ""
       },
       {
