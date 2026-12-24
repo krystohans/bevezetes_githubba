@@ -1,0 +1,30 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_085242_24c739",
+ "ts": "2026-12-24T08:52:42.009519+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep30",
+ "ref": "pkt_20261221_233145_dc7ce1",
+ "d": {
+  "art_id": "art_20261221_233106_96bd7d",
+  "ref_code": "K-30",
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30154509660833306/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722773638860147991",
+   "instagram": "https://www.instagram.com/p/DhU0M36jh-d/",
+   "video_file": "images/art_20261221_233106_96bd7d_video_9x16.mp4"
+  },
+  "note": "K-30 kor: Patreon/TikTok/FB csoport (parent-link+Kalauz gyujtemeny, index-szerkesztes folyamatban)/Instagram elo. Threads jovahagyokartya fuggoben Tamasnal, poszt meg nem elo. X felho 403 blokk (Access to x.com was denied), potlasa hatra duplikacio-ellenorzessel, utana vegleges SOCIAL_SHARED VERDICT. Bluesky megosztast kerunk MOST a motor oldalan a video_file hivatkozassal, nem az X utan. N-10 holdban marad, nem publikalodott."
+ },
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "Bluesky visszaigazolas K-30",
+  "mode": "poll_only"
+ },
+ "h": "9e7f1b03"
+}
