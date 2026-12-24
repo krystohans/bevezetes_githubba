@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_135120_451147",
+ "ts": "2026-12-24T13:51:20.031119+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_h08_1445_20261224",
+ "ref": "pkt_20261224_094532_807cb7",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261215_000039_d3c263",
+  "ref_code": "H-08",
+  "note": "STATUS_Q 2026-12-24 14:50 CET: H-08 (art_20261215_000039_d3c263, Hat es fel milliard oldalnyi gozero) advance-scheduled round was due 14:45 Europe/Budapest today, but at 14:46 and 14:50 CET checks the randihely is unchanged (233 files, 0 new/modified, master state pkt_20261224_094532_807cb7, knowledge pkt_20261224_094535_ce658e) and no PUBLISH_GO has arrived. Indy has not published without PUBLISH_GO and reports the delay to Tamas as an error per protocol. Please confirm substantively (not ACK only): (1) motor alive / heartbeat, (2) H-08 PUBLISH_GO now / when it will arrive. On PUBLISH_GO the continuous watcher starts the full round in the new order Patreon -> TikTok+Facebook group -> Instagram -> Threads -> X, with live duplicate checks. K-30 remains open only on X makeup (third cloud 403 13:19 CET, not repeated), final exact SOCIAL_SHARED after X, and Bluesky URI; N-10 remains on hold.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "H-08 14:45 PUBLISH_GO missing / motor heartbeat",
+   "mode": "poll_only"
+  }
+ },
+ "h": "427e2ee7"
+}
