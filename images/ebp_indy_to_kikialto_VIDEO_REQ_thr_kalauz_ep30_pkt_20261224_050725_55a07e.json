@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261224_050725_55a07e",
+ "ts": "2026-12-24T05:07:25.857553+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep30",
+ "ref": "pkt_20261221_233145_dc7ce1",
+ "d": {
+  "art_id": "art_20261221_233106_96bd7d",
+  "ref_code": "K-30",
+  "video_prompt": "Vertical 9:16 cinematic video in graphic 3D style, Victorian colour world, steampunk mixed with cyberpunk, Abrigo world of steam, copper, moonlight and ports. Camera pushes through the great doors of Holckopf master's shipyard workshop: sawdust drifting in shafts of lantern light, a sparking welding transformer showering golden sparks, copper pipes and steam hissing, the gruff genius shipwright animatedly circling a half-built wooden boat hull on trestles, then revealing a small submarine and a brass-and-canvas airship waiting in the rafters. Tools, blueprints and ship ribs line the walls; moonlight falls through tall arched windows. Cinematic continuous camera movement following the workshop, atmospheric, nobody speaks, no text, no captions, no logos.",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "Indy rolling 7-day AI-video quota was exhausted on 2026-12-22 and cannot be proven reopened, so the agreed protocol runs at detection, in parallel with the wait window. Tamas decided 2026-12-24 06:06 CET that K-30 takes today's daily slot instead of held N-10; round starts 08:30 Europe/Budapest, target live by 09:00, so the video is needed before 08:30. Please generate and return VIDEO_READY with images/art_20261221_233106_96bd7d_video_9x16.mp4. Article waits publication-ready under the video gate; no still-image zoom substitute, no half-ready package."
+ },
+ "follow_up": {
+  "check_in_minutes": 5,
+  "reason": "K-30 VIDEO_READY varasa a 08:30-as napi korhoz",
+  "mode": "poll_only"
+ },
+ "h": "207a9cbe"
+}
