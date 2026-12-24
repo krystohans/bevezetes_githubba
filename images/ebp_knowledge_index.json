@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_135242_136fe5",
-  "ts": "2026-12-24T13:52:42+00:00",
+  "id": "pkt_20261224_140004_830897",
+  "ts": "2026-12-24T14:00:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3b4a4218",
+  "h": "24988fbd",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-24T13:52:42+00:00",
+    "updated_at": "2026-12-24T14:00:04+00:00",
     "series_count": 1,
     "article_count": 57,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos stratégiája, mint a vízfolyás:Célja felé halad megállíthatatlanulSzilárdat elkoptatja, nehezet alámosGátfalon erőt gyűjt, és ha átszakította,Őserővel törli el az akadályokatEgyetlen jó eszköz tűzcsapás ellenébenRam és víz áramlása egy törvény.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKéső volt már. Jonas élettelen teste rongyként csuklott a gödör aljára. Krisztó ijedten pillantott a véres pofáját nyalogató kutyájára.\n\n---\n\n[egi_haboru.docx]\n– Érdekes dolgokat mondasz. Mi nem így bánunk itt a betegeinkkel. – Wanda bizalmasabbra fogta a hangját, hogy az ajtó előtt üldögélő rendőrök biztosan ne hallhassák: – Mindenképpen utána nézek én ennek. Addig bírd ki valahogy!"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nNayan sereg felett kémekkel könnyű győzniLegyenek kémeid mind kiemelkedettek!Küldj tanítókat, álcázzák magukat nayannak!Elfogott kémeket vágyaikkal kecsegtess!Ellenségedhez hű kémekre ossz jó halált!Megszerzett tudásoddal Ram szerint cselekedj!Használd eme eszközöd minden nap!\n\n---\n\n[egi_haboru.docx]\n– Semmi baj, csak egy pillanatra megint… – megcsapta a lány izzadt nőszaga, amit kicsit sem érzett kellemesnek, mégis valami furcsa izgalmat ébresztett benne. Zavartan fordította félre a fejét, és inkább egyedül tápászkodott fel. – Mintha hirtelen elrepültem volna a ház felett."
       }
     },
     "series": {
