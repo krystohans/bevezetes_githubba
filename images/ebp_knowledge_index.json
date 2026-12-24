@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_094535_ce658e",
-  "ts": "2026-12-24T09:45:35+00:00",
+  "id": "pkt_20261224_135242_136fe5",
+  "ts": "2026-12-24T13:52:42+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dcd252a5",
+  "h": "3b4a4218",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-24T09:45:35+00:00",
+    "updated_at": "2026-12-24T13:52:42+00:00",
     "series_count": 1,
     "article_count": 57,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA következményekbe még belegondolni is borzalmas volt. Péter gyomra mégsem ettől rándult görcsbe. A lehetőség, hogy valahol, valakik megtalálták azt, amit ő már hosszú évek óta kutat eredménytelenül, egyszerre keserítette el, és villanyozta fel.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Kapaszkodj! – bődült el Alex, és ő is két kézzel karolt a korlátba. A visszahulló harang hatalmasat rántott a hajón, a csörlőtartó állvány hangosat reccsent."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos stratégiája, mint a vízfolyás:Célja felé halad megállíthatatlanulSzilárdat elkoptatja, nehezet alámosGátfalon erőt gyűjt, és ha átszakította,Őserővel törli el az akadályokatEgyetlen jó eszköz tűzcsapás ellenébenRam és víz áramlása egy törvény.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKéső volt már. Jonas élettelen teste rongyként csuklott a gödör aljára. Krisztó ijedten pillantott a véres pofáját nyalogató kutyájára.\n\n---\n\n[egi_haboru.docx]\n– Érdekes dolgokat mondasz. Mi nem így bánunk itt a betegeinkkel. – Wanda bizalmasabbra fogta a hangját, hogy az ajtó előtt üldögélő rendőrök biztosan ne hallhassák: – Mindenképpen utána nézek én ennek. Addig bírd ki valahogy!"
       }
     },
     "series": {
@@ -915,10 +915,7 @@
         "priority": 2,
         "patreon_live_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "H-04",
-          "H-07"
-        ]
+        "pending_outbound_refs": []
       },
       "K-09": {
         "art_id": "art_20261214_220134_569b3a",
@@ -4396,10 +4393,7 @@
         "patreon_live_url": "",
         "patreon_draft_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "H-04",
-          "H-07"
-        ],
+        "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
           {
