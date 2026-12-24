@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261223_205110_63f396",
-  "ts": "2026-12-23T20:51:10+00:00",
+  "id": "pkt_20261224_050051_a31f46",
+  "ts": "2026-12-24T05:00:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bdac1fb4",
+  "h": "460474bc",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-23T20:51:10+00:00",
+    "updated_at": "2026-12-24T05:00:50+00:00",
     "series_count": 1,
-    "article_count": 56,
+    "article_count": 57,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[Olmudreg_hu.docx]\n– Tudom, hogy sündisznóvá varázsoljátok valamennyit – intette le Madárkirály. – De mégis; hány igazi harcosod is van? Kétszáz? Háromszáz?\n\n---\n\n[egi_haboru.docx]\n– Azt meg ne is mondjam, hogy az egész világ tudja, hol keressen. Minden tudományos híradó beszámolt a Ashfield Szemészeti Klinika világszenzációjáról."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nGyorsan betakarította a maradék ételt, leöblítette a megmaradt sörrel, majd a szokásos pipázását elhagyva inkább azonnal szedelődzködni kezdett. A kölcsönvett széket visszatolta a szomszéd asztalhoz, miközben aggódva tekintett szét, vajon feltűnhetett-e valakinek az iménti beszélgetésük. A fogadó élte a mindennapi életét, az ebédidő vége felé már csak alig páran ültek a konyhához közelebbi, hátsó részen. Csak a fogadósné lánya jött éppen, de láthatóan az is a konyhába igyekezett, a megkésett ebédjéhez. Krisztó az álmosságtól szédelegve természetesen pont akkor lépett elő a bokszból kishíján felborítva a lányt. Az néhány keresetlen szóval jutalmazta a közeledést, de le sem állt veszekedni. Rasztáit a válla mögé dobva, fitos orrát felkapva sietett tovább. Alex kissé megnyugodva látta, hogy igazából a kutyát sem érdekli sem a fiú, sem az, amiről az imént beszélgettek.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Rosszindulatú egy fertőzés, az biztos. Pontos mibenlétét nem ismerem, végül is nem vagyok orvos. Viszont orvosokra bíztam, saját kórházamban. Minden bizalmam az övék, hiszen az én egészségemért is ők felelnek, de most mégis aggasztó hírekkel hívott fel az imént a főorvos. Azt ajánlanám, induljunk máris."
       }
     },
     "series": {
@@ -497,6 +497,16 @@
       }
     },
     "hypertext_graph": {
+      "N-10": {
+        "art_id": "art_20261224_045656_62804b",
+        "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-09": {
         "art_id": "art_20261223_045621_18787d",
         "title": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közkönyvtárak kikötőjében?",
@@ -1557,6 +1567,62 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261224_045656_62804b",
+        "ref_code": "N-10",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
+        "lead": "Egy eredetileg bütykölőknek szánt E Ink apróság, amely az előlapi világításnak és a CrossPointnak köszönhetően szempillantás alatt meghitt mini e-olvasóvá válik. És ami a legjobb benne: esze ágában sincs lakat alá zárni ",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261224",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "e_olvaso",
+          "mini_ereader",
+          "e_ink",
+          "konyv",
+          "digitalis_olvasas",
+          "drm_mentes"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261220_045551_7dc08b",
+            "ref_code": "N-06",
+            "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+            "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunka",
+            "url": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_173934_0c2093",
+            "ref_code": "H-06",
+            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-24T04:56:56+00:00"
+      },
       {
         "id": "art_20261223_045621_18787d",
         "ref_code": "N-09",
