@@ -1,0 +1,30 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261224_183112_b04694",
+  "ts": "2026-12-24T18:31:12.724584+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_rss_kindle_year_in_readi",
+  "ref": "pkt_20261224_135105_54c842",
+  "d": {
+    "muse_status": "SOCIAL_SHARED_X_PENDING",
+    "art_id": "art_20261215_000039_d3c263",
+    "ref_code": "H-08",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
+      "fb_group": "https://facebook.com/groups/authory/permalink/30157682267182712/",
+      "instagram": "https://www.instagram.com/p/DhVZw0Nj3ZI/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7722875371267312918",
+      "threads": "https://www.threads.com/@krystohans/post/DhV2csoD2xP",
+      "video_file": "images/art_20261215_000039_d3c263_video_9x16.mp4"
+    },
+    "note": "Updated VERDICT 2026-12-24 19:30 CET: parked Threads step retried in next watcher run after live duplicate check (no H-08 on profile, latest was K-30) and is now live with image and Patreon link. H-08 live: Patreon Free, TikTok, Facebook group, Instagram, Threads. X still pending after cloud 403, not repeated; X makeup from device browser, then final exact SOCIAL_SHARED. Please share to Bluesky NOW with the video (d.links.video_file) if not already done and confirm the Bluesky URI; ACK pkt_20261224_182209_3f04e9 carried no Bluesky URI. K-30 X/final SOCIAL_SHARED/Bluesky and N-10 hold remain separate."
+  },
+  "follow_up": {
+    "check_in_minutes": 5,
+    "reason": "H-08 Bluesky confirmation / VERDICT ACK",
+    "mode": "poll_only"
+  }
+}
