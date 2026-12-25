@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_080006_c49559",
-  "ts": "2026-12-25T08:00:06+00:00",
+  "id": "pkt_20261225_120518_a5edd1",
+  "ts": "2026-12-25T12:05:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fd74f654",
+  "h": "82e9bb66",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T08:00:06+00:00",
+    "updated_at": "2026-12-25T12:05:18+00:00",
     "series_count": 1,
     "article_count": 58,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nPillantása végigsúrolta  az előtte fekvő köveket. Egyik se volt bizalomgerjesztő - hideg konokság áradt mindből, és Anne tudta, hogy most jön a neheze.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nAz előbukkanó, hullámos fekete haj keretezte, fiatal férfiarc első pillanatra hideg közönyt sugárzott. Csak a hosszabb vizsgálódás fedezhetett fel rajta némi gúnyt és – igen, szinte természetes arckifejezéseként  – eltökéltséget."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nOlmud ekkor kezdett ráébredni, micsoda eszeveszett sebességgel is szárnyalhatott tegnap a quetter. Még, ha az utána való kóborlása is messzebb vetette az ösvénytől, a nagyja távot a levegőben tette meg.\n\n---\n\n[feltoltesek1.docx]\nMost pedig már az egyik régi fűút mentén siklanak kifelé a városközpontból, a NAT központja felé. A kínai luxusjárgényban csak a gyorsulások és lassulások intenzitásából következtethetett arra, hogy igencsak komoly sebességekkel haladhatnak. Ablakot nem nyitottak neki, így a jármű falán kitekintve csupán békés tájakat láthatott elsuhanni, virágos mezőkkel, kanyargó patakokkal az út mindkét oldalán.\n\n---\n\n[egi_haboru.docx]\n– Az azért elég változó. Van, akinek hónapokba kerül, mire újra felfogja a fényeket. Az se biztos, hogy nem lesz szükséged torziós műtétre, szemüvegre."
       }
     },
     "series": {
@@ -534,7 +534,7 @@
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30165745643043041/",
         "pending_outbound_refs": [
           "K-30"
         ]
@@ -1823,7 +1823,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30165745643043041/",
         "pending_outbound_refs": [
           "K-30"
         ],
