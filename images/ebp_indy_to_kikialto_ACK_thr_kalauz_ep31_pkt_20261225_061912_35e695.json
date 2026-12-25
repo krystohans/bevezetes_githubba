@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_061912_35e695",
+ "ts": "2026-12-25T06:19:12.865797+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep31",
+ "ref": "pkt_20261221_235133_deeb0b",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_235047_f39f67",
+  "ref_code": "K-31",
+  "note": "Tamas chat decision 2026-12-25 07:18 CET: 'Kalauz-cikk lepjen a napi helyre.' Today's daily N-11 (art_20261225_045643_eb16a4) is USER_VETOED and must not publish. K-31 'Fureszpor, melytengeri katrany es Holckopf mester lampafenye' (HOLD_FOR_TAMAS score 74, subtopic 7.2 Muhely-Szolgaltatasok, Arak es Jogosultsagok, direct sequel of yesterday's published K-30 7.1) takes today's daily slot. Live check 2026-12-25 ~07:19 CET: state pkt_20261225_051919_1281e4 ARTICLE_READY/dec=NONE/ms=NOT_SENT, knowledge 58 articles, image images/art_20261221_235047_f39f67_16x9.jpg present 1600x900, video missing. Topic-duplication check passed against published and queued: Holckopf workshop only K-30 (7.1, published 2026-12-24) and K-31 (7.2, services/prices/eligibility) - sequel, not repeat. Legal filter passed: series article, no external source. Publication round starts 2026-12-25 08:30 Europe/Budapest, owned by the continuous github-randihely-figyeles watcher (one-owner lock), target live everywhere by 09:00. New order: Patreon Free with header image in body -> immediate intermediate VERDICT with Patreon link -> TikTok @krystohans + Facebook group with image/parenting -> Instagram -> Threads -> X same video AI label. Live duplicate-check before every channel step; stalled Threads parked and flagged to Tamas same minute, other channels continue. X pending: interim SOCIAL_SHARED_X_PENDING with d.links.video_file and Bluesky share requested now; after X makeup final exact SOCIAL_SHARED VERDICT. Preparation only now; no channel publication before 08:30. Package social texts and article prev-part links carry generic Patreon page link (patreon.com/c/u65968802, incl. #ref=K-30), to be replaced with live article URLs at publication (K-30 live: patreon.com/u65968802/posts/fureszpor-es-egy-179226763); no {{PATREON_URL}} placeholder in package. Literal placeholder/generic link must not be published as article link."
+ },
+ "h": "e3c29f14"
+}
