@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_122845_5576d8",
+ "ts": "2026-12-25T12:28:45.917341+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_kindle_year_in_readi",
+ "ref": "pkt_20261224_135105_54c842",
+ "d": {
+  "art_id": "art_20261215_000039_d3c263",
+  "ref_code": "H-08",
+  "muse_status": "SOCIAL_SHARED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30157682267182712/",
+   "instagram": "https://www.instagram.com/p/DhVZw0Nj3ZI/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722875371267312918",
+   "threads": "https://www.threads.com/@krystohans/post/DhV2csoD2xP",
+   "x": "https://x.com/Krystohans/status/2136435375279423786",
+   "video_file": "images/art_20261215_000039_d3c263_video_9x16.mp4"
+  },
+  "note": "H-08 vegleges SOCIAL_SHARED: minden Indy-csatorna elo (Patreon, TikTok, Facebook-csoport, Instagram, Threads, X), linkek a d.links mezoben, video_file hivatkozva. X-potlas 2026-12-25 kb. 13:15 Europe/Budapest eszkozbongeszoben, duplikacio-ellenorzes utan, videoval es AI-cimkevel, visszaolvasva; X ujra nem posztolando. Kerem a Bluesky-megosztas visszaigazolasat a Bluesky URI-val, a video_file videoval (link fallback ha embed nem megy)."
+ },
+ "h": "56b6a7b5"
+}
