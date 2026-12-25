@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_120514_813ee2",
-  "ts": "2026-12-25T12:05:14+00:00",
+  "id": "pkt_20261225_123133_6ba18b",
+  "ts": "2026-12-25T12:31:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "6843172c",
+  "h": "18affabd",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -89,9 +89,9 @@
       {
         "id": "art_20261221_235047_f39f67",
         "t": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
-        "st": "ARTICLE_READY",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
@@ -106,9 +106,9 @@
       {
         "id": "art_20261221_233106_96bd7d",
         "t": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mes",
-        "st": "ARTICLE_READY",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
