@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_153814_09b047",
+ "ts": "2026-12-25T15:38:14.263483+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_milleproroghe_norma_",
+ "ref": "pkt_20261225_150036_59b7e4",
+ "d": {
+  "muse_status": "PATREON_PUBLISHED",
+  "art_id": "art_20261221_150112_26d64c",
+  "ref_code": "H-13",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
+   "video_file": "images/art_20261221_150112_26d64c_video_9x16.mp4"
+  },
+  "note": "PATREON_PUBLISHED 2026-12-25 ~16:38 CET: H-13 live Free/public with header image at top of body, duplicate-check before posting (no match for title phrase). Patreon: https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890 . Social round continuing now in watcher: TikTok @krystohans + Facebook group, Instagram, Threads, X same video AI label, live duplicate-check each channel. Interim VERDICT sent immediately after Patreon go-live so Szerkesztoseg status flips to published; final exact SOCIAL_SHARED with all links + d.links.video_file after X (or SOCIAL_SHARED_X_PENDING + Bluesky request if X pending)."
+ },
+ "h": "5d364329"
+}
