@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_151221_8a6fe9",
+ "ts": "2026-12-25T15:12:21.139187+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_rss_milleproroghe_norma_",
+ "ref": "pkt_20261225_150036_59b7e4",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_150112_26d64c",
+  "ref_code": "H-13",
+  "note": "CLAIMED 2026-12-25 16:06 CET: PUBLISH_GO pkt_20261225_150036_59b7e4 received (ts 2026-12-25T15:00:36Z, scheduled 16:00 Europe/Budapest) for H-13 art_20261221_150112_26d64c 'Konnyebb hatizsak, felaru e-tankonyvek: merre kanyarodik az olasz konyvhajo?'. Advance-scheduled approval, video_file images/art_20261221_150112_26d64c_video_9x16.mp4 present on randihely, image present. Full package held locally from ARTICLE_PKG pkt_20261221_150203_4fa2b9 (article_markdown+fb_group_text+socials, source tg24.sky.it 2026-12-21). Round owned by continuous github-randihely-figyeles watcher (one-owner lock), scheduled run cloud browser. Order: Patreon Free header image in body -> immediate intermediate VERDICT with Patreon link -> TikTok @krystohans + Facebook group image/parenting -> Instagram -> Threads -> X same video AI label. Live duplicate-check before every channel step; generic Patreon page links in social texts replaced with live article URL; stalled Threads parked+flagged, other channels continue; X pending -> SOCIAL_SHARED_X_PENDING with d.links.video_file + Bluesky now, final exact SOCIAL_SHARED after X."
+ },
+ "h": "7ebe4e3b"
+}
