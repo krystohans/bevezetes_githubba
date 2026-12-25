@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_161036_00d95e",
-  "ts": "2026-12-25T16:10:36+00:00",
+  "id": "pkt_20261225_161949_b69f60",
+  "ts": "2026-12-25T16:19:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "368193be",
+  "h": "51d55895",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T16:10:36+00:00",
+    "updated_at": "2026-12-25T16:19:48+00:00",
     "series_count": 1,
     "article_count": 59,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nMetra városának frissen megválasztott polgármestere    aggódó arccal sietett ki az egyik kapualjból az érkezettek fogadására. Két szolga futott a batár hátuljáh\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAlex kínlódva vakargatta a mellkasát. Most mit mondjon? Hogy ennyit nem ér meg neki a kölök? De ha jelenti, megint jönnek a hivatalos ügyek, lehet, ki se tud futni időben. Ha pedig dokkba vontatják a hajót, mert kell a hely a mólón, akkor még az engedélye is ugrik, ami hónapos késés, lehalásszák előle a legjobb helyeket, aztán megint válogathat a maradékból a szélnek eresztett legénység pótlásához… Lassan ráébredt, hogy igazából már döntött.\n\n---\n\n[Alomba ebredve(munka).docx]\nMaya nagyon büszke volt rá, hogy az apukája viszi az óvodába. Kocsival! Régebben, amikor még anyukája hozta-vitte, mindig metróztak, aztán egy csomót gyalogoltak - néha bizony futottak is, a anyukája késésben volt a munkájából. Amióta viszont (Mayát óvodába menet megkörnyékezi Alex és sikerül a bizalmába férkőznie. „Rábeszéli”, hogy ne emlékezzen az álmaira.)"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nosan úgy reagáltak, ahogy azt a kiszámított mozdulatsor megkívánta. Raun első támadása után, akár egy előre megrendezett színdarabban, hajszálra kerülte el a felé küldött szúrásokat, vágásokat, a fejvadászok engedelmesen léptek surrogó ramierái halált oszt\n\n---\n\n[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[Olmudreg_hu.docx]\nMejime erre úgy nézett Viepára, mintha annak hirtelen még egy feje nőtt volna. A többiek szintén. Viepa láthatóan úgy is érezte magát. Bár ritkán fordult elő vele ilyesmi, most a füle hegyéig elvörösödött."
       }
     },
     "series": {
@@ -744,7 +744,7 @@
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30169516835999255/",
         "pending_outbound_refs": []
       },
       "H-11": {
@@ -3196,7 +3196,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30169516835999255/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
