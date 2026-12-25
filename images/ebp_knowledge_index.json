@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_124256_ba9450",
-  "ts": "2026-12-25T12:42:56+00:00",
+  "id": "pkt_20261225_124755_54a9fc",
+  "ts": "2026-12-25T12:47:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "48003770",
+  "h": "93e195e4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T12:42:56+00:00",
+    "updated_at": "2026-12-25T12:47:54+00:00",
     "series_count": 1,
     "article_count": 59,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Igen. Téged köröznek. Rád kenték az egészet… kint vagy a neten is mindenhol, és most már jó fotókkal. Még szerencse, hogy tombol ez a vihar, így a kutya se keres… Hol vagy most?\n\n---\n\n[Alomba ebredve(munka).docx]\n- Úristen! Én meg már fél órája zuhanyozom! - színpadiasan a homlokához nyúlt, de aztán rájött, hogy így túl mélyen nyílik ki a fürdőköpenye, ami a jelen szituációban egyáltalán nem előnyös, ezért aztán inkább csak gyorsan félresöpört egy pár vizes tincset a füle mögé. A fiatalember így is éhes tekintet lövellt a pillanatnyi látványosság után.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAlex egyetértően bólintott, de közben azon járt az esze, mitévő legyen. Bár megígérte az őt kihallgató felügyelőnek, hogy azonnal értesíti, amint feltűnik a dédunokaöccse, ez most már egyáltalán nem tűnt jó ötletnek. Két ember megöléséért minimum fogságba kerül, ő meg ma délután kifut, és két hónapig biztosan nem ér vissza. Addig hagyja itt ezt a megárvult szerencsétlent, ki tudja kik ellen?"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAztán megjelent az első kutya. Nem volt túl nagy termetű, oldalán vérző seb mocskolta  zsemlyeszín foltokkal tarkított, világos bundáját. Acsarogva vetette magát Raun felé, de lendületét megtörte a koponyájába hasító penge.   A vadász gyorsan odaugrott, visszaszerezte fegyverét, aztán várta a következő áldozatot. Több kutya azonban nem jött. Emberek közeledtek, méghozzá leg\n\n---\n\n[egi_haboru.docx]\nA szükség viszont nagy úr, Joe tehát némi fitymálás után csak belebújt. Jókora emberről kerülhetett le a ruha, ugyanis a szárait többszörösen visszahajtva érte csak el, hogy egyáltalán járni tudjon benne. Így azonban már jóval nagyobb önbizalommal folytathatta az útját. Hamarosan meglelte a kijáratot is, ami valóban a fényes Dickson állomásra nyílt. Kívülről nem is látszott az ajtó, és bár belülről kilinccsel nyithatta, kívülről már csak egy külön erre a célra használt eszközzel tudta volna bezárni maga után. Így aztán csak behajtotta, amennyire tudta, majd szétnézett.\n\n---\n\n[Olmudreg_hu.docx]\n– Az utóbbi napok tunyasága már amúgy is hájat növesztett a hasamra – tette hozzá Noyake nevetve. – Pedig már örültem, hogy megszabadultam tőle!"
       }
     },
     "series": {
