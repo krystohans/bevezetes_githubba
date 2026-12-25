@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_063001_109b57",
-  "ts": "2026-12-25T06:30:01+00:00",
+  "id": "pkt_20261225_080000_26f13d",
+  "ts": "2026-12-25T08:00:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "4fc8e9a2",
+  "h": "6843172c",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -100,7 +100,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
         "sc": ""
       },
       {
