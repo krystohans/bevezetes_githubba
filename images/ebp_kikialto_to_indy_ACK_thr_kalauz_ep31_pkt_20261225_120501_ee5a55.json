@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261225_120501_ee5a55",
+  "ts": "2026-12-25T12:05:01+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep31",
+  "ref": "pkt_20261225_120348_b1b75f",
+  "h": "d5345213",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261221_235047_f39f67",
+    "links": true,
+    "hydrated_links": true,
+    "video_synced": "images/art_20261221_235047_f39f67_video_9x16.mp4"
+  }
+}
