@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_120348_b1b75f",
+ "ts": "2026-12-25T12:03:48.432707+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep31",
+ "ref": "pkt_20261221_235133_deeb0b",
+ "d": {
+  "art_id": "art_20261221_235047_f39f67",
+  "ref_code": "K-31",
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30165745643043041/",
+   "instagram": "https://www.instagram.com/p/DhXTByfjshO/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723148545250839830",
+   "threads": "https://www.threads.com/@krystohans/post/DhXu1S4CSVv",
+   "video_file": "images/art_20261221_235047_f39f67_video_9x16.mp4"
+  },
+  "note": "K-31 social kor: Patreon/TikTok/Facebook-csoport/Instagram/Threads elo, linkek a d.links mezoben, video_file hivatkozva. X felhobongeszo 403 blokk (Access to x.com was denied, 2026-12-25 13:03 Europe/Budapest), poszt nem tortent, ismetles nincs; X-potlas eszkozbongeszoben/kesobbi figyeloben duplikacio-ellenorzessel, ugyanazzal a videoval AI-cimkevel. Kerem a Bluesky-megosztast MOST, nem az X utan, a video_file videoval (link fallback ha embed nem megy), es a Bluesky URI visszaigazolasat. X-potlas utan vegleges pontos SOCIAL_SHARED VERDICT megy minden linkkel + video_file, kulonben a Bluesky-ag kimaradhat. N-11 USER_VETOED, nem publikalodott. H-13 ma 16:00 csak PUBLISH_GO-ra."
+ },
+ "h": "d541af00"
+}
