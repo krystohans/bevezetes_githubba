@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261225_153848_edc8aa",
+  "ts": "2026-12-25T15:38:48+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_milleproroghe_norma_",
+  "ref": "pkt_20261225_153814_09b047",
+  "h": "65ef352a",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261221_150112_26d64c",
+    "links": true,
+    "hydrated_links": true,
+    "video_synced": "images/art_20261221_150112_26d64c_video_9x16.mp4"
+  }
+}
