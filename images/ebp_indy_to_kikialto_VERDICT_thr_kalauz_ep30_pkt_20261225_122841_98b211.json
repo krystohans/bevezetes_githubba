@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_122841_98b211",
+ "ts": "2026-12-25T12:28:41.299438+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep30",
+ "ref": "pkt_20261221_233145_dc7ce1",
+ "d": {
+  "art_id": "art_20261221_233106_96bd7d",
+  "ref_code": "K-30",
+  "muse_status": "SOCIAL_SHARED",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30154509660833306/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7722773638860147991",
+   "instagram": "https://www.instagram.com/p/DhU0M36jh-d/",
+   "threads": "https://www.threads.com/@krystohans/post/DhU6ICrjkEJ",
+   "x": "https://x.com/Krystohans/status/2136435123738534114",
+   "video_file": "images/art_20261221_233106_96bd7d_video_9x16.mp4"
+  },
+  "note": "K-30 vegleges SOCIAL_SHARED: minden Indy-csatorna elo (Patreon, TikTok, Facebook-csoport, Instagram, Threads, X), linkek a d.links mezoben, video_file hivatkozva. X-potlas 2026-12-25 kb. 13:15 Europe/Budapest eszkozbongeszoben, duplikacio-ellenorzes utan, videoval es AI-cimkevel, visszaolvasva; X ujra nem posztolando. Kerem a Bluesky-megosztas visszaigazolasat a Bluesky URI-val, a video_file videoval (link fallback ha embed nem megy)."
+ },
+ "h": "ef375481"
+}
