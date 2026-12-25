@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_124755_54a9fc",
-  "ts": "2026-12-25T12:47:55+00:00",
+  "id": "pkt_20261225_151249_1ce5fa",
+  "ts": "2026-12-25T15:12:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "93e195e4",
+  "h": "e0d01e0e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T12:47:54+00:00",
+    "updated_at": "2026-12-25T15:12:49+00:00",
     "series_count": 1,
     "article_count": 59,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAztán megjelent az első kutya. Nem volt túl nagy termetű, oldalán vérző seb mocskolta  zsemlyeszín foltokkal tarkított, világos bundáját. Acsarogva vetette magát Raun felé, de lendületét megtörte a koponyájába hasító penge.   A vadász gyorsan odaugrott, visszaszerezte fegyverét, aztán várta a következő áldozatot. Több kutya azonban nem jött. Emberek közeledtek, méghozzá leg\n\n---\n\n[egi_haboru.docx]\nA szükség viszont nagy úr, Joe tehát némi fitymálás után csak belebújt. Jókora emberről kerülhetett le a ruha, ugyanis a szárait többszörösen visszahajtva érte csak el, hogy egyáltalán járni tudjon benne. Így azonban már jóval nagyobb önbizalommal folytathatta az útját. Hamarosan meglelte a kijáratot is, ami valóban a fényes Dickson állomásra nyílt. Kívülről nem is látszott az ajtó, és bár belülről kilinccsel nyithatta, kívülről már csak egy külön erre a célra használt eszközzel tudta volna bezárni maga után. Így aztán csak behajtotta, amennyire tudta, majd szétnézett.\n\n---\n\n[Olmudreg_hu.docx]\n– Az utóbbi napok tunyasága már amúgy is hájat növesztett a hasamra – tette hozzá Noyake nevetve. – Pedig már örültem, hogy megszabadultam tőle!"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime teljesen ledermedve nézett fel Olmudra, aki szintén megrettenve fülelt kifelé. Az elf lány csak a többiek felriadásakor ébredt rá, hogy még mindig félreérthetetlen helyzetben van. Megkésve csusszant Olmud mellé s rántotta magukra takaróját. Újabb bömbölés reszkette meg a levegőt.\n\n---\n\n[feltoltesek1.docx]\nPéter úgyis unalomig ismerte az ilyenkor szokásos rutinfeladatokat, hiszen tanulóévei alatt évekig szolgált mentősorvosok mellett. Most sem esett hát nehezére eljátszani a szerepüket, még ha ezesetben a város felé még azt is rejteni kellett, hogy kik is valóüjában. Nincs felesleges pánikkeltés, úgysem adhatnának magyarázatot a történtekre. Nem csak, mert tilos, de ezesetben tényleg nincs is magyarázat."
       }
     },
     "series": {
