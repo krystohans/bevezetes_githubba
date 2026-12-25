@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_063006_135704",
-  "ts": "2026-12-25T06:30:06+00:00",
+  "id": "pkt_20261225_080006_c49559",
+  "ts": "2026-12-25T08:00:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "30c813ea",
+  "h": "fd74f654",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T06:30:05+00:00",
+    "updated_at": "2026-12-25T08:00:06+00:00",
     "series_count": 1,
     "article_count": 58,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Sőt, én kértem meg, hogy segítsen megtalálni téged! Tőle tudtam meg, hogy ide tartasz, ezért kellett leszerelnem az őreimet… hát, remélem, ők túlélik.\n\n---\n\n[feltoltesek1.docx]\nMégis, az egyszerű tagadás helyett napról napra ezt a könnycseppnyi súlyt kereste a kódok között, mert tudta, ha mégis van értelme, ha mégis van lélek a Terrán, neki egyet meg kell szabadítania onnan. Bármi áron."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nPillantása végigsúrolta  az előtte fekvő köveket. Egyik se volt bizalomgerjesztő - hideg konokság áradt mindből, és Anne tudta, hogy most jön a neheze.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nAz előbukkanó, hullámos fekete haj keretezte, fiatal férfiarc első pillanatra hideg közönyt sugárzott. Csak a hosszabb vizsgálódás fedezhetett fel rajta némi gúnyt és – igen, szinte természetes arckifejezéseként  – eltökéltséget."
       }
     },
     "series": {
@@ -489,7 +489,7 @@
             "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
             "chapter_id": "hajomuhely_hajoepites",
             "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
             "status": "ARTICLE_READY"
           }
         ],
@@ -533,7 +533,7 @@
         "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-30"
@@ -1821,7 +1821,7 @@
           "fantasztikum",
           "jatek"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
