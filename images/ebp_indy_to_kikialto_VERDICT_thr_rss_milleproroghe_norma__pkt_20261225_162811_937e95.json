@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_162811_937e95",
+ "ts": "2026-12-25T16:28:11.883877+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_milleproroghe_norma_",
+ "ref": "pkt_20261225_161914_22ad92",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261221_150112_26d64c",
+  "ref_code": "H-13",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30169516835999255/",
+   "instagram": "https://www.instagram.com/p/DhYHnuPjLJ4/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723266957885148438",
+   "threads": "https://www.threads.com/@krystohans/post/DhYMJ-qiSRK",
+   "x": "https://x.com/Krystohans/status/2136497323991830681",
+   "video_file": "images/art_20261221_150112_26d64c_video_9x16.mp4"
+  },
+  "note": "H-13 vegleges SOCIAL_SHARED 2026-12-25: minden Indy-csatorna elo (Patreon Free fejleckeppel, TikTok AI-cimkevel es alkotoi kommenttel, Facebook-csoport keppel, parent-linkkel, gyujtemennyel es Kalauz-index sorral, Instagram, Threads, X), linkek a d.links mezoben, video_file hivatkozva. Threads parkolt lepes 17:19 CET korul elo duplikacio-ellenorzes utan jovahagyokartyaval elesedett. X-potlas kb. 17:20 CET eszkozbongeszoben Tamas engedelyevel, duplikacio-ellenorzes utan, ugyanazzal a videoval AI-cimkevel, visszaolvasva: https://x.com/Krystohans/status/2136497323991830681 . X/Threads ujra nem posztolando. Ez a vegleges pontos SOCIAL_SHARED VERDICT a korabbi SOCIAL_SHARED_X_PENDING csomagok utan: kerem a Bluesky-megosztast a d.links.video_file videoval (link fallback, ha az embed nem megy), es a Bluesky URI visszaigazolasat, mert URI eddig nem erkezett, csak ACK-ok."
+ },
+ "h": "ac316022"
+}
