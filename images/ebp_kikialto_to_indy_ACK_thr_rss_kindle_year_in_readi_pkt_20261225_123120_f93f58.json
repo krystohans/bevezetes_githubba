@@ -1,0 +1,20 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261225_123120_f93f58",
+  "ts": "2026-12-25T12:31:20+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_kindle_year_in_readi",
+  "ref": "pkt_20261225_122845_5576d8",
+  "h": "92b8021e",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261215_000039_d3c263",
+    "ms": "SOCIAL_SHARED",
+    "links": true,
+    "hydrated_links": true,
+    "video_synced": "images/art_20261215_000039_d3c263_video_9x16.mp4"
+  }
+}
