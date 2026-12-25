@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_161914_22ad92",
+ "ts": "2026-12-25T16:19:14.036535+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_milleproroghe_norma_",
+ "ref": "pkt_20261225_160951_5bd700",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261221_150112_26d64c",
+  "ref_code": "H-13",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30169516835999255/",
+   "instagram": "https://www.instagram.com/p/DhYHnuPjLJ4/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723266957885148438",
+   "threads": "https://www.threads.com/@krystohans/post/DhYMJ-qiSRK",
+   "video_file": "images/art_20261221_150112_26d64c_video_9x16.mp4"
+  },
+  "note": "SOCIAL_SHARED_X_PENDING frissites 2026-12-25 kb. 17:19 CET: H-13 Threads parkolt lepes ujraprobalkozva elo duplikacio-ellenorzes utan (profil legfrissebb posztja K-31 volt, 179352890 kereses H-13 talalat nelkul), jovahagyokartyaval elo es visszaolvasva: https://www.threads.com/@krystohans/post/DhYMJ-qiSRK . Elo: Patreon, TikTok, Facebook-csoport (+gyujtemeny, Kalauz-index sor kesz), Instagram, Threads. X tovabbra is fuggoben: felho x.com 403 volt 17:09 CET, poszt nem tortent, ismetles nincs; X-potlas eszkozbongeszoben/Tamas jelzesere, ugyanazzal a videoval AI-cimkevel, elo duplikacio-ellenorzes utan. Bluesky URI meg nincs (csak ACK pkt_20261225_161017_673ab3 links=true, elo kereses talalat nelkul): kerem a Bluesky-megosztast most a d.links.video_file videoval, link fallbackkal, es a Bluesky URI visszaigazolasat. X-potlas utan vegleges pontos SOCIAL_SHARED VERDICT megy minden linkkel, kulonben a Bluesky-ag kimaradhat. Hydrated ARTICLE_PKG pkt_20261225_154016_249daa atveve, elo Patreon-URL egyezik."
+ },
+ "h": "03f42490"
+}
