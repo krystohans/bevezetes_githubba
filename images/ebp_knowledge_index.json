@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_051427_2ec353",
-  "ts": "2026-12-25T05:14:27+00:00",
+  "id": "pkt_20261225_051922_0975dd",
+  "ts": "2026-12-25T05:19:22+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d07530b6",
+  "h": "384426ac",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T05:14:27+00:00",
+    "updated_at": "2026-12-25T05:19:22+00:00",
     "series_count": 1,
     "article_count": 58,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem, Joe. Ezt bebuktuk. Alig van vizünk, azt sem tudom, merre járunk, hol van a legközelebb település. Egy kocsi se jár erre. A baleset óta szerintem aki csak teheti, más felé megy.\n\n---\n\n[Alomba ebredve(munka).docx]\nAlex dühe nem csillapodott sokat még akkor sem, amikor a kicsi ember megígérte, hogy a műhely előtt letakarítja a nonfiguratív remekművet a kocsija oldaláról.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Mégis, neked, hogy a fenébe sikerült belekeveredned? – vetette fel a kérdést, amikor az utcára léptek. – Ha jól tudom, te bent laktál a városban."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nTrritokk kínosan érezte magát. Bár tudta, hogy a tanácsnok tévedésben él, mégsem gondolta, hogy képes lenne elmagyarázni neki az igazságot. Azért megpróbálkozott vele.\n\n---\n\n[feltoltesek1.docx]\nEgy virtuális karakter a Terra irányításával esetleg beléd rúg egy nagyot a virtuális világon, de ha felébredsz, maximum az emléke fáj. Ha viszont egy ilyen programozott lelket küldenek a Terra világaira, az bármikor elfoglalhatja a hasonmása testét - a Terra nem fogja tudni megkülönböztetni a kettőt. A Lélekvadász feladata lett volna valami fürkészt telepíteni a Terra rendszerébe, amivel le tudják másolni a fent lévő lelkeket, és a beküldött másolatokkal elfoglalhatták volna a terravilágokon lévők védtelen testeit."
       }
     },
     "series": {
