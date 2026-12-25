@@ -1,0 +1,25 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_160951_5bd700",
+ "ts": "2026-12-25T16:09:51.144339+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_milleproroghe_norma_",
+ "ref": "pkt_20261225_150036_59b7e4",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261221_150112_26d64c",
+  "ref_code": "H-13",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30169516835999255/",
+   "instagram": "https://www.instagram.com/p/DhYHnuPjLJ4/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723266957885148438",
+   "video_file": "images/art_20261221_150112_26d64c_video_9x16.mp4"
+  },
+  "note": "SOCIAL_SHARED_X_PENDING 2026-12-25 ~17:09 CET: H-13 live Patreon/TikTok/Facebook group/Instagram (links in d.links), FB collection filed. X cloud x.com 403 at profile open, nothing posted, no retry; X makeup later in device browser/next watcher after live duplicate-check, same video AI label. Threads publish attempt interrupted, live profile has no H-13 (latest K-31), no pending approval card; Threads parked per channel-independence rule, flagged to Tamas in this round report, retry next watcher after live duplicate-check. Kalauz index row still to edit serially with readback. Bluesky share requested NOW (not after X) with video embed from d.links.video_file, link fallback; please confirm Bluesky URI. After X makeup (+Threads) final exact SOCIAL_SHARED VERDICT will follow, otherwise Bluesky branch may skip."
+ },
+ "h": "b72e74c6"
+}
