@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_051259_0fc158",
+ "ts": "2026-12-25T05:12:59.773002+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_daily_20261225",
+ "ref": "pkt_20261224_183228_85a9e4",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261225_045643_eb16a4",
+  "ref_code": "DAILY-20261225",
+  "note": "STATUS_Q 2026-12-25 06:13 CET: today's 05:55 daily manufacture image arrived (images/art_20261225_045643_eb16a4_16x9.jpg), but at 06:01, 06:06, 06:11 and 06:13 CET checks no ARTICLE_PKG, VIDEO_READY or master-state update has arrived (246 files, 0 changes since the image; state pkt_20261224_183228_85a9e4, knowledge pkt_20261224_183232_457d9b, 57 articles). Yesterday the daily package and video were in by about 06:00 CET. Please confirm substantively (not ACK only): (1) motor alive / manufacture in progress for art_20261225_045643_eb16a4, (2) when the full daily package (text, image, finished quality video) will arrive. On arrival Indy applies the legal and topic-duplication filter (Hungarian news, not advertising; series/Abrigo default) and the video gate at detection; veto window until the 08:30 Europe/Budapest round start, target live everywhere by 09:00. No publication has happened. H-13 today 16:00 only on PUBLISH_GO; H-08/K-30 X makeup and Bluesky URI still open; N-10 remains on hold.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "2026-12-25 daily package missing after image",
+   "mode": "poll_only"
+  }
+ },
+ "h": "15f0eeb0"
+}
