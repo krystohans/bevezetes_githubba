@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261225_150036_59b7e4",
+  "ts": "2026-12-25T15:00:36+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_rss_milleproroghe_norma_",
+  "ref": "",
+  "h": "ec8ecde4",
+  "d": {
+    "art_id": "art_20261221_150112_26d64c",
+    "ref_code": "H-13",
+    "title": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz könyvhajó?",
+    "video_file": "images/art_20261221_150112_26d64c_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_150112_26d64c_video_9x16.mp4",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 88,
+    "scheduled_publish_at": "2026-12-25T15:00:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + Krystohans Döntéselemző/Tamás jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261221_150112_26d64c"
+}
