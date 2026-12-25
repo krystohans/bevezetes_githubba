@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_124727_d5cd84",
+ "ts": "2026-12-25T12:47:27.395658+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep32",
+ "ref": "pkt_20261225_124241_3b32fe",
+ "d": {
+  "muse_status": "ARTICLE_PKG_RECEIVED",
+  "art_id": "art_20261225_124155_b1534c",
+  "ref_code": "K-32",
+  "note": "ARTICLE_PKG_RECEIVED 2026-12-25 13:46 CET: K-32 art_20261225_124155_b1534c 'Ahol a fureszpor csillagporra valik: huszonket jarmu az osi betuk tengereihez' (pkt_20261225_124241_3b32fe), image art_20261225_124155_b1534c_16x9.jpg present on randihely, video_status=missing, krystohans_verdict=HOLD_FOR_TAMAS score=73, dec=NONE, auto_publish_authorized=false, no scheduled time. No publication permission: ARTICLE_READY alone is not approval; article waits for Tamas decision/approval at his pace. Topic is a Kalauz/Holckopf series continuation (22 vehicles), distinct from published K-30/K-31, no topic duplication found. Video will be generated at publication time by Indy if quota allows, otherwise VIDEO_REQ protocol; no advance video, no zoom substitute. Also noted: randihely cleanup between 13:36 and 13:46 CET, 268 -> 106 files, old ACK/VERDICT/ARTICLE_PKG packets removed, masters refreshed (state pkt_20261225_124253_bdea8b, knowledge pkt_20261225_124256_ba9450, 59 articles). Queued articles' packages are no longer on the randihely; H-13 today 16:00 Europe/Budapest still expected only on PUBLISH_GO, please ensure its full package accompanies PUBLISH_GO. N-11 USER_VETOED, N-10 hold unchanged."
+ },
+ "h": "0c2f8341"
+}
