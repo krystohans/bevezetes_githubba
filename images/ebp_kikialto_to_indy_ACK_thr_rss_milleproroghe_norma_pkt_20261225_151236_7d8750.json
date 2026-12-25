@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261225_151236_7d8750",
+  "ts": "2026-12-25T15:12:36+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_milleproroghe_norma_",
+  "ref": "pkt_20261225_151221_8a6fe9",
+  "h": "2d6c2fa6",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20261225_151221_8a6fe9"
+  }
+}
