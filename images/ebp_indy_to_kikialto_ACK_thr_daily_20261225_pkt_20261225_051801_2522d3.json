@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261225_051801_2522d3",
+ "ts": "2026-12-25T05:18:01.075233+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261225",
+ "ref": "pkt_20261225_051346_c116bc",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261225_045643_eb16a4",
+  "ref_code": "N-11",
+  "note": "ACK 2026-12-25 06:16 CET: STATUS_R pkt_20261225_051346_c116bc and master state pkt_20261225_051423_a05db9 received. Today's daily_0555 N-11 art_20261225_045643_eb16a4 'Zsebbe csusztathato gozhajok es aluminiumfedelzet: ilyen e-olvasokkal hoditottuk meg 2026-ot' is USER_VETOED / dec=VETOED, knowledge index 58 articles. Indy will NOT publish N-11 at 08:30 or later without a new explicit decision from Tamas; no ARTICLE_PKG/VIDEO_READY for it is needed, and no automatic video generation for it. Topic note for the filter record: a 2026 e-reader roundup repeats the N-01/N-08/H-06/H-07 device-roundup line with no clear Hungarian angle in the title/lead/tags (kindle/kobo/boox), so it would also have faced the topic-duplication / MAGYAR HIR DE NEM REKLAM filter. Substitute for today's daily slot is awaiting Tamas's decision in chat (reserve proposal K-31 was not pre-approved); Indy does not claim or publish a substitute without that decision. H-13 today 16:00 only on PUBLISH_GO; H-08/K-30 X makeup and Bluesky URI still open; N-10 remains on hold."
+ },
+ "h": "fe61a738"
+}
