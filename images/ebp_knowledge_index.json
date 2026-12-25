@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_062201_e12105",
-  "ts": "2026-12-25T06:22:01+00:00",
+  "id": "pkt_20261225_063006_135704",
+  "ts": "2026-12-25T06:30:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "de417cd4",
+  "h": "30c813ea",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T06:22:01+00:00",
+    "updated_at": "2026-12-25T06:30:05+00:00",
     "series_count": 1,
     "article_count": 58,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n- A kegyedből sugárzó báj és finomság rabul ejtett, ez már önmagában is elég lenne arra, hogy soha többé ne akarjam elereszteni. Ezen felül igen ritkán van alkalmam kifinomult, külföldi hölgyekkel érintkezni.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nMióta   acorga nélkül maradt a falu, kénytelenek voltak maguk beszerezni a napi betevőt. Vadásztak, halásztak, kibővítették a házak mögötti kiskerteket, de a legtöbbet mégis a férfiak fosztogató hadjáratai hozták a konyhára. A környező falvakba indított ,,\n\n---\n\n[egi_haboru.docx]\nWanda betette maga után az ajtót. A következő percben Joe már hallotta felbőgni a Buick hangját, majd az is elhalt a kinti madárfüttyös, lombzúgásos csöndben."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Sőt, én kértem meg, hogy segítsen megtalálni téged! Tőle tudtam meg, hogy ide tartasz, ezért kellett leszerelnem az őreimet… hát, remélem, ők túlélik.\n\n---\n\n[feltoltesek1.docx]\nMégis, az egyszerű tagadás helyett napról napra ezt a könnycseppnyi súlyt kereste a kódok között, mert tudta, ha mégis van értelme, ha mégis van lélek a Terrán, neki egyet meg kell szabadítania onnan. Bármi áron."
       }
     },
     "series": {
