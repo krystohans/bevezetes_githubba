@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261224_183232_457d9b",
-  "ts": "2026-12-24T18:32:32+00:00",
+  "id": "pkt_20261225_051427_2ec353",
+  "ts": "2026-12-25T05:14:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "02e45658",
+  "h": "d07530b6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-24T18:32:32+00:00",
+    "updated_at": "2026-12-25T05:14:27+00:00",
     "series_count": 1,
-    "article_count": 57,
+    "article_count": 58,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n\"A lélek súlya\" - hirdette mindkét szekta teljes meggyőződéssel, és Péter torkában keserű harag gyűlt, bármelyik eszme képviselőjével is hozta össze a sors.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nó útjába. Utolsónak a menekülőt vágta le, aki döbbent csodálkozással arcán bukott a tajtékzó patak örvényeibe. Raun mélyet sóhajtva engedte le fegyvereit, majd egy pillanatra elvesztette a látását, s mikor az újra visszatért, ő már a földön feküdt. Feje mi\n\n---\n\n[Olmudreg_hu.docx]\nHessgeron erre úgy rázta meg a fejét, mintha ezzel rendet teremthetne odabent. Most már tényleg nem tudta, mit gondoljon ezekről az elfekről. Értetlenül nézett Levandelre, aki viszont csak egy sejtelmes mosollyal válaszolt."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem, Joe. Ezt bebuktuk. Alig van vizünk, azt sem tudom, merre járunk, hol van a legközelebb település. Egy kocsi se jár erre. A baleset óta szerintem aki csak teheti, más felé megy.\n\n---\n\n[Alomba ebredve(munka).docx]\nAlex dühe nem csillapodott sokat még akkor sem, amikor a kicsi ember megígérte, hogy a műhely előtt letakarítja a nonfiguratív remekművet a kocsija oldaláról.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Mégis, neked, hogy a fenébe sikerült belekeveredned? – vetette fel a kérdést, amikor az utcára léptek. – Ha jól tudom, te bent laktál a városban."
       }
     },
     "series": {
@@ -1561,6 +1561,61 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261225_045643_eb16a4",
+        "ref_code": "N-11",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Zsebbe csúsztatható gőzhajók és alumíniumfedélzet: ilyen e-olvasókkal hódítottuk meg 2026-ot",
+        "lead": "Ha egy jó könyv a léghajó, amely bármelyik kontinensre elrepít, akkor a 2026-os e-olvasók jelentik a vadiúj gőzturbinát alatta. Vessük bele magunkat a nagy idei flottaszemlébe, és nézzük meg, melyik apró zsebműszer és me",
+        "status": "USER_VETOED",
+        "tid": "thr_daily_20261225",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "kindle",
+          "kobo",
+          "boox"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_000039_d3c263",
+            "ref_code": "H-08",
+            "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+            "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
+            "url": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-25T04:56:43+00:00"
+      },
       {
         "id": "art_20261224_045656_62804b",
         "ref_code": "N-10",
