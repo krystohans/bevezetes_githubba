@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_063803_207af3",
-  "ts": "2026-12-26T06:38:03+00:00",
+  "id": "pkt_20261226_064500_680f8e",
+  "ts": "2026-12-26T06:45:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "8ef42c7e",
+  "h": "d027e23e",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261226_045614_6beec1",
         "t": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a le",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
