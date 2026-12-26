@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_172840_580ce8",
-  "ts": "2026-12-26T17:28:40+00:00",
+  "id": "pkt_20261226_184514_6028e4",
+  "ts": "2026-12-26T18:45:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "68ca5361",
+  "h": "4ae9635e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-26T17:28:39+00:00",
+    "updated_at": "2026-12-26T18:45:14+00:00",
     "series_count": 1,
     "article_count": 60,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime erre már szavakat sem talált. Meghatottságtól fénylő szemmel intette maga elé a köszönet jelét. A főnökasszony utoljára még vállára tette a kezét búcsúzásképpen, majd Ezüstszemű Levandelhez lépett.\n\n---\n\n[egi_haboru.docx]\nAmikor olvasott róluk, mindig valami mesés túlzásnak gondolta a sámánok bőr alá ültetett köveit. Most tessék, saját maga cáfolta meg a feltételezését. A legfájdalmasabb – és egyben legnagyobb – kristály a nyelvében csücsült, ő pedig el se tudta képzelni, hogyan fog ezzel a szájában beszélni. Az ujjai végébe ültetett kristályokat a saját szemével is látta a körme alatt, mégsem érezte, hogy különleges erők birtokába jutott. Ott is ürességet érzett, ahol korábban mindig feszült valami különleges, megmagyarázhatatlan izzás – a szemében. Immár nem látott vele különleges fényeket, sem különös figurákat, álomképeket. Vagy a csoda szűnt meg, vagy tényleg ennyire sivár volt az új lakhelye.\n\n---\n\n[feltoltesek1.docx]\nMégis, az egyszerű tagadás helyett napról napra ezt a könnycseppnyi súlyt kereste a kódok között, mert tudta, ha mégis van értelme, ha mégis van lélek a Terrán, neki egyet meg kell szabadítania onnan. Bármi áron."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA nép fejlődéséhez az alázat a kulcsVezetőjük parancsa előtt meghajolnakRhonogul bölcsességének mind kiürülnekA Ram erejét befogadva megtisztulnakŐs-természetességükben újjászületnekVágyaktól, kíntól, önzéstől megszabadulnakÍgy követik ők vezetőjüket.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA további balesetek elkerülése végett Krisztót a vállánál átkarolva kísérte ki, termetes testével takarva őt. Érezte, ahogy az remeg a kimerültségtől, léptei szinte rogyadoznak.\n\n---\n\n[egi_haboru.docx]\n– Valami kattant és elkezdett ömleni belőle a füst. Alig bírtam leállítani a motort. Már azt hittem, kigyullad az egész, azért rángattalak ide."
       }
     },
     "series": {
