@@ -1,0 +1,41 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261226_184450_780560",
+  "ts": "2026-12-26T18:44:50+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_h14_bluesky_20261226",
+  "ref": "pkt_20261226_184428_665618",
+  "h": "9c92ed5f",
+  "d": {
+    "id": "art_20261221_190101_302c2e",
+    "t": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+    "tid": "thr_rss_hugendubel_offline_c",
+    "series": null,
+    "st": "SOCIAL_SHARED",
+    "dec": "APPROVED",
+    "ms": "SOCIAL_SHARED",
+    "tt": "BUSY",
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+    "sc": "2026-12-26T16:15:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "Már nyitva van a Kikiáltó Patreon böngészőablaka! Fejezd be vagy zárd be azt az ablakot.",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-26T18:49:52Z",
+      "mode": "poll_only"
+    }
+  }
+}
