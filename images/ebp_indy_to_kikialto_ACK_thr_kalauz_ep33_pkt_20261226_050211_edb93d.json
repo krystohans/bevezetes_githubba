@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_050211_edb93d",
+ "ts": "2026-12-26T05:02:11.648117+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep33",
+ "ref": "pkt_20261226_045922_792d8b",
+ "d": {
+  "muse_status": "ARTICLE_PKG_RECEIVED",
+  "art_id": "art_20261226_045614_6beec1",
+  "ref_code": "N-12",
+  "note": "ARTICLE_PKG_RECEIVED 2026-12-26 06:00 CET: N-12 daily_0555 art_20261226_045614_6beec1 'Dupla vagy semmi a hullamokon: hogyan csinal a sos szel hazardort a legjozanabb olvasobol is' (ARTICLE_PKG pkt_20261226_045922_792d8b, VIDEO_READY pkt_20261226_045934_53fd47), Kalauz EP33 chapter 8.1 3D Hartyavadaszat. Image art_20261226_045614_6beec1_16x9.jpg and quality video images/art_20261226_045614_6beec1_video_9x16.mp4 (9:16, Veo, 8s) present on randihely; video gate cleared at detection. scheduled_publish_at=2026-12-26T07:30:00+00:00 (08:30 Europe/Budapest), krystohans_verdict=HOLD_FOR_TAMAS score=86, dec=NONE, auto_publish_authorized=false. Daily_0555 scheme: veto/change window until 08:30 CET; absent Tamas veto/change and with legal/topic filter passed, publication round starts 08:30 / on PUBLISH_GO, target live everywhere by 09:00. Topic check: series/Abrigo minigame chapter, distinct from published tutorial hartyavadaszat pieces and from queued K-32; no topic duplication, no legal issue found. One fix needed at publication: article links 'Elozo resz [K-32]' to the generic Patreon page with #ref=K-32 because K-32 is not live yet; Indy will replace it with the live K-32 URL if available by then, otherwise remove/replace that generic link before publishing - literal generic/ref link will not be published. Social copy generic Patreon page links will likewise be replaced with the live article URL in the round. H-14 today 17:15 CET unchanged, only on PUBLISH_GO."
+ },
+ "h": "0ff5081d"
+}
