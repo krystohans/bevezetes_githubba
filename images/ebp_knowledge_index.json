@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_162850_657bcb",
-  "ts": "2026-12-25T16:28:50+00:00",
+  "id": "pkt_20261226_045929_d42ea9",
+  "ts": "2026-12-26T04:59:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b5f0827e",
+  "h": "7cdd8a48",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-25T16:28:50+00:00",
+    "updated_at": "2026-12-26T04:59:29+00:00",
     "series_count": 1,
-    "article_count": 59,
+    "article_count": 60,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Kapaszkodj! – bődült el Alex, és ő is két kézzel karolt a korlátba. A visszahulló harang hatalmasat rántott a hajón, a csörlőtartó állvány hangosat reccsent.\n\n---\n\n[feltoltesek1.docx]\nMindenkinél jobban gyűlőlte azonban az újkeresztény szektákat, akik mártírok bizonyságával tudni vélték azt, amit ő csakis megcáfolhatatlan bizonyítékok útján lett volna csak képes elfogadni.\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán negyedóra telt el rettegő bizonytalanságban, mire a környék újra csendes és sötét lett. Tovább folytatták hát útjukat, minden lépésre ügyelve."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nte, lelke már a ködön túl várta Ranagol ítéletét. Geri még nem állt fel. Ő evilági bírájának döntésére várt. Csak lassan tudatosult benne, mit is vitt végbe az előbb.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKéső volt már. Jonas élettelen teste rongyként csuklott a gödör aljára. Krisztó ijedten pillantott a véres pofáját nyalogató kutyájára.\n\n---\n\n[Alomba ebredve(munka).docx]\nElfehéredő ujjakkal szorította a bidé hideg szélét, ami fölé hajolva könnyített magán, miközben a bélgörcse továbbra sem engedett a kínzásból. Nem is görcs volt ez, hanem valami eszeveszett szúrás a gyomra alatt. Tudta ő már jól, hogy egyszer ez is el fog következni."
       }
     },
     "series": {
@@ -501,12 +501,34 @@
             "subtopic": "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261226_045614_6beec1",
+            "ref_code": "N-12",
+            "ep": 33,
+            "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+            "chapter_id": "minijatekok_hartyavadaszat_kocka",
+            "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 33
+        "next_ep": 34
       }
     },
     "hypertext_graph": {
+      "N-12": {
+        "art_id": "art_20261226_045614_6beec1",
+        "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-32"
+        ]
+      },
       "K-32": {
         "art_id": "art_20261225_124155_b1534c",
         "title": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk tengereihez",
@@ -1371,8 +1393,10 @@
           "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
           "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`"
         ],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20261226_045614_6beec1"
+        ],
+        "covered_count": 1
       },
       {
         "num": 9,
@@ -1582,6 +1606,90 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261226_045614_6beec1",
+        "ref_code": "N-12",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+        "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó léghajó cirkál, és a sors egyszer csak ravaszul megkérdezi: ",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep33",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 33,
+          "chapter_id": "minijatekok_hartyavadaszat_kocka",
+          "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+          "prev_art_id": "art_20261225_124155_b1534c",
+          "prev_ref_code": "K-32",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "minijatekok_hartyavadaszat_kocka",
+        "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "jatek",
+          "kaland"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-32"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_212125_f46a34",
+            "ref_code": "K-24",
+            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
+            "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánl",
+            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 24,
+              "chapter_id": "kikoto_3d_es_hivatalok",
+              "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
+              "prev_art_id": "art_20261221_210109_0ad546",
+              "prev_ref_code": "K-23",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-26T04:56:14+00:00"
+      },
       {
         "id": "art_20261225_124155_b1534c",
         "ref_code": "K-32",
