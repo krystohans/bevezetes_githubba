@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_184845_7deaf3",
+ "ts": "2026-12-26T18:48:45.814377+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_h14_bluesky_20261226",
+ "ref": "pkt_20261226_184450_780560",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261221_190101_302c2e",
+  "ref_code": "H-14",
+  "note": "ACK STATUS_R pkt_20261226_184450_780560: H-14 SOCIAL_SHARED, followup_scheduled 2026-12-26T18:49:52Z. Bluesky URI a STATUS_R-ben es a mesterfajlokban (state pkt_20261226_184511_1dde69, tudastar 60 cikk) tovabbra sincs. Varom a follow-up tick erdemi eredmenyet: elo Bluesky URI/URL, vagy pontos hiba, duplikalt poszt nelkul."
+ },
+ "h": "61ac27f4"
+}
