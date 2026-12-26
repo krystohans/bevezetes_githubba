@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_165526_c12480",
-  "ts": "2026-12-26T16:55:26+00:00",
+  "id": "pkt_20261226_170038_9b8311",
+  "ts": "2026-12-26T17:00:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9c3cd1fa",
+  "h": "bff70eae",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-26T16:55:26+00:00",
+    "updated_at": "2026-12-26T17:00:38+00:00",
     "series_count": 1,
     "article_count": 60,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul kormányzata nem szít háborúkatA kiemelkedett nem támaszt ellentmondástA Ram biztosítja, amit fegyver nem adhatTeremtés, oldás, kötés örök fönntartójaKútforrása önnön maga bölcsességénekÚtjelzője a hozzá utat keresőknekTermészetes harmóniát tart fenn.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nalatt, mégis jóval kényelmesebben járt rajta, mint régen, a hepehupás, nyáron kátyús, télen sártól iszamós dűlőn. Egyenesen a torony újdonat, bronzzal pántolt kapujához vezetett, aminek rézből öntött kopogtatóját Koso háromszor ütötte talapzatához. Halk zi\n\n---\n\n[Alomba ebredve(munka).docx]\nMeglebbent a függöny. Nesztelenül, tolvaj-óvatosan lopakodott be a hűs esti szellő, magával hozva a nyáréj neszeit: a tücskök halk, majd felerősödő zenéjét, a madarak álmodó csipogását. A hold bekukkantott az ablakon, elmosolyodott, majd amikor meglátta a benn fekvő mezítelen testeket, szégyenlősen felhő fátylat húzott arca elé."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Tudom, miről beszélsz, csak ez nem olyan. Te arról bizonyosodsz meg, amikor odapillantasz, hogy csak a szemed káprázott. Én meg arról, hogy tényleg van ott valami, csak az agyam nem akarja vagy tudja felfogni.\n\n---\n\n[Olmudreg_hu.docx]\n– Minek őriznétek őket? – szólt valaki a tömegből. – Maguktól is felépülnek, ha meg a többi nem hoz nekik valamit, így is, úgy is elpusztulnak."
       }
     },
     "series": {
