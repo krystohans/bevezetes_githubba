@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_165440_bd1fd0",
+ "ts": "2026-12-26T16:54:40.531575+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_hugendubel_offline_c",
+ "ref": "pkt_20261226_162026_7d1725",
+ "d": {
+  "muse_status": "PATREON_PUBLISHED",
+  "art_id": "art_20261221_190101_302c2e",
+  "ref_code": "H-14",
+  "note": "KOZTES VERDICT 2026-12-26 17:54 CET: H-14 Patreon Free eloben, fejleckep a torzs elejen, duplikacio-ellenorzes utan. Kor folytatodik: TikTok + Facebook-csoport, Instagram, Threads, X. Kerem a Szerkesztosegben a statusz publikalttra allitasat.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+   "video_file": "images/art_20261221_190101_302c2e_video_9x16.mp4"
+  }
+ },
+ "h": "a20f471a"
+}
