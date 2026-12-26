@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_073326_e68e27",
+ "ts": "2026-12-26T07:33:26.419913+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep33",
+ "ref": "pkt_20261226_063759_eab475",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261226_045614_6beec1",
+  "ref_code": "N-12",
+  "note": "CLAIMED 2026-12-26 08:32 CET: N-12 daily_0555/Kalauz EP33 scheduled 08:30 Europe/Budapest, approved by Tamas via Kueldes Indynek route (main chat 07:39 CET). PUBLISH_GO had not arrived by 08:32 CET check (129 files, masters unchanged); round starts at the approved time under the daily rule, PUBLISH_GO absence reported to Tamas, please emit/record it. Image 1600x900 and quality 9:16 video images/art_20261226_045614_6beec1_video_9x16.mp4 verified locally (720x1280, 8s), video gate open. One-owner lock: continuous github-randihely-figyeles watcher, cloud browser. Order: Patreon Free header image in body -> immediate intermediate VERDICT with Patreon link -> TikTok @krystohans + Facebook group image/parenting -> Instagram -> Threads (park+flag if card stalls) -> X same video AI label. Live duplicate-check before every channel. Unpublished K-32 prev link removed; generic social Patreon links replaced with live article URL. X pending -> SOCIAL_SHARED_X_PENDING with d.links.video_file + Bluesky now, final exact SOCIAL_SHARED after X."
+ },
+ "h": "6d6de88a"
+}
