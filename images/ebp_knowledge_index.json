@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_073401_38de62",
-  "ts": "2026-12-26T07:34:01+00:00",
+  "id": "pkt_20261226_080234_90bead",
+  "ts": "2026-12-26T08:02:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c181b058",
+  "h": "83959c01",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-26T07:34:01+00:00",
+    "updated_at": "2026-12-26T08:02:34+00:00",
     "series_count": 1,
     "article_count": 60,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHessgeron nem hitte, hogy ez az öt elf megronthatná az ünnep hangulatát. Ő legalábbis szívesen beszélgetett volna velük, és táncolt volna a lányokkal.\n\n---\n\n[egi_haboru.docx]\n– Ezen az úton nem jön segítség – jegyezte meg Joe, majd amennyire csak tudta, próbálta tartani a  lépést Siobhannal, aki a kocsi felé húzta, ráncigálta maga után.\n\n---\n\n[feltoltesek1.docx]\nMindenkinél jobban gyűlőlte azonban az újkeresztény szektákat, akik mártírok bizonyságával tudni vélték azt, amit ő csakis megcáfolhatatlan bizonyítékok útján lett volna csak képes elfogadni."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nNagyratörő népek ingadozókká lesznekA másokba kapaszkodók visszamaradnakAz öndicsérők érdemtelenül elhalnakEzek természetellenes erőlködésekNem viszik népüket kiemelkedettséghezVezetőik vágyaktól kínlódó nayanokTermészetes jövőjük a bukás.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nmeddő méhű Gerinek még külön szégyent is jelentett az út; ő már másodszorra kényszerült haza, a szülőfalujába. Tudta, öreg szülei harmadszorra nem lesznek képesek férjhez adni. Bíztatták néhányan, hogy ajá l kozzon fel a kráninak, hátha asszonyként maga me"
       }
     },
     "series": {
@@ -509,7 +509,7 @@
             "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
             "chapter_id": "minijatekok_hartyavadaszat_kocka",
             "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
             "status": "SENT_TO_MUSE"
           }
         ],
@@ -523,7 +523,7 @@
         "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-32"
@@ -1635,7 +1635,7 @@
           "jatek",
           "kaland"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
