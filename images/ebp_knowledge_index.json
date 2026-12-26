@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_063807_cb4b83",
-  "ts": "2026-12-26T06:38:07+00:00",
+  "id": "pkt_20261226_064513_34f443",
+  "ts": "2026-12-26T06:45:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d020755f",
+  "h": "f58ff745",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-26T06:38:07+00:00",
+    "updated_at": "2026-12-26T06:45:13+00:00",
     "series_count": 1,
     "article_count": 60,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó a Kék Sirály orrában állt, a korlátba kapaszkodva, és úgy leste a láthatárt, mintha azzal húzni tudná a hajót. Számításai szerint még éjfél előtt elérhetik a célt. Igaz két-három nappal hamarabb is érkezhettek volna, de Alex bácsi semmiképp sem akart eltérni az előre meghatározott útvonaltól mindaddig, amíg nem volt muszáj. Ő a kalózokkal magyarázta a döntését, de Krisztó sejtette, hogy inkább az utolsó pillanatig remélte, nem kell feladnia az eredeti útitervét, és végül történik valami, ami miatt mégis inkább a Yogga-szigeteknek vehetik az irányt a halászati engedélyükkel, és nem csak egy hetes késéssel kezdhetnek helyet keresni az öblökben. Az itt lehalászott hártyákon csodálatos szerelmes történetek álltak össze, amikért versengtek a könyvszentélyek. Sajnos azonban a frissen felfedezett lelőhelyek aprócskák voltak, hamar kiürültek, és utána újabb évet kellett várni, hogy a köv\n\n---\n\n[egi_haboru.docx]\n– Olyan, mintha az egész világ egy folyó alatt lenne, és látnám az áramlatokat. Csak nem érzem a sodrást. Mint amikor a pókhálók úsznak a szélben. Csak ezek a pókhálók fénylenek."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMadárkirály egy bólintással elköszönt az öregtől, majd maga is felkapott egy dárdát, meg két elvásott pajzsot, s ezekkel indult a többiek nyomában. Draudan igyekezett követni a példáját, s néhány ócska karddal felfegyverkezve követte.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\n- Hamarabb magához szólította őt a Kosfejes Nagyúr - vér szálljon a szájára. Ha hiányos ismereteit a fejembe veri, talán soha nem látom meg a különbséget, azt a hatalmas űrt, ami egy igazi boncmester tudását elválasztja az enyémtől. Így viszont úgy kerülte"
       }
     },
     "series": {
@@ -510,7 +510,7 @@
             "chapter_id": "minijatekok_hartyavadaszat_kocka",
             "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           }
         ],
         "next_ep": 34
@@ -520,7 +520,7 @@
       "N-12": {
         "art_id": "art_20261226_045614_6beec1",
         "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1613,7 +1613,7 @@
         "priority": 1,
         "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
         "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó léghajó cirkál, és a sors egyszer csak ravaszul megkérdezi: ",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep33",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
