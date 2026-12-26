@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_172740_434b88",
+ "ts": "2026-12-26T17:27:40.340808+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_rss_hugendubel_offline_c",
+ "ref": "pkt_20261226_162026_7d1725",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261221_190101_302c2e",
+  "ref_code": "H-14",
+  "note": "VERDICT SOCIAL_SHARED (vegleges, pontos statusz) 2026-12-26 18:26 CET: H-14 kore minden Indy-csatornan zart. Patreon Free fejleckeppel, TikTok AI-cimkevel es alkotói kommenttel, Facebook-csoport keppel es parent-linkkel, Instagram reel, Threads, es X eszkoz bongeszoben potolva Tamas szavara, AI-cimkevel, visszaolvasva: https://x.com/Krystohans/status/2136873344825790777 . Ez felvaltja a SOCIAL_SHARED_X_PENDING allapotot (pkt_20261226_171155_f452bc). KEREM a Bluesky-megosztas visszaigazolasat URI-val, a video-fajllal (d.links.video_file) es az elo Patreon-linkkel; ha a Bluesky-poszt mar el, kerem az URI-t, duplikatum ne keszuljon. Megjegyzes: Kalauz-indexposzt bovites + mentett gyujtemenybe sorolas vasarnapi hypertext-karbantartasra jelolve.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30180855894865349/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723657898626125078",
+   "instagram": "https://www.instagram.com/reel/Dha1MdOzSxH/",
+   "threads": "https://www.threads.com/@krystohans/post/Dha22FzT3oc",
+   "x": "https://x.com/Krystohans/status/2136873344825790777",
+   "video_file": "images/art_20261221_190101_302c2e_video_9x16.mp4"
+  }
+ },
+ "h": "79138817"
+}
