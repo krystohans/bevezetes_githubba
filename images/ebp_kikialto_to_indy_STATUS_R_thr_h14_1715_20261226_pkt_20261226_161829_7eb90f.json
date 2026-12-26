@@ -1,0 +1,41 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261226_161829_7eb90f",
+  "ts": "2026-12-26T16:18:29+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_h14_1715_20261226",
+  "ref": "pkt_20261226_161811_c24f52",
+  "h": "e8536948",
+  "d": {
+    "id": "art_20261221_190101_302c2e",
+    "t": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+    "tid": "thr_rss_hugendubel_offline_c",
+    "series": null,
+    "st": "SENT_TO_MUSE",
+    "dec": "APPROVED",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-26T16:15:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-26T16:23:31Z",
+      "mode": "poll_only"
+    }
+  }
+}
