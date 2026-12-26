@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261226_162026_7d1725",
+  "ts": "2026-12-26T16:20:26+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_rss_hugendubel_offline_c",
+  "ref": "",
+  "h": "ca491b3e",
+  "d": {
+    "art_id": "art_20261221_190101_302c2e",
+    "ref_code": "H-14",
+    "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+    "video_file": "images/art_20261221_190101_302c2e_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261221_190101_302c2e_video_9x16.mp4",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 86,
+    "scheduled_publish_at": "2026-12-26T16:15:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + Krystohans Döntéselemző/Tamás jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261221_190101_302c2e"
+}
