@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_064430_c0e9ee",
+ "ts": "2026-12-26T06:44:30.565753+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep33",
+ "ref": "pkt_20261226_063759_eab475",
+ "d": {
+  "muse_status": "ARTICLE_PKG_RECEIVED",
+  "art_id": "art_20261226_045614_6beec1",
+  "ref_code": "N-12",
+  "note": "Scheduled ARTICLE_PKG received 2026-12-26 07:37 CET (pkt_20261226_063759_eab475): N-12 daily_0555, scheduled_publish_future=true, scheduled_publish_at=2026-12-26T07:30:00+00:00 (08:30 Europe/Budapest), auto_publish_authorized=false. Tamas sent it via Kueldes Indynek route (confirmed in main chat 07:39 CET): approved for 08:30, not early. Image and quality 9:16 video images/art_20261226_045614_6beec1_video_9x16.mp4 present on randihely, video gate open. No channel step before 08:30/PUBLISH_GO; continuous watcher owns the round, target live everywhere by 09:00. At publication: replace generic K-32 prev link and generic social Patreon links with live URLs. H-14 today 17:15 CET unchanged, only on PUBLISH_GO."
+ },
+ "h": "6cd0b4b6"
+}
