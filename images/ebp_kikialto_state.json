@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_073357_9115c7",
-  "ts": "2026-12-26T07:33:57+00:00",
+  "id": "pkt_20261226_080229_a1eca7",
+  "ts": "2026-12-26T08:02:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "d027e23e",
+  "h": "2267ba7c",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -32,7 +32,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
         "sc": "2026-12-26T07:30:00+00:00"
       },
       {
