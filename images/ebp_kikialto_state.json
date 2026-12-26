@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261225_162846_01d7d9",
-  "ts": "2026-12-25T16:28:46+00:00",
+  "id": "pkt_20261226_045926_05756f",
+  "ts": "2026-12-26T04:59:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "1bd6d320",
+  "h": "8ef42c7e",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261226_045614_6beec1",
+        "t": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a le",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2026-12-26T07:30:00+00:00"
+      },
       {
         "id": "art_20261225_124155_b1534c",
         "t": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk teng",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261221_225058_78e191",
         "t": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányké",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261221_223130_39c23d",
-        "t": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélze",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
