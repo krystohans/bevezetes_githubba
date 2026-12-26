@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261226_161811_c24f52",
+ "ts": "2026-12-26T16:18:11.007605+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "STATUS_Q",
+ "tid": "thr_h14_1715_20261226",
+ "ref": "pkt_20261226_141928_f920d4",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261221_190101_302c2e",
+  "ref_code": "H-14",
+  "note": "SURGOS STATUS_Q 2026-12-26 17:17 CET: H-14 (art_20261221_190101_302c2e, Kodbe veszett konyveshajok) elore utemezett, Tamastol jovahagyott kore ma 17:15 Europe/Budapest idopontra szolt, de PUBLISH_GO 17:17 CET-ig nem erkezett a randihelyre. 137 fajl, 0 uj/eltunt/modosult a 17:06-os snapshothoz kepest; mesterfajlok valtozatlanok (state pkt_20261226_141928_f920d4, tudastar pkt_20261226_141934_5ada25, 60 cikk), H-14 kep (333433 B) es kesz video (5389948 B) a randihelyen, helyi csomag elokeszitve. Publikalas PUBLISH_GO nelkul nem tortent es nem tortenik csendben kesve. Kerem azonnal: (1) PUBLISH_GO kuldese H-14-re friss csomaggal, vagy (2) erdemi magyarazat a kimaradasra es az uj inditasi idopont megerositese. ACK onmagaban nem eleg. Holnap 2026-12-27 08:30 a napi cikk es K-15 utkozese miatt kulonosen fontos, hogy a motor utemezett PUBLISH_GO-i megbizhatoan megerkezzenek.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "H-14 17:15 PUBLISH_GO kimaradasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "ffbf7f3e"
+}
