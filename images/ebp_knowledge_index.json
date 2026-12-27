@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_161858_935103",
-  "ts": "2026-12-27T16:18:58+00:00",
+  "id": "pkt_20261227_172342_aa5046",
+  "ts": "2026-12-27T17:23:42+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "70dc57ed",
+  "h": "90417364",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-27T16:18:57+00:00",
+    "updated_at": "2026-12-27T17:23:42+00:00",
     "series_count": 1,
     "article_count": 61,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem kell szólni, már itt hallgatózom percek óta – robbant be az ajtó, és Siobhan hangja egyszerre. – Jól rám ijesztettetek az éjjel, Joe! Épp azt lestem a kocsimból, hogy be tudok-e slisszanni hozzád az épületbe, amikor látom, hogy Wanda tol ki a gurulós hordágyon, és lazán behajít a csomagtartóba.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA pillanatok percekké, majd órákká nyúltak. Az ablakkal átellenes falon megjelent az ablakrács árnyéka. A várakozás tétlenségét meditációval próbálta enyhíteni. Újra és újra szólította gondolataiban Telt, ám választ most sem kapott.\n\n---\n\n[Olmudreg_hu.docx]\nDélutánra újabb nyomokat találtak, és Olmud megkönnyebbülve vette tudomásul, hogy ennek a társuknak több esze volt, mint neki. Letört ágacskák, földbe szúrt botok segítették őket a követésben.\n\n---\n\n[teakonyv.docx]\nRhonogul bölcsessége egy örök létezőÁramlatából nem sodorhat ki szenvedélyKiemelkedettet nem érint tisztátalanHa ezt szüntelenül sugározza magábólKikristályosodik az erény briliánsaÖvé lesz teremtés, oldás, kötés tudományaTermészetes akár a lélegzés."
       }
     },
     "series": {
