@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_115050_d20afc",
+ "ts": "2026-12-27T11:50:50.968968+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep15",
+ "ref": "pkt_20261227_073033_54d9b3",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261219_010044_167737",
+  "ref_code": "K-15",
+  "note": "K-15 kor (PUBLISH_GO pkt_20261227_073033_54d9b3, napi N-13 utan sorban Tamas dontese szerint): Patreon Free fejleckeppel, TikTok AI-cimke+komment, FB-csoport kep+parent-link+Kalauz gyujtemeny, Instagram reel, Threads mind eloben (linkek d.links). X felho 403 (Access denied) 2026-12-27, poszt nem keszult, duplikacio-ellenorzes sem volt lehetseges; X-potlas eszkozbongeszo ben Tamas szavara, utana vegleges pontos SOCIAL_SHARED VERDICT megy. KEREM a Bluesky-megosztast MOST, az X-potlasra nem varva, a d.links.video_file videoval (video-embed, link fallback).",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723948488660094230",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30188324844118454/",
+   "instagram": "https://www.instagram.com/reel/Dhc2PLnzIWH/",
+   "threads": "https://www.threads.com/@krystohans/post/Dhc29GOv5Ry",
+   "video_file": "images/art_20261219_010044_167737_video_9x16.mp4"
+  }
+ },
+ "h": "21e91782"
+}
