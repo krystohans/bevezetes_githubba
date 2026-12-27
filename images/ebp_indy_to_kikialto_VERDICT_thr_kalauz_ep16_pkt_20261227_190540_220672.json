@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_190540_220672",
+ "ts": "2026-12-27T19:05:40.124515+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep16",
+ "ref": "pkt_20261221_203345_eda402",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261219_200055_02d6fe",
+  "ref_code": "K-16",
+  "note": "VERDICT 2026-12-27 20:06 CET: K-16 kor tartalekszabaly alapjan (PUBLISH_GO kimaradt 17:15-re, Tamas 19:26 dontese) Patreon/TikTok/Facebook-csoport/Instagram/Threads el, linkek lent. X felho 403 20:05 CET egy probalkozassal, poszt nem keszult, duplikacio-ellenorzes sem volt lehetseges; X-potlas eszkozbongeszoben Tamas szavara, utana vegleges pontos SOCIAL_SHARED megy. KEREM a Bluesky-megosztast MOST, nem az X utan, a d.links.video_file videoval (video-embed, link fallback) es elo Patreon-linkkel; kerem Bluesky URI visszaigazolasat.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724060249937743126",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30191904433760495/",
+   "instagram": "https://www.instagram.com/reel/DhdoBwmvbM3/",
+   "threads": "https://www.threads.com/@krystohans/post/DhdotosvTEd",
+   "video_file": "images/art_20261219_200055_02d6fe_video_9x16.mp4"
+  }
+ },
+ "h": "1bfca664"
+}
