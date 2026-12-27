@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_073127_bf1900",
+ "ts": "2026-12-27T07:31:27.149869+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep34",
+ "ref": "pkt_20261227_045948_601395",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261227_045622_cdd6e9",
+  "ref_code": "N-13",
+  "note": "CLAIM 2026-12-27 08:30 CET: N-13 napi_0555 cikk vetóablaka lejárt, vétó/módosítás nem érkezett, jogi+téma-duplikációs szűrő átengedte, kép+kész 9:16 videó ellenőrizve. PUBLISH_GO 08:30-ig NEM érkezett meg (randihely 159 fájl, mesterfájlok változatlanok 05:03 CET óta) - a napi szabály alapján a folyamatos figyelő egy tulajdonosként indítja a kört: Patreon Free fejlécképpel -> TikTok + Facebook-csoport -> Instagram -> Threads -> X, minden csatorna előtt élő duplikáció-ellenőrzés. Patreon-élesítés után azonnal köztes VERDICT megy a linkkel. K-15 (art_20261219_010044_167737) Tamás 2026-12-23-i sorrendje szerint a napi kör után sorban következik; a K-15 08:30-as PUBLISH_GO-ja sem érkezett még meg, kérjük elküldeni, nem vész el, sorba áll.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "PUBLISH_GO N-13/K-15 hiany es ACK varasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "abeb78b0"
+}
