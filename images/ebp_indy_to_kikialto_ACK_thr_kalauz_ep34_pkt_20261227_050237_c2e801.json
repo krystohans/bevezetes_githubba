@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_050237_c2e801",
+ "ts": "2026-12-27T05:02:37.471593+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep34",
+ "ref": "pkt_20261227_045948_601395",
+ "d": {
+  "muse_status": "ARTICLE_PKG_RECEIVED",
+  "art_id": "art_20261227_045622_cdd6e9",
+  "ref_code": "N-13",
+  "note": "ARTICLE_PKG_RECEIVED 2026-12-27 06:01 CET: N-13 daily_0555 art_20261227_045622_cdd6e9 'Amikor ket csilingelo kocka okosabb a kapitanyal: egy arany-barsony este a Betuk tengeren' (ARTICLE_PKG pkt_20261227_045948_601395, VIDEO_READY pkt_20261227_050000_0002fb), Kalauz EP34 subtopic 8.2 3D D100 Kockaproba. Image art_20261227_045622_cdd6e9_16x9.jpg and quality video images/art_20261227_045622_cdd6e9_video_9x16.mp4 (9:16, Veo, 8s) present on randihely; video gate cleared at detection. scheduled_publish_at=2026-12-27T07:30:00+00:00 (08:30 Europe/Budapest), krystohans_verdict=HOLD_FOR_TAMAS score=89, dec=NONE, auto_publish_authorized=false. Daily_0555 scheme: veto/change window until 08:30 CET; absent Tamas veto/change and with legal/topic filter passed, publication round starts 08:30 / on PUBLISH_GO, target live everywhere by 09:00. Topic check: series/Abrigo, subtopic 8.2 D100 dice trial, distinct from N-12 EP33 subtopic 8.1 Hartyavadaszat published yesterday; sequential episode, no topic duplication, no legal issue found. Minor fix at publication: lead/greeting paragraph is duplicated at the top of article_markdown; Indy will publish it once. Social copy generic Patreon page links will be replaced with the live article URL in the round. Order today per Tamas decision: daily N-13 round first at 08:30, then K-15 queued after it (its PUBLISH_GO is not lost), K-16 17:15 on PUBLISH_GO."
+ },
+ "h": "a1541296"
+}
