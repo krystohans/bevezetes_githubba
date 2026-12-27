@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_190705_8a591d",
-  "ts": "2026-12-27T19:07:05+00:00",
+  "id": "pkt_20261227_221843_65050c",
+  "ts": "2026-12-27T22:18:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "80b1436a",
+  "h": "28f5f2ad",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-27T19:07:05+00:00",
+    "updated_at": "2026-12-27T22:18:43+00:00",
     "series_count": 1,
     "article_count": 61,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nte, lelke már a ködön túl várta Ranagol ítéletét. Geri még nem állt fel. Ő evilági bírájának döntésére várt. Csak lassan tudatosult benne, mit is vitt végbe az előbb.\n\n---\n\n[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[teakonyv.docx]\nA harcos stratégiája, mint a vízfolyás:Célja felé halad megállíthatatlanulSzilárdat elkoptatja, nehezet alámosGátfalon erőt gyűjt, és ha átszakította,Őserővel törli el az akadályokatEgyetlen jó eszköz tűzcsapás ellenébenRam és víz áramlása egy törvény."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Igen, annak idején apáddal is ez volt az állandó témájuk. – Krisztó nagy szemeit látva még hozzátette: – Igen, apád bele volt szerelmesedve azokba a búvárhajókba. Gondolom, anyád nem sokat mesélt erről. Joggal haragudott rá. – Barátságosan meglapogatta a kölyök hátát. – Na, majd a hajón lesz időnk beszélgetni erről is! Szóval, megtaláltátok Lorenát, hívtad a törvényszolgálatot, aztán közben Hans is feladta, te meg otthagytad őket és a gazfickók után eredtél… Mégis, miért nem vártad meg a zsarukat?\n\n---\n\n[teakonyv.docx]\nRhonogul szellemében légy ura nayannakParancsod következménye így Ramból fakadTudni fogod, miként támadhatnak ellenedAkár a küzdelmeket is elkerülhetedNem kell feltárnod erődet és hatalmadatMegfelelő mértékben adod a kínokatUralkodsz a bátorságod felett.\n\n---\n\n[feltoltesek1.docx]\nPéter már most biztos volt benne, hogy a bájgúnár ügynök nem ölte meg a kémet, sőt, a valóság még sokkal rosszabb is lehet, mint amit el tudnak képzelni."
       }
     },
     "series": {
@@ -340,7 +340,7 @@
             "chapter_id": "fedelzet_flotta_hajonaplo",
             "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
             "url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261221_123100_fcfb81",
@@ -832,7 +832,7 @@
       "K-16": {
         "art_id": "art_20261219_200055_02d6fe",
         "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
@@ -3813,7 +3813,7 @@
         "priority": 3,
         "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
         "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBookPirates világában a kihajózás nem időhöz kötött rohanás, ha",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep16",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
