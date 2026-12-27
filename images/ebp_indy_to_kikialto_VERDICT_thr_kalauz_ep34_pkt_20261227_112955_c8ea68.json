@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_112955_c8ea68",
+ "ts": "2026-12-27T11:29:55.065827+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep34",
+ "ref": "pkt_20261227_045948_601395",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261227_045622_cdd6e9",
+  "ref_code": "N-13",
+  "note": "N-13 napi kor: Patreon Free, TikTok AI-cimke+komment, FB-csoport kep+parent-link+Kalauz gyujtemeny, Instagram, Threads mind eloben (linkek d.links). X felho 403 (Access denied) 2026-12-27, poszt nem keszult, duplikacio-ellenorzes sem volt lehetseges; X-potlas eszkozbongeszo ben Tamas szavara, utana vegleges pontos SOCIAL_SHARED VERDICT megy. KEREM a Bluesky-megosztast MOST, az X-potlasra nem varva, a d.links.video_file videoval (video-embed, link fallback). N-13 PUBLISH_GO nem erkezett, kor napi szabaly+CLAIM ACK pkt_20261227_073127_bf1900 alapjan indult, veto nem volt.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723895544183098646",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30186922610925344/",
+   "instagram": "https://www.instagram.com/p/DhcfKKQDNBJ/",
+   "threads": "https://www.threads.com/@krystohans/post/Dhc0RhSJI-A",
+   "video_file": "images/art_20261227_045622_cdd6e9_video_9x16.mp4"
+  }
+ },
+ "h": "f1d198a0"
+}
