@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_172342_aa5046",
-  "ts": "2026-12-27T17:23:42+00:00",
+  "id": "pkt_20261227_183106_840693",
+  "ts": "2026-12-27T18:31:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "90417364",
+  "h": "dad198bf",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-27T17:23:42+00:00",
+    "updated_at": "2026-12-27T18:31:06+00:00",
     "series_count": 1,
     "article_count": 61,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA pillanatok percekké, majd órákká nyúltak. Az ablakkal átellenes falon megjelent az ablakrács árnyéka. A várakozás tétlenségét meditációval próbálta enyhíteni. Újra és újra szólította gondolataiban Telt, ám választ most sem kapott.\n\n---\n\n[Olmudreg_hu.docx]\nDélutánra újabb nyomokat találtak, és Olmud megkönnyebbülve vette tudomásul, hogy ennek a társuknak több esze volt, mint neki. Letört ágacskák, földbe szúrt botok segítették őket a követésben.\n\n---\n\n[teakonyv.docx]\nRhonogul bölcsessége egy örök létezőÁramlatából nem sodorhat ki szenvedélyKiemelkedettet nem érint tisztátalanHa ezt szüntelenül sugározza magábólKikristályosodik az erény briliánsaÖvé lesz teremtés, oldás, kötés tudományaTermészetes akár a lélegzés."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Nem létezett még írás az emberek között - legyintett az öreg. - Majd amikor te is megtapasztalod a világosságot, és a Minden-tudatot… Mindegy. Legyen elég annyi, hogy az ember már sokmillió éve benépesítette a kontinenseket, több tízezer éve olyan, mint ma; használja a kezét és az eszét, de az írást még alig ötezer éve."
       }
     },
     "series": {
