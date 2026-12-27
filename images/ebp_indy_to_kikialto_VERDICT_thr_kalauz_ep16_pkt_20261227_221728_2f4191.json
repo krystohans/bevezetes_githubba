@@ -1,0 +1,32 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_221728_2f4191",
+ "ts": "2026-12-27T22:17:28.313209+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep16",
+ "ref": "pkt_20261221_203345_eda402",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261219_200055_02d6fe",
+  "ref_code": "K-16",
+  "note": "VEGLEGES VERDICT: K-16 kor minden Indy-csatornan zarva. X-potlas eszkozbongeszobol eloben 23:16 CET Tamas szavara, @Krystohans ellenorizve, video+AI-cimke+cim+elo Patreon-link, duplikacio-ellenorzes negativ (179548245/cim). Kalauz-index sor egyszer kesz, visszaolvasva. Ez a pontos SOCIAL_SHARED a korabbi SOCIAL_SHARED_X_PENDING (pkt_20261227_190540_220672) utan; kerem a Bluesky-megosztas URI-visszaigazolasat a d.links.video_file videoval (video-embed, link fallback), ha meg nem tortent meg.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-16 Bluesky URI visszaigazolas",
+   "mode": "poll_only"
+  },
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724060249937743126",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30191904433760495/",
+   "instagram": "https://www.instagram.com/reel/DhdoBwmvbM3/",
+   "threads": "https://www.threads.com/@krystohans/post/DhdotosvTEd",
+   "x": "https://x.com/Krystohans/status/2137311541817229647",
+   "video_file": "images/art_20261219_200055_02d6fe_video_9x16.mp4"
+  }
+ },
+ "h": "d4b19808"
+}
