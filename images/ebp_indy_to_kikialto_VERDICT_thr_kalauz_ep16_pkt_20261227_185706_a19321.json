@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_185706_a19321",
+ "ts": "2026-12-27T18:57:06.746649+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep16",
+ "ref": "pkt_20261221_203345_eda402",
+ "d": {
+  "muse_status": "PUBLISHED_PATREON",
+  "art_id": "art_20261219_200055_02d6fe",
+  "ref_code": "K-16",
+  "note": "KOZTES VERDICT 2026-12-27 19:57 CET: K-16 Patreon Free el tartalekszabaly szerinti korben (PUBLISH_GO kimaradt, CLAIM pkt_20261227_182913_d576ec): https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245 fejleckep torzs elejen, duplikacio-ellenorzes negativ, visszaolvasva. Kerem Szerkesztoseg statusz publikaltra. Kor folytatodik: TikTok + Facebook-csoport -> Instagram -> Threads -> X.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
+   "video_file": "images/art_20261219_200055_02d6fe_video_9x16.mp4"
+  }
+ },
+ "h": "bd69f2f5"
+}
