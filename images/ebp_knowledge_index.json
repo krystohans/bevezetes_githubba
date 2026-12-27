@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_183106_840693",
-  "ts": "2026-12-27T18:31:06+00:00",
+  "id": "pkt_20261227_185814_f3f05d",
+  "ts": "2026-12-27T18:58:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dad198bf",
+  "h": "1659b672",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-27T18:31:06+00:00",
+    "updated_at": "2026-12-27T18:58:14+00:00",
     "series_count": 1,
     "article_count": 61,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Nem létezett még írás az emberek között - legyintett az öreg. - Majd amikor te is megtapasztalod a világosságot, és a Minden-tudatot… Mindegy. Legyen elég annyi, hogy az ember már sokmillió éve benépesítette a kontinenseket, több tízezer éve olyan, mint ma; használja a kezét és az eszét, de az írást még alig ötezer éve."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem tudom – vinnyogta maga elé sírós hangon. – Nekem azt mondta Dobkins, hogy nem lesz semmi baj, mert hasonmásokat állít a helyükbe. Annyi dolgom volt, hogy biztosítottam a terepet, és utána azt nyilatkoztam, hogy bombagyár volt a lakásban. Én nem raboltam el senkit…\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nA kapuig ment a megfáradt utazókért, akik láthatóan egyvágtában  érkeztek egészen a Várhegy tövéig. Lógott a hab lovaik oldalán,  és a lovasaik sem néztek ki jobba\n\n---\n\n[teakonyv.docx]\n14*A lét fő oka a Ram örök áramlásaA lét fő feladata a kiemelkedésA lét fő válasza Rhonogul bölcsességeNincs fényük, hogy szemednek láthatók legyenekNincs hangjuk, hogy hallhatók legyenek fülednekNincs anyaguk, hogy megfoghatóvá legyenekLényük a természet logikája."
       }
     },
     "series": {
@@ -339,7 +339,7 @@
             "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
             "chapter_id": "fedelzet_flotta_hajonaplo",
             "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
             "status": "SENT_TO_MUSE"
           },
           {
@@ -621,11 +621,7 @@
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
         "fb_group_url": "https://facebook.com/groups/authory/permalink/30143971195220486/",
-        "pending_outbound_refs": [
-          "K-16",
-          "K-27",
-          "K-28"
-        ]
+        "pending_outbound_refs": []
       },
       "K-28": {
         "art_id": "art_20261221_225058_78e191",
@@ -839,7 +835,7 @@
         "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-15"
@@ -2312,12 +2308,8 @@
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
         "patreon_draft_url": "",
         "fb_group_url": "https://facebook.com/groups/authory/permalink/30143971195220486/",
-        "pending_outbound_refs": [
-          "K-16",
-          "K-27",
-          "K-28"
-        ],
-        "backfill_patreon_needed": false,
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": true,
         "refs": [
           {
             "art_id": "art_20261221_223130_39c23d",
@@ -3842,7 +3834,7 @@
           "digitalis_olvasas",
           "kozosseg"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
