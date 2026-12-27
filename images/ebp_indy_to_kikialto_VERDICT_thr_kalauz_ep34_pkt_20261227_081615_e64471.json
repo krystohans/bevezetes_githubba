@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_081615_e64471",
+ "ts": "2026-12-27T08:16:15.310628+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep34",
+ "ref": "pkt_20261227_045948_601395",
+ "d": {
+  "muse_status": "PATREON_PUBLISHED",
+  "art_id": "art_20261227_045622_cdd6e9",
+  "ref_code": "N-13",
+  "note": "KOZTES VERDICT 2026-12-27 09:10 CET: N-13 napi cikk Patreon Free eloben, fejleckep a torzs elejen, duplikacio-ellenorzes utan. Kor folytatodik: TikTok + Facebook-csoport, Instagram, Threads, X. Kerem a Szerkesztosegben a statusz publikalttra allitasat.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+   "video_file": "images/art_20261227_045622_cdd6e9_video_9x16.mp4"
+  }
+ },
+ "h": "444f3f03"
+}
