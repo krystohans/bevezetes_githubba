@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_073215_0d2a27",
-  "ts": "2026-12-27T07:32:15+00:00",
+  "id": "pkt_20261227_081711_787287",
+  "ts": "2026-12-27T08:17:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e0175ee8",
+  "h": "6dfd5378",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-27T07:32:15+00:00",
+    "updated_at": "2026-12-27T08:17:10+00:00",
     "series_count": 1,
     "article_count": 61,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nJoe fancsali képpel fogadta osztálytársai erőltetetten előadott jó kívánságait, az osztályfőnök váll-lapogatását, amik után ugyanolyan szégyenlős csoszogással távoztak, mint ahogy jöttek.\n\n---\n\n[Alomba ebredve(munka).docx]\nAnne magába merülten ballagott tovább. Próbálta felidézni, milyen szigorúan titkos információkat adhatott a tudtára így a sejknek, de nem igazán tudott visszaemlékezni.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKözben Karas is bekapcsolódott a kutatásba, és előrángatta a kupacba dobált holmik alól azt, aminek a szagát jól ismerte: egy dúsan faragott sétabotot. A sötétbarnára pácolt fán bonyolult levélfonat-minta kígyózott körbe a teljes hosszában. Nem tűnt többnek esztétikus díszítésnél, de Krisztó tudta, hogy sokkal több ennél. Intésére Karas engedelmesen a kezébe adta, ő pedig hümmögve forgatta körbe a gyenge lámpafénynél megvizsgálva a már ezerszer látott sétabotot. A tetején fényesre kopott rézgomb, az alján szaruból kialakított koptató; amióta az eszét tudja, az öreg soha, sehová se ment enélkül. Gondosan maga mellé tette, majd nagy buzgalommal esett neki a többi csomagnak."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Hasonlóan. Legközelebb hajóval megyek. Egész visszaúton dobáltak minket a légörvények. Szerintem rajtam kívül még vagy húszan telehányták a zacskót.\n\n---\n\n[Olmudreg_hu.docx]\n– Legyen. A szél fordulóban. – Kis hatásszünet után folytatta: – Amint kiosztottuk a fegyvereket a hajón raboskodók közt, támadunk. Még a sötét beállta előtt. A piactéren rohanjuk le őket, és, ha kell, a kikötő felé vonulunk vissza. Ha azok az íjászok a mérlegház tetejére érnek addig, akkor biztos a győzelem. Ha nem, akkor lehet, megint kőzáporral szorítanak vissza minket. Ebben az esetben kénytelenek leszünk a hajókra visszavonulni, ami azt jelenti, hogy nem lesz módunkban megvárni, amíg azok az elfek és északiak is beszállnak! Legyetek hát résen! – Hátraintett két emberének. – Most pedig ők ketten kikísérnek a városból, és figyelni fogják, merre veszed az irányt."
       }
     },
     "series": {
@@ -519,7 +519,7 @@
             "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
             "chapter_id": "minijatekok_hartyavadaszat_kocka",
             "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
             "status": "ARTICLE_READY"
           }
         ],
@@ -533,7 +533,7 @@
         "status": "ARTICLE_READY",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -1654,7 +1654,7 @@
           "kalandjatek",
           "kockaproba"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
