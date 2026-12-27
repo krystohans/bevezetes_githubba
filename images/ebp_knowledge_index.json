@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261226_184942_ca574b",
-  "ts": "2026-12-26T18:49:42+00:00",
+  "id": "pkt_20261227_045956_3c95ee",
+  "ts": "2026-12-27T04:59:56+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b3c38ed5",
+  "h": "46a8e0f9",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-26T18:49:42+00:00",
+    "updated_at": "2026-12-27T04:59:56+00:00",
     "series_count": 1,
-    "article_count": 60,
+    "article_count": 61,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nőket. Kétségtelenül fejvadászok lehettek, akik az ő technikáját tanulták. Más körülmények között talán kíváncsi lett volna, hová fejlődött az iskola stílusa, ám most sokkal jobban foglalkoztatta teste épsége; bármennyire is megvetette, azért a   ez\n\n---\n\n[Alomba ebredve(munka).docx]\nAmint leszállt az este, a sejk ismét meglátogatta a lakosztályában. Émelyítően udvarias volt, mint mindig, miközben magáévá tette. Az undor és a szégyen teljesen elborította a lányt, borzongva tűrte a férfi érintését.\n\n---\n\n[Olmudreg_hu.docx]\nJelenlegi táborukat egy kis tisztáson verték fel, ahonnan nem messze egy patak csordogált. Baldi nem szívesen szánta rá magát az újabb pihenőre, de be kellett látnia, hogy embereinek szüksége van rá. A hely jónak tűnt, és ha néhány napon belül elegendő vadat sikerül hurokba csalniuk, sokkal nagyobb kedvvel kelhetnek útra ismét, mintha most hajtaná őket tovább."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos parancsa mint a mozdulatlan föld:Sziklába vésett napfény minden rendfokozatCsend és fegyelem tesz süketté ellenségetAki vét ez ellen, életével tartozikÁrulónak családja is halállal lakolA sereget Ram ereje tartja gyomtalanA Ram és föld parancsa egy törvény.\n\n---\n\n[feltoltesek1.docx]\nMégis, az egyszerű tagadás helyett napról napra ezt a könnycseppnyi súlyt kereste a kódok között, mert tudta, ha mégis van értelme, ha mégis van lélek a Terrán, neki egyet meg kell szabadítania onnan. Bármi áron.\n\n---\n\n[Alomba ebredve(munka).docx]\nA kislány mindezt kellően durcás arrccal mondta, mint aki mindenáron azt akarja, hogy el is higgyék neki amit mond. (Maya elmeséli az álmát, anyja kicsit furcsálja, de aztán arra gondol, hogy túl sok indián gyerek jár abba az óvodába. Minden esetre a dalocskától ihletet kap.)"
       }
     },
     "series": {
@@ -511,12 +511,32 @@
             "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
             "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
             "status": "SOCIAL_SHARED"
+          },
+          {
+            "art_id": "art_20261227_045622_cdd6e9",
+            "ref_code": "N-13",
+            "ep": 34,
+            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+            "chapter_id": "minijatekok_hartyavadaszat_kocka",
+            "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 34
+        "next_ep": 35
       }
     },
     "hypertext_graph": {
+      "N-13": {
+        "art_id": "art_20261227_045622_cdd6e9",
+        "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-12": {
         "art_id": "art_20261226_045614_6beec1",
         "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
@@ -1394,9 +1414,10 @@
           "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`"
         ],
         "covered_articles": [
+          "art_20261227_045622_cdd6e9",
           "art_20261226_045614_6beec1"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 9,
@@ -1606,6 +1627,88 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261227_045622_cdd6e9",
+        "ref_code": "N-13",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+        "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünket – no meg a napi zsákmányt.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep34",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 34,
+          "chapter_id": "minijatekok_hartyavadaszat_kocka",
+          "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+          "prev_art_id": "art_20261226_045614_6beec1",
+          "prev_ref_code": "N-12",
+          "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+          "next_hint": ""
+        },
+        "chapter_id": "minijatekok_hartyavadaszat_kocka",
+        "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "kalandjatek",
+          "kockaproba"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_212125_f46a34",
+            "ref_code": "K-24",
+            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
+            "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánl",
+            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 24,
+              "chapter_id": "kikoto_3d_es_hivatalok",
+              "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
+              "prev_art_id": "art_20261221_210109_0ad546",
+              "prev_ref_code": "K-23",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-27T04:56:22+00:00"
+      },
       {
         "id": "art_20261226_045614_6beec1",
         "ref_code": "N-12",
