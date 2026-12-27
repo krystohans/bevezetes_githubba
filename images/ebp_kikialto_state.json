@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_120052_ed44bb",
-  "ts": "2026-12-27T12:00:52+00:00",
+  "id": "pkt_20261227_120613_0a9cd8",
+  "ts": "2026-12-27T12:06:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "6f7037f5",
+  "h": "94b547c4",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261227_045622_cdd6e9",
         "t": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony e",
-        "st": "ARTICLE_READY",
+        "st": "SOCIAL_SHARED",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
