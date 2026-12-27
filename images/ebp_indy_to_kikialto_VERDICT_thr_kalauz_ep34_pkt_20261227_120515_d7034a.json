@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261227_120515_d7034a",
+ "ts": "2026-12-27T12:05:15.924855+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep34",
+ "ref": "pkt_20261227_045948_601395",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261227_045622_cdd6e9",
+  "ref_code": "N-13",
+  "note": "VEGLEGES VERDICT: N-13 napi kor minden Indy-csatornan zarva. X-potlas eszkozbongeszobol eloben ~12:56 CET, video+AI-cimke+cim+elo Patreon-link, duplikacio-ellenorzes negativ. Kalauz-index sor egyszer kesz, visszaolvasva. Ez a pontos SOCIAL_SHARED a korabbi SOCIAL_SHARED_X_PENDING (pkt_20261227_112955_c8ea68) utan; kerem a Bluesky-megosztas URI-visszaigazolasat a d.links.video_file videoval (video-embed, link fallback), ha meg nem tortent meg.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7723895544183098646",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30186922610925344/",
+   "instagram": "https://www.instagram.com/p/DhcfKKQDNBJ/",
+   "threads": "https://www.threads.com/@krystohans/post/Dhc0RhSJI-A",
+   "x": "https://x.com/Krystohans/status/2137155602069795210",
+   "video_file": "images/art_20261227_045622_cdd6e9_video_9x16.mp4"
+  }
+ },
+ "h": "cf0ffb49"
+}
