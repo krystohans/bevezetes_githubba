@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261227_073033_54d9b3",
+  "ts": "2026-12-27T07:30:33+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_kalauz_ep15",
+  "ref": "",
+  "h": "23bf464a",
+  "d": {
+    "art_id": "art_20261219_010044_167737",
+    "ref_code": "K-15",
+    "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+    "video_file": "images/art_20261219_010044_167737_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261219_010044_167737_video_9x16.mp4",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 94,
+    "scheduled_publish_at": "2026-12-27T07:30:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + Krystohans Döntéselemző/Tamás jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261219_010044_167737"
+}
