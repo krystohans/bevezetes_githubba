@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_185814_f3f05d",
-  "ts": "2026-12-27T18:58:14+00:00",
+  "id": "pkt_20261227_190705_8a591d",
+  "ts": "2026-12-27T19:07:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "1659b672",
+  "h": "80b1436a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-27T18:58:14+00:00",
+    "updated_at": "2026-12-27T19:07:05+00:00",
     "series_count": 1,
     "article_count": 61,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem tudom – vinnyogta maga elé sírós hangon. – Nekem azt mondta Dobkins, hogy nem lesz semmi baj, mert hasonmásokat állít a helyükbe. Annyi dolgom volt, hogy biztosítottam a terepet, és utána azt nyilatkoztam, hogy bombagyár volt a lakásban. Én nem raboltam el senkit…\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nA kapuig ment a megfáradt utazókért, akik láthatóan egyvágtában  érkeztek egészen a Várhegy tövéig. Lógott a hab lovaik oldalán,  és a lovasaik sem néztek ki jobba\n\n---\n\n[teakonyv.docx]\n14*A lét fő oka a Ram örök áramlásaA lét fő feladata a kiemelkedésA lét fő válasza Rhonogul bölcsességeNincs fényük, hogy szemednek láthatók legyenekNincs hangjuk, hogy hallhatók legyenek fülednekNincs anyaguk, hogy megfoghatóvá legyenekLényük a természet logikája."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nte, lelke már a ködön túl várta Ranagol ítéletét. Geri még nem állt fel. Ő evilági bírájának döntésére várt. Csak lassan tudatosult benne, mit is vitt végbe az előbb.\n\n---\n\n[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[teakonyv.docx]\nA harcos stratégiája, mint a vízfolyás:Célja felé halad megállíthatatlanulSzilárdat elkoptatja, nehezet alámosGátfalon erőt gyűjt, és ha átszakította,Őserővel törli el az akadályokatEgyetlen jó eszköz tűzcsapás ellenébenRam és víz áramlása egy törvény."
       }
     },
     "series": {
@@ -836,7 +836,7 @@
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30191904433760495/",
         "pending_outbound_refs": [
           "K-15"
         ]
@@ -3836,7 +3836,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30191904433760495/",
         "pending_outbound_refs": [
           "K-15"
         ],
