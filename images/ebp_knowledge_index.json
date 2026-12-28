@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_173139_702dac",
-  "ts": "2026-12-28T17:31:39+00:00",
+  "id": "pkt_20261228_173149_d1e78d",
+  "ts": "2026-12-28T17:31:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bcddc14e",
+  "h": "50a5e237",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T17:31:39+00:00",
+    "updated_at": "2026-12-28T17:31:48+00:00",
     "series_count": 1,
     "article_count": 38,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\nA jókedvnek egy pillanat alatt vége lett. Azt mindenki tudta, hogy egy mentősárkányhoz bizony tartozik egy jókora léghajó is a közelben.\n\n---\n\n[Kopott dicsfény lektorált.rtf]\ngy a fürkész még most is kiválóan működik, szemernyi kétsége sem támadt; a pici fémdarab mágnesként vonzotta a figyelmét – ezért is vette észre azonnal."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nTrritokkot egyedül az vigasztalta, hogy végre harcossá lett. Miután leadja a szőröskarúak főnökének ezt a döglött elfizinget, azonnal jelentést tesz Korr’hoakk királynak. Sikerei után nem szégyenítheti meg azzal, hogy ismét valami zrogdavaroknak való feladatot sóz rá!\n\n---\n\n[Alomba ebredve(munka).docx]\n- Könnyű dolgod lesz fiam. Hacsak a Nagy Öregek nem látnak benned valami kivetni valót, hamarabb lesz belőled sámán, mint belőlem, vagy apámból.\n\n---\n\n[teakonyv.docx]\nAz erényeid a követők lámpásaiDe illatos olaj sűrű, kormos füsttel égA javaid a követők lépcsőfokaiDe sárba süllyedő kerék nem forog továbbTanítónak nem szül a Ram ereje terhetHa könnyen lépkedsz a kivilágított útonElégedettséged utat mutat."
       }
     },
     "series": {
