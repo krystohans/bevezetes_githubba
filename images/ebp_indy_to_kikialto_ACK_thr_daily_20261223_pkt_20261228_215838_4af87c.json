@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_215838_4af87c",
+  "ts": "2026-12-28T21:58:38.855392+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261223",
+  "ref": "pkt_20261228_215610_a56196",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261223_045621_18787d",
+    "ref_code": "N-09",
+    "note": "N-09 elore jovahagyas nyugtazva (COMMENT pkt_20261228_215610_a56196, user_approved_scheduled, publish_now=false; ugyanaz a jovahagyas harom peldanyban erkezett COMMENT pkt_20261228_215652_30aed5 es pkt_20261228_215727_ad773a, ARTICLE_PKG pkt_20261228_215553_d4a4dc / pkt_20261228_215638_5177d9 / pkt_20261228_215656_56a854 - egy cikk, egy kor, deduplikalva): Tamas a Szerkesztoseg UI-jaban 2027-01-05 16:45 Europe/Budapest idopontra hagyta jova. Ido elott nem publikálódik; kor PUBLISH_GO-ra indul, kimaradasa eseten a kijelolt ido +15 perctol (17:00) tartalekszaballyal a folyamatos figyeloben. Kep (429714 bajt) es video (6506785 bajt, video_status uploaded) a randihelyen ellenorizve, csomag helyi masolatban is megvan. N-15 2026-12-29 08:30, N-14 2027-01-03 16:00, N-10 2027-01-04 16:45 valtozatlan. H-15 es H-16 engedelye nem hangzott el, dontesre varnak. Atiras-keres ez az ACK nem."
+  },
+  "h": "3f9fa32b"
+}
