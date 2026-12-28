@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_220223_52aa62",
-  "ts": "2026-12-28T22:02:23+00:00",
+  "id": "pkt_20261228_221043_b6db8b",
+  "ts": "2026-12-28T22:10:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a4f118a8",
+  "h": "147774a5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T22:02:23+00:00",
+    "updated_at": "2026-12-28T22:10:43+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó a Kék Sirály orrában állt, a korlátba kapaszkodva, és úgy leste a láthatárt, mintha azzal húzni tudná a hajót. Számításai szerint még éjfél előtt elérhetik a célt. Igaz két-három nappal hamarabb is érkezhettek volna, de Alex bácsi semmiképp sem akart eltérni az előre meghatározott útvonaltól mindaddig, amíg nem volt muszáj. Ő a kalózokkal magyarázta a döntését, de Krisztó sejtette, hogy inkább az utolsó pillanatig remélte, nem kell feladnia az eredeti útitervét, és végül történik valami, ami miatt mégis inkább a Yogga-szigeteknek vehetik az irányt a halászati engedélyükkel, és nem csak egy hetes késéssel kezdhetnek helyet keresni az öblökben. Az itt lehalászott hártyákon csodálatos szerelmes történetek álltak össze, amikért versengtek a könyvszentélyek. Sajnos azonban a frissen felfedezett lelőhelyek aprócskák voltak, hamar kiürültek, és utána újabb évet kellett várni, hogy a köv\n\n---\n\n[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nAz öreg vámtisztviselő a következő pincében másik irányban ment tovább. Ők szinte futva cipekedtek tovább. Belegondolni is borzasztó volt, mi lenne, ha felkészületlenül érné őket a sasok érkezése.\n\n---\n\n[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét."
       }
     },
     "series": {
@@ -623,7 +623,7 @@
       "N-08": {
         "art_id": "art_20261222_045548_f888d1",
         "title": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi csendben",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -2355,7 +2355,7 @@
         "priority": 1,
         "title": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi csendben",
         "lead": "Képzeljük el, hogy a gyógyszertári sorban állás vagy egy reggeli kávéra várakozás nem elvesztegetett percek, hanem villámgyors átszállás egy másik világba — csilingelő értesítések nélkül. Az NBC News legfrissebb körképe ",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261222",
         "series": null,
         "chapter_id": "",
