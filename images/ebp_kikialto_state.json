@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261227_221839_220982",
-  "ts": "2026-12-27T22:18:39+00:00",
+  "id": "pkt_20261228_050013_18b685",
+  "ts": "2026-12-28T05:00:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "94b547c4",
+  "h": "33bf3520",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261228_045635_78367d",
+        "t": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az ",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2026-12-28T07:30:00+00:00"
+      },
       {
         "id": "art_20261227_045622_cdd6e9",
         "t": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony e",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
-        "sc": ""
-      },
-      {
-        "id": "art_20261221_231108_e73827",
-        "t": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a ",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
         "sc": ""
       }
     ]
