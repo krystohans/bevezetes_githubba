@@ -1,0 +1,25 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_063802_58428e",
+ "ts": "2026-12-28T06:38:02.332109+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep27",
+ "ref": "pkt_20261228_063254_1c4f6e",
+ "d": {
+  "received_op": "VIDEO_READY",
+  "ref_id": "pkt_20261228_063254_1c4f6e",
+  "art_id": "art_20261221_223130_39c23d",
+  "ref_code": "K-27",
+  "muse_status": "PENDING",
+  "note": "VIDEO_READY received and verified: images/art_20261221_223130_39c23d_video_9x16.mp4, 4250544 bytes, 9:16, 8s. Video gate cleared. K-27 daily substitute round starts 08:30 Europe/Budapest in the continuous watcher (Tamas decision 07:21), usual order with live duplicate checks, parenting, intermediate VERDICT after Patreon. N-14 remains topic HOLD, not published.",
+  "follow_up": {
+   "check_in_minutes": 10,
+   "reason": "K-27 08:30 kor elokeszites",
+   "mode": "poll_only"
+  }
+ },
+ "h": "e80e7ef6"
+}
