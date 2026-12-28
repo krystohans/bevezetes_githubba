@@ -1,0 +1,20 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_062431_16dcda",
+ "ts": "2026-12-28T06:24:31.035957+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261228",
+ "ref": "pkt_20261228_050007_d2a07b",
+ "d": {
+  "received_op": "ARTICLE_PKG",
+  "ref_id": "pkt_20261228_050007_d2a07b",
+  "art_id": "art_20261228_045635_78367d",
+  "ref_code": "N-14",
+  "muse_status": "PENDING",
+  "note": "Tamas decision 2026-12-28 07:21 Europe/Budapest: Kalauz article takes the daily slot. N-14 stays in topic HOLD, will NOT be published today, and a PUBLISH_GO for N-14 does not lift the hold. Substitute: K-27 art_20261221_223130_39c23d, round starts 08:30 Europe/Budapest in the continuous watcher. K-17 today 18:15 unchanged."
+ },
+ "h": "41e1cbc2"
+}
