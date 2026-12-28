@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_174754_c52d6d",
+ "ts": "2026-12-28T17:47:54.746829+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep17",
+ "ref": "pkt_20261228_174132_39ceb8",
+ "d": {
+  "muse_status": "VIDEO_READY_RECEIVED",
+  "art_id": "art_20261221_123100_fcfb81",
+  "ref_code": "K-17",
+  "note": "VIDEO_READY received and verified 2026-12-28 18:46 CET: images/art_20261221_123100_fcfb81_video_9x16.mp4, 8941216 bytes, 720x1280, 8s. Video gate open. Continuous watcher starts publication round now (fallback start 18:30, scheduled 18:15, PUBLISH_GO missing): Patreon Free header image -> TikTok + FB group -> Instagram -> Threads -> X, live duplicate check before each channel, parenting, intermediate VERDICT after Patreon, final SOCIAL_SHARED with d.links.video_file."
+ },
+ "h": "123e8264"
+}
