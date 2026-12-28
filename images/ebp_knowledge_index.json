@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_211227_78c9d5",
-  "ts": "2026-12-28T21:12:27+00:00",
+  "id": "pkt_20261228_211843_e73fd5",
+  "ts": "2026-12-28T21:18:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dbcd1ad3",
+  "h": "f124346d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:12:27+00:00",
+    "updated_at": "2026-12-28T21:18:43+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\ntartja az ősi mondás, s most Geri magán tapasztalhatta meg e bölcsességet. Izgalmának jutalmát, egy csúnya vágást a térde felett már az első, puhatolózó összecsapásban beszerezte. A halálba menők elszántságával küzdött tovább    ezért állt még mindig.\n\n---\n\n[feltoltesek1.docx]\nMegvárta, amíg az óramű pontossággal érkező szervizes kocsi is elvégzi a meghibásodott gép cseréjét, majd a Caffé tulajdonosától kurta búcsút véve gyalog indult a Klinika felé. Nem szívesen szállt volna sinbuszra, a liget maréknyi természetessége, a séta az ősöreg fák alatt jobban esett neki bárminél. Mire visszaért a munkahelyére, már fejben el is készült a jelentéssel.\n\n---\n\n[egi_haboru.docx]\n– Ha tudnám irányítani, talán jó lenne. Így viszont csak távol tartani igyekszem. Az meg nem mindig sikerül. Most meg talán bealtatózott a dilidoki, úgyhogy csak sodródtam…"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nSzóval, amibe csöppent, az Ausztrália igazi, élő történelme, és most igazából rajta áll, miként folytatódik. Nem mellékesen ezen múlik az is, neki lesz-e egyáltalán jövője itt. Tehát el kell döntenie, hogy nekilát sámántanonckodni, vagy mielőbb a lehető legmesszebb költözik Ausztráliától. Például Írországba, a nénikéjéhez.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nAz első férjem mellett, még ifjú koromban, Abradoban. Ott az asszonyokkal sem kivételeznek, de nem is olyan védtelenek, mint mi.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett puszta létével fejlesztNayannak kínforrás, követőknek üdvforrásA Ram hatását szórja mindenkire hívenÉrzései helyén Rhonogul bölcsességeSzava parancs, keze sújtása tisztítótűzSzolgálja őt ég és föld, és szolgál ő, ha kellEllenségeinek kegyetlenül."
       }
     },
     "series": {
@@ -541,7 +541,7 @@
       "N-14": {
         "art_id": "art_20261228_045635_78367d",
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1721,7 +1721,7 @@
         "priority": 1,
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
         "lead": "Új cégér került az ismert digitális könyvespolcra, a hangoskönyvek közt pedig egyre több a mesterséges hangú felolvasó. Húzzatok székét közelebb a tűzhöz, Olvtársak: kiderítjük, mikor áldás a gépész hangja, és hol marad ",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261228",
         "series": null,
         "chapter_id": "",
