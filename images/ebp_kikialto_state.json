@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_192747_bf7d09",
-  "ts": "2026-12-28T19:27:47+00:00",
+  "id": "pkt_20261228_195752_75be87",
+  "ts": "2026-12-28T19:57:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "5270fc5f",
+  "h": "4f34a269",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20261228_191524_dce86c",
         "t": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a kö",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -33,7 +33,7 @@
           "muse"
         ],
         "pu": "",
-        "sc": "2026-12-29T07:30:00+00:00"
+        "sc": "2026-12-29T07:30:00Z"
       },
       {
         "id": "art_20261228_045635_78367d",
