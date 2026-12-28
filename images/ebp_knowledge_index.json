@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_212717_9d4e3f",
-  "ts": "2026-12-28T21:27:17+00:00",
+  "id": "pkt_20261228_212734_8f96d7",
+  "ts": "2026-12-28T21:27:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "16aa191c",
+  "h": "c457ff3e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:27:17+00:00",
+    "updated_at": "2026-12-28T21:27:34+00:00",
     "series_count": 1,
     "article_count": 64,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Alomba ebredve(munka).docx]\nOldalt feküdtek, a fiú a lány hátához simult, lábait annak combja köré fonva. Hosszú hajuk árnyékkén terült szét a párnán.\n\n---\n\n[Olmudreg_hu.docx]\n– Bölcsességed nehezen érthető a mi számunkra – nyögte ki végül zavartan. – Mi még csak az imént tudtuk meg, hogy az Erdei Népek tényleg léteznek, hogy mi az íj és a kard, meg a lövés, és azt, hogy te sem mese vagy csupán."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Mégis, mi okom lenne egy szárazföldi patkányt bújtatnom a hajómon? – kérdezte azért még rutinosan, nehogy úgy tűnjön, túl könnyen adja be a derekát. Közben visszahúzta maga elé a tányért, mert a másiknak láthatóan nem volt már étvágya. – Még csak segédmatrózhelyettesnek sem vehetlek fel így.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Alex Olson vagyok. Alig egy mérföldnyire az út mellett lerobbantam. New Yorkból jövök, és útközben elmaradt a generátorról az ékszíj. Eddig bírta az aksi.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nzottul ügyesek voltak, vagy valami mágiát használhattak, mert nem csak hogy szétszóródásra nem bírta őket, de még a köztük lévő távolság is egyre ijesztőbbre zsugorodott."
       }
     },
     "series": {
