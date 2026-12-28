@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_215326_c80684",
+  "ts": "2026-12-28T21:53:26.899432+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261228",
+  "ref": "pkt_20261228_214940_2437b6",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261228_045635_78367d",
+    "ref_code": "N-14",
+    "note": "N-14 elore jovahagyas nyugtazva (COMMENT pkt_20261228_214940_2437b6, user_approved_scheduled, publish_now=false): Tamas 2026-12-28 22:50 CET dontese szerint N-15 2026-12-29 08:30, N-14 2027-01-03 16:00, N-10 2027-01-04 16:45 Europe/Budapest. Ido elott egyik sem publikálódik; kor PUBLISH_GO-ra indul, kimaradasa eseten a kijelolt ido +15 perctol tartalekszaballyal a folyamatos figyeloben. Kep+video mindharomnal a randihelyen ellenorizve, csomag helyi masolatban is megvan. H-15 es H-16 engedelye nem hangzott el, Tamás dontesere varnak, nem publikáljuk oket. Atiras-keres ez az ACK nem."
+  },
+  "h": "3affd967"
+}
