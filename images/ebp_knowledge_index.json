@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_221513_57741e",
-  "ts": "2026-12-28T22:15:13+00:00",
+  "id": "pkt_20261228_221523_8341b1",
+  "ts": "2026-12-28T22:15:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "46385fd7",
+  "h": "4ef0f4bd",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T22:15:13+00:00",
+    "updated_at": "2026-12-28T22:15:23+00:00",
     "series_count": 1,
     "article_count": 66,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAz összeg nevetséges volt, épp csak arra elég, hogy bérleti jogot vásároljon anyja után a saját nevére oda, ahol immár tizedik éve lakott, meg befizesse azt az átkozott személyi testőrképző tanfolyamot. Nem kérdezősködött, mennyiért kelt el a ház, mert jól ismerte a testvéreit. Inkább jól megvert két részeg alakot aznap este a diszkóban, meg egy harmadikat a rákövetkező héten, és azóta sem hívja se a bátyját, se a nővérét. Karácsonykor se. És ez kölcsönös.\n\n---\n\n[teakonyv.docx]\nA harcos ereje a Ramból táplálkozikHárom támasz teszi őt legyőzhetetlenné:A szeretet, mellyel ellenségére tekintA Rhonogultól kapott megelégedettségSaját fontosságát láttató szerénységeTámadása ezektől ellenállhatatlanZuhanó meteorként érkezik."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kezelések persze sokat segítettek, Péter hamarosan a munkájához is visszatérhetett, de az amúgy is zárkózott orvosból végképp kiégett valami. Élte a pedantériás életét, aminek egyetlen értelme a laborban végzett munkája lett. Se család, se barátok, csak az egymás utáni kisérletek, és a rájuk kidolgozott ellenőrző kísérletek, fejlesztések és bétázások. Valahol a tudata peremén érzékelte, hogy miért teszi tönkre az életét, de megnevezni soha nem volt mersze.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nTehát az előbb egy kémet, egy nyavalyás oculist fogott, aminek az eltüntetésével szintén  kiáltó nyomot hagyott maga után.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Sokmindent feladtam, amikor vállaltam Mayát. Te tudod a legjobban, milyen közel volt már, hogy a Money–too valami komolyabba kezdhessen. Viszont én nem egy életre adtam fel! Az álmaim megmaradtak, és szeretném ha be is teljesednének! Így viszont... nappal a házi munka, meg a meló, este a gyerek, te meg soha nem vagy itthon. Gyűlések, ülések, megbeszélések, üzleti vacsora, kötelező meghívások..."
       }
     },
     "series": {
