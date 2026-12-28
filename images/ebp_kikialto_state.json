@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_214929_5f41bf",
-  "ts": "2026-12-28T21:49:29+00:00",
+  "id": "pkt_20261228_215426_edc094",
+  "ts": "2026-12-28T21:54:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "499884db",
+  "h": "fa90d73f",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -73,7 +73,7 @@
         "id": "art_20261228_045635_78367d",
         "t": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az ",
         "st": "SENT_TO_MUSE",
-        "dec": "NONE",
+        "dec": "APPROVED",
         "ms": "PENDING",
         "tt": null,
         "tg": [
