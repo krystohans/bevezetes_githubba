@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_212920_e90cfd",
-  "ts": "2026-12-28T21:29:20+00:00",
+  "id": "pkt_20261228_214702_af7472",
+  "ts": "2026-12-28T21:47:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "18b9dc2f",
+  "h": "d3881c11",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:29:20+00:00",
+    "updated_at": "2026-12-28T21:47:02+00:00",
     "series_count": 1,
-    "article_count": 64,
+    "article_count": 65,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAmikor a paraszthoz ért, az még mindig ugyanabba a félbehagyott mozdulat ba  me dt, mint amikor meglátta őt alig egy perccel, és kétszáz méternyivel előbb. Lendületes csavarás a fejen, száraz roppanás a nyakon.\n\n---\n\n[egi_haboru.docx]\nJoe látta Wandát, akár egy lassított felvételen, amint a lövés nyomán élesen megrándul. Még fel sem fogta mit csinál, amikor Siobhan felé mozdult. Érezte, ahogy egy lövedék forró sistergéssel elszáll a füle mellett, és látta, hogy miközben Wanda eldől, a szikár figura újabb lövésre készül, ám a társai már vetődnek felé.\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán negyedóra telt el rettegő bizonytalanságban, mire a környék újra csendes és sötét lett. Tovább folytatták hát útjukat, minden lépésre ügyelve."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul szemében minden egyneművé leszA Ram szerint élni gyermeki visszatérésA kiemelkedett a nayanok közt égő lámpaEgyszerre visz éjpilléknek fényt és szenvedéstVezető követőknek, ura nayanoknakRhonogul bölcsességét osztja mindenkinekEzért nem kivételez senkivel.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó majdnem elfelejtette lecserélni az oxigénpalackot, annyira elkábította mindaz, amit a hajó ablakából látott. Amint sikerült beindítania a motort, felkapcsoltak a reflektorok, és ennek aztán volt ereje! Automatikus útvonalkövető ugrott fel, elég volt kijelölnie az előző célpontot, és a búvárhajó magától nekiindult. Egy vízalatti vulkáni kráterből úszott ki, az gyűjtötte magába az elképesztő mennyiségű hártyát és cafatot, ami ötven évig elrejtette szem elől az alatta parkoló gépet. Elképesztő sebességgel tette meg az alig hétmérföldes távot. Mire Krisztó lecserélte az oxigénpalackját az ott találhatóra, rendezte a gondolatait, már a cél előtti lassításba kezdtek. Közben sokat emelkedtek is, de a nyomást rejtett automatikák egyenlítették ki. Krisztó csak azt érezte, hogy végre enged a fülében a nyomás, és véres víz folyik ki belőle. Hamarosan zátonyok közé kerültek, ahol a búvárhajó"
       }
     },
     "series": {
@@ -528,6 +528,16 @@
       }
     },
     "hypertext_graph": {
+      "H-16": {
+        "art_id": "art_20261228_214405_0473db",
+        "title": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sötét találgatás a tartalomról",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-15": {
         "art_id": "art_20261228_212406_6ee9d8",
         "title": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél elaludtunk?",
@@ -1652,6 +1662,70 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261228_214405_0473db",
+        "ref_code": "H-16",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sötét találgatás a tartalomról",
+        "lead": "Az amerikai Kongresszusi Könyvtár tesztjein a mesterséges intelligencia szinte hibátlanul olvasta le a könyvek címét és szerzőjét, mégis csúfosan elbukott, amikor meg kellett volna mondania, miről szólnak. Miközben odaki",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_some_of_ai_s_newest_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "metaadat",
+          "kozossegi_ellenorzes",
+          "magyar_konyvszakma",
+          "AI"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "A kulturális emlékezet és a törékeny digitális katalógusok sebezhetőségének említésekor szőhetjük be természetes utalásként a „Digitális Alexandria” dilemmáját vizsgáló korábbi cikkünkre.",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_163803_cbb0b5",
+            "ref_code": "K-07",
+            "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
+            "lead": "Az AI-hallucinációk és az emberi jóváhagyás kontrasztjánál kapcsolhatjuk hozzá, hogy egy olvasói közösségben miért ér aranyat az őszinte, valós kontextust adó fülszöveg és az élő emberi ajánlás.",
+            "url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_153625_640160",
+            "ref_code": "H-05",
+            "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+            "lead": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadó",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+            "series": null
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T21:44:05+00:00"
+      },
       {
         "id": "art_20261228_212406_6ee9d8",
         "ref_code": "H-15",
