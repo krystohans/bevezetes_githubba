@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_050811_77e965",
+  "ts": "2026-12-28T05:08:11+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261228",
+  "ref": "pkt_20261228_050007_d2a07b",
+  "d": {
+    "received_op": "ARTICLE_PKG",
+    "ref_id": "pkt_20261228_050007_d2a07b",
+    "art_id": "art_20261228_045635_78367d",
+    "ref_code": "N-14",
+    "muse_status": "PENDING",
+    "note": "N-14 daily_0555 received with image and video. Topic filter HOLD: Kindle Unlimited->Kindle+ rebrand happened 2026-10-22, source is a 2026-12-27 US explainer (USD price, trial), no Hungarian angle, Kindle topic repeated (H-04/H-11 published, H-09/N-07 vetoed). Rule: MAGYAR HIR DE NEM REKLAM. No auto-publication at 08:30 without Tamas explicit approval; decision requested from Tamas (approve N-14 / Kalauz substitute / skip). PUBLISH_GO alone does not lift this hold."
+  }
+}
