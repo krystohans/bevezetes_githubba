@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_172935_157a7c",
-  "ts": "2026-12-28T17:29:35+00:00",
+  "id": "pkt_20261228_173139_702dac",
+  "ts": "2026-12-28T17:31:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ab13c8be",
+  "h": "bcddc14e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T17:29:35+00:00",
+    "updated_at": "2026-12-28T17:31:39+00:00",
     "series_count": 1,
-    "article_count": 37,
+    "article_count": 38,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nKiemelkedett tanító házából tanítSzékére ül, míg követők hegyet másznak megAblakhoz tipeg el, hogy csodákat mutassonGyermekdalt dúdol Rhonogul bölcsességérőlFél markában tartja a Ram esszenciájátÖrökléttel ízesíti meg a teájátTornácán elfér az egész világ.\n\n---\n\n[feltoltesek1.docx]\nPéter már most biztos volt benne, hogy a bájgúnár ügynök nem ölte meg a kémet, sőt, a valóság még sokkal rosszabb is lehet, mint amit el tudnak képzelni."
+        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\nA jókedvnek egy pillanat alatt vége lett. Azt mindenki tudta, hogy egy mentősárkányhoz bizony tartozik egy jókora léghajó is a közelben.\n\n---\n\n[Kopott dicsfény lektorált.rtf]\ngy a fürkész még most is kiválóan működik, szemernyi kétsége sem támadt; a pici fémdarab mágnesként vonzotta a figyelmét – ezért is vette észre azonnal."
       }
     },
     "series": {
@@ -357,6 +357,16 @@
       }
     },
     "hypertext_graph": {
+      "H-12": {
+        "art_id": "art_20261228_183024_b07683",
+        "title": "Tenyerünkbe zárt csend: végre partot ért a PocketBook Q, az ősi betűk zsebtalizmánja",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-11": {
         "art_id": "art_20261221_134110_e17e80",
         "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
@@ -1187,6 +1197,61 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261228_183024_b07683",
+        "ref_code": "H-12",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Tenyerünkbe zárt csend: végre partot ért a PocketBook Q, az ősi betűk zsebtalizmánja",
+        "lead": "Hónapokig lebegett a ködben, mint egy elfeledett hajónapló ígérete, ám a PocketBook Q végre megérkezett az Amazon kikötőjébe. Ez az okostelefon méretű, zavarmentes kis jószág nem újabb zajt hoz a zsebünkbe, hanem visszaa",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_pocketbook_q_mini_e_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "pocketbook",
+          "mini_eolvaso",
+          "konyvtar"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261220_045551_7dc08b",
+            "ref_code": "N-06",
+            "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+            "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunka",
+            "url": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_173934_0c2093",
+            "ref_code": "H-06",
+            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T17:30:24+00:00"
+      },
       {
         "id": "art_20261221_134110_e17e80",
         "ref_code": "H-11",
