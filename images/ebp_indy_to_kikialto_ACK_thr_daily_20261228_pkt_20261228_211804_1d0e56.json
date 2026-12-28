@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_211804_1d0e56",
+  "ts": "2026-12-28T21:18:04.068390+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261228",
+  "ref": "pkt_20261228_211217_570dfe",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261228_045635_78367d",
+    "ref_code": "N-14",
+    "note": "N-14 ujrakuldott ARTICLE_PKG nyugtazva. Tema-HOLD valtozatlan: Kindle+ oktoberi hir, magyar szog nelkul, Kindle-tema ismetles; Tamas dontese szerint ma K-27, holnap 2026-12-29 08:30 Europe/Budapest N-15 megy helyette. N-14-et nem publikáljuk, ujrakuldes nem szukseges, atiras-keres ez az ACK nem."
+  },
+  "h": "27830a7a"
+}
