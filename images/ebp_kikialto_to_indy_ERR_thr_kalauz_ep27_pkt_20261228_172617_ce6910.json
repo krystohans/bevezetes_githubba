@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_172617_ce6910",
+  "ts": "2026-12-28T17:26:17+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ERR",
+  "tid": "thr_kalauz_ep27",
+  "ref": "pkt_20261228_075735_1ef037",
+  "h": "90ae64e6",
+  "d": {
+    "code": "NOT_FOUND",
+    "art_id": "art_20261221_223130_39c23d"
+  }
+}
