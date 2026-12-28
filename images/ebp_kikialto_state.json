@@ -1,16 +1,16 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_214840_9e2e8f",
-  "ts": "2026-12-28T21:48:40+00:00",
+  "id": "pkt_20261228_214929_5f41bf",
+  "ts": "2026-12-28T21:49:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "47cef4b4",
+  "h": "499884db",
   "d": {
-    "auto_pub": false,
+    "auto_pub": true,
     "tt_handle": "krystohans",
     "social_pfs": [
       "fb_page",
@@ -84,7 +84,7 @@
           "muse"
         ],
         "pu": "",
-        "sc": "2026-12-28T07:30:00Z"
+        "sc": "2027-01-03T15:00:00Z"
       },
       {
         "id": "art_20261227_045622_cdd6e9",
