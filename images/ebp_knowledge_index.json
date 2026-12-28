@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_180549_b71fb2",
-  "ts": "2026-12-28T18:05:49+00:00",
+  "id": "pkt_20261228_180559_ba850e",
+  "ts": "2026-12-28T18:05:59+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "312a3d62",
+  "h": "9f8a5cca",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T18:05:49+00:00",
+    "updated_at": "2026-12-28T18:05:58+00:00",
     "series_count": 1,
     "article_count": 40,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek.\n\n---\n\n[egi_haboru.docx]\n– Ne félj, kicsi Joe, majd megvédelek téged a manóktól! Nézd, már jön is a metró, erre szépen felszállsz, én meg visszatarom tőled az összes szörnyikét, jó?"
+        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nát, ő fittyet hányt minden jó szándékú megjegyzésre. Nagy hangon bírálta új vezetőjük döntéseit, kezdve a torony felújításától, egészen a laboratórium költséges felszereléséig. Az ifjabbakkal szembeni tekintélyét arra használta, hogy a lehető legtöbb munka\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán a harmadik nap végén nyílt a fogda ajtaja. Anne sokáig semmit se látott a folyosókból, ahol két gépfegyveres, turbános palotaőr karjára támaszkodva lépdelt, káprázó szeme nehezen viselte a világosságot, szédülő agya a mozgást.\n\n---\n\n[Könyvhalászok-Ok3.docx]\nKözben Krisztó a lámpából idáig vetülő, gyenge fényben felmérte, hová keveredett. Az egész épületet enyészet ette, inkább tűnt lomtárnak, mint terménytárolónak. Törött abroncsú dézsákat, lukas oldalú korsókat látott a szemközti fal mentén, halomba dobált kéziszerszámokat. Ahogy kilesett a szalma mögül, egy hulladékfából álló kupacot pillantott meg, azon túl szorgoskodott a két figura.  A nagydarab Jonas derékig eltűnt egy padlóból nyíló csapóajtó alatti gödörben, amiből sorra emelte ki a gondosan bebugyolált csomagjaikat. Louis éppen kihúzta a földbe szúrt távbeszélőt, miközben tovább szapulta a társát:"
       }
     },
     "series": {
