@@ -1,31 +1,32 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_175048_1802d3",
-  "ts": "2026-12-28T17:50:48+00:00",
+  "id": "pkt_20261228_180549_b71fb2",
+  "ts": "2026-12-28T18:05:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "18068ed8",
+  "h": "312a3d62",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T17:50:48+00:00",
+    "updated_at": "2026-12-28T18:05:49+00:00",
     "series_count": 1,
-    "article_count": 39,
+    "article_count": 40,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
       "description": "Könnyed, emberközpontú, szórakoztató és hívogató e-book magazin-újságírás Krystohans egyedi stílusában, 5 hangulati változattal. Nem poroszos adatdarálás, hanem olvasmányos történetmesélés, amely megszeretteti az olvasást, a játékot és az eBookPirates világát.",
       "editorial_philosophy": [
-        "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
-        "Ez nem gyorsulási verseny: rengeteg időnk van heteken át kibontani a világot és a lehetőségeket — egy cikk csak egyetlen élvezetes szeletet, jelenetet vagy élményt mutasson meg.",
-        "A cikkek célja, hogy az emberek AKARJANAK itt játszani, olvasni, írni, beszélgetni és időt tölteni: közvetítsék a könnyed kikapcsolódás, a kaland és a jó társaság ígéretét.",
-        "Emberközpontú hangnem: mutasd meg a konkrét lehetőségeket és élményeket — mit nyer itt az olvasó, a játékos, a terjesztő vagy az író — ne száraz szabályzatként, hanem hívogató lehetőségként.",
+        "A mesélés nem jelent hamis információt, a tényközlés nem jelent poroszos tömörséget — és a magazin-újságírás SOHA nem jelent reklámszöveget.",
+        "Éles magyar publicisztikai humor: fanyar irónia, emberismerő megfigyelések és önálló ítélet — ne szajkózd a külföldi PR-közleményeket és ne csomagold ugyanazt a hírt üres tengerész-díszletbe!",
+        "Kötelező magyar szemszög: minden külföldi hírnél vizsgáld meg, mit jelent (vagy éppen milyen mulatságosan NEM érhető el!) a magyar olvasók, független szerzők és könyvtárak számára.",
+        "Konkrét, találó eBookPirates-párhuzam: csak ott és akkor kacsints rá a projekt egy valós megoldására (pl. helyi magyar felolvasás, offline saját könyvtár, tisztességes szerzői rész, térképes könyvek, bétázó közösség), ahol az valóban vicces vagy frappáns ellentétet ad.",
+        "Zéró önismétlés: minden cím, nyitó mondat és metafora legyen friss — kerüld a korábban már elhasznált képeket és szerkezeteket.",
         "Tilos a fejlesztői, gépi zsargon (fájlnevek, HTML/JS nevek, kódnevek, nyers táblázatok, felsorolás-halmok) a cikk szövegében.",
-        "Hipertext-szövés: amikor csak adódik korábbi élő cikk, fűzd vissza természetes, barátságos utalással és linkkel, és hagyj nyitva csábító mellékszálakat későbbi írásoknak.",
-        "Minden adat, helyszín, árfolyam és szabály maradjon 100%-ban hű a valós projekthez, de szellős, könnyed bekezdésekben, legfeljebb 2-3 jól elhelyezett részletet beleszőve."
+        "Hipertext-szövés: amikor csak adódik korábbi élő cikk, fűzd vissza természetes, barátságos utalással és linkkel (kizárólag valódi URL-lel, soha #ref= helyőrzővel), és hagyj nyitva csábító mellékszálakat későbbi írásoknak.",
+        "Minden adat, helyszín, árfolyam és szabály maradjon 100%-ban hű a valós projekthez, szellős, könnyed bekezdésekben."
       ],
       "audience_promises": {
         "olvasok": "Különleges, hanggal és térképpel életre kelő olvasási élmény, jó történetek, barátságos olvasóközösség.",
@@ -41,31 +42,31 @@
             "index": 1,
             "id": "rejto_meerwolf",
             "label": "1. hangulat: Meerwolf & Rejtő Jenő",
-            "tone": "Meerwolf kalózkapitány könnyed, csavaros beszámolója a Betűk tengeréről Rejtő Jenő szellemében: fanyar humor, kocsmai-kikötői élcelődés és emberi figurák, szellős párbeszédes vagy mesélős ritmusban, poroszos szárazság nélkül."
+            "tone": "Rejtő Jenő fanyar, pesti kávéházi és kocsmai iróniája: csavaros észjárás, abszurd hétköznapi párhuzamok és találó élcelődés — nem kötelező kalózszavakat erőltetni, a poén a helyzetkomikumból és a száraz humorral tálalt józan paraszti észből jöjjön!"
           },
           {
             "index": 2,
             "id": "lovecraft_krystohans",
             "label": "2. hangulat: Lovecraft & Krystohans",
-            "tone": "Sejtelmes, varázsos, mélytengeri-kozmikus hangvétel Krystohans tolmácsolásában: hangulatos képek, rejtélyes utalások az ősi betűk világára, mégis közérthető, hívogató és élvezetes olvasmány."
+            "tone": "Krystohans sejtelmes, elegánsan túlzott, enyhén önironikus hangvétele: hangulatos képek és kozmikus borzongás egy csepp mosollyal (amikor a nagy cégek óriási bejelentéseit apró, furcsa részleteken át leplezzük le), közérthető és izgalmas ritmusban."
           },
           {
             "index": 3,
             "id": "verne_krystohans",
             "label": "3. hangulat: Jules Verne & Krystohans",
-            "tone": "Jules Verne derűs, felfedezői lendülete Krystohans írásában: gőzhajós-léghajós kíváncsiság, lelkes rácsodálkozás egy élő világ részleteire, könnyed, olvasmányos utazásként megfogalmazva."
+            "tone": "Jules Verne derűs, kíváncsi, mérnöki-felfedezői lendülete: okos rácsodálkozás arra, hogy valójában hogyan működik egy technológia vagy piac a kulisszák mögött — szarkasztikus túlzások nélkül, friss metaforákkal (kerüld a 'gőzhajó' szó automatikus ismétlését!)."
           },
           {
             "index": 4,
             "id": "benedek_meerwolf",
             "label": "4. hangulat: Benedek Elek & Meerwolf",
-            "tone": "Benedek Elek meleg, ráérős, ízes élőszavas mesemondása Meerwolf kapitány tollából: barátságos meghívás a tábortűz vagy a fogadóasztal mellé, emberi közelképpel, túlzsúfolt adathalmaz nélkül."
+            "tone": "Benedek Elek meleg, ízes, okos élőszavas mesemondása: magyaros észjárás, népi bölcsességű csipkelődés, egyetlen emberközeli történeti képpel — poroszos felsorolás és teagőzös-kandallós sablonok nélkül."
           },
           {
             "index": 5,
             "id": "pratchett_krystohans",
             "label": "5. hangulat: Terry Pratchett & Krystohans",
-            "tone": "Terry Pratchett szellemes, emberismerő iróniája Krystohans stílusában: mulatságos megfigyelések olvasókról, írókról és kalózokról, könnyed lábjegyzet-hangulatú csipkelődéssel, szellős stílusban."
+            "tone": "Terry Pratchett éles szemű, szerethetően szarkasztikus iróniája: mulatságos észrevételek a digitális könyvpiac, az előfizetéses trükkök, az írók és az olvasók furcsaságairól, szellemes zárójeles megjegyzésekkel és szúrós poénokkal."
           }
         ]
       },
@@ -119,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Fox Hill felé kell mennünk – jelentette ki Joe rövid vizsgálódás után. Bár úgy érezte, akár csukott szemmel is odatalálna, a térképet böngészve hamar rájött, hogy négy keréken ez nem is olyan egyszerű. – Lomarla alatt veszünk egy balost, aztán onnantól földutakon tudunk menni. Bírja a kocsid?\n\n---\n\n[Olmudreg_hu.docx]\nOlmudnak nem volt rá ideje, hogy megszámolja magukat. Látván, hogy a térre jutók spontán körbe állnak, újabb parancsot adott. Remélte, követik majd:\n\n---\n\n[teakonyv.docx]\nRam erejével nem véshetsz – a véső te vagyJó szerszámként környezeted alakíthatodKiváló vésőként a világot faragodEzt teszi minden kiemelkedett tanítóMeg kell ezt tanítanod miden követőnekÍgy gyarapíthatod Rhonogul követőitNem kell törődnöd a törmelékkel."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek.\n\n---\n\n[egi_haboru.docx]\n– Ne félj, kicsi Joe, majd megvédelek téged a manóktól! Nézd, már jön is a metró, erre szépen felszállsz, én meg visszatarom tőled az összes szörnyikét, jó?"
       }
     },
     "series": {
@@ -361,12 +362,35 @@
             "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261228_190438_970e6f",
+            "ref_code": "K-19",
+            "ep": 19,
+            "title": "A szélre hallgató vitorla és a Szóköz türelme: próbautunk Zozó csónakjában",
+            "chapter_id": "tutorial_matrozkepzes",
+            "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 19
+        "next_ep": 20
       }
     },
     "hypertext_graph": {
+      "K-19": {
+        "art_id": "art_20261228_190438_970e6f",
+        "title": "A szélre hallgató vitorla és a Szóköz türelme: próbautunk Zozó csónakjában",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18"
+        ]
+      },
       "K-18": {
         "art_id": "art_20261228_184716_9944a1",
         "title": "„Vesszenek a hártyák!” — avagy miért nem akar kiszállni a matróz Zozó csónakjából?",
@@ -902,11 +926,12 @@
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
         "covered_articles": [
+          "art_20261228_190438_970e6f",
           "art_20261228_184716_9944a1",
           "art_20261221_123100_fcfb81",
           "art_20261214_024300_e8efc6"
         ],
-        "covered_count": 3
+        "covered_count": 4
       },
       {
         "num": 4,
@@ -1220,6 +1245,99 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261228_190438_970e6f",
+        "ref_code": "K-19",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "A szélre hallgató vitorla és a Szóköz türelme: próbautunk Zozó csónakjában",
+        "lead": "Olvtársak, kevesen vallják be szívesen, de a legtöbb digitális kalandban nem a tengeri szörnyek ijesztenek el bennünket, hanem a félreértett billentyűk. Az eBookPirates védett öblében azonban egy meglepően emberbarát kis",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep19",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 19,
+          "chapter_id": "tutorial_matrozkepzes",
+          "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+          "prev_art_id": "art_20261228_184716_9944a1",
+          "prev_ref_code": "K-18",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tutorial_matrozkepzes",
+        "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "matrozkepzes",
+          "hangoskonyv",
+          "jatek"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-17",
+          "K-18"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_024300_e8efc6",
+            "ref_code": "K-05",
+            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
+            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
+            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 5,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "tutorial matrózképzés",
+              "prev_art_id": "art_20261214_024150_b28d32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_123100_fcfb81",
+            "ref_code": "K-17",
+            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 17,
+              "chapter_id": "tutorial_matrozkepzes",
+              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
+              "prev_art_id": "art_20261219_200055_02d6fe",
+              "prev_ref_code": "K-16",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T18:04:38+00:00"
+      },
       {
         "id": "art_20261228_184716_9944a1",
         "ref_code": "K-18",
