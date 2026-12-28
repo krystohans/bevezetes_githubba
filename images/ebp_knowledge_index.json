@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_192132_574c8a",
-  "ts": "2026-12-28T19:21:32+00:00",
+  "id": "pkt_20261228_192752_50c0ea",
+  "ts": "2026-12-28T19:27:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c67e8680",
+  "h": "6ae97f90",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T19:21:31+00:00",
+    "updated_at": "2026-12-28T19:27:52+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Mert ez a természet törvénye, szívem. A csorda mindig kiveti magából a másmilyeneket. Most mi vagyunk másmilyenek a farkastestvérekkel.\n\n---\n\n[Alomba ebredve(munka).docx]\nA midéwigan nyílásán keresztül lépve ismét kellemes melegbe került. A középen lobogó hatalmas máglya ontotta magából a hőt. Véget ért a dal, s a férfi gyakorlott mozdulatokkal magára öltötte  tűz mellé készített ruháit. Ősi maja jelképek díszítették a makulátlan fehér anyagot, ujjáról, szegélyéről, nadrágszárának oldaláról hosszan csüngtek a fehér hajból készült fonatok, amikre varázsszövegeket csomóztak hozzáértő kezek. A túlsó fal tövében ücsörgő dobosok és csengettyűsök ezalatt sem hagyták abba rettenetes lármájukat, sőt, mintha még extatikusabban rázták és csépelték volna szerszámaikat. A férfi mégis nyugodt arccal foglalt helyet a tűz előtt. Az mintha csak erre várt volna; lángjai megnyúltak, vonaglani kezdtek, majd kiterebélyesedtek, aztán megnyílt a máglya, mint egy  forró száj, s egy alak lépett elő belőle. Teste mintha szénné égett volna, fekete kontrasztként rajzolódott ki a tű"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Én időközben elbeszélgettem a férfival, akit a rablók hátrahagytak. Azt árulta el, hogy egy ideje már Dumadock városát is megszállták a quetterek. Igaznak tűnik hát az a felvetés, hogy az emberek a quettereknek viszik az elfeket. Rabszolgának, vagy ennivalónak. Nem tudom, ebben az esetben mi mit tehetünk. Jómagam még azt sem tudom, az emberekkel mi legyen. Azt ígértem nekik, a városba viszem őket. Ha elmondom nekik, hogy ott is csak quetterek várnak rájuk a szabadság helyett, bizonyára nagyon el fognak keseredni.\n\n---\n\n[feltoltesek1.docx]\nPéter még így is irigyen nézett utánuk, amikor a halkan zümmögő mentő eltűnt a következő kanyarban. Ők legalább ennyi beavatkozás után felléphetnek a Terrára, elmehetnek karácsonyozni a családjukkal közösen, valami virtuális síparadicsomba, vagy akár a tópusi óceánpartra, neki viszont mi marad?\n\n---\n\n[Alomba ebredve(munka).docx]\nKitárta az erkélyajtót és kilépett a fényre. Odakint élő fűszőnyeg simult talpa alá, az erkélyládában virágok illatoztak, smaragdszín borostyán futott körbe, leveleivel eltakarva a kilátást."
       }
     },
     "series": {
