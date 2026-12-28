@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_175044_21c3d5",
-  "ts": "2026-12-28T17:50:44+00:00",
+  "id": "pkt_20261228_180545_8cbef5",
+  "ts": "2026-12-28T18:05:45+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "5beb08de",
+  "h": "2e5feebe",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261228_190438_970e6f",
+        "t": "A szélre hallgató vitorla és a Szóköz türelme: próbautunk Zozó csónakj",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261228_184716_9944a1",
         "t": "„Vesszenek a hártyák!” — avagy miért nem akar kiszállni a matróz Zozó ",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
-        "sc": ""
-      },
-      {
-        "id": "art_20261219_010044_167737",
-        "t": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társas",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
         "sc": ""
       }
     ]
