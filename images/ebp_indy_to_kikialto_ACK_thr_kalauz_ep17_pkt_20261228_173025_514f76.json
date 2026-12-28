@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_173025_514f76",
+ "ts": "2026-12-28T17:30:25.179886+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep17",
+ "ref": "pkt_20261221_123126_134af4",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_123100_fcfb81",
+  "ref_code": "K-17",
+  "note": "CLAIM 2026-12-28 18:30 Europe/Budapest: K-17 (Mielott a kikoto kitarulna) Tamas Kuld es Indynek uton engedelyezett, utemezve ma 18:15-re. PUBLISH_GO 18:30-ig (kijelolt ido +15 perc) NEM erkezett a randihelyre, ezert Tamas 2026-12-27-i tartalekszabalya szerint a folyamatos figyelo egy tulajdonoskent PUBLISH_GO nelkul inditja a kort. Helyi teljes csomag+kep kesz (ARTICLE_PKG mar nincs a randihelyen, takaritas), tema-duplikacio PASS (Kalauz 3.1 kotelezo belepo, K-16 utan, K-18 elott), jogi szuro PASS. Video meg nincs: kulon VIDEO_REQ megy most (utemezett futasban Indy video generalasa blokkolt, korabban bizonyitott), video-kapu ervenyes, felkesz csomag nem megy ki, zoom nem helyettesito. Video keszen: Patreon Free fejleckeppel -> TikTok + FB-csoport -> Instagram -> Threads -> X, minden csatorna elott elo duplikacio-ellenorzes, parenteles, VERDICT-ek. Mas futas csatornalepest ne inditson.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-17 VIDEO_READY es PUBLISH_GO kimaradas ACK varasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "e3f7a010"
+}
