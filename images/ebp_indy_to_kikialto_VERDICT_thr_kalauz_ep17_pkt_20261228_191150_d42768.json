@@ -1,0 +1,33 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_191150_d42768",
+ "ts": "2026-12-28T19:11:50.445354+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep17",
+ "ref": "pkt_20261228_174132_39ceb8",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261221_123100_fcfb81",
+  "ref_code": "K-17",
+  "links": {
+   "art_id": "art_20261221_123100_fcfb81",
+   "ref_code": "K-17",
+   "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
+   "owner": "github-randihely-figyeles 2026-12-28 18:26 run (fallback start 18:30)",
+   "round_start": "2026-12-28T18:30 Europe/Budapest (PUBLISH_GO missing, scheduled 18:15)",
+   "patreon": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724421038494207235",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30201890632761875/",
+   "instagram": "https://www.instagram.com/reel/DhgIHXYMl44/",
+   "threads": "",
+   "x": "",
+   "bluesky": "",
+   "video_file": "images/art_20261221_123100_fcfb81_video_9x16.mp4"
+  },
+  "note": "K-17 live: Patreon, TikTok (AI label, creator comment), FB group (image, parent link, Kalauz collection saved; index row edit running), Instagram Reel. X cloud 403 again 2026-12-28 20:10 CET, X makeup on device browser on Tamas word. Threads publish did not go live (approval card not completed), parked per channel independence, retry next watcher run after live duplicate check. Please share to Bluesky NOW with the video (d.links.video_file=images/art_20261221_123100_fcfb81_video_9x16.mp4), do not wait for X/Threads. Final exact SOCIAL_SHARED VERDICT will follow after X makeup and Threads."
+ },
+ "h": "4081ddcc"
+}
