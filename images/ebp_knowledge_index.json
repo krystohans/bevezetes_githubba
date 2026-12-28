@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_192752_50c0ea",
-  "ts": "2026-12-28T19:27:52+00:00",
+  "id": "pkt_20261228_195803_a999e6",
+  "ts": "2026-12-28T19:58:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6ae97f90",
+  "h": "6a7d1355",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T19:27:52+00:00",
+    "updated_at": "2026-12-28T19:58:02+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Én időközben elbeszélgettem a férfival, akit a rablók hátrahagytak. Azt árulta el, hogy egy ideje már Dumadock városát is megszállták a quetterek. Igaznak tűnik hát az a felvetés, hogy az emberek a quettereknek viszik az elfeket. Rabszolgának, vagy ennivalónak. Nem tudom, ebben az esetben mi mit tehetünk. Jómagam még azt sem tudom, az emberekkel mi legyen. Azt ígértem nekik, a városba viszem őket. Ha elmondom nekik, hogy ott is csak quetterek várnak rájuk a szabadság helyett, bizonyára nagyon el fognak keseredni.\n\n---\n\n[feltoltesek1.docx]\nPéter még így is irigyen nézett utánuk, amikor a halkan zümmögő mentő eltűnt a következő kanyarban. Ők legalább ennyi beavatkozás után felléphetnek a Terrára, elmehetnek karácsonyozni a családjukkal közösen, valami virtuális síparadicsomba, vagy akár a tópusi óceánpartra, neki viszont mi marad?\n\n---\n\n[Alomba ebredve(munka).docx]\nKitárta az erkélyajtót és kilépett a fényre. Odakint élő fűszőnyeg simult talpa alá, az erkélyládában virágok illatoztak, smaragdszín borostyán futott körbe, leveleivel eltakarva a kilátást."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrákogás, szipogás, majd éles sercintés hangja rángatta vissza Krisztót a valóságba. Hatrafordulva látta, hogy Tenri, a fedélzetmesternek kinevezett, öreg szeszkazán jött előre. Szó nélkül az orrnyíláshoz lépett, és kényelmesen belevizelt a tengerbe. Utána vigyorogva fordult a fiú felé:\n\n---\n\n[egi_haboru.docx]\n– Mert? Sietsz valahova? – mosolygott hátra féloldalasan a lány, amitől olyan huncut kalandor kinézete támadt, hogy Joe legszívesebben megcsókolta volna. – Wanda kicsit aggódni fog, de biztos nem jelenti a rendőrségnek, hogy eltűntünk, haha!"
       }
     },
     "series": {
@@ -531,7 +531,7 @@
       "N-15": {
         "art_id": "art_20261228_191524_dce86c",
         "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1649,7 +1649,7 @@
         "priority": 1,
         "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
         "lead": "Az abu-dzabi könyvvásáron 119 fordítási, interaktív e-könyves és hangoskönyves támogatást osztottak ki 22 ország kiadói között — Magyarország nincs a listán, miközben itthon a teljes digitális keretből jó, ha egy szerény",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261229",
         "series": null,
         "chapter_id": "",
