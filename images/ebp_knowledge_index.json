@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_195803_a999e6",
-  "ts": "2026-12-28T19:58:03+00:00",
+  "id": "pkt_20261228_195817_707682",
+  "ts": "2026-12-28T19:58:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6a7d1355",
+  "h": "92531a96",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T19:58:02+00:00",
+    "updated_at": "2026-12-28T19:58:17+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrákogás, szipogás, majd éles sercintés hangja rángatta vissza Krisztót a valóságba. Hatrafordulva látta, hogy Tenri, a fedélzetmesternek kinevezett, öreg szeszkazán jött előre. Szó nélkül az orrnyíláshoz lépett, és kényelmesen belevizelt a tengerbe. Utána vigyorogva fordult a fiú felé:\n\n---\n\n[egi_haboru.docx]\n– Mert? Sietsz valahova? – mosolygott hátra féloldalasan a lány, amitől olyan huncut kalandor kinézete támadt, hogy Joe legszívesebben megcsókolta volna. – Wanda kicsit aggódni fog, de biztos nem jelenti a rendőrségnek, hogy eltűntünk, haha!"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jaj, Krisztó, de örülök, hogy élsz! – A fiú szagáról lerítt, hogy napok óta nem mosdott, tán nem is aludt. – Gyere, ülj le! – invitálta be a saját helyére, majd gyorsan körbenézett a paraván fölött. Szerencsére csak odébb ültek vendégek, a kinti ivó zsibongása pedig megfelelő háttérzajt adott, hogy ne hallhassák a beszélgetésüket. Egy közeli széket húzott a bokszba, úgy huppant vissza az asztalhoz."
       }
     },
     "series": {
