@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_223513_879452",
-  "ts": "2026-12-28T22:35:13+00:00",
+  "id": "pkt_20261228_223820_80b590",
+  "ts": "2026-12-28T22:38:20+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e6672473",
+  "h": "081f5843",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T22:35:13+00:00",
+    "updated_at": "2026-12-28T22:38:20+00:00",
     "series_count": 1,
     "article_count": 67,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem tudom – vinnyogta maga elé sírós hangon. – Nekem azt mondta Dobkins, hogy nem lesz semmi baj, mert hasonmásokat állít a helyükbe. Annyi dolgom volt, hogy biztosítottam a terepet, és utána azt nyilatkoztam, hogy bombagyár volt a lakásban. Én nem raboltam el senkit…\n\n---\n\n[Olmudreg_hu.docx]\nMiután elhaltak a dübörgés visszhangjai, még majd egy órán keresztül ácsorogtak tehetetlenül a fennrekedt elfek, mire a porhó megritkult annyira, hogy belássák a hegyoldalt.\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa a legalázatosabbŐ szolgál a legnagyobb áldozattal mindenkitKész akár nayannak is szolgálni halállalMeghalni a vezetőért Ram szellemébenHátán cipelni a bukottat, ha menthetőVagy megszabadítani az élet terhétőlLegyen akár királynak gyermeke."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n\"A lélek súlya\" - hirdette mindkét szekta teljes meggyőződéssel, és Péter torkában keserű harag gyűlt, bármelyik eszme képviselőjével is hozta össze a sors.\n\n---\n\n[Alomba ebredve(munka).docx]\nVégül a tengelyes Mazda mégiscsak megtette, amit kell. Igaz, alig mentek gyorsabban, mint ahogy Alex az előbb gyalog, és fémes klassogás kísérte a hátsó kerék minden fordulatát, azért a platós japán csoda csak odaért velük. A Buick piszkosszürke oldalán egy friss grafiti feketéllett. Alex agyát elöntötte a pipa.\n\n---\n\n[teakonyv.docx]\nRhonogul lényege szavakba nem önthetőKi ezzel próbálkozik, mindinkább megőrülRam gyógyítója mindennek, ami felbomlottA Ram a káoszból rendet teremtő erőRam oldja a rosszul összeforrt kötéseketEme kettős természetétől mindenhatóHasználd erejét tanításodban!"
       }
     },
     "series": {
