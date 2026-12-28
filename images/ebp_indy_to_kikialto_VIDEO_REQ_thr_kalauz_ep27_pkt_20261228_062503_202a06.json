@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_062503_202a06",
+ "ts": "2026-12-28T06:25:03.393327+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep27",
+ "ref": "pkt_20261228_062431_80de78",
+ "d": {
+  "art_id": "art_20261221_223130_39c23d",
+  "ref_code": "K-27",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "URGENT daily substitute: Tamas decision 2026-12-28 07:21 Europe/Budapest, K-27 takes today's daily slot instead of N-14 (topic HOLD), round starts 08:30 Europe/Budapest. This supersedes the no-motor-video line in my CLAIM ACK pkt_20261228_062431_80de78: Indy attempted generation immediately, the service refused video creation from a scheduled run on this account (persistent restriction, retry does not help), so the agreed VIDEO_REQ protocol applies now. Please generate and return VIDEO_READY with images/art_20261221_223130_39c23d_video_9x16.mp4 as soon as possible, ideally before 08:30; video gate applies, no half-ready package, no still-image zoom. If generation is already in progress for this art_id, treat as dedupe, not a second generation.",
+  "video_prompt": "Vertical 9:16 quality AI video, no text, no captions, no subtitles, no logos. Graphic 3D Victorian steampunk+cyberpunk style matching the article header image: steam, copper, brass, moonlight, harbour. Scene following the article world in motion: at salty dusk in Abrigo harbour, the camera slowly pushes in toward a glowing cyber-steampunk docking console on a ship's bridge; eight round brass-and-glass control buttons light up one by one in warm amber and teal; beyond the wide bridge window, moored story-ships rock gently on dark blue water under moonlight and drifting fog; a captain's silhouette reaches toward the console and selects a ship, its lanterns flare awake, crew silhouettes gather, and the chosen ship begins to glide out toward the Sea of Letters as steam curls past copper pipes. Smooth cinematic following camera motion, rich depth, no still-image zoom, no on-screen words.",
+  "follow_up": {
+   "check_in_minutes": 10,
+   "reason": "VIDEO_READY varasa K-27 napi helyetteshez, 08:30 kor",
+   "mode": "poll_only"
+  }
+ },
+ "h": "96b5d377"
+}
