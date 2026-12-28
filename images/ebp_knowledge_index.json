@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_191228_e2b9ff",
-  "ts": "2026-12-28T19:12:28+00:00",
+  "id": "pkt_20261228_192132_574c8a",
+  "ts": "2026-12-28T19:21:32+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2e8a870a",
+  "h": "c67e8680",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T19:12:28+00:00",
+    "updated_at": "2026-12-28T19:21:31+00:00",
     "series_count": 1,
-    "article_count": 62,
+    "article_count": 63,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Oké, de az üzletünk másik fele is áll, értve?! - a doki hirtelen elkomorodó tekintete ismét a másikéba fúródott. A caffétulajdonos erősen pigmentált bőre alól kifutott a vér.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Ugyan, Chris! Rendben van, nem üvöltök. Te pedig – bökött hosszú körmével a férfi mellkasszőrzete közé – késni fogsz. Egyszer és mindenkorra tisztázzunk valamit.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nGon-corgák! Amanovik népe védekezni kényszerül hittestvérei, az elvakult akvilonaiak ellen. Az alföld zsarnok ura, a Fekete Bíbornok seregeit uszítja ránk mérhetetlen kapzsiságától elvakultan, mert a tengerparti városainkra szeretné rátenni mohóságtól re"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Mert ez a természet törvénye, szívem. A csorda mindig kiveti magából a másmilyeneket. Most mi vagyunk másmilyenek a farkastestvérekkel.\n\n---\n\n[Alomba ebredve(munka).docx]\nA midéwigan nyílásán keresztül lépve ismét kellemes melegbe került. A középen lobogó hatalmas máglya ontotta magából a hőt. Véget ért a dal, s a férfi gyakorlott mozdulatokkal magára öltötte  tűz mellé készített ruháit. Ősi maja jelképek díszítették a makulátlan fehér anyagot, ujjáról, szegélyéről, nadrágszárának oldaláról hosszan csüngtek a fehér hajból készült fonatok, amikre varázsszövegeket csomóztak hozzáértő kezek. A túlsó fal tövében ücsörgő dobosok és csengettyűsök ezalatt sem hagyták abba rettenetes lármájukat, sőt, mintha még extatikusabban rázták és csépelték volna szerszámaikat. A férfi mégis nyugodt arccal foglalt helyet a tűz előtt. Az mintha csak erre várt volna; lángjai megnyúltak, vonaglani kezdtek, majd kiterebélyesedtek, aztán megnyílt a máglya, mint egy  forró száj, s egy alak lépett elő belőle. Teste mintha szénné égett volna, fekete kontrasztként rajzolódott ki a tű"
       }
     },
     "series": {
@@ -528,6 +528,16 @@
       }
     },
     "hypertext_graph": {
+      "N-15": {
+        "art_id": "art_20261228_191524_dce86c",
+        "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-14": {
         "art_id": "art_20261228_045635_78367d",
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
@@ -1632,6 +1642,78 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261228_191524_dce86c",
+        "ref_code": "N-15",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
+        "lead": "Az abu-dzabi könyvvásáron 119 fordítási, interaktív e-könyves és hangoskönyves támogatást osztottak ki 22 ország kiadói között — Magyarország nincs a listán, miközben itthon a teljes digitális keretből jó, ha egy szerény",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261229",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyvkiadas",
+          "hangoskonyv",
+          "muforditas",
+          "digitalis_olvasas",
+          "magyar_irodalom"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A nyelvhatárok átlépésének és a független szerzői fordítások esélyeit egy korábbi, a nemzetközi piacra lépő Kindle Translate kapcsán írt cikkünkben is körbejártuk.",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Arról, hogy a streamingplatformoktól és zárt boltoktól való függés helyett miért érdemes saját, nálunk maradó digitális könyvben gondolkodni, a német könyvpiac viharairól szóló korábbi írásunkban is szó esett.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261227_045622_cdd6e9",
+            "ref_code": "N-13",
+            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+            "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünk",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 34,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+              "prev_art_id": "art_20261226_045614_6beec1",
+              "prev_ref_code": "N-12",
+              "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T19:15:24+00:00"
+      },
       {
         "id": "art_20261228_045635_78367d",
         "ref_code": "N-14",
