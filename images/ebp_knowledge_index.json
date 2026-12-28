@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_215602_883164",
-  "ts": "2026-12-28T21:56:02+00:00",
+  "id": "pkt_20261228_215647_9fb63a",
+  "ts": "2026-12-28T21:56:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0d58bf97",
+  "h": "0e4edf0c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:56:02+00:00",
+    "updated_at": "2026-12-28T21:56:47+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos üres: nem tervezi meg harcaitSzelleme és erkölcse áll készen bármireTudja, hogy a békesség Rhonogul áldásaKis tettek elegendők fenntartásáhozTudja, hogy a háború kín és pocsékolásCsak közelre és gyorsan van értelmes céljaVereséget hoz a késlekedés.\n\n---\n\n[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Igen, tudok hatni a pszihére. Tényleg nem tűnik nehéznek, hogy elérjem egy ötéves kislánynál, ne emlékezzen többé az álmaira."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA fiú még békésen aludt, arca sima volt és ránctalan, hosszú hajából egy kósza tincs a szája elé hullott és lélegzetének ritmusára emelkedett.\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben."
       }
     },
     "series": {
@@ -613,7 +613,7 @@
       "N-09": {
         "art_id": "art_20261223_045621_18787d",
         "title": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közkönyvtárak kikötőjében?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -2291,7 +2291,7 @@
         "priority": 1,
         "title": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közkönyvtárak kikötőjében?",
         "lead": "Kedves Olvtársak, azt hitték, hogy csak a nyílt vízen leselkednek ránk mohó vámszedők? Amíg mi a fedélzeten jóízűen meséket cserélünk, a szárazföldön egyetlen befektetői társaság kezébe került a könyvtári e-könyvek piacá",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261223",
         "series": null,
         "chapter_id": "",
