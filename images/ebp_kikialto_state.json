@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_215557_bfe9d8",
-  "ts": "2026-12-28T21:55:57+00:00",
+  "id": "pkt_20261228_215643_678304",
+  "ts": "2026-12-28T21:56:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "fa90d73f",
+  "h": "a4286efc",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -174,9 +174,9 @@
       {
         "id": "art_20261223_045621_18787d",
         "t": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közk",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -186,7 +186,7 @@
           "muse"
         ],
         "pu": "",
-        "sc": "2026-12-23T07:30:00+00:00"
+        "sc": "2027-01-05T15:45:00Z"
       }
     ]
   }
