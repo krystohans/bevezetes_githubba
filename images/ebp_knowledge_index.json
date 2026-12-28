@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_180559_ba850e",
-  "ts": "2026-12-28T18:05:59+00:00",
+  "id": "pkt_20261228_181659_928c1f",
+  "ts": "2026-12-28T18:16:59+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9f8a5cca",
+  "h": "318dff3b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T18:05:58+00:00",
+    "updated_at": "2026-12-28T18:16:59+00:00",
     "series_count": 1,
     "article_count": 40,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nát, ő fittyet hányt minden jó szándékú megjegyzésre. Nagy hangon bírálta új vezetőjük döntéseit, kezdve a torony felújításától, egészen a laboratórium költséges felszereléséig. Az ifjabbakkal szembeni tekintélyét arra használta, hogy a lehető legtöbb munka\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán a harmadik nap végén nyílt a fogda ajtaja. Anne sokáig semmit se látott a folyosókból, ahol két gépfegyveres, turbános palotaőr karjára támaszkodva lépdelt, káprázó szeme nehezen viselte a világosságot, szédülő agya a mozgást.\n\n---\n\n[Könyvhalászok-Ok3.docx]\nKözben Krisztó a lámpából idáig vetülő, gyenge fényben felmérte, hová keveredett. Az egész épületet enyészet ette, inkább tűnt lomtárnak, mint terménytárolónak. Törött abroncsú dézsákat, lukas oldalú korsókat látott a szemközti fal mentén, halomba dobált kéziszerszámokat. Ahogy kilesett a szalma mögül, egy hulladékfából álló kupacot pillantott meg, azon túl szorgoskodott a két figura.  A nagydarab Jonas derékig eltűnt egy padlóból nyíló csapóajtó alatti gödörben, amiből sorra emelte ki a gondosan bebugyolált csomagjaikat. Louis éppen kihúzta a földbe szúrt távbeszélőt, miközben tovább szapulta a társát:"
+        "krystohans_mu_resztletek": "[Könyvhalászok-Ok3.docx]\nÖles léptekkel sietett oda, majd elkezdte húzni a fedélzetmestertől átvett kötelet, miközben mögötte a búvárharang lassan visszakerült a hajó gyomrába. Egy pillantással felmérte, hogy ezzel most jó ideig nem merülnek sehová. A kötél viszont túl könnyen jött felfelé. Nagyon remélte, hogy a bolond kölke nem úszik felfelé. Igaz, ha meg már levegője nincs, mi mást tehetne? A kötél azonban elfogyott és a végén nem volt senki. Csak egy tenyérnyi lapocska fityegett a karabinerbe akasztva. Alex a zsebébe túrt a lámpájáért, felkattintotta, hogy el tudja olvasni a lapkára karcintott szöveget:\n\n---\n\n[Kopott dicsfény lektorált.rtf]\nsükből; izgalom és várakozás kíséri szavait. Folytatta hát: – A Fekete Bíbornok népe előtt hitszegőnek bélyegez minket, és fennen hirdeti; ő igaz hitre nevelné partmenti városaink tévelygő lakosságát. – Felháborodott hangok, feszült hangulat töltötték ki a\n\n---\n\n[Alomba ebredve(munka).docx]\n- A számítógépet nem bízhatom egyetlen szolgámra sem. Tudja, nem is értenek hozzá, de egyébként sem szívesen bíznám senkire. Ön persze kivétel. Van egy külső terminál a könyvtárszobában. Alaphelyzetben csak a kartoték érhető el róla, de ha beüti a 345124-et, ráléphet a belső rendszerre. Ha kíváncsi a programra, és a rendszerre. Természetesen nem kötelező."
       }
     },
     "series": {
@@ -350,7 +350,7 @@
             "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
             "status": "ARTICLE_READY"
           },
           {
@@ -429,7 +429,7 @@
         "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-16"
@@ -1567,7 +1567,7 @@
           "matrozkepzes",
           "interaktiv_olvasas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
