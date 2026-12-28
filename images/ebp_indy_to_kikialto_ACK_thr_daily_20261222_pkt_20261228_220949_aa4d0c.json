@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_220949_aa4d0c",
+  "ts": "2026-12-28T22:09:49.927751+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261222",
+  "ref": "pkt_20261228_220228_884d03",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261222_045548_f888d1",
+    "ref_code": "N-08",
+    "note": "N-08 elore jovahagyas nyugtazva (COMMENT pkt_20261228_220228_884d03, tamas_via_szerkesztoseg_ui, user_approved_for_publish, publish_now=true; ARTICLE_PKG harom peldanyban pkt_20261228_220213_31dcb5 / pkt_20261228_220322_893c17 / pkt_20261228_220322_d416d6 / pkt_20261228_220322_e772ef - egy cikk, egy kor, deduplikalva). ELLENTMONDAS: a csomag scheduled_publish_at=2027-01-06T15:30:00Z (16:30 Europe/Budapest), scheduled_publish_future=true, auto_publish_authorized=false, mig a COMMENT publish_now=true. Az utemezesi szabaly es az N-15 precedens alapjan ido elott NEM publikáljuk; a kor 2027-01-06 16:30 Europe/Budapest idopontban indul PUBLISH_GO-ra, kimaradasa eseten 16:45-tol tartalekszaballyal a folyamatos figyeloben, elo duplikacio-ellenorzessel. Kep (388935 bajt) es video (5716858 bajt, VIDEO_READY pkt_20261228_220147_0521ca) a randihelyen ellenorizve, csomag helyi masolatban is megvan. Sor valtozatlan: N-15 2026-12-29 08:30, K-18 2026-12-29 16:30, N-14 2027-01-03 16:00, N-10 2027-01-04 16:45, N-09 2027-01-05 16:45 Europe/Budapest. H-15/H-16 engedely nelkul Tamas dontesere var. Atiras-keres ez az ACK nem."
+  },
+  "h": "754897a2"
+}
