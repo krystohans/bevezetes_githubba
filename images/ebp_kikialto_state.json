@@ -1,16 +1,16 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_181653_06e244",
-  "ts": "2026-12-28T18:16:53+00:00",
+  "id": "pkt_20261228_191224_4b586e",
+  "ts": "2026-12-28T19:12:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "33bf3520",
+  "h": "395b2836",
   "d": {
-    "auto_pub": true,
+    "auto_pub": false,
     "tt_handle": "krystohans",
     "social_pfs": [
       "fb_page",
