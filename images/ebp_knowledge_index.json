@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_215438_310a74",
-  "ts": "2026-12-28T21:54:38+00:00",
+  "id": "pkt_20261228_215602_883164",
+  "ts": "2026-12-28T21:56:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5e23e11d",
+  "h": "0d58bf97",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:54:38+00:00",
+    "updated_at": "2026-12-28T21:56:02+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nnám, hogy inkább foglalkozzunk azokkal a dolgokkal, amik hatalmunkban állnak. – Laza mozdulattal  az ajtó mellett ácsorgó őrparancsnok felé intett. – A kránvérű tudja már, miféle dicsőség vár rá?\n\n---\n\n[egi_haboru.docx]\nJoe csak most érezte igazán, mennyire elgyengült a kórházi kezelése alatt. Remegő térdekkel állt addig a pár másodpercig, amíg Wanda felhúzta rá a pizsamaalsót, utána pedig szinte rosszul lett, amikor visszadőlt."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos üres: nem tervezi meg harcaitSzelleme és erkölcse áll készen bármireTudja, hogy a békesség Rhonogul áldásaKis tettek elegendők fenntartásáhozTudja, hogy a háború kín és pocsékolásCsak közelre és gyorsan van értelmes céljaVereséget hoz a késlekedés.\n\n---\n\n[feltoltesek1.docx]\nA programozó orvosnak elakadt a lélegzete, amikor rájött, hogy a saját munkahelyének, a labornak pontos másába lépett be.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Igen, tudok hatni a pszihére. Tényleg nem tűnik nehéznek, hogy elérjem egy ötéves kislánynál, ne emlékezzen többé az álmaira."
       }
     },
     "series": {
