@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_215914_b3af4d",
-  "ts": "2026-12-28T21:59:14+00:00",
+  "id": "pkt_20261228_220223_52aa62",
+  "ts": "2026-12-28T22:02:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "594800c2",
+  "h": "a4f118a8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:59:13+00:00",
+    "updated_at": "2026-12-28T22:02:23+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nIgaz, a gorviki nép büszke fajtája tiszta vérére, azt azért ők sem tagadhatják, hogy országuk területén jócskán akadnak etnikumok: Légyszi   Mint ahogy az Rascore udvari krónikásaitól kitudódott, a frissen betelepülő földfoglalóknak, Amanovik szakadárjainak  már kétezer esztendővel ezelőtt sem csak az ide született dzsadok\n\n---\n\n[Olmudreg_hu.docx]\n– Most nincs időm elmagyarázni. Blasztodon messze merészkedett a saját területétől, és ha nem akarja magára vonni egy másik sárkányúr haragját, indulnunk kell.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett a természetbe olvadElkerüli a természetes ártalmakatTökéletesen uralja anyagi testétTávol tartja testi, lelki szélsőségeitIrányítója anyagi szükségeinekA természet kiszolgálja őt kincseivelA Ram erejével uralja azt."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó a Kék Sirály orrában állt, a korlátba kapaszkodva, és úgy leste a láthatárt, mintha azzal húzni tudná a hajót. Számításai szerint még éjfél előtt elérhetik a célt. Igaz két-három nappal hamarabb is érkezhettek volna, de Alex bácsi semmiképp sem akart eltérni az előre meghatározott útvonaltól mindaddig, amíg nem volt muszáj. Ő a kalózokkal magyarázta a döntését, de Krisztó sejtette, hogy inkább az utolsó pillanatig remélte, nem kell feladnia az eredeti útitervét, és végül történik valami, ami miatt mégis inkább a Yogga-szigeteknek vehetik az irányt a halászati engedélyükkel, és nem csak egy hetes késéssel kezdhetnek helyet keresni az öblökben. Az itt lehalászott hártyákon csodálatos szerelmes történetek álltak össze, amikért versengtek a könyvszentélyek. Sajnos azonban a frissen felfedezett lelőhelyek aprócskák voltak, hamar kiürültek, és utána újabb évet kellett várni, hogy a köv\n\n---\n\n[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait."
       }
     },
     "series": {
