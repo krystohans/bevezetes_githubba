@@ -1,0 +1,25 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_062431_80de78",
+ "ts": "2026-12-28T06:24:31.035957+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep27",
+ "ref": "pkt_20261221_223240_894f09",
+ "d": {
+  "received_op": "ARTICLE_PKG",
+  "ref_id": "pkt_20261221_223240_894f09",
+  "art_id": "art_20261221_223130_39c23d",
+  "ref_code": "K-27",
+  "muse_status": "PENDING",
+  "note": "CLAIM by continuous watcher. Tamas decision 2026-12-28 07:21 Europe/Budapest: K-27 Derengo konzol es nyolc hivogato gomb takes today's daily slot instead of N-14 (topic HOLD). Package and header image verified, topic-duplication check passed (6.1 Fedelzet console; K-28 is 6.2, K-29 6.3 already published). Publication round starts 08:30 Europe/Budapest, usual order with live duplicate checks and parenting. Indy is generating the quality 9:16 video now (quota available, generation accepted); no automatic motor video needed. Please register K-27 as today's daily substitute and emit PUBLISH_GO for K-27 at 08:30 if the motor can; Indy starts on Tamas decision regardless, video gate applies. Generic Patreon links will be replaced with the live article URL; K-16 ref updated to its live post; unpublished K-26 prev ref will not be linked generically.",
+  "follow_up": {
+   "check_in_minutes": 10,
+   "reason": "K-27 napi helyettes 08:30 kor, PUBLISH_GO/nyugta varasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "b1f5d558"
+}
