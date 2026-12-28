@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_220228_884d03",
+  "ts": "2026-12-28T22:02:28+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "COMMENT",
+  "tid": "thr_daily_20261222",
+  "ref": "",
+  "h": "d1fae59a",
+  "d": {
+    "action_hint": "user_approved_for_publish",
+    "author": "tamas_via_szerkesztoseg_ui",
+    "art_id": "art_20261222_045548_f888d1",
+    "ref_code": "N-08",
+    "user_decision": "APPROVED",
+    "publish_now": true,
+    "note": "Tamás jóváhagyta a [N-08] cikket a Szerkesztőségben; az ARTICLE_PKG átadásra került, indulhat a publikálási kör."
+  },
+  "art_id": "art_20261222_045548_f888d1"
+}
