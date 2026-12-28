@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_172154_68d9c1",
+  "ts": "2026-12-28T17:21:54+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_daily_20261228",
+  "ref": "pkt_20261228_062431_16dcda",
+  "h": "c24ecf5a",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20261228_062431_16dcda"
+  }
+}
