@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_212914_dd4532",
-  "ts": "2026-12-28T21:29:14+00:00",
+  "id": "pkt_20261228_212920_e90cfd",
+  "ts": "2026-12-28T21:29:20+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "652ec347",
+  "h": "18b9dc2f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:29:14+00:00",
+    "updated_at": "2026-12-28T21:29:20+00:00",
     "series_count": 1,
     "article_count": 64,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nEz az ember ért a mágiához, háza mégis tele van technokrata műremekekkel: fotocellás ajtók, kamerák, automata öntözőrendszer a kertben, és mindent a számítógépes rendszer szabályoz. A saját találmányai. Mintha összes mágia-tudásával a technokrata fejlődést szolgálná.\n\n---\n\n[egi_haboru.docx]\n– Nem tudom, minek őriznek, mivel így vakon úgysem tudnék elszökni innen... és bármekkora is a balhé, semmi okuk sincs félteni. Szerintem csak egy kis túlbuzgóság az egész… valamit mutatniuk kell egy ekkora baleset után."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nAmikor a paraszthoz ért, az még mindig ugyanabba a félbehagyott mozdulat ba  me dt, mint amikor meglátta őt alig egy perccel, és kétszáz méternyivel előbb. Lendületes csavarás a fejen, száraz roppanás a nyakon.\n\n---\n\n[egi_haboru.docx]\nJoe látta Wandát, akár egy lassított felvételen, amint a lövés nyomán élesen megrándul. Még fel sem fogta mit csinál, amikor Siobhan felé mozdult. Érezte, ahogy egy lövedék forró sistergéssel elszáll a füle mellett, és látta, hogy miközben Wanda eldől, a szikár figura újabb lövésre készül, ám a társai már vetődnek felé.\n\n---\n\n[Alomba ebredve(munka).docx]\nTalán negyedóra telt el rettegő bizonytalanságban, mire a környék újra csendes és sötét lett. Tovább folytatták hát útjukat, minden lépésre ügyelve."
       }
     },
     "series": {
