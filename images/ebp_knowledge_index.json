@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_221838_170a9e",
-  "ts": "2026-12-28T22:18:38+00:00",
+  "id": "pkt_20261228_223502_c61ea8",
+  "ts": "2026-12-28T22:35:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "338d6888",
+  "h": "01dcf0d0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T22:18:38+00:00",
+    "updated_at": "2026-12-28T22:35:02+00:00",
     "series_count": 1,
-    "article_count": 66,
+    "article_count": 67,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Mégis, neked, hogy a fenébe sikerült belekeveredned? – vetette fel a kérdést, amikor az utcára léptek. – Ha jól tudom, te bent laktál a városban.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\na, de jól érezte a háta mögötti falba karcolt, aprócska jelet. A cannelmaiestro metrai telepén kellett lennie, ezt bizonyította a levegőt terhelő nehéz kutyaszag is. Valami raktárfélében lehetett, hiszen a hatalmas helységet zsákok és ládák töltötték ki, m"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA Tisztátalan Szurdokhoz megy, ravaszságával  amivel halomra öli a vérengző férgek seregét, ám nyomukban sötét mágiával felvértezett emberek érkeznek, akik fegyvert hordoznak. A különös harcos, a legnagyobb  , miközben menekülni próbál, üldözői dühödt vadkanként nyomulnak utána.\n\n---\n\n[teakonyv.docx]\nAz erényeid a követők lámpásaiDe illatos olaj sűrű, kormos füsttel égA javaid a követők lépcsőfokaiDe sárba süllyedő kerék nem forog továbbTanítónak nem szül a Ram ereje terhetHa könnyen lépkedsz a kivilágított útonElégedettséged utat mutat."
       }
     },
     "series": {
@@ -528,6 +528,16 @@
       }
     },
     "hypertext_graph": {
+      "H-18": {
+        "art_id": "art_20261228_223345_aeb68a",
+        "title": "Kölcsönkért lakáskulcs helyett saját padlás: hol ér véget a legális házi e-könyvtár?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-17": {
         "art_id": "art_20261228_221416_3f894b",
         "title": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje a magyar ingázásról?",
@@ -1672,6 +1682,77 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261228_223345_aeb68a",
+        "ref_code": "H-18",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Kölcsönkért lakáskulcs helyett saját padlás: hol ér véget a legális házi e-könyvtár?",
+        "lead": "Miközben külföldön sokan kemény másolásvédelmi zárakon át próbálják saját otthoni szerverre menekíteni a könyveiket, Magyarországon a puha vízjel és egy 2021-es jogszabály meglepően kényelmes pályát hagyott az olvasóknak",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_calibre-web_nextgen_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "digitalis_konyvtar",
+          "szerzoi_jog",
+          "opds",
+          "magyar_konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Szőjük be természetesen a zárt kereskedői felhők kockázatát és a helyi biztonsági másolat értelmét tárgyaló bekezdésbe, példaként a közelmúltbeli német könyvpiaci megrázkódtatásra.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "Kapcsoljuk a legális magánarchívum és a jogsértő közösségi megosztás határát vizsgáló gondolatmenethez, amikor a zárt rendszerek és az eltűnő kalóz könyvkeresők közötti feszültségről esik szó.",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_075626_86403d",
+            "ref_code": "T-01",
+            "title": "Kósza csillagfény alatt nyitja meg kapuit a Taverna: bemutatkozik a Fogadó a Rózsaszín gyöngyhöz",
+            "lead": "Kedves Olvtársak, az éjközép sűrű ködéből egy ősi, mégis digitális menedék körvonalai bontakoznak ki a vándorok előtt. Bemutatkozik a Taverna, vagyis a Fogadó a",
+            "url": "https://www.patreon.com/u65968802/posts/kosza-alatt-meg-178023234?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261227_045622_cdd6e9",
+            "ref_code": "N-13",
+            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+            "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünk",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 34,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+              "prev_art_id": "art_20261226_045614_6beec1",
+              "prev_ref_code": "N-12",
+              "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T22:33:45+00:00"
+      },
       {
         "id": "art_20261228_221416_3f894b",
         "ref_code": "H-17",
