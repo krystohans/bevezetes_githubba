@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_174818_c087b3",
-  "ts": "2026-12-28T17:48:18+00:00",
+  "id": "pkt_20261228_174835_de1c0a",
+  "ts": "2026-12-28T17:48:35+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "33bf3520",
+  "h": "5beb08de",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -19,59 +19,8 @@
     "cnt": 10,
     "arts": [
       {
-        "id": "art_20261228_045635_78367d",
-        "t": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az ",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-28T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261227_045622_cdd6e9",
-        "t": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony e",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
-        "sc": "2026-12-27T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261226_045614_6beec1",
-        "t": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a le",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
-        "sc": "2026-12-26T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261225_124155_b1534c",
-        "t": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk teng",
+        "id": "art_20261228_184716_9944a1",
+        "t": "„Vesszenek a hártyák!” — avagy miért nem akar kiszállni a matróz Zozó ",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
@@ -87,11 +36,62 @@
         "sc": ""
       },
       {
-        "id": "art_20261225_045643_eb16a4",
-        "t": "Zsebbe csúsztatható gőzhajók és alumíniumfedélzet: ilyen e-olvasókkal ",
+        "id": "art_20261228_183024_b07683",
+        "t": "Tenyerünkbe zárt csend: végre partot ért a PocketBook Q, az ősi betűk ",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261221_134110_e17e80",
+        "t": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bo",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261221_123100_fcfb81",
+        "t": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélysé",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261221_045550_81137d",
+        "t": "Tengerzöld alumínium és egy csipetnyi varázslat: fedélzetre szállt a 2",
         "st": "USER_VETOED",
         "dec": "VETOED",
-        "ms": "NOT_SENT",
+        "ms": "SOCIAL_SHARED",
         "tt": null,
         "tg": [
           "patreon",
@@ -100,63 +100,12 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/tengerzold-es-os-178907711",
         "sc": ""
       },
       {
-        "id": "art_20261224_045656_62804b",
-        "t": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált a",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-24T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261223_045621_18787d",
-        "t": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közk",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-23T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261222_045548_f888d1",
-        "t": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi cs",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-22T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261221_235047_f39f67",
-        "t": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
+        "id": "art_20261220_123102_bec831",
+        "t": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillag",
         "st": "SOCIAL_SHARED",
         "dec": "NONE",
         "ms": "SOCIAL_SHARED",
@@ -168,12 +117,29 @@
           "tiktok",
           "muse"
         ],
-        "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
+        "pu": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
         "sc": ""
       },
       {
-        "id": "art_20261221_233106_96bd7d",
-        "t": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mes",
+        "id": "art_20261220_045551_7dc08b",
+        "t": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csá",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
+        "sc": ""
+      },
+      {
+        "id": "art_20261219_200055_02d6fe",
+        "t": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a",
         "st": "SOCIAL_SHARED",
         "dec": "NONE",
         "ms": "SOCIAL_SHARED",
@@ -185,7 +151,41 @@
           "tiktok",
           "muse"
         ],
-        "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
+        "pu": "https://www.patreon.com/u65968802/posts/tinta-kodben-es-179548245",
+        "sc": ""
+      },
+      {
+        "id": "art_20261219_045549_558e0b",
+        "t": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűni",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+        "sc": ""
+      },
+      {
+        "id": "art_20261219_010044_167737",
+        "t": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társas",
+        "st": "SOCIAL_SHARED",
+        "dec": "NONE",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
         "sc": ""
       }
     ]
