@@ -1,16 +1,16 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_191224_4b586e",
-  "ts": "2026-12-28T19:12:24+00:00",
+  "id": "pkt_20261228_192125_5641d3",
+  "ts": "2026-12-28T19:21:25+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "395b2836",
+  "h": "f48aaf5c",
   "d": {
-    "auto_pub": false,
+    "auto_pub": true,
     "tt_handle": "krystohans",
     "social_pfs": [
       "fb_page",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261228_191524_dce86c",
+        "t": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a kö",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2026-12-29T07:30:00+00:00"
+      },
       {
         "id": "art_20261228_045635_78367d",
         "t": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az ",
@@ -169,23 +186,6 @@
           "muse"
         ],
         "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
-        "sc": ""
-      },
-      {
-        "id": "art_20261221_233106_96bd7d",
-        "t": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mes",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
         "sc": ""
       }
     ]
