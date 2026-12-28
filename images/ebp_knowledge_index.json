@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_173836_d168e3",
-  "ts": "2026-12-28T17:38:36+00:00",
+  "id": "pkt_20261228_173950_52d25a",
+  "ts": "2026-12-28T17:39:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5495bfe3",
+  "h": "5ec146bf",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T17:38:36+00:00",
+    "updated_at": "2026-12-28T17:39:50+00:00",
     "series_count": 1,
-    "article_count": 62,
+    "article_count": 38,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nMinthogy azért csak akart valamit jelenteni az iménti hablatyolás, Krisztó mégis átlépett a hajó napos oldalára, és a korláton kihajolva megnézte, miféle hártyatengerről beszélt az öreg.\n\n---\n\n[Alomba ebredve(munka).docx]\nÚgy döntött ezt a mesét majd máskor folytatja. Alkalom adtán. Feltelefonálta a házfelügyelőséget. Azonnal tudtak küldeni valakit. Letörölközött, elkészítette magát, odalökte a macskának a régen követelt kajáját, majd maga is megreggelizett. A fürdés ugyan hiányzott, de legalább megvolt, hogy mivel áll majd az apja elé."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA programozó orvost teljesen lehengerelte a temperamentumos fellépés. Szinte megigézve indult a mutatott irányba, és csak mellékesen fogta fel, hogy valami hatalmas munka közepébe csöppent bele, ahol körben programozók ülnek a falak mentén kialakított boxokban, aszisztensek rohangálnak köztük adatkártyákkal és mobil dokkolókkal, a távolabbi részeken meg serény technikusok asztalokat pakolnak össze és szerelnek fölötte egy nagyobb, plafonról alálógó szerkezetet. Azért még mielőtt beült volna a csatlakozóba, visszafordult, és megkereste Ágnes a hideg kék tekintetét:\n\n---\n\n[egi_haboru.docx]\nJoe zavartan elhallgatott, mivel az ajtaja előtt egy idegen férfihang azt mondta: “Álljon meg, asszonyom, ide most nem mehet be!”. Mire válaszként az anyja csodálkozó kérdése jött, de ezt már nem értette, mivel a látogatója közbe vágott:"
       }
     },
     "series": {
@@ -279,8 +279,8 @@
             "title": "Ahol a térképek véget érnek: séta Hebok ködbe burkolózó öblében",
             "chapter_id": "bevezetes_vilag",
             "subtopic": "1.3. Hebok: A Kalózsziget Fő Helyszínei és Kulcs NJK-i",
-            "url": "https://www.patreon.com/u65968802/posts/ahol-terkepek-179056912",
-            "status": "SOCIAL_SHARED"
+            "url": "",
+            "status": "ARTICLE_READY"
           },
           {
             "art_id": "art_20261216_010106_e7404f",
@@ -290,7 +290,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "ARTICLE_READY"
           },
           {
             "art_id": "art_20261217_000101_e70add",
@@ -300,7 +300,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "ARTICLE_READY"
           },
           {
             "art_id": "art_20261217_150049_7619d2",
@@ -310,7 +310,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "ARTICLE_READY"
           },
           {
             "art_id": "art_20261218_000110_09a619",
@@ -319,8 +319,8 @@
             "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)",
-            "url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
-            "status": "SOCIAL_SHARED"
+            "url": "",
+            "status": "ARTICLE_READY"
           },
           {
             "art_id": "art_20261219_010044_167737",
@@ -350,465 +350,37 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
             "url": "",
-            "status": "SENT_TO_MUSE"
-          },
-          {
-            "art_id": "art_20261221_192059_49b32c",
-            "ref_code": "K-18",
-            "ep": 18,
-            "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-            "chapter_id": "tutorial_matrozkepzes",
-            "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-            "url": "",
-            "status": "SENT_TO_MUSE"
-          },
-          {
-            "art_id": "art_20261221_194110_004974",
-            "ref_code": "K-19",
-            "ep": 19,
-            "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
-            "chapter_id": "tutorial_matrozkepzes",
-            "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
-            "url": "",
-            "status": "SENT_TO_MUSE"
-          },
-          {
-            "art_id": "art_20261221_200110_fd3a47",
-            "ref_code": "K-20",
-            "ep": 20,
-            "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
-            "chapter_id": "tutorial_matrozkepzes",
-            "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
-            "url": "",
-            "status": "SENT_TO_MUSE"
-          },
-          {
-            "art_id": "art_20261221_202103_ad8908",
-            "ref_code": "K-21",
-            "ep": 21,
-            "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
-            "chapter_id": "tutorial_matrozkepzes",
-            "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
-            "url": "",
-            "status": "SENT_TO_MUSE"
-          },
-          {
-            "art_id": "art_20261221_204059_9241d9",
-            "ref_code": "K-22",
-            "ep": 22,
-            "title": "Barba Negra soha nem pislog, a nap viszont lemegy – Séta Hebok élő kikötőjében",
-            "chapter_id": "kikoto_3d_es_hivatalok",
-            "subtopic": "4.1. A 3D és 2D Kikötő (`kikoto_oldal.html` & `kikoto_3d.html`)",
-            "url": "",
             "status": "ARTICLE_READY"
-          },
-          {
-            "art_id": "art_20261221_210109_0ad546",
-            "ref_code": "K-23",
-            "ep": 23,
-            "title": "Barba Negra lámpásai alatt: ahol egyetlen ladikkal is elkezdődik a mese",
-            "chapter_id": "kikoto_3d_es_hivatalok",
-            "subtopic": "4.2. Barba Negra, a Kikötőmester (`#harbormaster-modal`)",
-            "url": "",
-            "status": "ARTICLE_READY"
-          },
-          {
-            "art_id": "art_20261221_212125_f46a34",
-            "ref_code": "K-24",
-            "ep": 24,
-            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-            "chapter_id": "kikoto_3d_es_hivatalok",
-            "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-            "status": "SOCIAL_SHARED"
-          },
-          {
-            "art_id": "art_20261221_214056_7d8781",
-            "ref_code": "K-25",
-            "ep": 25,
-            "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
-            "chapter_id": "taverna_rozsaszin_gyongy",
-            "subtopic": "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
-            "url": "",
-            "status": "ARTICLE_READY"
-          },
-          {
-            "art_id": "art_20261221_220120_2385d2",
-            "ref_code": "K-26",
-            "ep": 26,
-            "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
-            "chapter_id": "taverna_rozsaszin_gyongy",
-            "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
-            "url": "",
-            "status": "ARTICLE_READY"
-          },
-          {
-            "art_id": "art_20261221_223130_39c23d",
-            "ref_code": "K-27",
-            "ep": 27,
-            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
-            "chapter_id": "fedelzet_flotta_hajonaplo",
-            "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
-            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
-            "status": "SOCIAL_SHARED"
-          },
-          {
-            "art_id": "art_20261221_225058_78e191",
-            "ref_code": "K-28",
-            "ep": 28,
-            "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
-            "chapter_id": "fedelzet_flotta_hajonaplo",
-            "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
-            "url": "",
-            "status": "ARTICLE_READY"
-          },
-          {
-            "art_id": "art_20261221_231108_e73827",
-            "ref_code": "K-29",
-            "ep": 29,
-            "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
-            "chapter_id": "fedelzet_flotta_hajonaplo",
-            "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
-            "url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
-            "status": "SOCIAL_SHARED"
-          },
-          {
-            "art_id": "art_20261221_233106_96bd7d",
-            "ref_code": "K-30",
-            "ep": 30,
-            "title": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mester hajóműhelyébe",
-            "chapter_id": "hajomuhely_hajoepites",
-            "subtopic": "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
-            "url": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
-            "status": "SOCIAL_SHARED"
-          },
-          {
-            "art_id": "art_20261221_235047_f39f67",
-            "ref_code": "K-31",
-            "ep": 31,
-            "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
-            "chapter_id": "hajomuhely_hajoepites",
-            "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
-            "url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
-            "status": "SOCIAL_SHARED"
-          },
-          {
-            "art_id": "art_20261225_124155_b1534c",
-            "ref_code": "K-32",
-            "ep": 32,
-            "title": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk tengereihez",
-            "chapter_id": "hajomuhely_hajoepites",
-            "subtopic": "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)",
-            "url": "",
-            "status": "ARTICLE_READY"
-          },
-          {
-            "art_id": "art_20261226_045614_6beec1",
-            "ref_code": "N-12",
-            "ep": 33,
-            "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
-            "chapter_id": "minijatekok_hartyavadaszat_kocka",
-            "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
-            "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
-            "status": "SOCIAL_SHARED"
-          },
-          {
-            "art_id": "art_20261227_045622_cdd6e9",
-            "ref_code": "N-13",
-            "ep": 34,
-            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
-            "chapter_id": "minijatekok_hartyavadaszat_kocka",
-            "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
-            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
-            "status": "SOCIAL_SHARED"
           }
         ],
-        "next_ep": 35
+        "next_ep": 18
       }
     },
     "hypertext_graph": {
-      "N-14": {
-        "art_id": "art_20261228_045635_78367d",
-        "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
+      "H-12": {
+        "art_id": "art_20261228_183024_b07683",
+        "title": "Tenyerünkbe zárt csend: végre partot ért a PocketBook Q, az ősi betűk zsebtalizmánja",
         "status": "ARTICLE_READY",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": []
-      },
-      "N-13": {
-        "art_id": "art_20261227_045622_cdd6e9",
-        "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
-        "status": "SOCIAL_SHARED",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30186922610925344/",
-        "pending_outbound_refs": []
-      },
-      "N-12": {
-        "art_id": "art_20261226_045614_6beec1",
-        "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
-        "status": "SOCIAL_SHARED",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30176606921956913/",
-        "pending_outbound_refs": [
-          "K-32"
-        ]
-      },
-      "K-32": {
-        "art_id": "art_20261225_124155_b1534c",
-        "title": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk tengereihez",
-        "status": "ARTICLE_READY",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": []
-      },
-      "N-10": {
-        "art_id": "art_20261224_045656_62804b",
-        "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
-        "status": "ARTICLE_READY",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": []
-      },
-      "N-09": {
-        "art_id": "art_20261223_045621_18787d",
-        "title": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közkönyvtárak kikötőjében?",
-        "status": "ARTICLE_READY",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": []
-      },
-      "N-08": {
-        "art_id": "art_20261222_045548_f888d1",
-        "title": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi csendben",
-        "status": "ARTICLE_READY",
-        "category": "daily_0555",
-        "priority": 1,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": []
-      },
-      "K-31": {
-        "art_id": "art_20261221_235047_f39f67",
-        "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
-        "status": "SOCIAL_SHARED",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30165745643043041/",
-        "pending_outbound_refs": [
-          "K-30"
-        ]
-      },
-      "K-30": {
-        "art_id": "art_20261221_233106_96bd7d",
-        "title": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mester hajóműhelyébe",
-        "status": "SOCIAL_SHARED",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30154509660833306/",
-        "pending_outbound_refs": [
-          "K-29"
-        ]
-      },
-      "K-29": {
-        "art_id": "art_20261221_231108_e73827",
-        "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
-        "status": "SOCIAL_SHARED",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30143971195220486/",
-        "pending_outbound_refs": []
-      },
-      "K-28": {
-        "art_id": "art_20261221_225058_78e191",
-        "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
-        "status": "ARTICLE_READY",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-16",
-          "K-27"
-        ]
-      },
-      "K-27": {
-        "art_id": "art_20261221_223130_39c23d",
-        "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
-        "status": "SOCIAL_SHARED",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30196905819927023/",
-        "pending_outbound_refs": [
-          "K-16",
-          "K-26"
-        ]
-      },
-      "K-26": {
-        "art_id": "art_20261221_220120_2385d2",
-        "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
-        "status": "ARTICLE_READY",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-15",
-          "K-25"
-        ]
-      },
-      "K-25": {
-        "art_id": "art_20261221_214056_7d8781",
-        "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
-        "status": "ARTICLE_READY",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-15",
-          "K-24"
-        ]
-      },
-      "K-24": {
-        "art_id": "art_20261221_212125_f46a34",
-        "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-        "status": "SOCIAL_SHARED",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30134166276200978/",
-        "pending_outbound_refs": [
-          "K-22",
-          "K-23"
-        ]
-      },
-      "K-23": {
-        "art_id": "art_20261221_210109_0ad546",
-        "title": "Barba Negra lámpásai alatt: ahol egyetlen ladikkal is elkezdődik a mese",
-        "status": "ARTICLE_READY",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-22"
-        ]
-      },
-      "K-22": {
-        "art_id": "art_20261221_204059_9241d9",
-        "title": "Barba Negra soha nem pislog, a nap viszont lemegy – Séta Hebok élő kikötőjében",
-        "status": "ARTICLE_READY",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-21"
-        ]
-      },
-      "K-21": {
-        "art_id": "art_20261221_202103_ad8908",
-        "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
-        "status": "SENT_TO_MUSE",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18",
-          "K-20"
-        ]
-      },
-      "K-20": {
-        "art_id": "art_20261221_200110_fd3a47",
-        "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
-        "status": "SENT_TO_MUSE",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18",
-          "K-19"
-        ]
-      },
-      "K-19": {
-        "art_id": "art_20261221_194110_004974",
-        "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
-        "status": "SENT_TO_MUSE",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18"
-        ]
-      },
-      "K-18": {
-        "art_id": "art_20261221_192059_49b32c",
-        "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-        "status": "SENT_TO_MUSE",
-        "category": "series_kalauz",
-        "priority": 3,
-        "patreon_live_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17"
-        ]
-      },
-      "H-14": {
-        "art_id": "art_20261221_190101_302c2e",
-        "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
-        "status": "SOCIAL_SHARED",
         "category": "breaking_rss",
         "priority": 2,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30180855894865349/",
-        "pending_outbound_refs": []
-      },
-      "H-13": {
-        "art_id": "art_20261221_150112_26d64c",
-        "title": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz könyvhajó?",
-        "status": "SOCIAL_SHARED",
-        "category": "breaking_rss",
-        "priority": 2,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30169516835999255/",
+        "patreon_live_url": "",
+        "fb_group_url": "",
         "pending_outbound_refs": []
       },
       "H-11": {
         "art_id": "art_20261221_134110_e17e80",
         "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-        "status": "SOCIAL_SHARED",
+        "status": "ARTICLE_READY",
         "category": "breaking_rss",
         "priority": 2,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-        "fb_group_url": "https://www.facebook.com/groups/authory/posts/30125345417083064",
+        "patreon_live_url": "",
+        "fb_group_url": "",
         "pending_outbound_refs": []
       },
       "K-17": {
         "art_id": "art_20261221_123100_fcfb81",
         "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -869,7 +441,9 @@
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
         "fb_group_url": "https://facebook.com/groups/authory/permalink/30188324844118454/",
-        "pending_outbound_refs": []
+        "pending_outbound_refs": [
+          "K-14"
+        ]
       },
       "N-04": {
         "art_id": "art_20261218_045548_c6dd78",
@@ -884,17 +458,20 @@
       "K-14": {
         "art_id": "art_20261218_000110_09a619",
         "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
-        "status": "SOCIAL_SHARED",
+        "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30150041404613465/",
-        "pending_outbound_refs": []
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-12",
+          "K-13"
+        ]
       },
       "K-13": {
         "art_id": "art_20261217_150049_7619d2",
         "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -916,7 +493,7 @@
       "K-12": {
         "art_id": "art_20261217_000101_e70add",
         "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -938,7 +515,7 @@
       "K-11": {
         "art_id": "art_20261216_010106_e7404f",
         "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -963,12 +540,17 @@
       "K-10": {
         "art_id": "art_20261215_020121_8403c0",
         "title": "Ahol a térképek véget érnek: séta Hebok ködbe burkolózó öblében",
-        "status": "SOCIAL_SHARED",
+        "status": "ARTICLE_READY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/ahol-terkepek-179056912",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30139313379019601/",
-        "pending_outbound_refs": []
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-01",
+          "K-06",
+          "K-08",
+          "K-09"
+        ]
       },
       "H-08": {
         "art_id": "art_20261215_000039_d3c263",
@@ -978,7 +560,10 @@
         "priority": 2,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
         "fb_group_url": "https://facebook.com/groups/authory/permalink/30157682267182712/",
-        "pending_outbound_refs": []
+        "pending_outbound_refs": [
+          "H-04",
+          "H-07"
+        ]
       },
       "K-09": {
         "art_id": "art_20261214_220134_569b3a",
@@ -1295,14 +880,10 @@
           "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)"
         ],
         "covered_articles": [
-          "art_20261221_202103_ad8908",
-          "art_20261221_200110_fd3a47",
-          "art_20261221_194110_004974",
-          "art_20261221_192059_49b32c",
           "art_20261221_123100_fcfb81",
           "art_20261214_024300_e8efc6"
         ],
-        "covered_count": 6
+        "covered_count": 2
       },
       {
         "num": 4,
@@ -1322,12 +903,9 @@
           "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)"
         ],
         "covered_articles": [
-          "art_20261221_212125_f46a34",
-          "art_20261221_210109_0ad546",
-          "art_20261221_204059_9241d9",
           "art_20261214_024044_3693e8"
         ],
-        "covered_count": 4
+        "covered_count": 1
       },
       {
         "num": 5,
@@ -1346,11 +924,9 @@
           "5.2. Összes 3D Hotspot, 2D Gomb és Funkció"
         ],
         "covered_articles": [
-          "art_20261221_220120_2385d2",
-          "art_20261221_214056_7d8781",
           "art_20261219_010044_167737"
         ],
-        "covered_count": 3
+        "covered_count": 1
       },
       {
         "num": 6,
@@ -1370,12 +946,9 @@
           "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)"
         ],
         "covered_articles": [
-          "art_20261221_231108_e73827",
-          "art_20261221_225058_78e191",
-          "art_20261221_223130_39c23d",
           "art_20261219_200055_02d6fe"
         ],
-        "covered_count": 4
+        "covered_count": 1
       },
       {
         "num": 7,
@@ -1394,12 +967,8 @@
           "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
           "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)"
         ],
-        "covered_articles": [
-          "art_20261225_124155_b1534c",
-          "art_20261221_235047_f39f67",
-          "art_20261221_233106_96bd7d"
-        ],
-        "covered_count": 3
+        "covered_articles": [],
+        "covered_count": 0
       },
       {
         "num": 8,
@@ -1417,11 +986,8 @@
           "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
           "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`"
         ],
-        "covered_articles": [
-          "art_20261227_045622_cdd6e9",
-          "art_20261226_045614_6beec1"
-        ],
-        "covered_count": 2
+        "covered_articles": [],
+        "covered_count": 0
       },
       {
         "num": 9,
@@ -1632,1888 +1198,24 @@
     ],
     "articles": [
       {
-        "id": "art_20261228_045635_78367d",
-        "ref_code": "N-14",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
-        "lead": "Új cégér került az ismert digitális könyvespolcra, a hangoskönyvek közt pedig egyre több a mesterséges hangú felolvasó. Húzzatok székét közelebb a tűzhöz, Olvtársak: kiderítjük, mikor áldás a gépész hangja, és hol marad ",
-        "status": "ARTICLE_READY",
-        "tid": "thr_daily_20261228",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "hangoskonyv",
-          "kindle_plus",
-          "ebookpirates"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_200123_21d634",
-            "ref_code": "H-07",
-            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
-            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
-            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
-            "series": null
-          },
-          {
-            "art_id": "art_20261221_134110_e17e80",
-            "ref_code": "H-11",
-            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
-            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_043101_a4f973",
-            "ref_code": "H-04",
-            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
-            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
-            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-28T04:56:35+00:00"
-      },
-      {
-        "id": "art_20261227_045622_cdd6e9",
-        "ref_code": "N-13",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
-        "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünket – no meg a napi zsákmányt.",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep34",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 34,
-          "chapter_id": "minijatekok_hartyavadaszat_kocka",
-          "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
-          "prev_art_id": "art_20261226_045614_6beec1",
-          "prev_ref_code": "N-12",
-          "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
-          "next_hint": ""
-        },
-        "chapter_id": "minijatekok_hartyavadaszat_kocka",
-        "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "kalandjatek",
-          "kockaproba"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30186922610925344/",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261221_212125_f46a34",
-            "ref_code": "K-24",
-            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-            "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánl",
-            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 24,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-              "prev_art_id": "art_20261221_210109_0ad546",
-              "prev_ref_code": "K-23",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261218_045548_c6dd78",
-            "ref_code": "N-04",
-            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
-            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-27T04:56:22+00:00"
-      },
-      {
-        "id": "art_20261226_045614_6beec1",
-        "ref_code": "N-12",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
-        "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó léghajó cirkál, és a sors egyszer csak ravaszul megkérdezi: ",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep33",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 33,
-          "chapter_id": "minijatekok_hartyavadaszat_kocka",
-          "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
-          "prev_art_id": "art_20261225_124155_b1534c",
-          "prev_ref_code": "K-32",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "minijatekok_hartyavadaszat_kocka",
-        "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "jatek",
-          "kaland"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30176606921956913/",
-        "pending_outbound_refs": [
-          "K-32"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261221_212125_f46a34",
-            "ref_code": "K-24",
-            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-            "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánl",
-            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 24,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-              "prev_art_id": "art_20261221_210109_0ad546",
-              "prev_ref_code": "K-23",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261218_045548_c6dd78",
-            "ref_code": "N-04",
-            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
-            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-26T04:56:14+00:00"
-      },
-      {
-        "id": "art_20261225_124155_b1534c",
-        "ref_code": "K-32",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk tengereihez",
-        "lead": "Különös, lámpásfényű csend honol Holckopf mester mólóján, amikor a napnyugta után végre elül a kalapácsok zaja. Ilyenkor mutatkozik meg igazán a műhely csodája: huszonkét különböző álom szunnyad itt fából, rézből és sely",
-        "status": "ARTICLE_READY",
-        "tid": "thr_kalauz_ep32",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 32,
-          "chapter_id": "hajomuhely_hajoepites",
-          "subtopic": "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)",
-          "prev_art_id": "art_20261221_235047_f39f67",
-          "prev_ref_code": "K-31",
-          "prev_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
-          "next_hint": ""
-        },
-        "chapter_id": "hajomuhely_hajoepites",
-        "subtopic": "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "krystohans",
-          "hajoepites",
-          "kaland"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261221_233106_96bd7d",
-            "ref_code": "K-30",
-            "title": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mester hajóműhelyébe",
-            "lead": "Kedves Olvtársak! Minden nagy tengeri vagy légi kaland egy gyanúsan szikrázó műhelyben kezdődik, ahol a kávé keserű, a fűrészpor viszont meglepően vendégszerető",
-            "url": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 30,
-              "chapter_id": "hajomuhely_hajoepites",
-              "subtopic": "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
-              "prev_art_id": "art_20261221_231108_e73827",
-              "prev_ref_code": "K-29",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261213_173446_3786fc",
-            "ref_code": "K-01",
-            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
-            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 1,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-              "prev_art_id": "",
-              "prev_url": "",
-              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-25T12:41:55+00:00"
-      },
-      {
-        "id": "art_20261225_045643_eb16a4",
-        "ref_code": "N-11",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Zsebbe csúsztatható gőzhajók és alumíniumfedélzet: ilyen e-olvasókkal hódítottuk meg 2026-ot",
-        "lead": "Ha egy jó könyv a léghajó, amely bármelyik kontinensre elrepít, akkor a 2026-os e-olvasók jelentik a vadiúj gőzturbinát alatta. Vessük bele magunkat a nagy idei flottaszemlébe, és nézzük meg, melyik apró zsebműszer és me",
-        "status": "USER_VETOED",
-        "tid": "thr_daily_20261225",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "kindle",
-          "kobo",
-          "boox"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261215_045556_28669e",
-            "ref_code": "N-01",
-            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
-            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
-            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
-            "series": null
-          },
-          {
-            "art_id": "art_20261215_000039_d3c263",
-            "ref_code": "H-08",
-            "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
-            "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
-            "url": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
-            "series": null
-          },
-          {
-            "art_id": "art_20261221_134110_e17e80",
-            "ref_code": "H-11",
-            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
-            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-25T04:56:43+00:00"
-      },
-      {
-        "id": "art_20261224_045656_62804b",
-        "ref_code": "N-10",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
-        "lead": "Egy eredetileg bütykölőknek szánt E Ink apróság, amely az előlapi világításnak és a CrossPointnak köszönhetően szempillantás alatt meghitt mini e-olvasóvá válik. És ami a legjobb benne: esze ágában sincs lakat alá zárni ",
-        "status": "ARTICLE_READY",
-        "tid": "thr_daily_20261224",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "e_olvaso",
-          "mini_ereader",
-          "e_ink",
-          "konyv",
-          "digitalis_olvasas",
-          "drm_mentes"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261220_045551_7dc08b",
-            "ref_code": "N-06",
-            "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
-            "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunka",
-            "url": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_200123_21d634",
-            "ref_code": "H-07",
-            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
-            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
-            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_173934_0c2093",
-            "ref_code": "H-06",
-            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
-            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
-            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-24T04:56:56+00:00"
-      },
-      {
-        "id": "art_20261223_045621_18787d",
-        "ref_code": "N-09",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Amikor a rézágyú helyett a számlakönyv dörög – Ki szedi a vámot a közkönyvtárak kikötőjében?",
-        "lead": "Kedves Olvtársak, azt hitték, hogy csak a nyílt vízen leselkednek ránk mohó vámszedők? Amíg mi a fedélzeten jóízűen meséket cserélünk, a szárazföldön egyetlen befektetői társaság kezébe került a könyvtári e-könyvek piacá",
-        "status": "ARTICLE_READY",
-        "tid": "thr_daily_20261223",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "konyvtar",
-          "digitalis_olvasas",
-          "overdrive",
-          "ebookpirates",
-          "meerwolf"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261221_212125_f46a34",
-            "ref_code": "K-24",
-            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-            "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánl",
-            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 24,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-              "prev_art_id": "art_20261221_210109_0ad546",
-              "prev_ref_code": "K-23",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261220_123102_bec831",
-            "ref_code": "H-10",
-            "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
-            "lead": "Amikor a leghosszabb éjszaka rátelepszik a Betűk Tengerére, Rosmarg kikötőitől a Katarakbis Medence szentélyeiig különös fények gyúlnak ki. Abrigóban az ünnep n",
-            "url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
-            "series": null
-          },
-          {
-            "art_id": "art_20261219_045549_558e0b",
-            "ref_code": "N-05",
-            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
-            "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
-            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-23T04:56:21+00:00"
-      },
-      {
-        "id": "art_20261222_045548_f888d1",
-        "ref_code": "N-08",
-        "category": "daily_0555",
-        "priority": 1,
-        "title": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi csendben",
-        "lead": "Képzeljük el, hogy a gyógyszertári sorban állás vagy egy reggeli kávéra várakozás nem elvesztegetett percek, hanem villámgyors átszállás egy másik világba — csilingelő értesítések nélkül. Az NBC News legfrissebb körképe ",
-        "status": "ARTICLE_READY",
-        "tid": "thr_daily_20261222",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "zsebolvaso",
-          "digitalis_olvasas",
-          "kindle",
-          "kobo",
-          "boox"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_200123_21d634",
-            "ref_code": "H-07",
-            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
-            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
-            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
-            "series": null
-          },
-          {
-            "art_id": "art_20261211_225116_2bc1b9",
-            "ref_code": "H-01",
-            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
-            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
-            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
-            "series": null
-          },
-          {
-            "art_id": "art_20261221_134110_e17e80",
-            "ref_code": "H-11",
-            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
-            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-22T04:55:48+00:00"
-      },
-      {
-        "id": "art_20261221_235047_f39f67",
-        "ref_code": "K-31",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Fűrészpor, mélytengeri kátrány és Holckopf mester lámpafénye",
-        "lead": "Amikor a könyvhártyák ködös vadászatáról megviselt bordákkal tér vissza a hajónk, a kikötő mélyén egy fűrészpor-szagú menedék vár. Holckopf mester műhelyében nemcsak a törött palánkok forrnak össze újra, hanem új utazáso",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep31",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 31,
-          "chapter_id": "hajomuhely_hajoepites",
-          "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
-          "prev_art_id": "art_20261221_233106_96bd7d",
-          "prev_ref_code": "K-30",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "hajomuhely_hajoepites",
-        "subtopic": "7.2. Műhely-Szolgáltatások, Árak és Jogosultságok",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "tortenetmeseles",
-          "fantasztikum",
-          "jatek"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-179325014",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30165745643043041/",
-        "pending_outbound_refs": [
-          "K-30"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261213_173446_3786fc",
-            "ref_code": "K-01",
-            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
-            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 1,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-              "prev_art_id": "",
-              "prev_url": "",
-              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
-            }
-          },
-          {
-            "art_id": "art_20261221_134110_e17e80",
-            "ref_code": "H-11",
-            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
-            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T23:50:47+00:00"
-      },
-      {
-        "id": "art_20261221_233106_96bd7d",
-        "ref_code": "K-30",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Fűrészpor, szikraeső és egy nyűgös zseni: bekukkantottunk Holckopf mester hajóműhelyébe",
-        "lead": "Kedves Olvtársak! Minden nagy tengeri vagy légi kaland egy gyanúsan szikrázó műhelyben kezdődik, ahol a kávé keserű, a fűrészpor viszont meglepően vendégszerető.",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep30",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 30,
-          "chapter_id": "hajomuhely_hajoepites",
-          "subtopic": "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
-          "prev_art_id": "art_20261221_231108_e73827",
-          "prev_ref_code": "K-29",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "hajomuhely_hajoepites",
-        "subtopic": "7.1. A 3D Hajóműhely (`hajomuhely_oldal.html`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "hajomuhely",
-          "kaland"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/fureszpor-es-egy-179226763",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30154509660833306/",
-        "pending_outbound_refs": [
-          "K-29"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261213_173446_3786fc",
-            "ref_code": "K-01",
-            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
-            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 1,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-              "prev_art_id": "",
-              "prev_url": "",
-              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
-            }
-          },
-          {
-            "art_id": "art_20261221_134110_e17e80",
-            "ref_code": "H-11",
-            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
-            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T23:31:06+00:00"
-      },
-      {
-        "id": "art_20261221_231108_e73827",
-        "ref_code": "K-29",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
-        "lead": "A Betűk Tengerének sötétkék vize nem nyílik meg bármelyik kósza szóra: az igazi kalandhoz jó társaság, bizalom és egy meglepően barátságos kikötői rend kell. Kedves Olvtársak, álljunk ki egy percre a mólóra, ahol már hal",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep29",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 29,
-          "chapter_id": "fedelzet_flotta_hajonaplo",
-          "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
-          "prev_art_id": "art_20261221_225058_78e191",
-          "prev_ref_code": "K-28",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "fedelzet_flotta_hajonaplo",
-        "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "kalandjatek",
-          "olvasas",
-          "kozosseg"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30143971195220486/",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": true,
-        "refs": [
-          {
-            "art_id": "art_20261221_223130_39c23d",
-            "ref_code": "K-27",
-            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
-            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 27,
-              "chapter_id": "fedelzet_flotta_hajonaplo",
-              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
-              "prev_art_id": "art_20261221_220120_2385d2",
-              "prev_ref_code": "K-26",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261219_200055_02d6fe",
-            "ref_code": "K-16",
-            "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
-            "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBoo",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 16,
-              "chapter_id": "fedelzet_flotta_hajonaplo",
-              "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
-              "prev_art_id": "art_20261219_010044_167737",
-              "prev_ref_code": "K-15",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261218_045548_c6dd78",
-            "ref_code": "N-04",
-            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
-            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T23:11:08+00:00"
-      },
-      {
-        "id": "art_20261221_225058_78e191",
-        "ref_code": "K-28",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
-        "lead": "Kedves Olvtársak! Van az a bizonyos pillanat, amikor a kikötő zaja elül, a kötélzet halkan pattog, és a kapitányi asztalon nyolc aprólékosan megrajzolt vezérlőjelvény várja az első érintést.",
-        "status": "ARTICLE_READY",
-        "tid": "thr_kalauz_ep28",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 28,
-          "chapter_id": "fedelzet_flotta_hajonaplo",
-          "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
-          "prev_art_id": "art_20261221_223130_39c23d",
-          "prev_ref_code": "K-27",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "fedelzet_flotta_hajonaplo",
-        "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "jules_verne",
-          "kaland",
-          "irodalom"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-16",
-          "K-27"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261219_200055_02d6fe",
-            "ref_code": "K-16",
-            "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
-            "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBoo",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 16,
-              "chapter_id": "fedelzet_flotta_hajonaplo",
-              "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
-              "prev_art_id": "art_20261219_010044_167737",
-              "prev_ref_code": "K-15",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261218_045548_c6dd78",
-            "ref_code": "N-04",
-            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
-            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
-            "series": null
-          },
-          {
-            "art_id": "art_20261215_045556_28669e",
-            "ref_code": "N-01",
-            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
-            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
-            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T22:50:58+00:00"
-      },
-      {
-        "id": "art_20261221_223130_39c23d",
-        "ref_code": "K-27",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
-        "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vár, hogy kiválaszd a hajódat, és elindulj a Betűk Tengerére.",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep27",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 27,
-          "chapter_id": "fedelzet_flotta_hajonaplo",
-          "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
-          "prev_art_id": "art_20261221_220120_2385d2",
-          "prev_ref_code": "K-26",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "fedelzet_flotta_hajonaplo",
-        "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
-        "tags": [
-          "ebook",
-          "ebookpirates",
-          "fedelzet",
-          "digitalis_olvasas",
-          "konyv",
-          "kozossegi_kaland",
-          "krystohans"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30196905819927023/",
-        "pending_outbound_refs": [
-          "K-16",
-          "K-26"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261219_200055_02d6fe",
-            "ref_code": "K-16",
-            "title": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
-            "lead": "Van valami ősi bűbáj abban, amikor a kikötő lámpásai elmaradnak, és a csillagok alatt már csak a hajónapló friss tintaillata tartja össze a legénységet. Az eBoo",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 16,
-              "chapter_id": "fedelzet_flotta_hajonaplo",
-              "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
-              "prev_art_id": "art_20261219_010044_167737",
-              "prev_ref_code": "K-15",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261218_045548_c6dd78",
-            "ref_code": "N-04",
-            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
-            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
-            "series": null
-          },
-          {
-            "art_id": "art_20261215_045556_28669e",
-            "ref_code": "N-01",
-            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
-            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
-            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T22:31:30+00:00"
-      },
-      {
-        "id": "art_20261221_220120_2385d2",
-        "ref_code": "K-26",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
-        "lead": "Kedves Olvtársak! Vannak esték, amikor jólesik lehuppanni egy barátságos bokszba, ahol zsong a társaság, és a friss tinta helyett már a holnap történetei illatoznak. Ma este együtt lépünk be a Rózsaszín Gyöngybe!",
-        "status": "ARTICLE_READY",
-        "tid": "thr_kalauz_ep26",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 26,
-          "chapter_id": "taverna_rozsaszin_gyongy",
-          "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
-          "prev_art_id": "art_20261221_214056_7d8781",
-          "prev_ref_code": "K-25",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "taverna_rozsaszin_gyongy",
-        "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "betaolvasas"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-15",
-          "K-25"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261219_010044_167737",
-            "ref_code": "K-15",
-            "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
-            "lead": "Kedves Olvtársak, kössétek ki a csónakot a mólónál, és lépjetek be a Rózsaszín Gyöngy meleg lámpafényébe! Ma este félretesszük a nagy hajszát, és megnézzük, hog",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 15,
-              "chapter_id": "taverna_rozsaszin_gyongy",
-              "subtopic": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
-              "prev_art_id": "art_20261218_000110_09a619",
-              "prev_ref_code": "K-14",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261214_173934_0c2093",
-            "ref_code": "H-06",
-            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
-            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
-            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T22:01:20+00:00"
-      },
-      {
-        "id": "art_20261221_214056_7d8781",
-        "ref_code": "K-25",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
-        "lead": "Ha azt hitted, az olvasás magányos sport, még nem léptél be a kikötő legbarátságosabb 3D Tavernájába. Kedves Olvtársak, tegyük félre egy percre a könyvjelzőt, és nézzünk körül a Rózsaszín Gyöngyben!",
-        "status": "ARTICLE_READY",
-        "tid": "thr_kalauz_ep25",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 25,
-          "chapter_id": "taverna_rozsaszin_gyongy",
-          "subtopic": "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
-          "prev_art_id": "art_20261221_212125_f46a34",
-          "prev_ref_code": "K-24",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "taverna_rozsaszin_gyongy",
-        "subtopic": "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "taverna",
-          "kozosseg"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-15",
-          "K-24"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261219_010044_167737",
-            "ref_code": "K-15",
-            "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
-            "lead": "Kedves Olvtársak, kössétek ki a csónakot a mólónál, és lépjetek be a Rózsaszín Gyöngy meleg lámpafényébe! Ma este félretesszük a nagy hajszát, és megnézzük, hog",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 15,
-              "chapter_id": "taverna_rozsaszin_gyongy",
-              "subtopic": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
-              "prev_art_id": "art_20261218_000110_09a619",
-              "prev_ref_code": "K-14",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261214_173934_0c2093",
-            "ref_code": "H-06",
-            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
-            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
-            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T21:40:56+00:00"
-      },
-      {
-        "id": "art_20261221_212125_f46a34",
-        "ref_code": "K-24",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
-        "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánlat választja el a vándort a nyílt víztől.",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_kalauz_ep24",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 24,
-          "chapter_id": "kikoto_3d_es_hivatalok",
-          "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-          "prev_art_id": "art_20261221_210109_0ad546",
-          "prev_ref_code": "K-23",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "kikoto_3d_es_hivatalok",
-        "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "hebok",
-          "kalandozas"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30134166276200978/",
-        "pending_outbound_refs": [
-          "K-22",
-          "K-23"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024044_3693e8",
-            "ref_code": "K-03",
-            "title": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbarakk árnyékában",
-            "lead": "Hebok kikötőjében nem a hivatalnokok száraz pecsétje, hanem sós tengeri szél, élő fények és egy sokat látott kikötőmester várja az embert. Nézzünk be együtt Bar",
-            "url": "https://www.patreon.com/u65968802/posts/mi-szel-hozott-178334664",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 3,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "kikötő és hivatalok",
-              "prev_art_id": "art_20261214_023948_e945d0",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261221_204059_9241d9",
-            "ref_code": "K-22",
-            "title": "Barba Negra soha nem pislog, a nap viszont lemegy – Séta Hebok élő kikötőjében",
-            "lead": "Vannak kikötők, amelyek csak festett díszletként lógnak a képzelőerő szögén, és vannak olyanok, amelyek együtt lélegeznek a te saját óráddal. Hebok mólóján már ",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 22,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "4.1. A 3D és 2D Kikötő (`kikoto_oldal.html` & `kikoto_3d.html`)",
-              "prev_art_id": "art_20261221_202103_ad8908",
-              "prev_ref_code": "K-21",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T21:21:25+00:00"
-      },
-      {
-        "id": "art_20261221_210109_0ad546",
-        "ref_code": "K-23",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Barba Negra lámpásai alatt: ahol egyetlen ladikkal is elkezdődik a mese",
-        "lead": "Kedves Olvtársak! Ma este benyitunk Hebok Kikötőjének legbarátságosabb deszkaajtaján, ahol a vén Barba Negra nemcsak hajót ad a lábunk alá, hanem jó szóval és egy maréknyi történettel is útnak indít.",
-        "status": "ARTICLE_READY",
-        "tid": "thr_kalauz_ep23",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 23,
-          "chapter_id": "kikoto_3d_es_hivatalok",
-          "subtopic": "4.2. Barba Negra, a Kikötőmester (`#harbormaster-modal`)",
-          "prev_art_id": "art_20261221_204059_9241d9",
-          "prev_ref_code": "K-22",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "kikoto_3d_es_hivatalok",
-        "subtopic": "4.2. Barba Negra, a Kikötőmester (`#harbormaster-modal`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "tortenetmeseles"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-22"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024044_3693e8",
-            "ref_code": "K-03",
-            "title": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbarakk árnyékában",
-            "lead": "Hebok kikötőjében nem a hivatalnokok száraz pecsétje, hanem sós tengeri szél, élő fények és egy sokat látott kikötőmester várja az embert. Nézzünk be együtt Bar",
-            "url": "https://www.patreon.com/u65968802/posts/mi-szel-hozott-178334664",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 3,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "kikötő és hivatalok",
-              "prev_art_id": "art_20261214_023948_e945d0",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261213_173446_3786fc",
-            "ref_code": "K-01",
-            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
-            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 1,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-              "prev_art_id": "",
-              "prev_url": "",
-              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T21:01:09+00:00"
-      },
-      {
-        "id": "art_20261221_204059_9241d9",
-        "ref_code": "K-22",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Barba Negra soha nem pislog, a nap viszont lemegy – Séta Hebok élő kikötőjében",
-        "lead": "Vannak kikötők, amelyek csak festett díszletként lógnak a képzelőerő szögén, és vannak olyanok, amelyek együtt lélegeznek a te saját óráddal. Hebok mólóján már az első lépésnél eldől, hogy csak egy jó könyvért ugrottál b",
-        "status": "ARTICLE_READY",
-        "tid": "thr_kalauz_ep22",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 22,
-          "chapter_id": "kikoto_3d_es_hivatalok",
-          "subtopic": "4.1. A 3D és 2D Kikötő (`kikoto_oldal.html` & `kikoto_3d.html`)",
-          "prev_art_id": "art_20261221_202103_ad8908",
-          "prev_ref_code": "K-21",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "kikoto_3d_es_hivatalok",
-        "subtopic": "4.1. A 3D és 2D Kikötő (`kikoto_oldal.html` & `kikoto_3d.html`)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "hebok",
-          "kikoto",
-          "olvasas"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-21"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024044_3693e8",
-            "ref_code": "K-03",
-            "title": "Mi szél hozott a Kikötőbe? – Séta Barba Negra mólóján és a Toborzóbarakk árnyékában",
-            "lead": "Hebok kikötőjében nem a hivatalnokok száraz pecsétje, hanem sós tengeri szél, élő fények és egy sokat látott kikötőmester várja az embert. Nézzünk be együtt Bar",
-            "url": "https://www.patreon.com/u65968802/posts/mi-szel-hozott-178334664",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 3,
-              "chapter_id": "kikoto_3d_es_hivatalok",
-              "subtopic": "kikötő és hivatalok",
-              "prev_art_id": "art_20261214_023948_e945d0",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261220_123102_bec831",
-            "ref_code": "H-10",
-            "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
-            "lead": "Amikor a leghosszabb éjszaka rátelepszik a Betűk Tengerére, Rosmarg kikötőitől a Katarakbis Medence szentélyeiig különös fények gyúlnak ki. Abrigóban az ünnep n",
-            "url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
-            "series": null
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T20:40:59+00:00"
-      },
-      {
-        "id": "art_20261221_202103_ad8908",
-        "ref_code": "K-21",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
-        "lead": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját",
-        "status": "SENT_TO_MUSE",
-        "tid": "thr_kalauz_ep21",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 21,
-          "chapter_id": "tutorial_matrozkepzes",
-          "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
-          "prev_art_id": "art_20261221_200110_fd3a47",
-          "prev_ref_code": "K-20",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "tutorial_matrozkepzes",
-        "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "akadalymentesseg",
-          "hangoskonyv",
-          "ebookpirates",
-          "kaland"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18",
-          "K-20"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024300_e8efc6",
-            "ref_code": "K-05",
-            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
-            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
-            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 5,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "tutorial matrózképzés",
-              "prev_art_id": "art_20261214_024150_b28d32",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261221_192059_49b32c",
-            "ref_code": "K-18",
-            "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-            "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirate",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 18,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-              "prev_art_id": "art_20261221_123100_fcfb81",
-              "prev_ref_code": "K-17",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261221_123100_fcfb81",
-            "ref_code": "K-17",
-            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
-            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 17,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
-              "prev_art_id": "art_20261219_200055_02d6fe",
-              "prev_ref_code": "K-16",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T20:21:03+00:00"
-      },
-      {
-        "id": "art_20261221_200110_fd3a47",
-        "ref_code": "K-20",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
-        "lead": "Van az az áldott pillanat minden kezdő tengerész életében, amikor ráébred, hogy a vizeken nem a hullámok a legveszélyesebbek, hanem a jól irányzott tudáspróbák. Egy könnyed próbaút története, ahol még a léghajós üldözésb",
-        "status": "SENT_TO_MUSE",
-        "tid": "thr_kalauz_ep20",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 20,
-          "chapter_id": "tutorial_matrozkepzes",
-          "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
-          "prev_art_id": "art_20261221_194110_004974",
-          "prev_ref_code": "K-19",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "tutorial_matrozkepzes",
-        "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "ebookpirates",
-          "matrozkepzes",
-          "jatek"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18",
-          "K-19"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024300_e8efc6",
-            "ref_code": "K-05",
-            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
-            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
-            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 5,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "tutorial matrózképzés",
-              "prev_art_id": "art_20261214_024150_b28d32",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261221_192059_49b32c",
-            "ref_code": "K-18",
-            "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-            "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirate",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 18,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-              "prev_art_id": "art_20261221_123100_fcfb81",
-              "prev_ref_code": "K-17",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261221_123100_fcfb81",
-            "ref_code": "K-17",
-            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
-            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 17,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
-              "prev_art_id": "art_20261219_200055_02d6fe",
-              "prev_ref_code": "K-16",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T20:01:10+00:00"
-      },
-      {
-        "id": "art_20261221_194110_004974",
-        "ref_code": "K-19",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
-        "lead": "Vajon mi történik, ha egy lelkes újonc először súrolja meg a Betűk tengerének egyik zátonyát? Nem kapitányi letolás, hanem vidám koccanás, jó társaság és ingyenes csónakjavítás.",
-        "status": "SENT_TO_MUSE",
-        "tid": "thr_kalauz_ep19",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 19,
-          "chapter_id": "tutorial_matrozkepzes",
-          "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
-          "prev_art_id": "art_20261221_192059_49b32c",
-          "prev_ref_code": "K-18",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "tutorial_matrozkepzes",
-        "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
-        "tags": [
-          "ebook",
-          "ebookpirates",
-          "matrozkepzes",
-          "jatek",
-          "tortenetmeseles"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024300_e8efc6",
-            "ref_code": "K-05",
-            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
-            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
-            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 5,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "tutorial matrózképzés",
-              "prev_art_id": "art_20261214_024150_b28d32",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261221_123100_fcfb81",
-            "ref_code": "K-17",
-            "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
-            "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új ",
-            "url": "",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 17,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
-              "prev_art_id": "art_20261219_200055_02d6fe",
-              "prev_ref_code": "K-16",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261213_173446_3786fc",
-            "ref_code": "K-01",
-            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
-            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 1,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-              "prev_art_id": "",
-              "prev_url": "",
-              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T19:41:10+00:00"
-      },
-      {
-        "id": "art_20261221_192059_49b32c",
-        "ref_code": "K-18",
-        "category": "series_kalauz",
-        "priority": 3,
-        "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-        "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirates kikötőjében azonban még a habozásnak is humora van.",
-        "status": "SENT_TO_MUSE",
-        "tid": "thr_kalauz_ep18",
-        "series": {
-          "sid": "ser_ebookpirates_kalauz",
-          "ep": 18,
-          "chapter_id": "tutorial_matrozkepzes",
-          "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-          "prev_art_id": "art_20261221_123100_fcfb81",
-          "prev_ref_code": "K-17",
-          "prev_url": "",
-          "next_hint": ""
-        },
-        "chapter_id": "tutorial_matrozkepzes",
-        "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-        "tags": [
-          "ebookpirates",
-          "matrozkepzes",
-          "ebook",
-          "digitalis_olvasas",
-          "konyv",
-          "jatek",
-          "kaland",
-          "krystohans"
-        ],
-        "patreon_live_url": "",
-        "patreon_draft_url": "",
-        "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17"
-        ],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261214_024300_e8efc6",
-            "ref_code": "K-05",
-            "title": "Matrózképzés akadálymentesen: az első hártyavadászat jókedvvel és rézablakokkal",
-            "lead": "Minden tiszteletre méltó kalózpályafutás egyetlen, kissé bizonytalan evezőcsapással és egy jó adag egészséges kíváncsisággal indul. Az eBookPirates vizein azonb",
-            "url": "https://www.patreon.com/u65968802/posts/matrozkepzes-az-178459593",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 5,
-              "chapter_id": "tutorial_matrozkepzes",
-              "subtopic": "tutorial matrózképzés",
-              "prev_art_id": "art_20261214_024150_b28d32",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          },
-          {
-            "art_id": "art_20261213_173446_3786fc",
-            "ref_code": "K-01",
-            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
-            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
-            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 1,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
-              "prev_art_id": "",
-              "prev_url": "",
-              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
-            }
-          },
-          {
-            "art_id": "art_20261214_220134_569b3a",
-            "ref_code": "K-09",
-            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
-            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
-            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
-            "series": {
-              "sid": "ser_ebookpirates_kalauz",
-              "ep": 9,
-              "chapter_id": "bevezetes_vilag",
-              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
-              "prev_art_id": "art_20261214_180041_638768",
-              "prev_ref_code": "K-08",
-              "prev_url": "",
-              "next_hint": ""
-            }
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T19:20:59+00:00"
-      },
-      {
-        "id": "art_20261221_190101_302c2e",
-        "ref_code": "H-14",
-        "category": "breaking_rss",
-        "priority": 2,
-        "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
-        "lead": "Olvtársak, röviddel az ünnepek előtt újabb digitális vihar csapott le a német könyvkereskedő Hugendubelre és a Tolino-felhőre, ám ebből a meséből egy igazán nyugtató tanulság is kiderül az olvasók számára. Üljetek közele",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_rss_hugendubel_offline_c",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "konyv",
-          "digitalis_olvasas",
-          "tolino",
-          "olvasas"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30180855894865349/",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261211_225116_2bc1b9",
-            "ref_code": "H-01",
-            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
-            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
-            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
-            "series": null
-          },
-          {
-            "art_id": "art_20261221_134110_e17e80",
-            "ref_code": "H-11",
-            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
-            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
-            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
-            "series": null
-          },
-          {
-            "art_id": "art_20261220_123102_bec831",
-            "ref_code": "H-10",
-            "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
-            "lead": "Amikor a leghosszabb éjszaka rátelepszik a Betűk Tengerére, Rosmarg kikötőitől a Katarakbis Medence szentélyeiig különös fények gyúlnak ki. Abrigóban az ünnep n",
-            "url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T19:01:01+00:00"
-      },
-      {
-        "id": "art_20261221_150112_26d64c",
-        "ref_code": "H-13",
-        "category": "breaking_rss",
-        "priority": 2,
-        "title": "Könnyebb hátizsák, félárú e-tankönyvek: merre kanyarodik az olasz könyvhajó?",
-        "lead": "Képzeljék el, Olvtársak, hogy a kőtömbnyi iskolatáska helyett egyetlen pehelykönnyű olvasó lapul a kabátzsebben, ráadásul féláron! Olaszországban most egészen különös széljárás fúj: 2028-tól kötelezővé tennék a félárú e-",
-        "status": "SOCIAL_SHARED",
-        "tid": "thr_rss_milleproroghe_norma_",
-        "series": null,
-        "chapter_id": "",
-        "subtopic": "",
-        "tags": [
-          "ebook",
-          "ekonyv",
-          "digitalis_olvasas",
-          "olaszorszag",
-          "tankonyv",
-          "konyvkiadas"
-        ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/konnyebb-felaru-179352890",
-        "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30169516835999255/",
-        "pending_outbound_refs": [],
-        "backfill_patreon_needed": false,
-        "refs": [
-          {
-            "art_id": "art_20261220_123102_bec831",
-            "ref_code": "H-10",
-            "title": "Rézlámpások a mélység felett: így ünnepel Abrigo világa a téli csillagálláskor",
-            "lead": "Amikor a leghosszabb éjszaka rátelepszik a Betűk Tengerére, Rosmarg kikötőitől a Katarakbis Medence szentélyeiig különös fények gyúlnak ki. Abrigóban az ünnep n",
-            "url": "https://www.patreon.com/u65968802/posts/rezlampasok-igy-178915320",
-            "series": null
-          },
-          {
-            "art_id": "art_20261220_045551_7dc08b",
-            "ref_code": "N-06",
-            "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
-            "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunka",
-            "url": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
-            "series": null
-          },
-          {
-            "art_id": "art_20261219_045549_558e0b",
-            "ref_code": "N-05",
-            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
-            "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
-            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
-            "series": null
-          }
-        ],
-        "comments_count": 0,
-        "pending_amendments_count": 0,
-        "created_at": "2026-12-21T15:01:12+00:00"
-      },
-      {
-        "id": "art_20261221_144108_d7ec42",
+        "id": "art_20261228_183024_b07683",
         "ref_code": "H-12",
         "category": "breaking_rss",
         "priority": 2,
-        "title": "Tengerüveg-páncél és hívó lapozás: trónfosztás történt a 2026-os Kindle-ök mélytengerén",
-        "lead": "Hosszú évekig a szerényebb alapmodell ült a digitális olvasók trónján, ám 2026 őszén egy hűvös alumíniumba öltözött, tengerüveg-zöld ereklye átvette a kormánykereket. Nézzük meg közelebbről, mitől lett olyan csábító az ú",
-        "status": "USER_VETOED",
-        "tid": "thr_rss_the_best_kindles_of_",
+        "title": "Tenyerünkbe zárt csend: végre partot ért a PocketBook Q, az ősi betűk zsebtalizmánja",
+        "lead": "Hónapokig lebegett a ködben, mint egy elfeledett hajónapló ígérete, ám a PocketBook Q végre megérkezett az Amazon kikötőjébe. Ez az okostelefon méretű, zavarmentes kis jószág nem újabb zajt hoz a zsebünkbe, hanem visszaa",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_pocketbook_q_mini_e_",
         "series": null,
         "chapter_id": "",
         "subtopic": "",
         "tags": [
           "ebook",
-          "kindle",
           "konyv",
           "digitalis_olvasas",
-          "olvasas",
-          "krystohans"
+          "pocketbook",
+          "mini_eolvaso",
+          "konyvtar"
         ],
         "patreon_live_url": "",
         "patreon_draft_url": "",
@@ -3522,33 +1224,33 @@
         "backfill_patreon_needed": false,
         "refs": [
           {
-            "art_id": "art_20261215_045556_28669e",
-            "ref_code": "N-01",
-            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
-            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
-            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "art_id": "art_20261220_045551_7dc08b",
+            "ref_code": "N-06",
+            "title": "Kártyaméretű kísértés: amikor a zavarmentes mini e-olvasó sudokura csábítja a kapitányt",
+            "lead": "Olvtársak, képzeljenek el egy alig hitelkártyányi e-olvasót, amelyet azért veszünk kézbe, hogy végre békében olvassunk – aztán két hét múlva azon kapjuk magunka",
+            "url": "https://www.patreon.com/u65968802/posts/kartyameretu-e-178808903",
             "series": null
           },
           {
-            "art_id": "art_20261214_043101_a4f973",
-            "ref_code": "H-04",
-            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
-            "lead": "A folyton csipogó telefonok világából egyre többen menekülnek az egyetlen célra szabott e-könyv-olvasók nyugalmába. Az Amazon egyik vezetője nemrég elárulta, mi",
-            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
             "series": null
           },
           {
-            "art_id": "art_20261218_045548_c6dd78",
-            "ref_code": "N-04",
-            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
-            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
-            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "art_id": "art_20261214_173934_0c2093",
+            "ref_code": "H-06",
+            "title": "Zsebméretű könyvtár alumíniumpáncélban: megkoronázták a mini e-olvasók új királyát",
+            "lead": "Olvtársak, ha valaha is próbáltatok már egy vaskos regényt begyömöszölni a farzsebetekbe, pontosan tudjátok, hogy a szabók nem a lelkes könyvmolyokra méretezték",
+            "url": "https://www.patreon.com/u65968802/posts/zsebmeretu-mini-178295034",
             "series": null
           }
         ],
         "comments_count": 0,
         "pending_amendments_count": 0,
-        "created_at": "2026-12-21T14:41:08+00:00"
+        "created_at": "2026-12-28T17:30:24+00:00"
       },
       {
         "id": "art_20261221_134110_e17e80",
@@ -3557,7 +1259,7 @@
         "priority": 2,
         "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
         "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épülő fordítószolgáltatása, a Kindle Translate most újabb merés",
-        "status": "SOCIAL_SHARED",
+        "status": "ARTICLE_READY",
         "tid": "thr_rss_kindle_translate_ama",
         "series": null,
         "chapter_id": "",
@@ -3570,9 +1272,9 @@
           "magankiadás",
           "konyvpiac"
         ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+        "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "https://www.facebook.com/groups/authory/posts/30125345417083064",
+        "fb_group_url": "",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
@@ -3612,7 +1314,7 @@
         "priority": 3,
         "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
         "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új vitorlát. Lépjünk fedélzetre együtt, Olvtársak, és nézzük me",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "tid": "thr_kalauz_ep17",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4030,7 +1732,9 @@
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
         "patreon_draft_url": "",
         "fb_group_url": "https://facebook.com/groups/authory/permalink/30188324844118454/",
-        "pending_outbound_refs": [],
+        "pending_outbound_refs": [
+          "K-14"
+        ],
         "backfill_patreon_needed": false,
         "refs": [
           {
@@ -4066,7 +1770,7 @@
             }
           }
         ],
-        "comments_count": 1,
+        "comments_count": 0,
         "pending_amendments_count": 0,
         "created_at": "2026-12-19T01:00:44+00:00"
       },
@@ -4131,7 +1835,7 @@
         "priority": 3,
         "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
         "lead": "Kedves Olvtársak! Aki először lép ki a Kozmikus Terminál ajtaján, könnyen érezheti úgy magát, mint egy szárazföldi patkány a forgószélben – Meerwolf kapitány viszont megmutatja, hogyan tesz rendet a fejed felett lebegő r",
-        "status": "SOCIAL_SHARED",
+        "status": "ARTICLE_READY",
         "tid": "thr_kalauz_ep14",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4152,10 +1856,13 @@
           "ebookpirates",
           "interaktiv_olvasas"
         ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
+        "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30150041404613465/",
-        "pending_outbound_refs": [],
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-12",
+          "K-13"
+        ],
         "backfill_patreon_needed": false,
         "refs": [
           {
@@ -4219,7 +1926,7 @@
         "priority": 3,
         "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
         "lead": "Minden igazán jó utazás úgy kezdődik, hogy a kapitány az indulás előtt az utolsó csavarig szemügyre veszi a gőzhajót – beleértve azt a kis rézveretes ajtót is, amelyen át bármikor partra lehet szállni. Abrigó tengeri és ",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "tid": "thr_kalauz_ep13",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4363,7 +2070,7 @@
         "priority": 3,
         "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
         "lead": "Képzelj el egy csillagfényben forgó, különös műszert, amely nem szigorú űrlapokkal, hanem egy háromdimenziós kozmoszgömbbel várja az utazót. Néhány könnyed kattintás, egy falatnyi kedvenc étel jelszó gyanánt, és máris in",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "tid": "thr_kalauz_ep12",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4564,7 +2271,7 @@
         "priority": 3,
         "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
         "lead": "Kedves Olvtársak! Nem kell hozzá más, csak egy jó hangzású kalóznév és tíz nyugodt perc: máris feltárul előtted a Kozmikus Terminál, mögötte pedig tizenhat vidék történetei, hangos kalandjai és barátságos társasága vár.",
-        "status": "SENT_TO_MUSE",
+        "status": "ARTICLE_READY",
         "tid": "thr_kalauz_ep11",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4712,7 +2419,7 @@
         "priority": 3,
         "title": "Ahol a térképek véget érnek: séta Hebok ködbe burkolózó öblében",
         "lead": "A Yogga-szigetek déli zátonyai mögött egy olyan öböl rejtőzik, amelyet hiába keresnél a közönséges tengeri térképeken. Lépj partra velünk Hebok ködös mólóján, ahol öreg tengeri medvék, kocsmai titkok és még meg sem szára",
-        "status": "SOCIAL_SHARED",
+        "status": "ARTICLE_READY",
         "tid": "thr_kalauz_ep10",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4734,10 +2441,15 @@
           "abrigo",
           "tortenetmeseles"
         ],
-        "patreon_live_url": "https://www.patreon.com/u65968802/posts/ahol-terkepek-179056912",
+        "patreon_live_url": "",
         "patreon_draft_url": "",
-        "fb_group_url": "https://facebook.com/groups/authory/permalink/30139313379019601/",
-        "pending_outbound_refs": [],
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-01",
+          "K-06",
+          "K-08",
+          "K-09"
+        ],
         "backfill_patreon_needed": false,
         "refs": [
           {
@@ -4818,7 +2530,10 @@
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
         "patreon_draft_url": "",
         "fb_group_url": "https://facebook.com/groups/authory/permalink/30157682267182712/",
-        "pending_outbound_refs": [],
+        "pending_outbound_refs": [
+          "H-04",
+          "H-07"
+        ],
         "backfill_patreon_needed": false,
         "refs": [
           {
