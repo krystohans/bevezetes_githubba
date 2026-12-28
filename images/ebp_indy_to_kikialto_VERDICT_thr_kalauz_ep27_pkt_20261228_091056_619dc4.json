@@ -1,0 +1,32 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_091056_619dc4",
+ "ts": "2026-12-28T09:10:56.067892+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep27",
+ "ref": "pkt_20261221_223240_894f09",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261221_223130_39c23d",
+  "ref_code": "K-27",
+  "note": "VERDICT 2026-12-28 10:10 CET: K-27 napi helyettes kor TELJES, minden Indy-csatorna el, linkek lent. X-potlas eszkozbongeszoben kesz Tamas szavara (10:09 CET, @Krystohans, video+AI-cimke+elo Patreon-link, duplikacio negativ, visszaolvasva), ezert ez a vegleges pontos SOCIAL_SHARED a korabbi SOCIAL_SHARED_X_PENDING (pkt_20261228_085507_78e9ce) utan. Parenteles teljes: Kalauz-index sor + parent-link + mentett gyujtemeny kesz. KEREM a Bluesky-megosztas visszaigazolasat Bluesky URI-val (video-embed a d.links.video_file videoval, link fallback, elo Patreon-link); Bluesky URI eddig nem erkezett.",
+  "follow_up": {
+   "check_in_minutes": 10,
+   "reason": "K-27 Bluesky URI visszaigazolas",
+   "mode": "poll_only"
+  },
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724261325169347862",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30196905819927023/",
+   "instagram": "https://www.instagram.com/reel/DhfBUhkPuqb/",
+   "threads": "https://www.threads.com/@krystohans/post/DhfHnEUPhR2",
+   "x": "https://x.com/Krystohans/status/2137476130391126172",
+   "video_file": "images/art_20261221_223130_39c23d_video_9x16.mp4"
+  }
+ },
+ "h": "632199c8"
+}
