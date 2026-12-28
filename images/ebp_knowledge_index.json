@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_174850_91b68b",
-  "ts": "2026-12-28T17:48:50+00:00",
+  "id": "pkt_20261228_175048_1802d3",
+  "ts": "2026-12-28T17:50:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f1c16600",
+  "h": "18068ed8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T17:48:50+00:00",
+    "updated_at": "2026-12-28T17:50:48+00:00",
     "series_count": 1,
     "article_count": 39,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHa most ráveszi a szarvastestvéreket, hogy menjenek az emberekkel, valószínűleg lesz módja kipróbálni kicsiben, milyen is ez. Talán a felépülő Hessgerontól is elleshet majd egyet s mást.\n\n---\n\n[Kopott dicsfény lektorált.rtf]\nA legfőbb ideje, hogy új utakra tereljük a sorsodat – közölte Henim szenvtelenül a már csak nyögni tudó húgával – Bizonyosan hallottál már a rokmundi zárdáról. Pontosan az olyan érzelmeik útvesztőjében eltévelyedett úrkisasszonyoknak tartják fenn, mint a\n\n---\n\n[teakonyv.docx]\nRhonogul bölcsessége egy örök létezőÁramlatából nem sodorhat ki szenvedélyKiemelkedettet nem érint tisztátalanHa ezt szüntelenül sugározza magábólKikristályosodik az erény briliánsaÖvé lesz teremtés, oldás, kötés tudományaTermészetes akár a lélegzés."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Fox Hill felé kell mennünk – jelentette ki Joe rövid vizsgálódás után. Bár úgy érezte, akár csukott szemmel is odatalálna, a térképet böngészve hamar rájött, hogy négy keréken ez nem is olyan egyszerű. – Lomarla alatt veszünk egy balost, aztán onnantól földutakon tudunk menni. Bírja a kocsid?\n\n---\n\n[Olmudreg_hu.docx]\nOlmudnak nem volt rá ideje, hogy megszámolja magukat. Látván, hogy a térre jutók spontán körbe állnak, újabb parancsot adott. Remélte, követik majd:\n\n---\n\n[teakonyv.docx]\nRam erejével nem véshetsz – a véső te vagyJó szerszámként környezeted alakíthatodKiváló vésőként a világot faragodEzt teszi minden kiemelkedett tanítóMeg kell ezt tanítanod miden követőnekÍgy gyarapíthatod Rhonogul követőitNem kell törődnöd a törmelékkel."
       }
     },
     "series": {
