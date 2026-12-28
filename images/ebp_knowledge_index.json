@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_215647_9fb63a",
-  "ts": "2026-12-28T21:56:47+00:00",
+  "id": "pkt_20261228_215712_eb4a47",
+  "ts": "2026-12-28T21:57:12+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0e4edf0c",
+  "h": "745e87bf",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:56:47+00:00",
+    "updated_at": "2026-12-28T21:57:12+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA fiú még békésen aludt, arca sima volt és ránctalan, hosszú hajából egy kósza tincs a szája elé hullott és lélegzetének ritmusára emelkedett.\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nm el otthonról, hogy Wisben töltött ministránséveimet végig kétségek közt éltem le. Ez adott erőt hozzá, hogy elinduljak a szentté válás útján. J  Vállaltam a kihívást, amit a Sötét Birodalom jelent minden pap számára. Mérhetetlen szerencs\n\n---\n\n[Olmudreg_hu.docx]\nAmi ezután jött, az maga volt a kín és a szenvedés. A hirtelen felerősödő jeges szél pillanatok alatt befújta hóval az eddig tört ösvényt. Toton, hátán asszonyával az ereje legvégén járt. Ekkor még nem esett, de a szél maró jégszilánkok ezreit sodorta arcába. Lábait már rég nem érezte. Azt, hogy az eddigi iránytól is eltért, akkor vette észre, amikor orra előtt feltűnt a szikla. Amit nem látott napközben. A tövébe vonszolta magukat, aztán átölelte asszonyát, kinek fagyos testéből eddigre rég elillant az élet, és elmeredt maga elé, messze, mintha még így megláthatná az elérhetetlen messzeségben magasodó fákat."
       }
     },
     "series": {
