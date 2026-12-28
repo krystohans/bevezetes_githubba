@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_195817_707682",
-  "ts": "2026-12-28T19:58:17+00:00",
+  "id": "pkt_20261228_195935_9ec897",
+  "ts": "2026-12-28T19:59:35+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "92531a96",
+  "h": "0195267d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T19:58:17+00:00",
+    "updated_at": "2026-12-28T19:59:34+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jaj, Krisztó, de örülök, hogy élsz! – A fiú szagáról lerítt, hogy napok óta nem mosdott, tán nem is aludt. – Gyere, ülj le! – invitálta be a saját helyére, majd gyorsan körbenézett a paraván fölött. Szerencsére csak odébb ültek vendégek, a kinti ivó zsibongása pedig megfelelő háttérzajt adott, hogy ne hallhassák a beszélgetésüket. Egy közeli széket húzott a bokszba, úgy huppant vissza az asztalhoz."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Gyere, kapaszkodj belém… nem úgy, karolj belém, te bolond! – nevetett Siobhan, miközben levette a derekáról Joe karját, és a sajátjába fűzte.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA kapitány azonban nem találgatott, hanem elővette zubbonya alól a távcsövét. Kicsit állítgatott a fókuszvezérlőn, majd teljesen egyértelműen kijelentette:"
       }
     },
     "series": {
@@ -351,7 +351,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.1. Célja és Kötelező Belépő Jellege",
             "url": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261221_192059_49b32c",
@@ -819,7 +819,7 @@
       "K-17": {
         "art_id": "art_20261221_123100_fcfb81",
         "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
@@ -3695,7 +3695,7 @@
         "priority": 3,
         "title": "Mielőtt a kikötő kitárulna: az első vitorlabontás és a hívogató mélység titka",
         "lead": "Minden nagy utazás egy csendes, sóillatú pillanattal kezdődik, amikor a kikötő ősi lámpásai még csak hunyorognak a kék ködben, a vizek azonban már várják az új vitorlát. Lépjünk fedélzetre együtt, Olvtársak, és nézzük me",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep17",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
