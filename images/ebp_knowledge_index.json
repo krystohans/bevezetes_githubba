@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_221043_b6db8b",
-  "ts": "2026-12-28T22:10:43+00:00",
+  "id": "pkt_20261228_221513_57741e",
+  "ts": "2026-12-28T22:15:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "147774a5",
+  "h": "46385fd7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T22:10:43+00:00",
+    "updated_at": "2026-12-28T22:15:13+00:00",
     "series_count": 1,
-    "article_count": 65,
+    "article_count": 66,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nAz öreg vámtisztviselő a következő pincében másik irányban ment tovább. Ők szinte futva cipekedtek tovább. Belegondolni is borzasztó volt, mi lenne, ha felkészületlenül érné őket a sasok érkezése.\n\n---\n\n[teakonyv.docx]\nSeregedet tartsd mindig ifjan, hajlékonyan!Tetteit hűen örökítsd meg a jövőnek!Dicső harcosaidról szülessen legenda!Az elaggott, vén fát ültesd át nyugodt kertbe!Így lesz seregedből Rhonogul dicsőségeMit fél az ellen, és éltetnek a követőkSzolgálják Rhonogul teljességét."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAz összeg nevetséges volt, épp csak arra elég, hogy bérleti jogot vásároljon anyja után a saját nevére oda, ahol immár tizedik éve lakott, meg befizesse azt az átkozott személyi testőrképző tanfolyamot. Nem kérdezősködött, mennyiért kelt el a ház, mert jól ismerte a testvéreit. Inkább jól megvert két részeg alakot aznap este a diszkóban, meg egy harmadikat a rákövetkező héten, és azóta sem hívja se a bátyját, se a nővérét. Karácsonykor se. És ez kölcsönös.\n\n---\n\n[teakonyv.docx]\nA harcos ereje a Ramból táplálkozikHárom támasz teszi őt legyőzhetetlenné:A szeretet, mellyel ellenségére tekintA Rhonogultól kapott megelégedettségSaját fontosságát láttató szerénységeTámadása ezektől ellenállhatatlanZuhanó meteorként érkezik."
       }
     },
     "series": {
@@ -528,6 +528,16 @@
       }
     },
     "hypertext_graph": {
+      "H-17": {
+        "art_id": "art_20261228_221416_3f894b",
+        "title": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje a magyar ingázásról?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-16": {
         "art_id": "art_20261228_214405_0473db",
         "title": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sötét találgatás a tartalomról",
@@ -1662,6 +1672,69 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261228_221416_3f894b",
+        "ref_code": "H-17",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje a magyar ingázásról?",
+        "lead": "Dél-Koreában tízezer méter magasan, ingyenes műholdas Wi-Fi-n keresztül öt nyelven csábítanak olvasásra a repülőgépek. Itthon eközben a szűrt vasúti net, a peronon szóló vers és a telekomos hűségappok szabják meg, mivel ",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_enjoy_e-books_and_we",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "hangoskonyv",
+          "digitalis_olvasas",
+          "kozossegi_kozlekedes",
+          "szerzoi_jog",
+          "magyar_konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Az offline .kryst tárolás és a saját tulajdonú digitális könyv gondolatánál finoman utaljunk vissza erre a cikkre arról, miért érdemes külső platformok helyett a saját eszközünkön tudni a kedvenc olvasmányainkat.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A Jin Air ötnyelvű fedélzeti kínálatával párhuzamba állított többnyelvű jövőképnél természetesen fűzzük be ezt a cikket arról, hogyan nyitja meg a technológia a nyelvhatárokon átívelő utat a független szerzők előtt.",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_153625_640160",
+            "ref_code": "H-05",
+            "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+            "lead": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadó",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+            "series": null
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T22:14:16+00:00"
+      },
       {
         "id": "art_20261228_214405_0473db",
         "ref_code": "H-16",
