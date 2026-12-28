@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_212914_4e4cb9",
-  "ts": "2026-12-28T21:29:14+00:00",
+  "id": "pkt_20261228_214657_f30aa2",
+  "ts": "2026-12-28T21:46:57+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "a8e48e3e",
+  "h": "47cef4b4",
   "d": {
     "auto_pub": false,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261228_214405_0473db",
+        "t": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sö",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261228_212406_6ee9d8",
         "t": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2026-12-23T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261222_045548_f888d1",
-        "t": "Zsebben hordott könyvtárak: gőzhajónyi kaland egyetlen kabátzsebnyi cs",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-22T07:30:00+00:00"
       }
     ]
   }
