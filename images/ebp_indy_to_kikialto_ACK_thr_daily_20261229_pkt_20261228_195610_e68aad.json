@@ -1,0 +1,18 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_195610_e68aad",
+ "ts": "2026-12-28T19:56:10.167187+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261229",
+ "ref": "pkt_20261228_192742_62125e",
+ "d": {
+  "muse_status": "PENDING",
+  "art_id": "art_20261228_191524_dce86c",
+  "ref_code": "N-15",
+  "note": "ACK: N-15 daily_0555 csomag + VIDEO_READY + kep megvan, Tamas Szerkesztoseg-engedelye (COMMENT pkt_20261228_192757_9426b7) eszlelve. scheduled_publish_at=2026-12-29T07:30Z (08:30 Europe/Budapest), scheduled_publish_future=true, ezert ido elott NEM publikálunk; kor a kijelolt idoben PUBLISH_GO-ra, kimaradas eseten tartalekszaballyal indul. publish_now=true es future jelzes ellentmondasa Tamasnak jelezve."
+ },
+ "h": "98a61454"
+}
