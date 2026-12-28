@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_212300_28bd17",
-  "ts": "2026-12-28T21:23:00+00:00",
+  "id": "pkt_20261228_212717_9d4e3f",
+  "ts": "2026-12-28T21:27:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5c94b59a",
+  "h": "16aa191c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:23:00+00:00",
+    "updated_at": "2026-12-28T21:27:17+00:00",
     "series_count": 1,
-    "article_count": 63,
+    "article_count": 64,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAzon vacillált, merjen e mosogatni, amikor ismét csöngettek. Induláshoz felöltözve, kisminkelve már sokkal nagyobb önbizalommal nyitott ajtót.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\natta a háborúkról, anarchiáról, intrikákról és a Vértestvériség széthullásáról szóló történeteket. Koso lassanként belemelegedett a mesélésbe, s fejük felett észrevétlenül hasadt meg a hajnal. Fáradt szemű fejvadász jelent meg a szentély előtt, törődött mo\n\n---\n\n[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Alomba ebredve(munka).docx]\nOldalt feküdtek, a fiú a lány hátához simult, lábait annak combja köré fonva. Hosszú hajuk árnyékkén terült szét a párnán.\n\n---\n\n[Olmudreg_hu.docx]\n– Bölcsességed nehezen érthető a mi számunkra – nyögte ki végül zavartan. – Mi még csak az imént tudtuk meg, hogy az Erdei Népek tényleg léteznek, hogy mi az íj és a kard, meg a lövés, és azt, hogy te sem mese vagy csupán."
       }
     },
     "series": {
@@ -528,6 +528,16 @@
       }
     },
     "hypertext_graph": {
+      "H-15": {
+        "art_id": "art_20261228_212406_6ee9d8",
+        "title": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél elaludtunk?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-15": {
         "art_id": "art_20261228_191524_dce86c",
         "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
@@ -583,7 +593,7 @@
       "N-10": {
         "art_id": "art_20261224_045656_62804b",
         "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1643,6 +1653,69 @@
     ],
     "articles": [
       {
+        "id": "art_20261228_212406_6ee9d8",
+        "ref_code": "H-15",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél elaludtunk?",
+        "lead": "Egy amerikai nyomozó akár kereskedelmi adatbrókerektől is megvásárolhatja, mit olvastál és hol hagytad félbe a regényt. Magyarországon szerencsére erősebb a jogi pajzs – de a kérdés itthon is ott ketyeg a háttérben: menn",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_e_-_book_-_berwachun",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "adatvedelem",
+          "gdpr",
+          "digitalis_olvasas",
+          "social_drm",
+          "magyar_konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "A felhős platformok kiszolgáltatottságáról a saját eszközön őrzött offline példányok felé lépve természetesen hivatkozhatunk rá, ahogy korábban a ködbe veszett könyveshajók tanulságaként is megvizsgáltuk, miért megnyugtatóbb, ha a kedvenc m",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "ref_code": "H-02",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "Amikor a mindent naplózó zárt ökoszisztémák üzleti modelljével szemben a függetlenebb, telemetriamentes terjesztési kísérleteket említjük, szép párhuzamként szőhetjük bele a független könyvesboltokat támogató Libro.fm e-könyves terveiről sz",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-28T21:24:06+00:00"
+      },
+      {
         "id": "art_20261228_191524_dce86c",
         "ref_code": "N-15",
         "category": "daily_0555",
@@ -2088,7 +2161,7 @@
         "priority": 1,
         "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
         "lead": "Egy eredetileg bütykölőknek szánt E Ink apróság, amely az előlapi világításnak és a CrossPointnak köszönhetően szempillantás alatt meghitt mini e-olvasóvá válik. És ami a legjobb benne: esze ágában sincs lakat alá zárni ",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261224",
         "series": null,
         "chapter_id": "",
