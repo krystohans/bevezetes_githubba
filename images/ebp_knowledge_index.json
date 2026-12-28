@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_211843_e73fd5",
-  "ts": "2026-12-28T21:18:43+00:00",
+  "id": "pkt_20261228_212300_28bd17",
+  "ts": "2026-12-28T21:23:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f124346d",
+  "h": "5c94b59a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:18:43+00:00",
+    "updated_at": "2026-12-28T21:23:00+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nSzóval, amibe csöppent, az Ausztrália igazi, élő történelme, és most igazából rajta áll, miként folytatódik. Nem mellékesen ezen múlik az is, neki lesz-e egyáltalán jövője itt. Tehát el kell döntenie, hogy nekilát sámántanonckodni, vagy mielőbb a lehető legmesszebb költözik Ausztráliától. Például Írországba, a nénikéjéhez.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nAz első férjem mellett, még ifjú koromban, Abradoban. Ott az asszonyokkal sem kivételeznek, de nem is olyan védtelenek, mint mi.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett puszta létével fejlesztNayannak kínforrás, követőknek üdvforrásA Ram hatását szórja mindenkire hívenÉrzései helyén Rhonogul bölcsességeSzava parancs, keze sújtása tisztítótűzSzolgálja őt ég és föld, és szolgál ő, ha kellEllenségeinek kegyetlenül."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAzon vacillált, merjen e mosogatni, amikor ismét csöngettek. Induláshoz felöltözve, kisminkelve már sokkal nagyobb önbizalommal nyitott ajtót.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\natta a háborúkról, anarchiáról, intrikákról és a Vértestvériség széthullásáról szóló történeteket. Koso lassanként belemelegedett a mesélésbe, s fejük felett észrevétlenül hasadt meg a hajnal. Fáradt szemű fejvadász jelent meg a szentély előtt, törődött mo\n\n---\n\n[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek."
       }
     },
     "series": {
