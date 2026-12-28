@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_200436_2b8ecb",
-  "ts": "2026-12-28T20:04:36+00:00",
+  "id": "pkt_20261228_211227_78c9d5",
+  "ts": "2026-12-28T21:12:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "408ca25a",
+  "h": "dbcd1ad3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T20:04:36+00:00",
+    "updated_at": "2026-12-28T21:12:27+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Mondja maga! – engedett meg egy rövidke mosolyt Stewe. – Tengelyes a kicsike, úgyhogy lehet, hogy recsegni fog, mást nem. Akkor a szomszédom traktorja marad. De az reggel.\n\n---\n\n[Olmudreg_hu.docx]\nGyalogsebességgel indultak hát tovább. Körülöttük a fenyveseket egyre többször váltották leveles fák. Ezüstszín kérgű bükkösök vastag avarszőnyegén vitt az útjuk, majd egy hosszú lejtő aljában göcsörtös törzsű égerek lápos alján kellett átvágniuk. Kiérve a völgyből ismét öreg fenyves fogadta őket, de a domb tetejétől már tölgyeket is nevelt a déli lejtő."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\ntartja az ősi mondás, s most Geri magán tapasztalhatta meg e bölcsességet. Izgalmának jutalmát, egy csúnya vágást a térde felett már az első, puhatolózó összecsapásban beszerezte. A halálba menők elszántságával küzdött tovább    ezért állt még mindig.\n\n---\n\n[feltoltesek1.docx]\nMegvárta, amíg az óramű pontossággal érkező szervizes kocsi is elvégzi a meghibásodott gép cseréjét, majd a Caffé tulajdonosától kurta búcsút véve gyalog indult a Klinika felé. Nem szívesen szállt volna sinbuszra, a liget maréknyi természetessége, a séta az ősöreg fák alatt jobban esett neki bárminél. Mire visszaért a munkahelyére, már fejben el is készült a jelentéssel.\n\n---\n\n[egi_haboru.docx]\n– Ha tudnám irányítani, talán jó lenne. Így viszont csak távol tartani igyekszem. Az meg nem mindig sikerül. Most meg talán bealtatózott a dilidoki, úgyhogy csak sodródtam…"
       }
     },
     "series": {
