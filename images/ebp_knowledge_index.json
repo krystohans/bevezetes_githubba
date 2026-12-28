@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_214713_13dd25",
-  "ts": "2026-12-28T21:47:13+00:00",
+  "id": "pkt_20261228_214853_2a8e8e",
+  "ts": "2026-12-28T21:48:53+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5443a239",
+  "h": "7738a6a6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:47:13+00:00",
+    "updated_at": "2026-12-28T21:48:53+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nKitárta az erkélyajtót és kilépett a fényre. Odakint élő fűszőnyeg simult talpa alá, az erkélyládában virágok illatoztak, smaragdszín borostyán futott körbe, leveleivel eltakarva a kilátást.\n\n---\n\n[feltoltesek1.docx]\nEgy virtuális karakter a Terra irányításával esetleg beléd rúg egy nagyot a virtuális világon, de ha felébredsz, maximum az emléke fáj. Ha viszont egy ilyen programozott lelket küldenek a Terra világaira, az bármikor elfoglalhatja a hasonmása testét - a Terra nem fogja tudni megkülönböztetni a kettőt. A Lélekvadász feladata lett volna valami fürkészt telepíteni a Terra rendszerébe, amivel le tudják másolni a fent lévő lelkeket, és a beküldött másolatokkal elfoglalhatták volna a terravilágokon lévők védtelen testeit.\n\n---\n\n[Olmudreg_hu.docx]\nA fiú is savanyú képpel nézett utánuk. Mejime tudta, kedvese egyáltalán nem ezt akarta elérni azzal, hogy a farkasokról mesélt. Bizonyára egyszerűen csak neki is hiányoznak. Hiszen régen úgy vették körbe őket, mint puha fészek a fiókákat. A kölykes anyák, a kiöregedett vadászok állandóan velük voltak, és a nagyobb vadászatok után, ha a falka többi tagja is elvegyült közöttük, már szinte többnek tűntek, mint az elfek."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Gyere, kapaszkodj belém… nem úgy, karolj belém, te bolond! – nevetett Siobhan, miközben levette a derekáról Joe karját, és a sajátjába fűzte.\n\n---\n\n[Alomba ebredve(munka).docx]\nA fiú elvesztésének gondolatától fizikai rosszullét hullámzott rajta végig. Lábai megremegtek, jeges tüskeként szúrt szívébe a hírtelen rátörő félelem. Nyílt az ajtó, s a lány képtelen volt leplezni ijedelmét. Ostorcsapáként vágott bele valami negatív érzés, mikor  a belépő felé fordult.\n\n---\n\n[teakonyv.docx]\nRam erejével nem véshetsz – a véső te vagyJó szerszámként környezeted alakíthatodKiváló vésőként a világot faragodEzt teszi minden kiemelkedett tanítóMeg kell ezt tanítanod miden követőnekÍgy gyarapíthatod Rhonogul követőitNem kell törődnöd a törmelékkel."
       }
     },
     "series": {
