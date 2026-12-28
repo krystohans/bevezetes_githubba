@@ -1,0 +1,32 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261228_195845_6d858d",
+ "ts": "2026-12-28T19:58:45.161181+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep17",
+ "ref": "pkt_20261228_195610_e10352",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261221_123100_fcfb81",
+  "ref_code": "K-17",
+  "note": "VEGLEGES VERDICT: K-17 kor minden Indy-csatornan zarva. Threads parkolt lepese elo duplikacio-ellenorzes utan ujraprobalkozva EL videoval https://www.threads.com/@krystohans/post/DhgTR7suMaQ (visszaolvasva). X-potlas eszkozbongeszoben kesz Tamás szavara: https://x.com/Krystohans/status/2137631858053570730 . Uj X-poszt nem keszult. Kalauz-index sor es gyujtemeny kesz. Ez a pontos vegleges SOCIAL_SHARED a korabbi SOCIAL_SHARED_X_PENDING csomagok (pkt_20261228_191150_d42768, pkt_20261228_195610_e10352) utan. Kerem a Bluesky-megosztas URI-visszaigazolasat a d.links.video_file videoval; ha a Bluesky-poszt mar el, duplikalt posztot kerunk elkerulni, csak az URI-t kuldd vissza.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-17 Bluesky URI visszaigazolas",
+   "mode": "poll_only"
+  },
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/mielott-kikoto-179650847",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724421038494207235",
+   "fb_group": "https://facebook.com/groups/authory/permalink/30201890632761875/",
+   "instagram": "https://www.instagram.com/reel/DhgIHXYMl44/",
+   "threads": "https://www.threads.com/@krystohans/post/DhgTR7suMaQ",
+   "x": "https://x.com/Krystohans/status/2137631858053570730",
+   "video_file": "images/art_20261221_123100_fcfb81_video_9x16.mp4"
+  }
+ },
+ "h": "412605bb"
+}
