@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_174840_40a9cf",
-  "ts": "2026-12-28T17:48:40+00:00",
+  "id": "pkt_20261228_174850_91b68b",
+  "ts": "2026-12-28T17:48:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "84015a39",
+  "h": "f1c16600",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T17:48:40+00:00",
+    "updated_at": "2026-12-28T17:48:50+00:00",
     "series_count": 1,
     "article_count": 39,
     "style_guide": {
@@ -119,7 +119,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfény lektorált.rtf]\nA Gorvik Birodalom jelenleg . Így nevetséges színjáték lenne a trónjára ültetni valakit. Még akkor is, ha az nem egy gyereklány volna, mint jómagam. Tisztában vagyok a szokások megtartó erejével, az Amanovik-vér hordozta felelősséggel, mégis azt\n\n---\n\n[Könyvhalászok-Ok3.docx]\nKrisztó értetlenül pislogott a részegen imbolygó matrózra, akit még soha nem látott józanul. Nem igazán barátkoztak össze, bár Tenri a részegek közvetlenségével viszonyult hozzá. Mostani bejelentését is ugyanígy tette, majd választ sem várva indult vissza a hídra, ahol a kényelmes lócán, egy flaska társaságában tölthette az estét. Nem sok dolga akadt ilyen viszonylag békés időben, amikor egyenletes szél hajtotta a szélkerekeket, és még hosszú órákig egyirányba haladtak előre. Alex bácsi azért is tette meg fedélzetmesternek, mert amíg nem volt semmi gond, ezt a feladatot pompásan elláthatta. Egyébként, ha komolyabb munka akadt a fedélzeten, úgyis a kapitány vette át az irányítást, és Tenri keményen tudott dolgozni a keze alatt.\n\n---\n\n[egi_haboru.docx]\n– Én megvádolom ezt az embert, aki ki akart végezni minket, hogy egy nappal ezelőtt elraboltatott minket a férjemmel, két emberével őriztetett, a férjemet pedig most is ismeretlen helyen tartja fogva!"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHa most ráveszi a szarvastestvéreket, hogy menjenek az emberekkel, valószínűleg lesz módja kipróbálni kicsiben, milyen is ez. Talán a felépülő Hessgerontól is elleshet majd egyet s mást.\n\n---\n\n[Kopott dicsfény lektorált.rtf]\nA legfőbb ideje, hogy új utakra tereljük a sorsodat – közölte Henim szenvtelenül a már csak nyögni tudó húgával – Bizonyosan hallottál már a rokmundi zárdáról. Pontosan az olyan érzelmeik útvesztőjében eltévelyedett úrkisasszonyoknak tartják fenn, mint a\n\n---\n\n[teakonyv.docx]\nRhonogul bölcsessége egy örök létezőÁramlatából nem sodorhat ki szenvedélyKiemelkedettet nem érint tisztátalanHa ezt szüntelenül sugározza magábólKikristályosodik az erény briliánsaÖvé lesz teremtés, oldás, kötés tudományaTermészetes akár a lélegzés."
       }
     },
     "series": {
