@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_195935_9ec897",
-  "ts": "2026-12-28T19:59:35+00:00",
+  "id": "pkt_20261228_200436_2b8ecb",
+  "ts": "2026-12-28T20:04:36+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0195267d",
+  "h": "408ca25a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T19:59:34+00:00",
+    "updated_at": "2026-12-28T20:04:36+00:00",
     "series_count": 1,
     "article_count": 63,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Gyere, kapaszkodj belém… nem úgy, karolj belém, te bolond! – nevetett Siobhan, miközben levette a derekáról Joe karját, és a sajátjába fűzte.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA kapitány azonban nem találgatott, hanem elővette zubbonya alól a távcsövét. Kicsit állítgatott a fókuszvezérlőn, majd teljesen egyértelműen kijelentette:"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Mondja maga! – engedett meg egy rövidke mosolyt Stewe. – Tengelyes a kicsike, úgyhogy lehet, hogy recsegni fog, mást nem. Akkor a szomszédom traktorja marad. De az reggel.\n\n---\n\n[Olmudreg_hu.docx]\nGyalogsebességgel indultak hát tovább. Körülöttük a fenyveseket egyre többször váltották leveles fák. Ezüstszín kérgű bükkösök vastag avarszőnyegén vitt az útjuk, majd egy hosszú lejtő aljában göcsörtös törzsű égerek lápos alján kellett átvágniuk. Kiérve a völgyből ismét öreg fenyves fogadta őket, de a domb tetejétől már tölgyeket is nevelt a déli lejtő."
       }
     },
     "series": {
