@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_223502_c61ea8",
-  "ts": "2026-12-28T22:35:02+00:00",
+  "id": "pkt_20261228_223513_879452",
+  "ts": "2026-12-28T22:35:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "01dcf0d0",
+  "h": "e6672473",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T22:35:02+00:00",
+    "updated_at": "2026-12-28T22:35:13+00:00",
     "series_count": 1,
     "article_count": 67,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA Tisztátalan Szurdokhoz megy, ravaszságával  amivel halomra öli a vérengző férgek seregét, ám nyomukban sötét mágiával felvértezett emberek érkeznek, akik fegyvert hordoznak. A különös harcos, a legnagyobb  , miközben menekülni próbál, üldözői dühödt vadkanként nyomulnak utána.\n\n---\n\n[teakonyv.docx]\nAz erényeid a követők lámpásaiDe illatos olaj sűrű, kormos füsttel égA javaid a követők lépcsőfokaiDe sárba süllyedő kerék nem forog továbbTanítónak nem szül a Ram ereje terhetHa könnyen lépkedsz a kivilágított útonElégedettséged utat mutat."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem tudom – vinnyogta maga elé sírós hangon. – Nekem azt mondta Dobkins, hogy nem lesz semmi baj, mert hasonmásokat állít a helyükbe. Annyi dolgom volt, hogy biztosítottam a terepet, és utána azt nyilatkoztam, hogy bombagyár volt a lakásban. Én nem raboltam el senkit…\n\n---\n\n[Olmudreg_hu.docx]\nMiután elhaltak a dübörgés visszhangjai, még majd egy órán keresztül ácsorogtak tehetetlenül a fennrekedt elfek, mire a porhó megritkult annyira, hogy belássák a hegyoldalt.\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa a legalázatosabbŐ szolgál a legnagyobb áldozattal mindenkitKész akár nayannak is szolgálni halállalMeghalni a vezetőért Ram szellemébenHátán cipelni a bukottat, ha menthetőVagy megszabadítani az élet terhétőlLegyen akár királynak gyermeke."
       }
     },
     "series": {
