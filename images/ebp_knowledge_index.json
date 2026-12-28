@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261228_214934_702ed6",
-  "ts": "2026-12-28T21:49:34+00:00",
+  "id": "pkt_20261228_215432_dd59d0",
+  "ts": "2026-12-28T21:54:32+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a2d0c385",
+  "h": "60a0e520",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-28T21:49:34+00:00",
+    "updated_at": "2026-12-28T21:54:31+00:00",
     "series_count": 1,
     "article_count": 65,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA tartományúr szeme nagyot villant a sértés hallatán. Az egész Egy Igaz Egyház létjogosultságát kérdőjelezte meg az, aki az egyházfő kiemelkedettségét vitatta. J\n\n---\n\n[Olmudreg_hu.docx]\nKörülöttük a tavasz üzenetét zsongta az erdő. Smaragd sziporkával bontogatták újdonat lombjukat a bükkfák, vén nyírek hullatták ünnepélyes komolysággal aranyszín barkáikról a virágport; itt is, ott is karcsú virágszárak törték át a nedvesen korhadó avar tavalyi szőnyegét, hogy kék, sárga, piros díszekkel örüljenek a fák alá jutó tavaszi fényeknek, s bódító illattal jutalmazzák a langy szeleket. Millió bogár, muslica, szúnyog és pillangó kavargott a páradús, nehéz szagú levegőben, s az ágak szövedékét megannyi madár harsogta tele a kikelet dicshimnuszaival. Még a nagyobb vadak is megbolondultan óvatlankodtak a fák között, nem bírván eltelni a természet évente beköszöntő megújhodásának csodájával. Egyedül az elfek bandukoltak úgy mindennek a közepében, mint akiket a télből felejtettek itt."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nan özönlik  a betelepülő dzsadok, legtöbbjük számkivetett senkiházi, akiket a törvény űzött hazájukból az arzobispo kegyelmébe. Főként olyanok, akik lopott, rabolt, sikkasztott, avagy még le sem adózott áruk határon túlra csempészésével foglalkoztak ezel\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Tudom, hogy nagyon nagy szívességet kérek, Alex bácsi, de ez most tényleg fontos! Ha bezárnak, sosem tudom bebizonyítani, hogy a Fridrich Fuchjager bérelte fel azt a két rohadékot, és igazából miatta…\n\n---\n\n[Olmudreg_hu.docx]\nIdőközben Madárkirály teljesen kisajátította magának az elsőre kezébe került dárdát, és egy ócskáról lefeszegetett másik hegyet felszerelt a nyél alsó végére."
       }
     },
     "series": {
