@@ -1,0 +1,44 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261228_172415_30c78b",
+  "ts": "2026-12-28T17:24:15+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_kalauz_ep16",
+  "ref": "pkt_20261227_161749_ddf519",
+  "h": "05b64c8f",
+  "d": {
+    "id": "art_20261219_200055_02d6fe",
+    "t": "Tinta a ködben és árnyak az árbócon: miért jó kapitányként kihajózni a Betűk Tengerére?",
+    "tid": "thr_kalauz_ep16",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 16,
+      "chapter_id": "fedelzet_flotta_hajonaplo",
+      "subtopic": "Élet a fedélzeten: Legénység, hajónapló és a nyílt víz hívása",
+      "prev_art_id": "art_20261219_010044_167737",
+      "prev_ref_code": "K-15",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "ARTICLE_READY",
+    "dec": "NONE",
+    "ms": "NOT_SENT",
+    "tt": null,
+    "tg": null,
+    "du": "",
+    "pu": "",
+    "sc": "",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-28T17:29:16Z",
+      "mode": "poll_only"
+    }
+  }
+}
