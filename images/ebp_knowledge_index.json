@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_052403_46dc78",
-  "ts": "2026-12-29T05:24:03+00:00",
+  "id": "pkt_20261229_052723_0f4a93",
+  "ts": "2026-12-29T05:27:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "60ab4c60",
+  "h": "e41999ab",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:24:03+00:00",
+    "updated_at": "2026-12-29T05:27:23+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem, Joe. Ezt bebuktuk. Alig van vizünk, azt sem tudom, merre járunk, hol van a legközelebb település. Egy kocsi se jár erre. A baleset óta szerintem aki csak teheti, más felé megy.\n\n---\n\n[Alomba ebredve(munka).docx]\nNem volt ilyen szerencséje. Alig kezdett eláradni rajta a feszültségben eltelt utóbbi napok fáradtsága, kopogtattak az ajtaján. Kicsi híján elsírta magát, de aztán kiszólt:\n\n---\n\n[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[Alomba ebredve(munka).docx]\nAlex határozottnak akart látszani, ezért kényelmesen hátra dőlt a másik fotelban, lábait keresztbe rakta, ujjait összefűzte maga előtt.\n\n---\n\n[egi_haboru.docx]\nEkkor az egyik termetesebb állat olyat lódított a kocsin, hogy kis híján mindketten kirepültek belőle. Rettegve kapaszkodtak egymásba. Gonoszul villogó hüllőszemek százai lesték, vajon lesz-e belőlük vacsora."
       }
     },
     "series": {
