@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_084440_8ef7a9",
-  "ts": "2026-12-29T08:44:40+00:00",
+  "id": "pkt_20261229_090449_144d9b",
+  "ts": "2026-12-29T09:04:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "95c6c0cf",
+  "h": "2bb732f6",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_090332_7a19a1",
+        "t": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő k",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_084202_f102f7",
         "t": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a h",
@@ -160,23 +177,6 @@
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_054407_5bfec9",
-        "t": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a le",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
