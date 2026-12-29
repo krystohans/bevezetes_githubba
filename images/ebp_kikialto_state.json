@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_052358_c7ee4c",
-  "ts": "2026-12-29T05:23:58+00:00",
+  "id": "pkt_20261229_052718_ad0a1f",
+  "ts": "2026-12-29T05:27:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "fbbfb837",
+  "h": "07e383db",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -67,7 +67,7 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
+        "sc": "2027-01-11T07:30:00Z"
       },
       {
         "id": "art_20261228_223345_aeb68a",
