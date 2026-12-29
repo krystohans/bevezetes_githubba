@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_050850_c9ae70",
-  "ts": "2026-12-29T05:08:50+00:00",
+  "id": "pkt_20261229_050855_58388b",
+  "ts": "2026-12-29T05:08:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "aa51715d",
+  "h": "b98d9830",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:08:50+00:00",
+    "updated_at": "2026-12-29T05:08:54+00:00",
     "series_count": 1,
     "article_count": 69,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter elterelődött gondolatait a mentőautó hátsó ajtajának csapódása rántotta vissza a valóságba. Láthatóan a mentősöket is idegesítette a piros jelzésű munka. A titkolózás nem az ő műfajuk, és bizonyára minden másra jobban vágytak, mint egy lehúzott szolgálat utáni kondícionálásra. Viszont tudták azt is, hogy kutya kötelességük alávetniük magukat a kezelésnek, ha meg akarják tartani az állásukat a klinikán: a bizalmas információkat el kell zárni oda, ahol egyetlen agyfürkész hekker sem férhet hozzá soha, semmikor.\n\n---\n\n[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nTelnek is tetszett az új lány. A fiú arca nyitott könyv volt, ha csak nem figyelt rá különösen, hogy bezárja. Hiába volt a szervezet legjobb illúzionistája, nem tudta - vagy talán nem is akarta? - elrejteni az őszinte örömöt, amikor Mariannere nézett. Anne ezt kissé nehezen fogadta, pedig inkább örülhetett volna, amiért ilyen hamar összekovácsolódtak.\n\n---\n\n[egi_haboru.docx]\nJoe egy idő után azon vette észre magát, hogy kissé bebóbiskolt. Mivel elképzelése sem lehetett róla, mennyi ideig tartott, teljesen elveszítette az időérzékét."
       }
     },
     "series": {
