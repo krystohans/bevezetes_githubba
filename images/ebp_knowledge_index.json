@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_055513_47ae9a",
-  "ts": "2026-12-29T05:55:13+00:00",
+  "id": "pkt_20261229_055823_fc893d",
+  "ts": "2026-12-29T05:58:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e5a50ff9",
+  "h": "2b4b9fb6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:55:13+00:00",
+    "updated_at": "2026-12-29T05:58:23+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nEngem még mindig jobban érdekelne – csóválta a fejét a vénség   , hogy holnap miféle beszéddel kívánsz a meghívott nemesekhez fordulni. Mikor akarod hivatalosan bejelenteni a korona letételét, és megnevezel-e engem törvényes jogörökösnek, vagy még egy kü\n\n---\n\n[egi_haboru.docx]\nEz végre hatott. Joe szeme előtt szétfolyt az elkínzott apja képe, és immár egy igen mérges tekintetű öregúr álldogált alatta egy szál semmiben. Fenyegetőn emelte az ujját a tetőterasz felé, és rekedtes hangon felrikácsolt:"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nTagadd meg minden világi kötöttségedetMelyik nem általad választott határoz meg?Minden külsőség a Ram törvénye alatt állCsak saját változásod követheted hűenHa a kiemelkedés útját követve járszRhonogul bölcsességében éled életedS szükséggel uralkodsz a világban.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó gyors pillantást vetett a búvárruha időmérőjére, és ijedten látta, hogy alig negyedórája maradt. Hagyta hát a technikai csodákat és a táska után kezdett kutatni. Bár a hajó kívülről és elsőnek nagynak tűnt, igazából nem jelentett komoly nehézséget átkutatni a belsejét. Maga az utastér éppen csak egy-két embernek volt elegendő. A műszerek mellett volt pár vízi jegyzeteléshez használható lap egy karcolóval, néhány zárható tárolófülke, bennük nehezen beazonosítható szerszámokkal, pár doboz pótalkatrészekkel, néhány palack oxigén és semmi kincsestáska. Egyetlen árva kristálykönyv se. Krisztó tanácstalanul nézett körbe. Azt megértette, hogy nagyapja miért pont a búvárhajót hagyta örökül neki, de ezzel most mihez kezdjen? Alex bácsi biztosan nem fogja tudni sem felcsörlőzni, sem megvédeni. Maximum eladni tudná, vagy elfogadná a megtalálót illető jutalmat. Már, ha eljutnak odáig, és nem"
       }
     },
     "series": {
@@ -551,7 +551,7 @@
             "chapter_id": "piac_es_ebank_penz_utja",
             "subtopic": "9.3. Az eBankPirates (`bank_oldal.html`) és a Főkönyvi Prezentáció (`ebank_prognozis_prezentacio.html`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           }
         ],
         "next_ep": 38
@@ -561,7 +561,7 @@
       "K-37": {
         "art_id": "art_20261229_054407_5bfec9",
         "title": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a legtöbb könyvkiadónál?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1768,7 +1768,7 @@
         "priority": 3,
         "title": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a legtöbb könyvkiadónál?",
         "lead": "Százért százhúszat kér, egyszerre csak egy tartozást enged, és még a saját főkönyvi tükréért is tíz kreditet számláz — így néz ki a pénzügyi őszinteség Abrigó kék fényű Holdja alatt, ahol a magyar szerzők végre nem apró ",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep37",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
