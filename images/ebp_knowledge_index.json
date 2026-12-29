@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_052816_d528f1",
-  "ts": "2026-12-29T05:28:16+00:00",
+  "id": "pkt_20261229_053032_f9f472",
+  "ts": "2026-12-29T05:30:32+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9b202be9",
+  "h": "77cfbcdd",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:28:16+00:00",
+    "updated_at": "2026-12-29T05:30:32+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Nincs rá szükség – válaszolt neki szúrós kísérője. – A szél hetek óta a tenger felől fúj, így nemhogy elszökni nem tudnánk, de még azok a hajók sem tudnak kifutni, amikkel az északról jött namreg foglyokat kéne a túlpartra szállítanunk. A szárazföld felé meg nincs hová menekülnünk. Így aztán egész nyugodtan alszanak a rohadékok!\n\n---\n\n[Alomba ebredve(munka).docx]\n- Szép. De talán keressük meg a bemutató színhelyét. Ott úgyse engednek tovább - mutatott a külső kapuk mellett strázsáló fegyveresekre.\n\n---\n\n[egi_haboru.docx]\nWanda erre élesen jobbra rántotta a kormányt, és a szembesávon keresztülvágva egyenesen a gyepre hajtott. Joe majd leharapta a nyelvét, amikor a járdaszegélyen áthuppantak."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó szeme összeszűkült a haragtól. Hát, márpedig nem azért halt meg az anyja és a nagyapja, hogy végül a gyilkosaiké legyen!\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon."
       }
     },
     "series": {
