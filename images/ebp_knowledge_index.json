@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_055823_fc893d",
-  "ts": "2026-12-29T05:58:23+00:00",
+  "id": "pkt_20261229_055938_f44e90",
+  "ts": "2026-12-29T05:59:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2b4b9fb6",
+  "h": "fd9d1afa",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:58:23+00:00",
+    "updated_at": "2026-12-29T05:59:38+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nTagadd meg minden világi kötöttségedetMelyik nem általad választott határoz meg?Minden külsőség a Ram törvénye alatt állCsak saját változásod követheted hűenHa a kiemelkedés útját követve járszRhonogul bölcsességében éled életedS szükséggel uralkodsz a világban.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó gyors pillantást vetett a búvárruha időmérőjére, és ijedten látta, hogy alig negyedórája maradt. Hagyta hát a technikai csodákat és a táska után kezdett kutatni. Bár a hajó kívülről és elsőnek nagynak tűnt, igazából nem jelentett komoly nehézséget átkutatni a belsejét. Maga az utastér éppen csak egy-két embernek volt elegendő. A műszerek mellett volt pár vízi jegyzeteléshez használható lap egy karcolóval, néhány zárható tárolófülke, bennük nehezen beazonosítható szerszámokkal, pár doboz pótalkatrészekkel, néhány palack oxigén és semmi kincsestáska. Egyetlen árva kristálykönyv se. Krisztó tanácstalanul nézett körbe. Azt megértette, hogy nagyapja miért pont a búvárhajót hagyta örökül neki, de ezzel most mihez kezdjen? Alex bácsi biztosan nem fogja tudni sem felcsörlőzni, sem megvédeni. Maximum eladni tudná, vagy elfogadná a megtalálót illető jutalmat. Már, ha eljutnak odáig, és nem"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nNos, alig egy hét alatt sikerült odáig jutnom, hogy már tárgyalásokat kezdtünk egy esetleges egységes fellépésről a ranashavik ellenében, amennyiben tettlegesen lépne fel   a déli kereskedelmi útvonallal szemben. Most, hogy a Gát építése folyta\n\n---\n\n[teakonyv.docx]\nRhonogult vesztett népek kultúrát koholnakRam lüktetésére süketen időt mérnekTudós hazugságokkal vakítják magukatCivilizáció rejti ösztönlényüketHagyományba ölik faji szokásaikatTermészetességet törvényekre cserélnekKínokat teremtenek maguknak.\n\n---\n\n[egi_haboru.docx]\n– Ezennel minden rangjától és tisztségétől megfosztom, Crawford! – jött a szigorú hangú ítélet Howard Grant-től. – Kérem, vigyék ki innen, és adják át a hatóságoknak!"
       }
     },
     "series": {
