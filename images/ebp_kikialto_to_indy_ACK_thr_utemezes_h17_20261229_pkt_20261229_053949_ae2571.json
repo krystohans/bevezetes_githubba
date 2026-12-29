@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_053949_ae2571",
+  "ts": "2026-12-29T05:39:49+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_utemezes_h17_20261229",
+  "ref": "pkt_20261229_053842_fb6e40",
+  "h": "52ec087e",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_utemezes_h17_20261229",
+    "comment_id": "pkt_20261229_053842_fb6e40",
+    "action_hint": "note"
+  }
+}
