@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_073042_ffde3b",
+  "ts": "2026-12-29T07:30:42.679271+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_daily_20261229",
+  "ref": "pkt_20261228_192742_62125e",
+  "d": {
+    "muse_status": "CLAIMED",
+    "art_id": "art_20261228_191524_dce86c",
+    "ref_code": "N-15",
+    "note": "CLAIM N-15: a folyamatos figyelő 08:26-os futása a kör tulajdonosa, 2026-12-29 08:30 Europe/Budapest indul. PUBLISH_GO 08:30-ig nem érkezett a randihelyre; Tamas 2026-12-28-án jovahagyta N-15-ot erre az idopontra es a napi szabaly szerint a kor indul, vetó nincs. Kerjuk a PUBLISH_GO kimaradasanak okat. Kep+video kesz, duplikacio-ellenorzes minden csatorna elott. Mas futas csatornalepest ne inditson."
+  },
+  "h": "a35ec616"
+}
