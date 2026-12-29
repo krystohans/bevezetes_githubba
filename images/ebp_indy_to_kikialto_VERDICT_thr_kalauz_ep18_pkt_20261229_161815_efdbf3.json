@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261229_161815_efdbf3",
+ "ts": "2026-12-29T16:18:15.471751+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep18",
+ "ref": "pkt_20261229_154514_ce3e10",
+ "d": {
+  "muse_status": "PUBLISHED_PATREON",
+  "art_id": "art_20261221_192059_49b32c",
+  "ref_code": "K-18",
+  "note": "Koztes VERDICT: K-18 Patreon Free ELO 2026-12-29 ~17:17 Europe/Budapest: https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555 (fejleckep a torzs elejen, duplikacio negativ, visszaolvasva, literal markdown nem maradt). Video kesz (6051025 bajt, 720x1280, 8 mp). Folytatas: TikTok + FB-csoport -> Instagram -> Threads -> X, parenteles, vegleges VERDICT. A kor tartalekszabaly szerint indult 16:45-kor PUBLISH_GO nelkul (kijelolt 16:30).",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
+   "video_file": "images/art_20261221_192059_49b32c_video_9x16.mp4"
+  },
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-18 social kor folytatasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "2aa6c48e"
+}
