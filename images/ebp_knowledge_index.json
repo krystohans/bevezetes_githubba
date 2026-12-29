@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_131130_e864a0",
-  "ts": "2026-12-29T13:11:30+00:00",
+  "id": "pkt_20261229_134536_23bd46",
+  "ts": "2026-12-29T13:45:36+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8f995876",
+  "h": "e88dc949",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T13:11:29+00:00",
+    "updated_at": "2026-12-29T13:45:35+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nA merülő közvetlenül a fedélzeti csapóajtó alá volt bekészítve, hiszen az indulás után nem sokkal kiderült, hogy szükség lesz rá. Viszont hetek óta felé se néztek és évek óta használaton kívül állt. Épp ideje volt hát, hogy alaposan ellenőrizze az illesztékeket, beolajozza a zárszerkezetet, az irányítókarokat, letakarítsa a kémlelőnyílások vastag üvegeit, próbára tegye a palackokat, átvizsgálja a búvárruhát, a hozzá tartozó, vastag üvegű maszkkal és lélegeztető felszereléssel együtt. Mire mindezekkel végzett, öreg este lett odafent. Amikor a fedélzetre lépett, koromsötétség fogadta. Alex bácsi tényleg lekapcsoltatta az összes fényt, a holdtalan, felhős éjszakában csak a hajómotor és a surrogó szélkerekek hangja után lehetett tudni, merre járnak. Aztán a duhogás is elhalkult, majd megszűnt. Krisztó szíve hevesebben kezdett dobogni, nagyot nyelt. Már nagyon közel jártak! Szívesen felszalad\n\n---\n\n[Olmudreg_hu.docx]\nMejime ebből rögtön rájött, hogy az egyik hóban fekvő farkas Nelejg. Újra futásnak lendült, hátha közelebb érve meglátja, melyik testvérük a másik, közben elképedve figyelte a maradék négy újabb támadását."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nAzzal máris eleresztette utolsó nyílvesszőjét, mivel egy szárnyas fenevad egyenesen rátámadt. Az mégsem a mellkasába fúródó lövedéktől csapódott a földnek, hanem attól a sárgásvörös tűzcsóvától, ami alig, hogy hátba kapta, máris úgy lobbantotta lángra a szőrét és vékony, hártyás szárnyait, mintha előtte olajba mártották volna.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Igen, tudok hatni a pszihére. Tényleg nem tűnik nehéznek, hogy elérjem egy ötéves kislánynál, ne emlékezzen többé az álmaira.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Lehet, de ha nincs semmi ott, akkor mit érnek vele? Ha egy táskát hozol fel, akkor utána mihez kezdenek a hellyel? Csak akkor leszünk gondban, ha olyan halom kincset találsz, hogy napokig tart felcsörlőzni mindent, haha!"
       }
     },
     "series": {
