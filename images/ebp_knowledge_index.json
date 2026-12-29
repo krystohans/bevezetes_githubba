@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_080401_7084c6",
-  "ts": "2026-12-29T08:04:01+00:00",
+  "id": "pkt_20261229_080415_275578",
+  "ts": "2026-12-29T08:04:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9c3c763c",
+  "h": "5aa4108c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:04:01+00:00",
+    "updated_at": "2026-12-29T08:04:14+00:00",
     "series_count": 1,
     "article_count": 78,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKiáltására többen is felbukkantak. Fentről az öreg kapitány dübörgött le, de a fedélközből és a gépházból is bukkantak fel matróztársak.\n\n---\n\n[egi_haboru.docx]\nJoe ráébredt, hogy ő már látta saját magát korábban. Akkor megijedt a sárkánykígyótól, ami a metró helyett érkezett, most viszont ő készült megérkezni a következő állomásra.\n\n---\n\n[Olmudreg_hu.docx]\n– Megteszem, ami tőlem telik. Apád jó barátjaként, az ő emlékéért most elfogadom a fia vezetését. Ne okozz csalódást. Hallgatom az utasításaidat. Mit tegyenek az emberek?"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Jó, akkor egy napszemüveggel majd meglepheted – léptette a témát Wanda. – Talán inkább térjünk rá arra, hogy milyen gyakorlatokkal lehetne megerősíteni a szemmozgató izmokat, hogy minél hamarabb hazamehessen.\n\n---\n\n[Olmudreg_hu.docx]\nBőrruhája zsebéből tűzszerszámot halászott elő. Bár még életében nem használt ilyesmit, az emberektől kölcsönkapott készségből mégis nagyon gyorsan előcsiholta az apró lángocskát. Meggyújtotta az előkészített rőzseköteget, majd az erdőség felől fújó szél mentén belobbantotta vele a máglyát.\n\n---\n\n[teakonyv.docx]\nA harcos hadvezetőként sosem vakmerőFelméri az utat, min seregét vezetiKiismeri ellenfelét, a harc terepétElőnyeit saját seregének szerzi megElveszi az ellensége erősségeitA Ram erejét kiterjeszti seregéreHasználja Rhonogul bölcsességét."
       }
     },
     "series": {
