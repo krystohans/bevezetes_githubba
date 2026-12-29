@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_051226_dd9193",
-  "ts": "2026-12-29T05:12:26+00:00",
+  "id": "pkt_20261229_051828_e83c71",
+  "ts": "2026-12-29T05:18:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9c903829",
+  "h": "36a0de3e",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -55,9 +55,9 @@
       {
         "id": "art_20261228_223345_aeb68a",
         "t": "Kölcsönkért lakáskulcs helyett saját padlás: hol ér véget a legális há",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
