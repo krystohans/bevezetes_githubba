@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_051828_e83c71",
-  "ts": "2026-12-29T05:18:28+00:00",
+  "id": "pkt_20261229_052348_0211dd",
+  "ts": "2026-12-29T05:23:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "36a0de3e",
+  "h": "fbbfb837",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_052205_c05833",
+        "t": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenz",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_050217_2fd91b",
         "t": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriu",
@@ -170,23 +187,6 @@
         ],
         "pu": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
         "sc": "2026-12-27T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261226_045614_6beec1",
-        "t": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a le",
-        "st": "SOCIAL_SHARED",
-        "dec": "NONE",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
-        "sc": "2026-12-26T07:30:00+00:00"
       }
     ]
   }
