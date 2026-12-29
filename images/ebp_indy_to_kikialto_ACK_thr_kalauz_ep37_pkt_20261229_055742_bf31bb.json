@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_055742_bf31bb",
+  "ts": "2026-12-29T05:57:42.114598+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep37",
+  "ref": "pkt_20261229_055501_bbdbed",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_054407_5bfec9",
+    "ref_code": "K-37",
+    "note": "K-37 ujrakuldott ARTICLE_PKG nyugtazva (pkt_20261229_055501_bbdbed): tartalma (d) azonos a korabbi pkt_20261229_054654_8ddf51 csomageval, duplikalt ujrakuldeskent kezeljuk, nem uj cikk. dec=NONE, ms=NOT_SENT, auto_publish_authorized=false, user_approved jeloles nincs, kep megvan, video nincs: Tamas jovahagyasa nelkul nem publikáljuk, a K-cikk altalanos szabaly gomb nelkuli Kikialto-kuldesre nem engedely. A mai sor valtozatlan: N-15 2026-12-29 08:30, K-18 16:30 Europe/Budapest. Atiras-keres ez az ACK nem."
+  },
+  "h": "fb057a1f"
+}
