@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_060258_3c51ef",
-  "ts": "2026-12-29T06:02:58+00:00",
+  "id": "pkt_20261229_060543_1c2b08",
+  "ts": "2026-12-29T06:05:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "cffc26eb",
+  "h": "71dbc8e0",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_060344_35994a",
+        "t": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_054407_5bfec9",
         "t": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a le",
@@ -55,9 +72,9 @@
       {
         "id": "art_20261229_050217_2fd91b",
         "t": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriu",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2026-12-29T07:30:00Z"
-      },
-      {
-        "id": "art_20261228_045635_78367d",
-        "t": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az ",
-        "st": "SENT_TO_MUSE",
-        "dec": "APPROVED",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2027-01-03T15:00:00Z"
       }
     ]
   }
