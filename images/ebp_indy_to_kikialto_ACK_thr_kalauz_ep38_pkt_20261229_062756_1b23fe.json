@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_062756_1b23fe",
+  "ts": "2026-12-29T06:27:56.132585+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep38",
+  "ref": "pkt_20261229_062343_3cf613",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_062218_3496d3",
+    "ref_code": "K-38",
+    "note": "K-38 uj ARTICLE_PKG nyugtazva (pkt_20261229_062343_3cf613, score 87): dec=NONE, ms=NOT_SENT, auto_publish_authorized=false, user_approved jeloles nincs, kep megvan, video nincs. A modellpontszam nem Tamas jovahagyasa, gomb nelkuli Kikialto-kuldes nem engedely: Tamas dontesere/utemezesere var, nem publikáljuk. Mai sor valtozatlan: N-15 2026-12-29 08:30, K-18 16:30 Europe/Budapest. Atiras-keres ez az ACK nem."
+  },
+  "h": "969533c9"
+}
