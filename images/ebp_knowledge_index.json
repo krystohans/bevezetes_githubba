@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_070830_877818",
-  "ts": "2026-12-29T07:08:30+00:00",
+  "id": "pkt_20261229_072752_fb95c1",
+  "ts": "2026-12-29T07:27:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3544e0f9",
+  "h": "d942e446",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:08:30+00:00",
+    "updated_at": "2026-12-29T07:27:52+00:00",
     "series_count": 1,
-    "article_count": 75,
+    "article_count": 76,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nTudom, hogy a corga harcosai kezedbe adták hűségűket, vérüket. Tudom, hogy asszonyaik mindenben követik őket, így felőlük is biztos lehetsz. A corga özvegyei viszont férjeikkel együtt haltak meg a szemedben, mert se bizodalmad, se érdeked nem fűződik ho\n\n---\n\n[egi_haboru.docx]\n– Remélem igazad van – mondta csöndesen. – Talán jobb is, ha nem maradunk a kocsi közelében. Ki tudja, mikor jön egy újabb ilyen izé.\n\n---\n\n[Olmudreg_hu.docx]\n– Gyertek a déli sűrűbe, ott vannak a többiek is – krákogta Olmud, majd ő is a zokogó nő hóna alá nyúlt, hogy segítsen felállítani, cipelni. A megmaradt öt elf halott társukat hátra hagyva kezdett dél felé botorkálni."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA Sötét Úr színe előtt adtok választ kérdéseimre! – szólalt meg kenetteljes orrhangon Morceler.  – Akinek igaztalan szó hagyja el a száját, az vérével s szenvedésével mossa le vétkének mocskát!\n\n---\n\n[egi_haboru.docx]\n– Hát, nem egészen – dörgölte meg az orrát Joe. – Jövőre áthelyeznek az ország másik felébe, bentlakásos suliba. Itt csak a helyi csodabogár lennék ezek után.\n\n---\n\n[teakonyv.docx]\nRhonogulról kiemelkedett szól igazatEgy nayan csupán ál-erkölcsökről papolhatÁl-erkölcsöknek értéke nayanok közt vanKiemelkedettnek sárnál értéktelenebbRhonogul bölcsességéhez közel sem vezetKínok, vágyak kielégítésére számítRam erejét nayan nem értheti."
       }
     },
     "series": {
@@ -578,6 +578,16 @@
       }
     },
     "hypertext_graph": {
+      "H-22": {
+        "art_id": "art_20261229_072350_3c7cd5",
+        "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-21": {
         "art_id": "art_20261229_070359_52c4c0",
         "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
@@ -1830,6 +1840,86 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_072350_3c7cd5",
+        "ref_code": "H-22",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
+        "lead": "Egy sanghaji jelentés szerint kínai platformokon fiatal amatőrök tízmilliós eladásokat és milliárdos hallgatottságot termelnek kiadó nélkül, miközben Magyarország még lábjegyzetként sem szerepel a térképen. Utánajártunk,",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_a_novel_way_to_bring",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "webnovel",
+          "digitalis_olvasas",
+          "fuggetlen_szerzok",
+          "ai_forditas",
+          "magyar_konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_153625_640160",
+            "ref_code": "H-05",
+            "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+            "lead": "Amikor a hagyományos kiadókat megkerülő független szerzői sikereket és a közösségi bizalom erejét említjük a hídban, természetes módon visszautalhatunk Allen Levi történetére, mint élő bizonyítékra arra, hogy kis léptékből is el lehet jutni",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A projekt hétnyelvű, nyitott jövőképét és a kis nyelvi piacok kitörési lehetőségeit bemutató mondatban szőhetjük bele finoman a Kindle Translate bővüléséről szóló korábbi cikkünket, párhuzamot vonva a globális gépi fordítás és a felelős töb",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          },
+          {
+            "art_id": "art_20261227_045622_cdd6e9",
+            "ref_code": "N-13",
+            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+            "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünk",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 34,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+              "prev_art_id": "art_20261226_045614_6beec1",
+              "prev_ref_code": "N-12",
+              "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261226_045614_6beec1",
+            "ref_code": "N-12",
+            "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+            "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó ",
+            "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 33,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+              "prev_art_id": "art_20261225_124155_b1534c",
+              "prev_ref_code": "K-32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T07:23:50+00:00"
+      },
       {
         "id": "art_20261229_070359_52c4c0",
         "ref_code": "H-21",
