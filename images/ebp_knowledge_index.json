@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_055938_f44e90",
-  "ts": "2026-12-29T05:59:38+00:00",
+  "id": "pkt_20261229_060303_e75ed4",
+  "ts": "2026-12-29T06:03:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fd9d1afa",
+  "h": "486521d5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:59:38+00:00",
+    "updated_at": "2026-12-29T06:03:03+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nNos, alig egy hét alatt sikerült odáig jutnom, hogy már tárgyalásokat kezdtünk egy esetleges egységes fellépésről a ranashavik ellenében, amennyiben tettlegesen lépne fel   a déli kereskedelmi útvonallal szemben. Most, hogy a Gát építése folyta\n\n---\n\n[teakonyv.docx]\nRhonogult vesztett népek kultúrát koholnakRam lüktetésére süketen időt mérnekTudós hazugságokkal vakítják magukatCivilizáció rejti ösztönlényüketHagyományba ölik faji szokásaikatTermészetességet törvényekre cserélnekKínokat teremtenek maguknak.\n\n---\n\n[egi_haboru.docx]\n– Ezennel minden rangjától és tisztségétől megfosztom, Crawford! – jött a szigorú hangú ítélet Howard Grant-től. – Kérem, vigyék ki innen, és adják át a hatóságoknak!"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nMi tagadás, soha eddig még nem volt ehhez fogható kirá  nő avatás Raquwarrában. Az ifjú Henim an Sanuka csillogó-villogó, uszályos ruhájában is eltörpült a körülötte álló urak között. Vékony alakjához egyáltalán nem illett az a frizura, amit most viselni\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA kapitány azonban nem találgatott, hanem elővette zubbonya alól a távcsövét. Kicsit állítgatott a fókuszvezérlőn, majd teljesen egyértelműen kijelentette:"
       }
     },
     "series": {
@@ -541,7 +541,7 @@
             "chapter_id": "piac_es_ebank_penz_utja",
             "subtopic": "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261229_054407_5bfec9",
@@ -574,7 +574,7 @@
       "K-36": {
         "art_id": "art_20261229_052205_c05833",
         "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1862,7 +1862,7 @@
         "priority": 3,
         "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
         "lead": "A nagy digitális könyvesboltokban a birtoklás gyakran olyan, mint egy láthatatlan bérleti szerződés, amelyet éjfélkor írtak alá apró betűkkel. Abrigó kék fényű Holdja alatt viszont egy sokkal ősibb — és meglepően becsüle",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep36",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
