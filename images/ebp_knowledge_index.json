@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_062234_42727d",
-  "ts": "2026-12-29T06:22:34+00:00",
+  "id": "pkt_20261229_062355_1d2823",
+  "ts": "2026-12-29T06:23:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3357b5fd",
+  "h": "9004a80d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:22:33+00:00",
+    "updated_at": "2026-12-29T06:23:55+00:00",
     "series_count": 1,
     "article_count": 73,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMost mégsem aludt senki, hiszen szorgos munkában voltak mindnyájan. A hosszú asztalt rogyásig telítették a legkülönfélébb, korban és minőségben is igen változatos fegyverek. Az asztal körül állók láthatóan az állapotukat próbálták minél jobbá tenni. Fegyverolaj orrfacsaró szaga lengett a levegőben, élezőkövek csiszogása hallatszott innen-onnan. Ósdi számszeríjakra feszítettek új húrokat, s nyilakat válogattak hozzá.\n\n---\n\n[feltoltesek1.docx]\nPéter még így is irigyen nézett utánuk, amikor a halkan zümmögő mentő eltűnt a következő kanyarban. Ők legalább ennyi beavatkozás után felléphetnek a Terrára, elmehetnek karácsonyozni a családjukkal közösen, valami virtuális síparadicsomba, vagy akár a tópusi óceánpartra, neki viszont mi marad?"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kezelések persze sokat segítettek, Péter hamarosan a munkájához is visszatérhetett, de az amúgy is zárkózott orvosból végképp kiégett valami. Élte a pedantériás életét, aminek egyetlen értelme a laborban végzett munkája lett. Se család, se barátok, csak az egymás utáni kisérletek, és a rájuk kidolgozott ellenőrző kísérletek, fejlesztések és bétázások. Valahol a tudata peremén érzékelte, hogy miért teszi tönkre az életét, de megnevezni soha nem volt mersze.\n\n---\n\n[Olmudreg_hu.docx]\n– Azért ne csinálj túl hamar felnőttet a fiúból, mert utána már hiába sírsz! – mondta végül az öreg, egyenesen Mejime szemébe nézve. Mély volt a pillantása, de nem éles. Nem várt választ a lánytól, sietve az újonnan érkezettekkel kezdett foglalkozni."
       }
     },
     "series": {
@@ -431,7 +431,7 @@
             "chapter_id": "taverna_rozsaszin_gyongy",
             "subtopic": "5.1. A 3D Taverna és Kezelőszervei (`taverna_oldal.html`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_220120_2385d2",
@@ -835,7 +835,7 @@
       "K-25": {
         "art_id": "art_20261221_214056_7d8781",
         "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -3681,7 +3681,7 @@
         "priority": 3,
         "title": "Esti séta a Rózsaszín Gyöngyben: kandallótűz, zenegép és egy kis baráti csipkelődés",
         "lead": "Ha azt hitted, az olvasás magányos sport, még nem léptél be a kikötő legbarátságosabb 3D Tavernájába. Kedves Olvtársak, tegyük félre egy percre a könyvjelzőt, és nézzünk körül a Rózsaszín Gyöngyben!",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep25",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
