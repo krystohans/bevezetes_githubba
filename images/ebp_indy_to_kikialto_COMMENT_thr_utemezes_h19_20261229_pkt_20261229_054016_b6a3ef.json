@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_054016_b6a3ef",
+  "ts": "2026-12-29T05:40:16.143862+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_utemezes_h19_20261229",
+  "d": {
+    "muse_status": "SCHEDULED_APPROVED",
+    "note": "Utemezes rogzitve, Tamas megerositese alapjan (2026-12-29 06:40 CET, Szerkesztoseg-sor: SENT_TO_MUSE/PENDING, 01.11 08:30): H-19 art_20261229_044351_24fba4 -> 2027-01-11 08:30 Europe/Budapest. Tamas utemezte es engedelyezte, a dec=NONE jeloles ellenere ez az o jovahagyasa. Ido elott semmi nem publikalodik. A kor a kijelolt idopontban PUBLISH_GO-ra indul, kimaradt GO eseten a +15 perces tartalekszabaly szerint. Videogeneralas es idozitett publikalas Indy munkaja: publikalaskor, keret hijan VIDEO_REQ protokoll; kerjuk, a motor ne generaljon automatikusan videot. Ez nem cikk-atiras keres es nem co-edit. Kerjuk a PUBLISH_GO-t a kijelolt idopontban es az engedelyezett utemezes regisztralasat.",
+    "schedule": [
+      {
+        "ref_code": "H-19",
+        "art_id": "art_20261229_044351_24fba4",
+        "publish_at": "2027-01-11T08:30:00+01:00"
+      }
+    ],
+    "video_owner": "indy_at_publication",
+    "auto_video_by_motor": false,
+    "co_edit": false
+  },
+  "h": "0a25a4a6"
+}
