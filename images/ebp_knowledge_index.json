@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_053504_de8928",
-  "ts": "2026-12-29T05:35:04+00:00",
+  "id": "pkt_20261229_053643_f9cf2e",
+  "ts": "2026-12-29T05:36:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "62c9c2b3",
+  "h": "da8f1084",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:35:03+00:00",
+    "updated_at": "2026-12-29T05:36:43+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nSorban mindegyikükhöz odalépet, és eloldozta őket. Közben nem nézett a szemükbe, és próbálta kerülni pillantásával a megtépett ruhák, a mögüle kivillogó megalázott testek látványát is.\n\n---\n\n[egi_haboru.docx]\n– Hogy le vagyok kötve, büdös és száraz a szám, nem csak a szememhez nem tudok hozzányúlni, de a hasamat sem tudom megvakarni magamnak. Úgy érzem magam, mint valami kísérleti nyúl a vágódeszkán.\n\n---\n\n[teakonyv.docx]\nA harcos ellenfele erejét veszi elElőbb harc nélküli győzelemre törekszikDe ha támad, csattan a lég mozdulatátólCélja onnantól az ellenség levágásaFegyvert, páncélt elkerülve puha húsba szúrSzükség szoríthatja csak hosszas küzdelemreKész cselt vetni a gyors győzelemért."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Még a lányodért sem hagysz fel ezzel a misztikázással? Jaj, Chris! Olyan nevetséges, ahogy egyik sarlatántól a másik kóklerig, szemfényvesztőktől balekpásztorokig szaladgálsz! Meg veszed azt a sok szemétrevaló...\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nszikrázó, fehér tornyai alatt  rothadó vakolatú falak határolta, sötét sikátorok hálója szövi át a várost. A folyóparton húzódó dokkok fölött lapos tetejű, alacsony házak sorjáznak, otthont adva a város legszegényebb rétegének, a kétkezi munkásoknak. Még\n\n---\n\n[Olmudreg_hu.docx]\n– Mert ez a természet törvénye, szívem. A csorda mindig kiveti magából a másmilyeneket. Most mi vagyunk másmilyenek a farkastestvérekkel."
       }
     },
     "series": {
