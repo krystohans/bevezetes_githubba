@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_052718_ad0a1f",
-  "ts": "2026-12-29T05:27:18+00:00",
+  "id": "pkt_20261229_052811_38d65a",
+  "ts": "2026-12-29T05:28:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "07e383db",
+  "h": "dd53b5d9",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -55,9 +55,9 @@
       {
         "id": "art_20261229_044351_24fba4",
         "t": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senki",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
