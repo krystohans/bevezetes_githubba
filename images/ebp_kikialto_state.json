@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_063851_7f7c5f",
-  "ts": "2026-12-29T06:38:51+00:00",
+  "id": "pkt_20261229_064410_7579eb",
+  "ts": "2026-12-29T06:44:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "0a286368",
+  "h": "b5f7b538",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_064236_c4b082",
+        "t": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_062218_3496d3",
         "t": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2027-01-08T13:30:00Z"
-      },
-      {
-        "id": "art_20261228_212406_6ee9d8",
-        "t": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2027-01-07T07:30:00Z"
       }
     ]
   }
