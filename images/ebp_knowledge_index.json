@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_062406_17381e",
-  "ts": "2026-12-29T06:24:06+00:00",
+  "id": "pkt_20261229_062633_e906c1",
+  "ts": "2026-12-29T06:26:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "652ddcb9",
+  "h": "8d93e31c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:24:06+00:00",
+    "updated_at": "2026-12-29T06:26:33+00:00",
     "series_count": 1,
     "article_count": 73,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Értem. Jól van. – Elindultak a kikötő irányába, ki a ponyva alól, elhagyva az enyhet adó árnyékot. Azonnal körülölelte őket a délutáni meleg és hangzavar. Alex emelt hangon folytatta a kérdezősködést: – Most már nyugodtan beavathatsz, mi köze volt az öreg Hansnak a Cherubionhoz?\n\n---\n\n[Olmudreg_hu.docx]\n– Semmi baj – mosolygott le rá Mejime. – Az elején már akkor összeestél, ha feltűnt a Zrogdavar. Most meg látod; előbb megvártad, amíg biztonságosan messzire futottunk."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nptam a Birodalom segítségét! Egy kráni fejvadász vezetését, egy olyan harcosét, kinek képességeiről csak ősi legendáink mesélnek. A ti feladatotok az, hogy bizonyítsátok neki, méltóak vagytok szolgálni őt. – Az értetlenség és bizonytalanság hullámai kezdté\n\n---\n\n[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó."
       }
     },
     "series": {
