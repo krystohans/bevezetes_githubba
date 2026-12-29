@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_061842_a6dbcc",
-  "ts": "2026-12-29T06:18:42+00:00",
+  "id": "pkt_20261229_062228_b4b170",
+  "ts": "2026-12-29T06:22:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "71dbc8e0",
+  "h": "0a286368",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_062218_3496d3",
+        "t": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_060344_35994a",
         "t": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2027-01-07T07:30:00Z"
-      },
-      {
-        "id": "art_20261228_191524_dce86c",
-        "t": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a kö",
-        "st": "SENT_TO_MUSE",
-        "dec": "APPROVED",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2026-12-29T07:30:00Z"
       }
     ]
   }
