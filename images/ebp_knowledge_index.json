@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_090455_7777ac",
-  "ts": "2026-12-29T09:04:55+00:00",
+  "id": "pkt_20261229_090509_d3c03d",
+  "ts": "2026-12-29T09:05:09+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bdd6b97a",
+  "h": "0d7595c5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T09:04:55+00:00",
+    "updated_at": "2026-12-29T09:05:08+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nAz idő kedvező volt a szabadtéri ceremóniához, hiszen sütött a nap, erejét mégis ellágyította      az Eternundus-tó felől fújó, bárányfelhőket kergető, hűvös szellő.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nMély sóhajjal vette tudomásul, hogy ismét úsznia kell. Igaz, most alig tíz méterrel a felszín alatt, de egy vízalatti barlangbejárat nyílását világították meg a reflektorok. Krisztó lekapcsolta a fényeket, készenlétbe helyezte a búvárhajót, fogta a kézi lámpát, majd a zsilipen át kiúszott. Amire nem számított, az a kinti áramlat. Úgy kapta el, mint vihar az őszi falevelet, és minden erejére szüksége volt, hogy ne a sziklák közé vigye, hanem elérje a barlangot. Ott viszont a nyílásba beáramló víz ragadta magával, kétszer koppant a feje valami kiálló sziklába, és a kézilámpája is majdnem elmaradt párszor. Mire elcsendesedett körülötte az örvénylés, már azt sem tudta volna megmondani, merre van az előre. Viszont a megcsendesedő víz egy barlangi tóba lökte ki, ami szélesen elterülve ölelte körbe egy föld alatti part homokos fövenyét. Krisztó bárhová világított, a fény elől menekülő rovarok é"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nA teljes összeomlás széléről vitték fényes győzelemre az ifjú országot, hogy aztán hosszú évszázadokra kedvét szegje a tudatlanoknak hasonló meggondolatlanságoktól.  Amikor pedig néhány évtizede mégis újra megpróbálták, talán még keményebb leckét\n\n---\n\n[Olmudreg_hu.docx]\n– Mondd meg neki – hajolt egészen közel a földön hebegő-habogóhoz -, hogy én vagyok az, aki valami hasonlóra készül, de még véletlenül sem mocskolnám össze magam a beleikkel!"
       }
     },
     "series": {
