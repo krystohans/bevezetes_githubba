@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_061058_b310fa",
-  "ts": "2026-12-29T06:10:58+00:00",
+  "id": "pkt_20261229_061819_0bfeb5",
+  "ts": "2026-12-29T06:18:19+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "cd54aa14",
+  "h": "7ed1ad0e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:10:58+00:00",
+    "updated_at": "2026-12-29T06:18:18+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\ngy a fürkész még most is kiválóan működik, szemernyi kétsége sem támadt; a pici fémdarab mágnesként vonzotta a figyelmét – ezért is vette észre azonnal.\n\n---\n\n[Olmudreg_hu.docx]\n– Talán. De akkor most hol vagy? Nekem úgy tűnik, egy vértől sáros mezőn, ahol egymás után kaszabolod le az embereket! – Megláthatta Mejime szemében a tettenérés villanását, mert nekibátorodva folytatta: – Azt hiszed, nem világos? Látom, hogyan nézel Huiskawára, meg azokra, akiket vezet! Amióta csak találkoztatok velünk, kerülöd őket, mintha ragályos kórságban szenvednének! Látom, hogyan néztek egymásra Zovával a sebeitek fölött! Mikor lesz ennek vége? Tényleg szeretnélek végre megtalálni! A fél erdőséget keresztülkutattam utánad, s csak egy veszett nőstényt találtam! Szeretnélek végre visszakapni!"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem egészen. Miután meguntam, hogy már sokadjára mondatják el velem ugyanazt, kikötöttem, hogy a további kérdéseikre csak a ti jelenlétetekben és ügyvéddel vagyok hajlandó válaszolni.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Ajaj, ez komolynak hangzik! – próbálta meg Chris tréfával oldani asszonya szigorát. Sikertelenül. Kényszeredetten vonult utána a konyhába. Leült az asztalhoz. Az ablakon túl már éledezett a város. A hajnali napfény még csak szürkítette az eget, az utcán égtek a lámpák, de már mélyen dübörgött a new yorki autók tömege. Negyven perc múlva ő is egy lesz a többmillió autós között.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nWarvik sziklabércekről lezúduló  városa a Casada-folyó túloldaláról fenséges látvány, éjszakai utcáit járva maga a pokol. Messziről"
       }
     },
     "series": {
@@ -461,7 +461,7 @@
             "chapter_id": "fedelzet_flotta_hajonaplo",
             "subtopic": "6.2. A 8 SVG Gomb Pontos Funkciói",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_231108_e73827",
@@ -772,7 +772,7 @@
       "K-28": {
         "art_id": "art_20261221_225058_78e191",
         "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -3323,7 +3323,7 @@
         "priority": 3,
         "title": "Nyolc rézfényű jelvény és egy titkos hajónapló: ilyen érzés kapitányként belépni a parancsnoki fülkébe",
         "lead": "Kedves Olvtársak! Van az a bizonyos pillanat, amikor a kikötő zaja elül, a kötélzet halkan pattog, és a kapitányi asztalon nyolc aprólékosan megrajzolt vezérlőjelvény várja az első érintést.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep28",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
