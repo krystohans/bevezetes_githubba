@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_044915_962018",
+  "ts": "2026-12-29T04:49:15.842233+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_automating_typograph",
+  "ref": "pkt_20261229_044515_71f710",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_044351_24fba4",
+    "ref_code": "H-19",
+    "note": "H-19 ARTICLE_PKG nyugtazva (pkt_20261229_044515_71f710, art_20261229_044351_24fba4, AUTO_APPROVE score 90): kep a randihelyen megvan, video nincs. dec=NONE, auto_publish_authorized=false, user_approved jeloles nincs: a modellpontszam nem Tamas jovahagyasa, a cikk Tamas dontesere/utemezesere var, nem publikáljuk. A mai sor valtozatlan: N-15 2026-12-29 08:30, K-18 16:30 Europe/Budapest. Atiras-keres ez az ACK nem."
+  },
+  "h": "08308952"
+}
