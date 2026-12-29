@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_044814_e9ddeb",
-  "ts": "2026-12-29T04:48:14+00:00",
+  "id": "pkt_20261229_045023_2daede",
+  "ts": "2026-12-29T04:50:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "69c619f4",
+  "h": "495511fe",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:48:14+00:00",
+    "updated_at": "2026-12-29T04:50:22+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nEgy virtuális karakter a Terra irányításával esetleg beléd rúg egy nagyot a virtuális világon, de ha felébredsz, maximum az emléke fáj. Ha viszont egy ilyen programozott lelket küldenek a Terra világaira, az bármikor elfoglalhatja a hasonmása testét - a Terra nem fogja tudni megkülönböztetni a kettőt. A Lélekvadász feladata lett volna valami fürkészt telepíteni a Terra rendszerébe, amivel le tudják másolni a fent lévő lelkeket, és a beküldött másolatokkal elfoglalhatták volna a terravilágokon lévők védtelen testeit.\n\n---\n\n[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[Olmudreg_hu.docx]\n– Nem. Csak zsibbaszt, és megpuhítja a húst a csípés helyén. Viszont annyian vannak, hogy pillanatok alatt csontig csupaszítják, ami a hálójukba kerül. Amíg ezt elkerülitek, nem jelentenek veszélyt."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát.\n\n---\n\n[Olmudreg_hu.docx]\n– És addig? – vonta fel a szemöldökét Hessgeron. – Addig ki fog védeni benneteket? A quetterek elég gyorsan rájöhetnek majd, hogy ha az íjászokra támadnak, nem tudjátok fedezni a kapu felé igyekvőket.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik."
       }
     },
     "series": {
@@ -561,7 +561,7 @@
       "H-16": {
         "art_id": "art_20261228_214405_0473db",
         "title": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sötét találgatás a tartalomról",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1914,7 +1914,7 @@
         "priority": 2,
         "title": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sötét találgatás a tartalomról",
         "lead": "Az amerikai Kongresszusi Könyvtár tesztjein a mesterséges intelligencia szinte hibátlanul olvasta le a könyvek címét és szerzőjét, mégis csúfosan elbukott, amikor meg kellett volna mondania, miről szólnak. Miközben odaki",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_some_of_ai_s_newest_",
         "series": null,
         "chapter_id": "",
