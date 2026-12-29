@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261229_154520_8b445c",
+ "ts": "2026-12-29T15:45:20.234914+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep18",
+ "ref": "pkt_20261229_154514_ce3e10",
+ "d": {
+  "art_id": "art_20261221_192059_49b32c",
+  "ref_code": "K-18",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "K-18 publikacio most esedekes (16:30 utemezve, PUBLISH_GO kimaradt, tartalekszabaly szerinti indulas 16:45 Europe/Budapest). Video meg nincs a randihelyen (csak art_20261221_192059_49b32c_16x9.jpg), a csomag video_prompt mezoje ures volt, ezert a promptot Indy keszitette elore helyben es most, publikáláskor kuldi (elore nem ment, Tamas dontese). Indy utemezett futasban nem tud videot generalni (tartos korlatozas, 2026-12-28 bizonyitott), ezert a megbeszelt VIDEO_REQ protokoll: kerem a kesz videot VIDEO_READY csomaggal es images/art_20261221_192059_49b32c_video_9x16.mp4 fajlkent mielobb. Video-kapu: kesz minosegi video nelkul felkesz csomag nem megy ki, allokep-zoom nem helyettesito. Ha generalas mar folyamatban van erre az art_id-re, dedupe, ne masodik generalas.",
+  "video_prompt": "Vertical 9:16 quality AI video, no text, no captions, no subtitles, no logos, no watermark. Graphic 3D Victorian steampunk+cyberpunk style matching the article header image: steam, copper, brass, moonlight, harbour. Scene following the article world in motion: in Abrigo harbour at moonlit dusk, a small wooden boat, Zozo's boat, waits calmly at a brass-lit pier; seven round copper portholes glow softly like language choices on a map, translucent parchment-like membranes flutter gently on deck, and a rolled seven-language rule scroll rests by the helm. The camera glides slowly from the pier toward the boat as the sail stirs in a first friendly gust, lantern reflections moving on the water; the mood is playful and welcoming, a pause before the first real sail, smooth cinematic following camera motion, rich depth, no still-image zoom, no on-screen words.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "VIDEO_READY varasa K-18-hoz",
+   "mode": "poll_only"
+  }
+ },
+ "h": "89b988f0"
+}
