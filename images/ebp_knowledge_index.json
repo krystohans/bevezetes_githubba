@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_054120_9c94d1",
-  "ts": "2026-12-29T05:41:20+00:00",
+  "id": "pkt_20261229_054208_d2041e",
+  "ts": "2026-12-29T05:42:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f1f0f805",
+  "h": "80fca61f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:41:20+00:00",
+    "updated_at": "2026-12-29T05:42:08+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nTrritokk erre sem volt felkészülve. Bár a múltkori tapasztalatai alapján úgy érezte, jobban tenné, ha a félreértések elkerülése végett kerülné a rövid, katonás jelentést, így, a beosztottjai előtt mégsem akart nekilátni fecsegni. Végül is ő az, aki elvárja tőlük a rövid, lényegre törő válaszokat. Azért belekezdett.\n\n---\n\n[egi_haboru.docx]\n– Na, én erre föl nem szállok! – kiáltott fel ijedten Joe, amikor megpillantotta, mi közeledik a sínek fölött, az alagútból."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Szerintem nem cikkeznének az orvosok, mert nem volna miről, ha nem támogatja azt a műtétet az a mágia, ami a sárkányokat is látni engedi.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nViszont nem volt idő további kutyaajnározásra. Sietve kotorta elő a priccse alól a pisztolyát, amit egyszerűen csak az övébe tolt."
       }
     },
     "series": {
