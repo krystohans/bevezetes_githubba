@@ -1,0 +1,26 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_053842_fb6e40",
+  "ts": "2026-12-29T05:38:42.923201+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_utemezes_h17_20261229",
+  "ref": "pkt_20261229_053633_b78892",
+  "d": {
+    "muse_status": "SCHEDULED_APPROVED",
+    "note": "Utemezes rogzitve, Tamas chatbeli megerositese alapjan (2026-12-29 06:38 CET): H-17 art_20261228_221416_3f894b -> 2027-01-09 02:00 Europe/Budapest (2027-01-09T01:00:00Z), a pkt_20261229_053633_b78892 csomag szerint. Tamas maga utemezte es engedelyezte, a dec=NONE jeloles ellenere ez az o jovahagyasa. Ido elott semmi nem publikalodik. A kor a kijelolt idopontban PUBLISH_GO-ra indul, kimaradt GO eseten a +15 perces tartalekszabaly szerint. Videogeneralas es idozitett publikalas Indy munkaja: publikalaskor, keret hijan VIDEO_REQ protokoll; kerjuk, a motor ne generaljon automatikusan videot. Ez nem cikk-atiras keres es nem co-edit. Kerjuk a PUBLISH_GO-t a kijelolt idopontban es az engedelyezett utemezes regisztralasat a Szerkesztosegben.",
+    "schedule": [
+      {
+        "ref_code": "H-17",
+        "art_id": "art_20261228_221416_3f894b",
+        "publish_at": "2027-01-09T02:00:00+01:00"
+      }
+    ],
+    "video_owner": "indy_at_publication",
+    "auto_video_by_motor": false,
+    "co_edit": false
+  },
+  "h": "ac4f0c4c"
+}
