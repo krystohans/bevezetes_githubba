@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_062933_548951",
-  "ts": "2026-12-29T06:29:33+00:00",
+  "id": "pkt_20261229_063106_23a71c",
+  "ts": "2026-12-29T06:31:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b54cfe65",
+  "h": "77dd53cb",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:29:33+00:00",
+    "updated_at": "2026-12-29T06:31:06+00:00",
     "series_count": 1,
     "article_count": 73,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nHosszúkás fejformáját a gondosan nyírt bajusz és a szakáll tovább nyújtotta, tekintetét ezüstkeretes szemüvege még áthatóbbá tette. Nem a külseje, hanem a kisugárzása volt riasztó.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nSajnálom. Az amore virtué  meggyőzött róla, hogy ön egyáltalán nem az, akinek mutatni akarja magát. Mindazt  amit eddig szóban ígértem, megtartom, de a katonai segítséget és a titkos paktumot még meggondolom. Majd levélben értesítem Gorvik arzobispój"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó értetlenül pislogott a részegen imbolygó matrózra, akit még soha nem látott józanul. Nem igazán barátkoztak össze, bár Tenri a részegek közvetlenségével viszonyult hozzá. Mostani bejelentését is ugyanígy tette, majd választ sem várva indult vissza a hídra, ahol a kényelmes lócán, egy flaska társaságában tölthette az estét. Nem sok dolga akadt ilyen viszonylag békés időben, amikor egyenletes szél hajtotta a szélkerekeket, és még hosszú órákig egyirányba haladtak előre. Alex bácsi azért is tette meg fedélzetmesternek, mert amíg nem volt semmi gond, ezt a feladatot pompásan elláthatta. Egyébként, ha komolyabb munka akadt a fedélzeten, úgyis a kapitány vette át az irányítást, és Tenri keményen tudott dolgozni a keze alatt.\n\n---\n\n[Olmudreg_hu.docx]\nOlmud egészen sokáig követte a partvonalat lefelé, csak a csónakokat rejtő öblöcskénél fordult vissza. Ekkor már erősen sötétedett."
       }
     },
     "series": {
@@ -401,7 +401,7 @@
             "chapter_id": "kikoto_3d_es_hivatalok",
             "subtopic": "4.1. A 3D és 2D Kikötő (`kikoto_oldal.html` & `kikoto_3d.html`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_210109_0ad546",
@@ -873,7 +873,7 @@
       "K-22": {
         "art_id": "art_20261221_204059_9241d9",
         "title": "Barba Negra soha nem pislog, a nap viszont lemegy – Séta Hebok élő kikötőjében",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -3949,7 +3949,7 @@
         "priority": 3,
         "title": "Barba Negra soha nem pislog, a nap viszont lemegy – Séta Hebok élő kikötőjében",
         "lead": "Vannak kikötők, amelyek csak festett díszletként lógnak a képzelőerő szögén, és vannak olyanok, amelyek együtt lélegeznek a te saját óráddal. Hebok mólóján már az első lépésnél eldől, hogy csak egy jó könyvért ugrottál b",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep22",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
