@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_082536_5d064d",
-  "ts": "2026-12-29T08:25:36+00:00",
+  "id": "pkt_20261229_084434_42c26c",
+  "ts": "2026-12-29T08:44:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c67eebb2",
+  "h": "6c51652d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:25:36+00:00",
+    "updated_at": "2026-12-29T08:44:34+00:00",
     "series_count": 1,
-    "article_count": 79,
+    "article_count": 80,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nHűség és engedelmesség a sereg lelkeAz a fél győz, hol e két erény erősebbNayanoknál használ jutalom és büntetésIgaz harcosoknál Rhonogul igazságaHogy meglegyen a vezér iránti bizalomA sereg hadereje mindezek után jönNélkülük győzni lehetetlenség.\n\n---\n\n[Alomba ebredve(munka).docx]\nRendszertani besorolás és származási hely szerint elkülönítve - viszont szédítő szimmetrikus alakzatokban kiültetve - pompáztak a csodálatosnál csodálatosabb növények. Mind virágzott. A délutáni gyenge szellő a palota felől lengedezett. Könnyű illat töltötte be a levegőt, az ágyások között elrejtett kis szökőkutak üdítően tavasziassá varázsolták a légkört. A harsogó-tarka növénytömeg megduplázódott a parkot koronázó kristálypalota tükrében: Gyönyörűen faragott márvány oszlopok tartották a mahagóni keretbe foglalt hatalmas üvegtáblákat. Az aranylapokkal kirakott tető szemkápráztatóan ragyogott a ferdén érkező napsugarak fényében."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAlex egész testét elborította az a csiklandós zsibbadás, amitől nem hogy válaszolni, de jóformán még levegőt venni sem tudott. Szinte magzati pózba görnyedt a fotelben, szorosan átölelve magát, miközben a mellkasából ki- kiszoruló levegő artikulátlan nyikkanásokat produkált belőle. A néger minderről nem vett tudomást, szenvtelen hangon beszélt hozzá. És ami a legszörnyűbb: szenvedései közepedte mégis minden szava az agyába vésődött, mintha beleégették volna.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó nem késlekedett tovább. Bármi is tör rájuk, nem akart olyan felkészületlen lenni, mint a nagyapja volt egykoron. A fedélköz felé vette az irányt, de mielőtt elérhette volna a lejárót, egy kéz fogta vissza a vállánál.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat."
       }
     },
     "series": {
@@ -602,12 +602,35 @@
             "subtopic": "11.2. Kézirat Beküldése és a Szkriptórium Műhely",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261229_084202_f102f7",
+            "ref_code": "K-43",
+            "ep": 43,
+            "title": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a hazai szerkesztőségek elnémulnak?",
+            "chapter_id": "felhokolostor_papat_monkok",
+            "subtopic": "11.3. Papát AI 2-Fázisú Elemzés, Plágiumszabály és Gyűjteményes Kötetek",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 43
+        "next_ep": 44
       }
     },
     "hypertext_graph": {
+      "K-43": {
+        "art_id": "art_20261229_084202_f102f7",
+        "title": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a hazai szerkesztőségek elnémulnak?",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-41",
+          "K-42"
+        ]
+      },
       "K-42": {
         "art_id": "art_20261229_082234_fd664a",
         "title": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőkolostor rajzasztalain?",
@@ -1757,10 +1780,11 @@
           "11.4. A Monk Hierarchia és a „Nagytiszteletű” Vezetők"
         ],
         "covered_articles": [
+          "art_20261229_084202_f102f7",
           "art_20261229_082234_fd664a",
           "art_20261229_080213_8821aa"
         ],
-        "covered_count": 2
+        "covered_count": 3
       },
       {
         "num": 12,
@@ -1910,6 +1934,100 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_084202_f102f7",
+        "ref_code": "K-43",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a hazai szerkesztőségek elnémulnak?",
+        "lead": "A kék fényű Hold alatt nem száraz űrlapok, hanem egy különös első vizsga várja a friss kéziratokat. Itt még a kísérteties hasonlóságtól sem kapnak rohamot a vizsgáztatók – a félkészre bélyegzett kisprózát pedig nem nyeli",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep43",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 43,
+          "chapter_id": "felhokolostor_papat_monkok",
+          "subtopic": "11.3. Papát AI 2-Fázisú Elemzés, Plágiumszabály és Gyűjteményes Kötetek",
+          "prev_art_id": "art_20261229_082234_fd664a",
+          "prev_ref_code": "K-42",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "felhokolostor_papat_monkok",
+        "subtopic": "11.3. Papát AI 2-Fázisú Elemzés, Plágiumszabály és Gyűjteményes Kötetek",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "magyar_szerzok",
+          "ebookpirates",
+          "novella"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-41",
+          "K-42"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261229_080213_8821aa",
+            "ref_code": "K-41",
+            "title": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+            "lead": "Míg a valódi világban egy magyar szerző gyakran hónapokig csak néma, automata visszaigazoló levelekkel beszélgethet, Abrigóban egészen más szokás járja. A Felhő",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 41,
+              "chapter_id": "felhokolostor_papat_monkok",
+              "subtopic": "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
+              "prev_art_id": "art_20261229_074210_7449ec",
+              "prev_ref_code": "K-40",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T08:42:02+00:00"
+      },
       {
         "id": "art_20261229_082234_fd664a",
         "ref_code": "K-42",
