@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_051231_247a0b",
-  "ts": "2026-12-29T05:12:31+00:00",
+  "id": "pkt_20261229_051833_eca9ab",
+  "ts": "2026-12-29T05:18:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3912a473",
+  "h": "c9e373af",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:12:31+00:00",
+    "updated_at": "2026-12-29T05:18:33+00:00",
     "series_count": 1,
     "article_count": 69,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nBalzsamos éjszaka ölelte körül, halk tücsökzene szólt, a rózsaillat a friss vízével keveredve szépítette az éjszakát. Anne mégis borzongva feküdt az ágyon, álmatlanul meredve a díszes mennyezetre.\n\n---\n\n[feltoltesek1.docx]\nA jelentését rendben letette az asszisztens konzolnál, bőven tarkítva a szöveget az ide vágó latin szakkifejezésekkel. Kis gonoszdi játéka volt ez: olyan sűrűn tarkította a jelentéseit a terminuszokkal, hogy néha már látható megtorpanásra késztette az aszisztáló programot, amíg elválasztotta az orvosi latint a programozási nyelv szavaitól, megfelelően burkolva azokat, nehogy zavart okozzanak a feldolgozásuk során más programoknál. Péter szerint veszélyes dolog volt a latint választani a trinális programozás alapjául, de hát ugye az angolt még rosszabb lett volna, a kínai meg túl bonyolult ehhez."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nGeri összeszorított szájjal állta a kráni tekintetét. Agya lázasan dolgozott, mert érezte    amolyan női megérzés volt talán   , hogy most nyílott alkalma fordítani sorsának eddigi menetén. Egyetlen porcikája sem vágyott az előtte álló utazásra, de szájába\n\n---\n\n[egi_haboru.docx]\n– Nehogy azt hidd. Az csak egy kapu a hatalom használatához. Az, hogy mekkora hatalmat tudsz felhasználni a természet rejtett tartalékaiból, egyedül a saját erődön múlik. És ne nevezd a szemeidet a bácsikám szemeinek. Ez már a te örökséged. Igaz, engem illetett volna, de mondjuk úgy, hogy jobb befektetésnek találtam átengedni neked, mintha magamnak tartom meg."
       }
     },
     "series": {
@@ -561,7 +561,7 @@
       "H-18": {
         "art_id": "art_20261228_223345_aeb68a",
         "title": "Kölcsönkért lakáskulcs helyett saját padlás: hol ér véget a legális házi e-könyvtár?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1883,7 +1883,7 @@
         "priority": 2,
         "title": "Kölcsönkért lakáskulcs helyett saját padlás: hol ér véget a legális házi e-könyvtár?",
         "lead": "Miközben külföldön sokan kemény másolásvédelmi zárakon át próbálják saját otthoni szerverre menekíteni a könyveiket, Magyarországon a puha vízjel és egy 2021-es jogszabály meglepően kényelmes pályát hagyott az olvasóknak",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_calibre-web_nextgen_",
         "series": null,
         "chapter_id": "",
