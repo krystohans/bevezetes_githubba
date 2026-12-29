@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_131127_48aa2e",
-  "ts": "2026-12-29T13:11:27+00:00",
+  "id": "pkt_20261229_131130_e864a0",
+  "ts": "2026-12-29T13:11:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "39571c28",
+  "h": "8f995876",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T13:11:26+00:00",
+    "updated_at": "2026-12-29T13:11:29+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Úgy beszélsz, mintha az apám lennél! – lépett elő egy hosszú, fekete hajú fiatal. Tekintélyes méretei dacára még serdülőkora legelején járhatott. Izmos felsőtestén csupán egy ujjatlan bőrmellényt viselt. – Ha még élne, nem játszanád itt nekünk a falufőt!\n\n---\n\n[egi_haboru.docx]\n– Szerinted? Egész Amerikában végigsajtózzák, hogy miért marad el a tervezett program. Jobb reklám ez annak a szerencsétlen könyvnek…\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Évek óta nem volt ilyen jó lelőhely! Ezek itt még szakadozottak, meg ki tudja, mi van rajtuk, de most azonnal felírjuk a helyet! Hozd a szextánst, Krisztó, te meg, Frici, azonnal állítsd le a hajócsavart, így is szétszaggathatott vagy ezret!"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nA merülő közvetlenül a fedélzeti csapóajtó alá volt bekészítve, hiszen az indulás után nem sokkal kiderült, hogy szükség lesz rá. Viszont hetek óta felé se néztek és évek óta használaton kívül állt. Épp ideje volt hát, hogy alaposan ellenőrizze az illesztékeket, beolajozza a zárszerkezetet, az irányítókarokat, letakarítsa a kémlelőnyílások vastag üvegeit, próbára tegye a palackokat, átvizsgálja a búvárruhát, a hozzá tartozó, vastag üvegű maszkkal és lélegeztető felszereléssel együtt. Mire mindezekkel végzett, öreg este lett odafent. Amikor a fedélzetre lépett, koromsötétség fogadta. Alex bácsi tényleg lekapcsoltatta az összes fényt, a holdtalan, felhős éjszakában csak a hajómotor és a surrogó szélkerekek hangja után lehetett tudni, merre járnak. Aztán a duhogás is elhalkult, majd megszűnt. Krisztó szíve hevesebben kezdett dobogni, nagyot nyelt. Már nagyon közel jártak! Szívesen felszalad\n\n---\n\n[Olmudreg_hu.docx]\nMejime ebből rögtön rájött, hogy az egyik hóban fekvő farkas Nelejg. Újra futásnak lendült, hátha közelebb érve meglátja, melyik testvérük a másik, közben elképedve figyelte a maradék négy újabb támadását."
       }
     },
     "series": {
