@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_050257_e65a4f",
-  "ts": "2026-12-29T05:02:57+00:00",
+  "id": "pkt_20261229_050344_f77087",
+  "ts": "2026-12-29T05:03:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "248a946a",
+  "h": "7f483ef4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:02:57+00:00",
+    "updated_at": "2026-12-29T05:03:44+00:00",
     "series_count": 1,
     "article_count": 69,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nElőször azt hitte, egy felfordult hajóroncs hasát látja odalent. Aztán rájött, hogy ez nem roncs, és nincs felfordulva. Mint egy víz alatti léghajó, csak karcsúsított kivitelben. Egy sziklapárkányon ült, alatta még további, felmérhetetlen, fekete mélység tátongott a meredek sziklafal mentén. Krisztó a fogait összeszorítva tette meg a lefelé tartó további métereket, mégis valami révületfélébe esve érintette meg végül a fém hajótestet. Nagyapja ötven éve hagyta itt. Ki tudja, milyen felszereléssel, de egymaga úszott fel a felszínre, hogy aztán egy pár generációval később az unokája térhessen ide vissza. Az alsó zsilip olyan könnyedén nyílt, mintha csak az előbb csukták volna be. Odabent koromsötétség honolt. Krisztó óvatosan kapaszkodott fel, és eszébe se jutott levenni a búvármaszkot. Nem akarta kipróbálni, lélegezhető maradt-e az ötven éve itt rekedt levegő. Pontosan ott, ahol a nagyapja\n\n---\n\n[egi_haboru.docx]\nMiután a belsőségekkel teleszórt úton át a mentőautóba gurították az alélt lányt, Joe még gyorsan átpakolta a kabrióban maradt néhány apróságot, a kesztyűtartóból, a csomagtartóból, és persze nem feledkezett meg a pedálok alá hullott machatéról sem.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\natta a háborúkról, anarchiáról, intrikákról és a Vértestvériség széthullásáról szóló történeteket. Koso lassanként belemelegedett a mesélésbe, s fejük felett észrevétlenül hasadt meg a hajnal. Fáradt szemű fejvadász jelent meg a szentély előtt, törődött mo"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Oké, de az üzletünk másik fele is áll, értve?! - a doki hirtelen elkomorodó tekintete ismét a másikéba fúródott. A caffétulajdonos erősen pigmentált bőre alól kifutott a vér.\n\n---\n\n[teakonyv.docx]\nTagadd meg minden világi kötöttségedetMelyik nem általad választott határoz meg?Minden külsőség a Ram törvénye alatt állCsak saját változásod követheted hűenHa a kiemelkedés útját követve járszRhonogul bölcsességében éled életedS szükséggel uralkodsz a világban.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nÉmelygő gyomrából ekkor sav tört a szájába, és H enim an Sanuka rájött, képtelen folytatni. Már az is undorította, hogy hozzá kellett érjen ehhez a mosdatlan, bűzlő testhez, azt pedig elképzelhetetlennek tartotta, hogy magába fogadja. Biztos volt ben"
       }
     },
     "series": {
@@ -571,7 +571,7 @@
       "H-17": {
         "art_id": "art_20261228_221416_3f894b",
         "title": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje a magyar ingázásról?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1954,7 +1954,7 @@
         "priority": 2,
         "title": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje a magyar ingázásról?",
         "lead": "Dél-Koreában tízezer méter magasan, ingyenes műholdas Wi-Fi-n keresztül öt nyelven csábítanak olvasásra a repülőgépek. Itthon eközben a szűrt vasúti net, a peronon szóló vers és a telekomos hűségappok szabják meg, mivel ",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_enjoy_e-books_and_we",
         "series": null,
         "chapter_id": "",
