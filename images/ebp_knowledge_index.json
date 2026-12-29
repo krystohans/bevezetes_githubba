@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_080448_8bb762",
-  "ts": "2026-12-29T08:04:48+00:00",
+  "id": "pkt_20261229_082523_dae898",
+  "ts": "2026-12-29T08:25:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2b5cee56",
+  "h": "c07836f2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:04:48+00:00",
+    "updated_at": "2026-12-29T08:25:23+00:00",
     "series_count": 1,
-    "article_count": 78,
+    "article_count": 79,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcosnak a jövőről nincs ismereteMegtanulta ezért a változás formáitHalál vagy győzelem helyett a harcra készülTudja, hogy jó munkája gyümölcse győzelemAkár élve vagy holtan osztja rá RhonogulAz ellenség legyőzése másodlagos célRam szerint járni az utat a fő.\n\n---\n\n[Olmudreg_hu.docx]\nÓrákig bolyongott a fák között úgy, hogy Viepa módszerét próbálta használni. Nyomokat képzelt maga elé, és azokat követte. Remélte, hogy beválik. Később a fájdalom elhatalmasodott rajta és kénytelen volt ennek a fának a tövébe kucorodni. Fél kézzel ügyetlenkedve még kényelmes helyzetbe is tornázta magát. Lassan tudatosult benne, hogy más sérülései is akadnak szép számmal. Egy jókora dudor a tarkója felett, horzsolások a hátán, egészen le az ülepéig. Elhúzott szájjal konstatálta, hogy kisebbik dolgát is elintézte valamelyik kevésbé tudatos pillanatában. Mostanra kihűlt, ami még elviselhetetlenebbé tette a rohamosan fagyosodó éjszakát.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– A hajón azt mondták, hogy akadt egy kis elintéznivalód a városban, azért nem vagy még a fedélzeten. A törvényszolgálattól kerestek?"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nFigyelte a hullámok táncát, a hajnali napsugarak szivárványszín csillogását a vízen, a tenger játékát a fénnyel, de gondolatai máshol, időben-térben szinte mérhetetlen távolságban kalandoztak.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nd ápolására küldött emberek  holtan fekszenek a híd körül, a reggeli őrjáratnak pedig már órák óta vissza kellett volna érkeznie. Az ő keresésükre indultam, én lettem volna a déli őrjárat vezetője…\n\n---\n\n[feltoltesek1.docx]\nhogy oldja a feszültségét, Péter nekidőlt a bejárat melletti falnak, és mély lélegzeteket véve próbált ráhangolódni arra a nyugtató hullámra, amit az egész városban sugároztak több-kevesebb sikerrel, próbálva csillapítani a lakosok agresszív indulatait."
       }
     },
     "series": {
@@ -592,12 +592,34 @@
             "subtopic": "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261229_082234_fd664a",
+            "ref_code": "K-42",
+            "ep": 42,
+            "title": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőkolostor rajzasztalain?",
+            "chapter_id": "felhokolostor_papat_monkok",
+            "subtopic": "11.2. Kézirat Beküldése és a Szkriptórium Műhely",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 42
+        "next_ep": 43
       }
     },
     "hypertext_graph": {
+      "K-42": {
+        "art_id": "art_20261229_082234_fd664a",
+        "title": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőkolostor rajzasztalain?",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-41"
+        ]
+      },
       "K-41": {
         "art_id": "art_20261229_080213_8821aa",
         "title": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
@@ -766,7 +788,7 @@
       "N-15": {
         "art_id": "art_20261228_191524_dce86c",
         "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
@@ -1735,9 +1757,10 @@
           "11.4. A Monk Hierarchia és a „Nagytiszteletű” Vezetők"
         ],
         "covered_articles": [
+          "art_20261229_082234_fd664a",
           "art_20261229_080213_8821aa"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 12,
@@ -1887,6 +1910,97 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_082234_fd664a",
+        "ref_code": "K-42",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőkolostor rajzasztalain?",
+        "lead": "Itthon egy kézirat általában két állomást ismer: a néma kiadói várótermet vagy a méregdrága magánkiadást. A felhők fölött azonban létezik egy kék holdfényben úszó műhely, ahol a szerző már az első bekezdés előtt megterve",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep42",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 42,
+          "chapter_id": "felhokolostor_papat_monkok",
+          "subtopic": "11.2. Kézirat Beküldése és a Szkriptórium Műhely",
+          "prev_art_id": "art_20261229_080213_8821aa",
+          "prev_ref_code": "K-41",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "felhokolostor_papat_monkok",
+        "subtopic": "11.2. Kézirat Beküldése és a Szkriptórium Műhely",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "iras",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-41"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T08:22:34+00:00"
+      },
       {
         "id": "art_20261229_080213_8821aa",
         "ref_code": "K-41",
@@ -3096,7 +3210,7 @@
         "priority": 1,
         "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
         "lead": "Az abu-dzabi könyvvásáron 119 fordítási, interaktív e-könyves és hangoskönyves támogatást osztottak ki 22 ország kiadói között — Magyarország nincs a listán, miközben itthon a teljes digitális keretből jó, ha egy szerény",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261229",
         "series": null,
         "chapter_id": "",
