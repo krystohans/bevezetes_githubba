@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_161935_64b64b",
-  "ts": "2026-12-29T16:19:35+00:00",
+  "id": "pkt_20261229_164521_a9b2fe",
+  "ts": "2026-12-29T16:45:21+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b8de2dd1",
+  "h": "75d8535c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T16:19:35+00:00",
+    "updated_at": "2026-12-29T16:45:20+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nTűzben nyilvánul meg Ram pusztító erejeKínját rettegi a halált megvető seregDe pusztíthat élelmet, lakhelyet egyarántHatalmas felelősség e tűz irányításaVégső pusztulásra ítéli mit felemésztSzéllel fordul, könnyen égeti meg szítójátHalál ura lesz, ki irányítja.\n\n---\n\n[egi_haboru.docx]\n– Még a földutakon is kitetted az irányjelzőt, a városból kifelé meg nem győztem eléggé lassan menni, nehogy elveszíts minket.\n\n---\n\n[Alomba ebredve(munka).docx]\nA rozzant terepjáró nyöszörgő motorral kaparta tovább magát a homokkal borított úton, remegő délibábok felé. A rekkenő hőségben csakhamar víz nélkül maradtak: a folyton túlhevülő motor miatt a hűtő itta meg az ő adagjukat is."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Hát ez meg mire készül? – hallotta maga mellett a döbbent kérdést. Arra fordítva hasogatón lüktető fejét egy égre meredő, elképedt arcot látott, amit szintén nem tudott névvel illetni. Aggódva követte a tekintetét.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[egi_haboru.docx]\n– Hátrébb! – kiáltotta gondolati úton, és maga is meglepődött, milyen mély, mennydörgésszerű rezdülést okozott ezzel maga körül. A szellemlények riadtan spicceltek szerteszét."
       }
     },
     "series": {
@@ -1071,7 +1071,7 @@
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30211742965109975/",
         "pending_outbound_refs": [
           "K-17"
         ]
@@ -5161,7 +5161,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30211742965109975/",
         "pending_outbound_refs": [
           "K-17"
         ],
