@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_054716_f0ac98",
-  "ts": "2026-12-29T05:47:16+00:00",
+  "id": "pkt_20261229_054859_f1df3f",
+  "ts": "2026-12-29T05:48:59+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "4e49a9d4",
+  "h": "de371208",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:47:16+00:00",
+    "updated_at": "2026-12-29T05:48:59+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nAz üvegajtón túl egy teremre láttak, amiben széksorok U alakban fogtak közre egy nagy tárgyalóasztalt és egy emelvényt. Az asztalnál alig néhány öltönyös úriember, és kosztümös nő üldögélt, ám a fura csoport érkezésére mind elképedt arccal fordultak feléjük, sokan fel is pattantak a székükről. Siobhan tett egy próbát az üvegajtóval, és az minden gond nélkül kinyílt.\n\n---\n\n[Olmudreg_hu.docx]\nDélután megérkeztek a farkasok. A fél falu kiszaladt a fogadásukra. Ha nem is voltak úgy kigömbölyödve, mint régen, azért látszott a horpaszukon, hogy akadt zsákmány. És volt más változás is. Míg hordaként mentek el, kis falkaként értek vissza. Elöl Marduh haladt, mellette Karah lépkedett. Bár Marduhnak vérzett a füle és a pofáján is loncsosan, csapzottan lógott a szőr, egy falkavezér méltóságával viselte sérüléseit. Mögötte sorban Mauh, Horag, Rorros és legvégül Nelejg. Ő fájdalmasan húzta a bal hátsó lábát."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nNem is sejted?  – minthogy válasz nem érkezett, fejét csóválva felelt saját kérdésére: – Anyánkért, és két nővérünkért, akik tényleg foglyok, és annak is érezhetik magukat. És érted, drága nővérem, akinek nélkülem esélye  se maradna rá, hogy ne a ranasha\n\n---\n\n[egi_haboru.docx]\n– El kell azonban keserítselek! – vált gúnyosan szánakozóvá a hangja. – A tűzvédelmi rendszer kiválóan működött, így a lángokat is eloltotta, az ideggázt pedig kiszippantotta a füsttel együtt. Így alig voltak áldozatok. Csak a metrókezelő és pár tűzoltó kerültek kórházba. Halott meg egy sincs. Ugye milyen kár?\n\n---\n\n[Alomba ebredve(munka).docx]\n– Tudom. Rövid leszek. – Az asszony a kávéscsészéket vette elő, nem fordult felé. – Nem vagyok a házi rabszolgád. És mivel legalább a lányunk felnövéséig szeretni akarlak, nem is leszek az."
       }
     },
     "series": {
