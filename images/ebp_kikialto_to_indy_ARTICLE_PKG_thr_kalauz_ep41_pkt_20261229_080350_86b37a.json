@@ -1,0 +1,113 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_080350_86b37a",
+  "ts": "2026-12-29T08:03:50+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep41",
+  "ref": "",
+  "h": "acf92086",
+  "d": {
+    "id": "art_20261229_080213_8821aa",
+    "ref_code": "K-41",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+    "lead": "Míg a valódi világban egy magyar szerző gyakran hónapokig csak néma, automata visszaigazoló levelekkel beszélgethet, Abrigóban egészen más szokás járja. A Felhőkolostor nehéz kapuján túl emberi figyelem és rendi alaposság fogadja a kéziratot.",
+    "mood": "benedek_meerwolf",
+    "chars": 3365,
+    "article_markdown": "Míg a valódi világban egy magyar szerző gyakran hónapokig csak néma, automata visszaigazoló levelekkel beszélgethet, Abrigóban egészen más szokás járja. A Felhőkolostor nehéz kapuján túl emberi figyelem és rendi alaposság fogadja a kéziratot.\n\nKedves Olvtársak!\n\nAkinek égett már a keze alatt egy kész vagy félkész kézirat, az jól tudja, milyen furcsa jószág az írói büszkeség. Amíg az asztalfiókban pihen, világokat mozgat; ahogy kiadót keresne neki az ember, hirtelen összemegy, mint esőben a rossz szűr. Ismerős itthon a lecke: rideg webes űrlapok, sablonos válaszok, vagy éppen olyan külföldi áruházak szabályai, amelyeknek pont a magyar ékezet és a hazai szerzői becsület a legnyűgösebb.\n\nMert lássuk be, egy jó mesét nem illik futószalagra tenni, mint a konzervbabot.\n\n## A jó szónak kapuja van\n\nA Felhőkolostorban — fenn, a kék fényű Holdtól ezüstös felhők fölött — máshogy jár az óra. Abrigóban egyetlen, becsületes kapu nyílik a könyvkiadásra, és azt a kolostor rendje őrzi. Nem elriasztásból, hanem pontosan azért, amiért a jó molnár is megnézi a búzát, mielőtt a malomkő alá engedi.\n\nAmikor a szerző a Szkriptórium Munkapad mellé lép, nem gépies űrlap és nem is villogó hibaüzenet fogadja, hanem Anonymus Testvér, a kézirat-felvétel őre. A súlyos, tintafoltos tölgyasztalon rézperemű nagyító és két hegyesre faragott szénirón pihen a kék holdfényben — nem piros toll a kedvszegéshez, hanem tisztességes szerszám a csiszoláshoz. Anonymus Testvér előbb kézbe veszi a paksamétát, mintha csak dinnyét kopogtatna a piacon, aztán komótosan végigfut az első két oldalon. Rögtön kiszúrja, ha egy túlbuzgó jelző egyedül akarja elvinni a hátán az egész bekezdést, de ugyanazzal a higgadt bólintással jelzi azt is, ahol már valódi élet mocorog a mondatok között. Éles az ellentét a földi szokásokkal: nálunk sokszor hónapokig azt sem tudni, élő ember nyitotta-e meg a beküldött fájlt; odafent viszont a történetnek már az első pillanattól valódi gazdája van.\n\n## Nem csupán betű, hanem társaság\n\nA kézirat innen nem rideg letöltőlista felé indul, hanem a kolostor műhelyébe, ahol Krystálykönyv válhat belőle: gondozott szöveggel, térképes kapaszkodókkal, sőt hangzó világgal is — olyan odafigyeléssel, amiért régen is szívesebben nyitott ki az ember egy tisztességesen kötött kötetet, mint egy gyűrött röplapot.\n\nÉs ami a legrokonszenvesebb: az író közben nem marad egyedül a tornyában. A Közös Teremben nyíltan beszélgethet a többiekkel, a kényesebb műhelytitkokat pedig a Suttogó Sarokban is megvitathatja, lájkvadász zaj nélkül.\n\nAki látta már, hogyan kezdődik ez az út a [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571) lapjain, és bejárta a tájakat a [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241) segítségével, az könnyen összeilleszti a képet a [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet](https://www.patreon.com/u65968802/posts/derengo-konzol-179600788) világával is. A kolostor mélyebb műhelyeit — a hangos felolvasástól a térképes kalandokig — hamarosan egyenként is bejárjuk.\n\n## Kapcsolódó olvasmányok\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n- [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet](https://www.patreon.com/u65968802/posts/derengo-konzol-179600788)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n\nForrás: eBookPirates háttéranyag és a cikkhez készült témakép (Felhőkolostor – a kéziratfelvétel kapuja).",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261229_080213_8821aa_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 87,
+    "krystohans_model_approved": true,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Magyar szerzőként hány automata \"köszönjük, jelentkezését rögzítettük\" e-mailt kaptál már úgy, hogy talán egyetlen ember sem nyitotta ki a kéziratodat?\n\nAz eBookPirates világában (Abrigóban) egészen más elv szerint működik a könyvkiadás kapuja — a Felhőkolostor:\n• 1 hivatalos kézirat-befogadó és kiadói központ az egész világban, szétaprózott mellékajtók nélkül\n• 4 tiszta munkafázis a kézirat-felvételtől a közösségi térig és a kiadásig\n• Közvetlen felvétel Anonymus Testvérnél a Szkriptórium Munkapad mellett\n• Krystálykönyv műhely: szöveggondozás, térképes világ, hangzó szinkron és közös bétázás\n• Valódi rendi közösség: nyílt beszélgetés a Közös Teremben és bizalmas műhelycsevej a Suttogó Sarokban\n\nItthon és a régióban a legtöbb független szerző ma még mindig két szék közé esik: a hagyományos kiadók lassú, néma kapui és a külföldi digitális platformok sablonos, angolszász világa között. Egy kis nyelvterületen különösen nagy érték, ha nemcsak feltölteni lehet egy fájlt, hanem figyelmet, szerkesztői kezet és élő olvasóközösséget is kap a történet.\n\nPont ezt a barátságos, kézműves hangulatot építjük az eBookPirates közösségében: olyan helyet, ahol a könyv nem futószalagos adatcsomag, hanem közös élmény íróknak, olvasóknak és játékosoknak egyaránt — magyar észjárással, magyar történetekkel.\n\nNálatok mi volt a legemlékezetesebb — jó vagy épp bosszantó — élmény, amikor először küldtetek el egy kéziratot? Írjátok meg kommentben! https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Magyar szerzőként hány automata \"köszönjük, jelentkezését rögzítettük\" e-mailt kaptál már úgy, hogy talán egyetlen ember sem nyitotta ki a kéziratodat?\n\nAz eBookPirates világában (Abrigóban) egészen más elv szerint működik a könyvkiadás kapuja — a Felhőkolostor:\n• 1 hivatalos kézirat-befogadó és kiadói központ az egész világban, szétaprózott mellékajtók nélkül\n• 4 tiszta munkafázis a kézirat-felvételtől a közösségi térig és a kiadásig\n• Közvetlen felvétel Anonymus Testvérnél a Szkriptórium Munkapad mellett\n• Krystálykönyv műhely: szöveggondozás, térképes világ, hangzó szinkron és közös bétázás\n• Valódi rendi közösség: nyílt beszélgetés a Közös Teremben és bizalmas műhelycsevej a Suttogó Sarokban\n\nItthon és a régióban a legtöbb független szerző ma még mindig két szék közé esik: a hagyományos kiadók lassú, néma kapui és a külföldi digitális platformok sablonos, angolszász világa között. Egy kis nyelvterületen különösen nagy érték, ha nemcsak feltölteni lehet egy fájlt, hanem figyelmet, szerkesztői kezet és élő olvasóközösséget is kap a történet.\n\nPont ezt a barátságos, kézműves hangulatot építjük az eBookPirates közösségében: olyan helyet, ahol a könyv nem futószalagos adatcsomag, hanem közös élmény íróknak, olvasóknak és játékosoknak egyaránt — magyar észjárással, magyar történetekkel.\n\nNálatok mi volt a legemlékezetesebb — jó vagy épp bosszantó — élmény, amikor először küldtetek el egy kéziratot? Írjátok meg kommentben! https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Amikor a kéziratod nem automata űrlapra kerül, hanem Anonymus Testvér asztalára! 📖 Friss magazincikkünkben felkapaszkodunk a Felhőkolostorba, Abrigó egyetlen hivatalos könyvkiadási kapujához — és megnézzük, miért esik olyan jól egy kis rendi alaposság a magyar szerzői hétköznapok után.",
+      "fb_first_comment": "Olvasd el a teljes történetet itt: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Míg itthon sok kézirat néma kiadói űrlapok alján pihen, a Felhőkolostorban — fenn a kék fényű Hold alatt — egyetlen becsületes kapu várja a mesemondókat. Ott nem automata válasz fogadja a szerzőt, hanem Anonymus Testvér, mögötte pedig a Krystálykönyv műhely és egy zajmentes olvasóközösség. Te hogyan képzeled el az ideális könyvkiadó műhelyt? A teljes cikk linkjét megtalálod a bióban / Patreonon! #ebookpirates #ekonyv #magyarirok #konyvkiadas #digitalisolvasas #books #indieauthors",
+      "threads": "Szerzőként szerintem semmi sem hűt le jobban, mint az automata \"megkaptuk, majd jelentkezünk\" válasz. A Felhőkolostorban pont ezt fordítottuk meg: egyetlen kapu, valódi figyelem Anonymus Testvérnél, és közösség, ahol a kéziratból Krystálykönyv lesz. https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Unod a néma kiadói űrlapokat? A Felhőkolostorban egyetlen kapun át, Anonymus Testvérhez érkezik a kézirat — emberi figyelemmel. Olvass bele: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Míg itthon sok kézirat automata válaszban veszik el, a Felhőkolostorban Anonymus Testvér várja a szerzőt. Egy kapu, valódi figyelem: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261229_080213_8821aa",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 41,
+    "chapter_id": "felhokolostor_papat_monkok",
+    "subtopic": "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
+    "prev_art_id": "art_20261229_074210_7449ec",
+    "prev_ref_code": "K-40",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261221_223130_39c23d",
+      "ref_code": "K-27",
+      "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+      "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+      "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 27,
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+        "prev_art_id": "art_20261221_220120_2385d2",
+        "prev_ref_code": "K-26",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    }
+  ]
+}
