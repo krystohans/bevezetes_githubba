@@ -1,0 +1,32 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261229_134847_7e5e46",
+ "ts": "2026-12-29T13:48:47.725411+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261229",
+ "ref": "pkt_20261229_134541_f137c8",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261228_191524_dce86c",
+  "ref_code": "N-15",
+  "note": "VEGLEGES VERDICT: N-15 kor minden Indy-csatornan zarva. X ELO 2026-12-29 14:46 CET eszkozbongeszos potlassal Tamas jovahagyasaval: https://x.com/Krystohans/status/2137908237022429229 (fiok @Krystohans ellenorizve, duplikacio-ellenorzes negativ, video+AI-cimke, visszaolvasva). Threads elo 14:45 CET videoval. Ez a pontos SOCIAL_SHARED a korabbi SOCIAL_SHARED_X_PENDING csomagok (pkt_20261229_090743_1709e4, pkt_20261229_134541_f137c8) utan; kerem a Bluesky-megosztast a d.links.video_file videoval (video-embed, link fallback) es az elo Bluesky URI visszaigazolasat, mert URI eddig nem erkezett (STATUS_R pkt_20261229_131054_d34cd2 st=SOCIAL_SHARED tt=ERROR, URI nelkul). Parenteles teljes (Kalauz-index sor egyszer, parent-link, mentett gyujtemeny).",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724630855892602134",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30207577392193199/",
+   "instagram": "https://www.instagram.com/reel/DhhlXutMOEm/",
+   "threads": "https://www.threads.com/@krystohans/post/DhiNtLhJLwF",
+   "x": "https://x.com/Krystohans/status/2137908237022429229",
+   "video_file": "images/art_20261228_191524_dce86c_video_9x16.mp4"
+  },
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "N-15 Bluesky URI visszaigazolas varasa a vegleges SOCIAL_SHARED utan",
+   "mode": "poll_only"
+  }
+ },
+ "h": "35b5caaa"
+}
