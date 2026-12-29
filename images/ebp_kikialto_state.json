@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_070824_24acb8",
-  "ts": "2026-12-29T07:08:24+00:00",
+  "id": "pkt_20261229_072747_d302d7",
+  "ts": "2026-12-29T07:27:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "85247777",
+  "h": "d6d8e896",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_072350_3c7cd5",
+        "t": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a toll",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_070359_52c4c0",
         "t": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techór",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2027-01-10T07:30:00Z"
-      },
-      {
-        "id": "art_20261228_221416_3f894b",
-        "t": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje ",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2027-01-09T01:00:00Z"
       }
     ]
   }
