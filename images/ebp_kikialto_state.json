@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_050251_67611e",
-  "ts": "2026-12-29T05:02:51+00:00",
+  "id": "pkt_20261229_050339_60ca7b",
+  "ts": "2026-12-29T05:03:39+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "d12d3642",
+  "h": "d7813400",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -72,9 +72,9 @@
       {
         "id": "art_20261228_221416_3f894b",
         "t": "Könyvesbolt a sztratoszférában: mire tanít a Jin Air műholdas trükkje ",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
