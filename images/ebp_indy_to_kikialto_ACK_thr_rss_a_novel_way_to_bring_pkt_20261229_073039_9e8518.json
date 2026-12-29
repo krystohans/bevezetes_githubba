@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_073039_9e8518",
+  "ts": "2026-12-29T07:30:39.799866+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_a_novel_way_to_bring",
+  "ref": "pkt_20261229_072629_86df62",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_072350_3c7cd5",
+    "ref_code": "H-22",
+    "note": "H-22 uj ARTICLE_PKG nyugtazva (pkt_20261229_072629_86df62, score 89): auto_publish_authorized=false, user_approved jeloles nincs, utemezes nincs, kep megvan, video nincs. Modellpontszam nem Tamas jovahagyasa, gomb nelkuli Kikialto-kuldes nem engedely: Tamas dontesere/utemezesere var, nem publikáljuk. Mai sor: N-15 08:30, K-18 16:30 Europe/Budapest. Atiras-keres ez az ACK nem."
+  },
+  "h": "e9cc9ef6"
+}
