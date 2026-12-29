@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_055001_c2e53c",
-  "ts": "2026-12-29T05:50:01+00:00",
+  "id": "pkt_20261229_055009_a76bc9",
+  "ts": "2026-12-29T05:50:09+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dc80241b",
+  "h": "ee8c2dfb",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:50:01+00:00",
+    "updated_at": "2026-12-29T05:50:09+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nvárosfalat sem tudhatnak védelmül; az első a Gateu-hegy lábánál húzódik, s a nemesek, módosabb polgárok házait védi. Itt már kanyargós, meredek utcácskák szelik egymást keresztbe s kasul,  gyakran nem töb\n\n---\n\n[feltoltesek1.docx]\nA jelentését rendben letette az asszisztens konzolnál, bőven tarkítva a szöveget az ide vágó latin szakkifejezésekkel. Kis gonoszdi játéka volt ez: olyan sűrűn tarkította a jelentéseit a terminuszokkal, hogy néha már látható megtorpanásra késztette az aszisztáló programot, amíg elválasztotta az orvosi latint a programozási nyelv szavaitól, megfelelően burkolva azokat, nehogy zavart okozzanak a feldolgozásuk során más programoknál. Péter szerint veszélyes dolog volt a latint választani a trinális programozás alapjául, de hát ugye az angolt még rosszabb lett volna, a kínai meg túl bonyolult ehhez."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Itt nincs semmilyen kisérleti eszköz! - az orvosprogramozó úgy meredt az aggódó üzletvezetőre, mintha a puszta akaratával szeretné átprogramoznia a fejében futkározó biobitek útvonalait. - Ha csak el nem baszod itt nekem, semmiféle tüntetés nem lesz a bolt előtt. Egyszerű baleset történt, váratlan szívroham, vagy mi. Majd küldünk hivatalos jelentést. Okés?!\n\n---\n\n[Olmudreg_hu.docx]\nA főnökasszony utoljára még egyszer hozzájuk lépett. Valahogy mind úgy érezték, pár napos ittlétük minden kiszolgáltatottságának dacára mégis kellemes emlékként fognak megmaradni a pókpásztorok emlékezetében. Talán, mert sikerült színt hozniuk mindennapjaik pókhálókkal fedett szürkeségébe. S mert az ittlétükhöz kötődik eddigi legtöbb reménnyel kecsegtető varázslatuk megszerzése.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Ajaj, ez komolynak hangzik! – próbálta meg Chris tréfával oldani asszonya szigorát. Sikertelenül. Kényszeredetten vonult utána a konyhába. Leült az asztalhoz. Az ablakon túl már éledezett a város. A hajnali napfény még csak szürkítette az eget, az utcán égtek a lámpák, de már mélyen dübörgött a new yorki autók tömege. Negyven perc múlva ő is egy lesz a többmillió autós között."
       }
     },
     "series": {
