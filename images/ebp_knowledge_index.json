@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_084434_42c26c",
-  "ts": "2026-12-29T08:44:34+00:00",
+  "id": "pkt_20261229_084446_8fdc22",
+  "ts": "2026-12-29T08:44:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6c51652d",
+  "h": "bd3eb6b3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:44:34+00:00",
+    "updated_at": "2026-12-29T08:44:46+00:00",
     "series_count": 1,
     "article_count": 80,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAlex egész testét elborította az a csiklandós zsibbadás, amitől nem hogy válaszolni, de jóformán még levegőt venni sem tudott. Szinte magzati pózba görnyedt a fotelben, szorosan átölelve magát, miközben a mellkasából ki- kiszoruló levegő artikulátlan nyikkanásokat produkált belőle. A néger minderről nem vett tudomást, szenvtelen hangon beszélt hozzá. És ami a legszörnyűbb: szenvedései közepedte mégis minden szava az agyába vésődött, mintha beleégették volna.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó nem késlekedett tovább. Bármi is tör rájuk, nem akart olyan felkészületlen lenni, mint a nagyapja volt egykoron. A fedélköz felé vette az irányt, de mielőtt elérhette volna a lejárót, egy kéz fogta vissza a vállánál.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nGond nélkül jutottak az istállóig, már érezték a lovak jellegzetes verítékszagát, mikor hírtelen fény gyúlt az udvaron. Percek alatt nappali világosság borította be a palotát, elvakítva a behatolókat.\n\n---\n\n[teakonyv.docx]\nRhonogul a végtelen kútforrásává teszIgéje az őseredetbe ad pillantástMinden hatalom eme hatalomból eredMinden rendszer ennek hiányos másolataMinden alkotásban a Ram ereje rezegKövetők felé mikor tanítást intézelFelelősséggel tartozol ezért."
       }
     },
     "series": {
