@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_165238_f017ed",
-  "ts": "2026-12-29T16:52:38+00:00",
+  "id": "pkt_20261229_175014_ddfb1b",
+  "ts": "2026-12-29T17:50:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ba0f8b9d",
+  "h": "016bfd5f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T16:52:37+00:00",
+    "updated_at": "2026-12-29T17:50:13+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nEkkor azonban már repült a nyílvessző. Hessgeron ijedten kapott a fejéhez, amikor a lövedék rezegve megállt jó ötvenlépésnyire egy fa törzsében.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n„Hülye vagy!” – korholta magát, amiért ilyenekre gondolt, ahelyett, hogy csinálná, amiért jött: Elsőként a légnyomást szabályozó palackot nyitotta meg, és az előírtnál jóval vastagabb sugárban kezdte beereszteni a levegőt. Majd visszafelé lesz fontos finomkodni. Közben felkapcsolta a készülékeket, amik közül kettő azonnal sípolva jelezte, hogy nem biztonságos a nyomáskülönbség és túl gyors a nyomás emelkedése, de most nem törődött ezekkel. A külső reflektorokat kattintotta fel, hogy lássa végre, mi is vár rájuk a nagyapja által megjelölt helyen."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nMost már tényleg lopva közelített tovább, Karast is nyugalomra intve. A termetes kutya némán igazodott a baljához. Krisztó, amint az épülethez ért, hangokat hallott a deszkafal túloldaláról:\n\n---\n\n[Alomba ebredve(munka).docx]\nAz azték öreg nyugodtan szívott egyet a pipáján. A kifújt füst lustán keveredett el a gőzzel, majd mocskos nászukban megszorultak a wigwam tetején. Kinyúlt, lökött néhány kanál vizet a középen izzó kőre. Sisteregve csapott fel a gőz, még nehezebbé vált a levegő."
       }
     },
     "series": {
@@ -361,7 +361,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
             "url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261221_194110_004974",
@@ -1067,7 +1067,7 @@
       "K-18": {
         "art_id": "art_20261221_192059_49b32c",
         "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
@@ -5135,7 +5135,7 @@
         "priority": 3,
         "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
         "lead": "Ritka pillanat az emberiség történetében, amikor egy tengeri útra készülve nem a zátonyoktól tartunk, hanem attól, hogy rossz gombot nyomunk meg. Az eBookPirates kikötőjében azonban még a habozásnak is humora van.",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep18",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
