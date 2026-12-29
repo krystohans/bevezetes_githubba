@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_053643_f9cf2e",
-  "ts": "2026-12-29T05:36:43+00:00",
+  "id": "pkt_20261229_053946_7bef94",
+  "ts": "2026-12-29T05:39:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "da8f1084",
+  "h": "ba992660",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:36:43+00:00",
+    "updated_at": "2026-12-29T05:39:46+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Még a lányodért sem hagysz fel ezzel a misztikázással? Jaj, Chris! Olyan nevetséges, ahogy egyik sarlatántól a másik kóklerig, szemfényvesztőktől balekpásztorokig szaladgálsz! Meg veszed azt a sok szemétrevaló...\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nszikrázó, fehér tornyai alatt  rothadó vakolatú falak határolta, sötét sikátorok hálója szövi át a várost. A folyóparton húzódó dokkok fölött lapos tetejű, alacsony házak sorjáznak, otthont adva a város legszegényebb rétegének, a kétkezi munkásoknak. Még\n\n---\n\n[Olmudreg_hu.docx]\n– Mert ez a természet törvénye, szívem. A csorda mindig kiveti magából a másmilyeneket. Most mi vagyunk másmilyenek a farkastestvérekkel."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Csssst! Ugye nem akarod felébreszteni a rendőrbácsikat odakint? Tudod, egy éjszakás nővér tud csendben maradni, ha akar.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható."
       }
     },
     "series": {
