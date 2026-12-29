@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_051833_eca9ab",
-  "ts": "2026-12-29T05:18:33+00:00",
+  "id": "pkt_20261229_052353_09adad",
+  "ts": "2026-12-29T05:23:53+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c9e373af",
+  "h": "05927ec6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:18:33+00:00",
+    "updated_at": "2026-12-29T05:23:52+00:00",
     "series_count": 1,
-    "article_count": 69,
+    "article_count": 70,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nGeri összeszorított szájjal állta a kráni tekintetét. Agya lázasan dolgozott, mert érezte    amolyan női megérzés volt talán   , hogy most nyílott alkalma fordítani sorsának eddigi menetén. Egyetlen porcikája sem vágyott az előtte álló utazásra, de szájába\n\n---\n\n[egi_haboru.docx]\n– Nehogy azt hidd. Az csak egy kapu a hatalom használatához. Az, hogy mekkora hatalmat tudsz felhasználni a természet rejtett tartalékaiból, egyedül a saját erődön múlik. És ne nevezd a szemeidet a bácsikám szemeinek. Ez már a te örökséged. Igaz, engem illetett volna, de mondjuk úgy, hogy jobb befektetésnek találtam átengedni neked, mintha magamnak tartom meg."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába.\n\n---\n\n[Olmudreg_hu.docx]\nA másik erre – valamivel figyelmesebben – újra megnézte őket. Elgondolkozva fordult a többi társa felé, majd leeresztette a kezében tartott szerszámot. Egy intésére a többiek is ezt tették.\n\n---\n\n[egi_haboru.docx]\nEkkor már egészen gyorsan haladt. Végül elért egy kényelmes, föld alatti üregig, amiben, mit a strandok óriáscsúszdáján, hirtelen még gyorsabb iramra lódult. Hamarosan úgy száguldott, mint egy gyorsvonat. Érezte is a benne ülő embereket, és immár tudta, hogy a száguldás élményét nekik köszönheti. Ők táplálják megunt, kiélt, elhagyott álmaikkal, hogy aztán majd újakat szerezzenek helyette…"
       }
     },
     "series": {
@@ -532,12 +532,34 @@
             "subtopic": "9.1. Valuták és Alapvető Átváltások (`kalozadatok` & `eBankPirates`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261229_052205_c05833",
+            "ref_code": "K-36",
+            "ep": 36,
+            "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
+            "chapter_id": "piac_es_ebank_penz_utja",
+            "subtopic": "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 36
+        "next_ep": 37
       }
     },
     "hypertext_graph": {
+      "K-36": {
+        "art_id": "art_20261229_052205_c05833",
+        "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-35"
+        ]
+      },
       "K-35": {
         "art_id": "art_20261229_050217_2fd91b",
         "title": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriumát",
@@ -1523,9 +1545,10 @@
           "9.4. Teljes Díj- és Bevétel-Összefoglaló + Kifosztási Szabály (`kifoszto.js`)"
         ],
         "covered_articles": [
+          "art_20261229_052205_c05833",
           "art_20261229_050217_2fd91b"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 10,
@@ -1714,6 +1737,89 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_052205_c05833",
+        "ref_code": "K-36",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
+        "lead": "A nagy digitális könyvesboltokban a birtoklás gyakran olyan, mint egy láthatatlan bérleti szerződés, amelyet éjfélkor írtak alá apró betűkkel. Abrigó kék fényű Holdja alatt viszont egy sokkal ősibb — és meglepően becsüle",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep36",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 36,
+          "chapter_id": "piac_es_ebank_penz_utja",
+          "subtopic": "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
+          "prev_art_id": "art_20261229_050217_2fd91b",
+          "prev_ref_code": "K-35",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "piac_es_ebank_penz_utja",
+        "subtopic": "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "kozosseg"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-35"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261226_045614_6beec1",
+            "ref_code": "N-12",
+            "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+            "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó ",
+            "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 33,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+              "prev_art_id": "art_20261225_124155_b1534c",
+              "prev_ref_code": "K-32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T05:22:05+00:00"
+      },
       {
         "id": "art_20261229_050217_2fd91b",
         "ref_code": "K-35",
