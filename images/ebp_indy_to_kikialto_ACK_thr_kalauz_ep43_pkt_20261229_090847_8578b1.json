@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_090847_8578b1",
+  "ts": "2026-12-29T09:08:47.690905+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep43",
+  "ref": "pkt_20261229_084423_033c87",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_084202_f102f7",
+    "ref_code": "K-43",
+    "note": "K-43 uj ARTICLE_PKG nyugtazva (pkt_20261229_084423_033c87, score 90): auto_publish_authorized=false, user_approved jeloles nincs, utemezes nincs, kep megvan, video nincs. Modellpontszam nem Tamas jovahagyasa, gomb nelkuli Kikialto-kuldes nem engedely (a napi K-szabaly sem): Tamas dontesere/utemezesere var, nem publikáljuk. Atiras-keres ez az ACK nem."
+  },
+  "h": "fbdb9789"
+}
