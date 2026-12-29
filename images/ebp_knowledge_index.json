@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_064430_20005f",
-  "ts": "2026-12-29T06:44:30+00:00",
+  "id": "pkt_20261229_064902_3c2e66",
+  "ts": "2026-12-29T06:49:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9ec28eb0",
+  "h": "47b981d0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:44:30+00:00",
+    "updated_at": "2026-12-29T06:49:01+00:00",
     "series_count": 1,
     "article_count": 74,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\narmadik harcos mégis meglepte; felkarján vékony vágást ejtett a villanó penge. A negyedik életben maradt harcos beljebb, a fák között állt   dermedve, láthatóan még eszébe sem jutott támadni.    Raun oldalról rúgta térdhajlaton az őt megsebzőt, majd ugyanezt a rúgást tovább vezetve combtőnél törte el a másik lábát.        Az   zuhanó test már átvágott torokkal hanyatlott az avarra. A maradék kettő zárt támadást indított ellene, amit gyorsan fellazított néhány tánclépéssel kísért dupla vágással,       majd szemmel követhetetlen gyorsasággal kifordult előlük. Pördülése végén a jobboldali f\n\n---\n\n[egi_haboru.docx]\n...vagy inkább őt! Hideg borzongással futott végig rajta a felismerés: ha ezek tudnak a folyamatos látomásairól, simán nézhetik őrültnek, aki egy ott sem lévő akadályt látva ráveti magát a kormányra, amire aztán Billy bá’ sem számít…\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nbként, mint egy-egy meredek lépcsősor. A kép élesen elüt a falon kívüli egyhangúságtól; minden ház más stílusban épült – ha követ stílust egyáltalán. Majd mindegyik büszkélkedhet kisebb-nagyobb toronnyal is,    a verse\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– …megvan, de volt egy kis zűr, Papa! Meglepett minket az öreg unokája a kutyájával, úgyhogy le kellett lépnünk. Nem fogják balesetnek hinni, szóval el kell tűnnünk egy időre… Igen, Papa, tudom… – Felismerte a hangot, Louis, a cingárabb gyilkos beszélt, bizonyára a megbízójukkal. – Jonast elég csúnyán megharapta az a dög, most nem hagynám magára… Értettem, Papa, akkor majd jelentkezem!\n\n---\n\n[Alomba ebredve(munka).docx]\nAz összeg nevetséges volt, épp csak arra elég, hogy bérleti jogot vásároljon anyja után a saját nevére oda, ahol immár tizedik éve lakott, meg befizesse azt az átkozott személyi testőrképző tanfolyamot. Nem kérdezősködött, mennyiért kelt el a ház, mert jól ismerte a testvéreit. Inkább jól megvert két részeg alakot aznap este a diszkóban, meg egy harmadikat a rákövetkező héten, és azóta sem hívja se a bátyját, se a nővérét. Karácsonykor se. És ez kölcsönös."
       }
     },
     "series": {
