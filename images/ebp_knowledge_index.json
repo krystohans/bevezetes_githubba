@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_062633_e906c1",
-  "ts": "2026-12-29T06:26:33+00:00",
+  "id": "pkt_20261229_062933_548951",
+  "ts": "2026-12-29T06:29:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8d93e31c",
+  "h": "b54cfe65",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:26:33+00:00",
+    "updated_at": "2026-12-29T06:29:33+00:00",
     "series_count": 1,
     "article_count": 73,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nptam a Birodalom segítségét! Egy kráni fejvadász vezetését, egy olyan harcosét, kinek képességeiről csak ősi legendáink mesélnek. A ti feladatotok az, hogy bizonyítsátok neki, méltóak vagytok szolgálni őt. – Az értetlenség és bizonytalanság hullámai kezdté\n\n---\n\n[feltoltesek1.docx]\nEz a szél még elviselhető volt, főleg, hogy alig húsz méter után már az épületben folytatták sietős útjukat. A lift most lefelé indult meg velük, Péter fülébe, tarkójába egy pec után fájón hasított a gyorsan növekedő légnyomás. Ideje sem volt kiszipákolni füléből a dugulást, mikor szinte térdre rogyasztó hirtelenséggel megállt a süllyedásük, és nyílt a liftajtó."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nHosszúkás fejformáját a gondosan nyírt bajusz és a szakáll tovább nyújtotta, tekintetét ezüstkeretes szemüvege még áthatóbbá tette. Nem a külseje, hanem a kisugárzása volt riasztó.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nSajnálom. Az amore virtué  meggyőzött róla, hogy ön egyáltalán nem az, akinek mutatni akarja magát. Mindazt  amit eddig szóban ígértem, megtartom, de a katonai segítséget és a titkos paktumot még meggondolom. Majd levélben értesítem Gorvik arzobispój"
       }
     },
     "series": {
@@ -411,7 +411,7 @@
             "chapter_id": "kikoto_3d_es_hivatalok",
             "subtopic": "4.2. Barba Negra, a Kikötőmester (`#harbormaster-modal`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_212125_f46a34",
@@ -861,7 +861,7 @@
       "K-23": {
         "art_id": "art_20261221_210109_0ad546",
         "title": "Barba Negra lámpásai alatt: ahol egyetlen ladikkal is elkezdődik a mese",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -3859,7 +3859,7 @@
         "priority": 3,
         "title": "Barba Negra lámpásai alatt: ahol egyetlen ladikkal is elkezdődik a mese",
         "lead": "Kedves Olvtársak! Ma este benyitunk Hebok Kikötőjének legbarátságosabb deszkaajtaján, ahol a vén Barba Negra nemcsak hajót ad a lábunk alá, hanem jó szóval és egy maréknyi történettel is útnak indít.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep23",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
