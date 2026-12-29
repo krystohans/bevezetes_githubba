@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_054859_f1df3f",
-  "ts": "2026-12-29T05:48:59+00:00",
+  "id": "pkt_20261229_055001_c2e53c",
+  "ts": "2026-12-29T05:50:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "de371208",
+  "h": "dc80241b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:48:59+00:00",
+    "updated_at": "2026-12-29T05:50:01+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nNem is sejted?  – minthogy válasz nem érkezett, fejét csóválva felelt saját kérdésére: – Anyánkért, és két nővérünkért, akik tényleg foglyok, és annak is érezhetik magukat. És érted, drága nővérem, akinek nélkülem esélye  se maradna rá, hogy ne a ranasha\n\n---\n\n[egi_haboru.docx]\n– El kell azonban keserítselek! – vált gúnyosan szánakozóvá a hangja. – A tűzvédelmi rendszer kiválóan működött, így a lángokat is eloltotta, az ideggázt pedig kiszippantotta a füsttel együtt. Így alig voltak áldozatok. Csak a metrókezelő és pár tűzoltó kerültek kórházba. Halott meg egy sincs. Ugye milyen kár?\n\n---\n\n[Alomba ebredve(munka).docx]\n– Tudom. Rövid leszek. – Az asszony a kávéscsészéket vette elő, nem fordult felé. – Nem vagyok a házi rabszolgád. És mivel legalább a lányunk felnövéséig szeretni akarlak, nem is leszek az."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nvárosfalat sem tudhatnak védelmül; az első a Gateu-hegy lábánál húzódik, s a nemesek, módosabb polgárok házait védi. Itt már kanyargós, meredek utcácskák szelik egymást keresztbe s kasul,  gyakran nem töb\n\n---\n\n[feltoltesek1.docx]\nA jelentését rendben letette az asszisztens konzolnál, bőven tarkítva a szöveget az ide vágó latin szakkifejezésekkel. Kis gonoszdi játéka volt ez: olyan sűrűn tarkította a jelentéseit a terminuszokkal, hogy néha már látható megtorpanásra késztette az aszisztáló programot, amíg elválasztotta az orvosi latint a programozási nyelv szavaitól, megfelelően burkolva azokat, nehogy zavart okozzanak a feldolgozásuk során más programoknál. Péter szerint veszélyes dolog volt a latint választani a trinális programozás alapjául, de hát ugye az angolt még rosszabb lett volna, a kínai meg túl bonyolult ehhez."
       }
     },
     "series": {
