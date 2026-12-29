@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_075137_e7d415",
-  "ts": "2026-12-29T07:51:37+00:00",
+  "id": "pkt_20261229_080401_7084c6",
+  "ts": "2026-12-29T08:04:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b2d39e9d",
+  "h": "9c3c763c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:51:37+00:00",
+    "updated_at": "2026-12-29T08:04:01+00:00",
     "series_count": 1,
-    "article_count": 77,
+    "article_count": 78,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik.\n\n---\n\n[teakonyv.docx]\nA létezésnek nincs igazi ellentéteAz elmúlás csak a változás működéseAz elmúlás nem fejez ki új állapototMert létezőre értjük, ami megváltozottA kiemelkedett, ki megéli ezt a tantCsak változik, el nem múlhat már többé sohaAz öröklét állapotában van.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nMély sóhajjal vette tudomásul, hogy ismét úsznia kell. Igaz, most alig tíz méterrel a felszín alatt, de egy vízalatti barlangbejárat nyílását világították meg a reflektorok. Krisztó lekapcsolta a fényeket, készenlétbe helyezte a búvárhajót, fogta a kézi lámpát, majd a zsilipen át kiúszott. Amire nem számított, az a kinti áramlat. Úgy kapta el, mint vihar az őszi falevelet, és minden erejére szüksége volt, hogy ne a sziklák közé vigye, hanem elérje a barlangot. Ott viszont a nyílásba beáramló víz ragadta magával, kétszer koppant a feje valami kiálló sziklába, és a kézilámpája is majdnem elmaradt párszor. Mire elcsendesedett körülötte az örvénylés, már azt sem tudta volna megmondani, merre van az előre. Viszont a megcsendesedő víz egy barlangi tóba lökte ki, ami szélesen elterülve ölelte körbe egy föld alatti part homokos fövenyét. Krisztó bárhová világított, a fény elől menekülő rovarok é"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKiáltására többen is felbukkantak. Fentről az öreg kapitány dübörgött le, de a fedélközből és a gépházból is bukkantak fel matróztársak.\n\n---\n\n[egi_haboru.docx]\nJoe ráébredt, hogy ő már látta saját magát korábban. Akkor megijedt a sárkánykígyótól, ami a metró helyett érkezett, most viszont ő készült megérkezni a következő állomásra.\n\n---\n\n[Olmudreg_hu.docx]\n– Megteszem, ami tőlem telik. Apád jó barátjaként, az ő emlékéért most elfogadom a fia vezetését. Ne okozz csalódást. Hallgatom az utasításaidat. Mit tegyenek az emberek?"
       }
     },
     "series": {
@@ -582,12 +582,34 @@
             "subtopic": "10.2. Másolóműhely & Kódex Archívum (`masolatok_oldal.html` & Atlasz Mester / Játékmester)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261229_080213_8821aa",
+            "ref_code": "K-41",
+            "ep": 41,
+            "title": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+            "chapter_id": "felhokolostor_papat_monkok",
+            "subtopic": "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 41
+        "next_ep": 42
       }
     },
     "hypertext_graph": {
+      "K-41": {
+        "art_id": "art_20261229_080213_8821aa",
+        "title": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-40"
+        ]
+      },
       "K-40": {
         "art_id": "art_20261229_074210_7449ec",
         "title": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
@@ -1712,8 +1734,10 @@
           "11.3. Papát AI 2-Fázisú Elemzés, Plágiumszabály és Gyűjteményes Kötetek",
           "11.4. A Monk Hierarchia és a „Nagytiszteletű” Vezetők"
         ],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20261229_080213_8821aa"
+        ],
+        "covered_count": 1
       },
       {
         "num": 12,
@@ -1863,6 +1887,97 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_080213_8821aa",
+        "ref_code": "K-41",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+        "lead": "Míg a valódi világban egy magyar szerző gyakran hónapokig csak néma, automata visszaigazoló levelekkel beszélgethet, Abrigóban egészen más szokás járja. A Felhőkolostor nehéz kapuján túl emberi figyelem és rendi alapossá",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep41",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 41,
+          "chapter_id": "felhokolostor_papat_monkok",
+          "subtopic": "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
+          "prev_art_id": "art_20261229_074210_7449ec",
+          "prev_ref_code": "K-40",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "felhokolostor_papat_monkok",
+        "subtopic": "11.1. A Könyvkiadás Kizárólagos Kapuja (`felhokolostor_oldal.html`)",
+        "tags": [
+          "ebook",
+          "konyvkiadas",
+          "magyar_irok",
+          "ebookpirates",
+          "felhokolostor"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-40"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T08:02:13+00:00"
+      },
       {
         "id": "art_20261229_074210_7449ec",
         "ref_code": "K-40",
