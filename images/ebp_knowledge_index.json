@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_080415_275578",
-  "ts": "2026-12-29T08:04:15+00:00",
+  "id": "pkt_20261229_080448_8bb762",
+  "ts": "2026-12-29T08:04:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5aa4108c",
+  "h": "2b5cee56",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:04:14+00:00",
+    "updated_at": "2026-12-29T08:04:48+00:00",
     "series_count": 1,
     "article_count": 78,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Jó, akkor egy napszemüveggel majd meglepheted – léptette a témát Wanda. – Talán inkább térjünk rá arra, hogy milyen gyakorlatokkal lehetne megerősíteni a szemmozgató izmokat, hogy minél hamarabb hazamehessen.\n\n---\n\n[Olmudreg_hu.docx]\nBőrruhája zsebéből tűzszerszámot halászott elő. Bár még életében nem használt ilyesmit, az emberektől kölcsönkapott készségből mégis nagyon gyorsan előcsiholta az apró lángocskát. Meggyújtotta az előkészített rőzseköteget, majd az erdőség felől fújó szél mentén belobbantotta vele a máglyát.\n\n---\n\n[teakonyv.docx]\nA harcos hadvezetőként sosem vakmerőFelméri az utat, min seregét vezetiKiismeri ellenfelét, a harc terepétElőnyeit saját seregének szerzi megElveszi az ellensége erősségeitA Ram erejét kiterjeszti seregéreHasználja Rhonogul bölcsességét."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcosnak a jövőről nincs ismereteMegtanulta ezért a változás formáitHalál vagy győzelem helyett a harcra készülTudja, hogy jó munkája gyümölcse győzelemAkár élve vagy holtan osztja rá RhonogulAz ellenség legyőzése másodlagos célRam szerint járni az utat a fő.\n\n---\n\n[Olmudreg_hu.docx]\nÓrákig bolyongott a fák között úgy, hogy Viepa módszerét próbálta használni. Nyomokat képzelt maga elé, és azokat követte. Remélte, hogy beválik. Később a fájdalom elhatalmasodott rajta és kénytelen volt ennek a fának a tövébe kucorodni. Fél kézzel ügyetlenkedve még kényelmes helyzetbe is tornázta magát. Lassan tudatosult benne, hogy más sérülései is akadnak szép számmal. Egy jókora dudor a tarkója felett, horzsolások a hátán, egészen le az ülepéig. Elhúzott szájjal konstatálta, hogy kisebbik dolgát is elintézte valamelyik kevésbé tudatos pillanatában. Mostanra kihűlt, ami még elviselhetetlenebbé tette a rohamosan fagyosodó éjszakát.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– A hajón azt mondták, hogy akadt egy kis elintéznivalód a városban, azért nem vagy még a fedélzeten. A törvényszolgálattól kerestek?"
       }
     },
     "series": {
