@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_045120_c12f12",
-  "ts": "2026-12-29T04:51:20+00:00",
+  "id": "pkt_20261229_045243_d01f59",
+  "ts": "2026-12-29T04:52:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "43ad9fbd",
+  "h": "e88fa5cb",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:51:20+00:00",
+    "updated_at": "2026-12-29T04:52:42+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Hát, reménykedtünk, hogy végre megint lesz egy férfi, akiben feltámad a természet mágikus ereje, de ezzel a szembeültetéssel hoppon maradtunk.\n\n---\n\n[Alomba ebredve(munka).docx]\nAlex határozottnak akart látszani, ezért kényelmesen hátra dőlt a másik fotelban, lábait keresztbe rakta, ujjait összefűzte maga előtt.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nHiába sértegetsz, csak a múlt árnyéka vagy, semmi több! Szavaid lefoszlanak rólam, nem hatsz rám letűnt korok emlékénél jobban."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– De ha megígérnénk nekik, hogy összefogdossuk az összest? Gondolj csak bele! Mi megtehetjük nekik azt, amire ők képtelenek. Cserébe csak annyit kéne megengedniük, hogy rendes felszerelést szedjünk össze magunknak a falvakból. Ha mindenkinek volna tűzszerszáma, sátra, lova, miegymás, nem volna gondunk egy szál se!\n\n---\n\n[egi_haboru.docx]\n– Mi lenne, ha felszállnék a metróra, és a Gungahlinon meg felvennél kocsival? – vetette fel Joe. Azzal legalább egy fél óra kocsikázást megtakaríthatott volna odafent."
       }
     },
     "series": {
