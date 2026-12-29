@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_052353_09adad",
-  "ts": "2026-12-29T05:23:53+00:00",
+  "id": "pkt_20261229_052403_46dc78",
+  "ts": "2026-12-29T05:24:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "05927ec6",
+  "h": "60ab4c60",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:23:52+00:00",
+    "updated_at": "2026-12-29T05:24:03+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába.\n\n---\n\n[Olmudreg_hu.docx]\nA másik erre – valamivel figyelmesebben – újra megnézte őket. Elgondolkozva fordult a többi társa felé, majd leeresztette a kezében tartott szerszámot. Egy intésére a többiek is ezt tették.\n\n---\n\n[egi_haboru.docx]\nEkkor már egészen gyorsan haladt. Végül elért egy kényelmes, föld alatti üregig, amiben, mit a strandok óriáscsúszdáján, hirtelen még gyorsabb iramra lódult. Hamarosan úgy száguldott, mint egy gyorsvonat. Érezte is a benne ülő embereket, és immár tudta, hogy a száguldás élményét nekik köszönheti. Ők táplálják megunt, kiélt, elhagyott álmaikkal, hogy aztán majd újakat szerezzenek helyette…"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem, Joe. Ezt bebuktuk. Alig van vizünk, azt sem tudom, merre járunk, hol van a legközelebb település. Egy kocsi se jár erre. A baleset óta szerintem aki csak teheti, más felé megy.\n\n---\n\n[Alomba ebredve(munka).docx]\nNem volt ilyen szerencséje. Alig kezdett eláradni rajta a feszültségben eltelt utóbbi napok fáradtsága, kopogtattak az ajtaján. Kicsi híján elsírta magát, de aztán kiszólt:\n\n---\n\n[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti."
       }
     },
     "series": {
