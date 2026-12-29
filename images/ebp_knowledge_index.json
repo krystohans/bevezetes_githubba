@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_064902_3c2e66",
-  "ts": "2026-12-29T06:49:02+00:00",
+  "id": "pkt_20261229_070653_22a0d1",
+  "ts": "2026-12-29T07:06:53+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "47b981d0",
+  "h": "366d2c46",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:49:01+00:00",
+    "updated_at": "2026-12-29T07:06:53+00:00",
     "series_count": 1,
-    "article_count": 74,
+    "article_count": 75,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nbként, mint egy-egy meredek lépcsősor. A kép élesen elüt a falon kívüli egyhangúságtól; minden ház más stílusban épült – ha követ stílust egyáltalán. Majd mindegyik büszkélkedhet kisebb-nagyobb toronnyal is,    a verse\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– …megvan, de volt egy kis zűr, Papa! Meglepett minket az öreg unokája a kutyájával, úgyhogy le kellett lépnünk. Nem fogják balesetnek hinni, szóval el kell tűnnünk egy időre… Igen, Papa, tudom… – Felismerte a hangot, Louis, a cingárabb gyilkos beszélt, bizonyára a megbízójukkal. – Jonast elég csúnyán megharapta az a dög, most nem hagynám magára… Értettem, Papa, akkor majd jelentkezem!\n\n---\n\n[Alomba ebredve(munka).docx]\nAz összeg nevetséges volt, épp csak arra elég, hogy bérleti jogot vásároljon anyja után a saját nevére oda, ahol immár tizedik éve lakott, meg befizesse azt az átkozott személyi testőrképző tanfolyamot. Nem kérdezősködött, mennyiért kelt el a ház, mert jól ismerte a testvéreit. Inkább jól megvert két részeg alakot aznap este a diszkóban, meg egy harmadikat a rákövetkező héten, és azóta sem hívja se a bátyját, se a nővérét. Karácsonykor se. És ez kölcsönös."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nRaun kíváncsi lett volna, honnan tettek szert az ősöreg keresőszerszámra, amit – akár csak a nyakában lógó medaliont     lelke pontos lenyomataként, személyesen csakis az ő számára készíthettek nagyhatalmú boszorkány urak.  Afelől, ho\n\n---\n\n[Olmudreg_hu.docx]\n– Én már most megyek – nyögte végül. – A törzsnek megyek segíteni, elhozni a fát. És aki egy kicsit is a törzsbe tartozónak érzi magát, az velem tart.\n\n---\n\n[egi_haboru.docx]\n– Khm. Talán nem őt fogják minden rosszcsont kisfiúhoz kiküldeni – adta meg a választ kis vállvonogatás kíséretében az ügynök. Bár nagyszerűen tartotta magát, az uborkaorr enyhén lilásabb színt öltött, és az a kis krákogás is azt jelezte, hogy váratlanul érte a kérdés. Joe úgy érezte, szúrhat még egyet, hátha kap valami választ:"
       }
     },
     "series": {
@@ -578,6 +578,16 @@
       }
     },
     "hypertext_graph": {
+      "H-21": {
+        "art_id": "art_20261229_070359_52c4c0",
+        "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-39": {
         "art_id": "art_20261229_064236_c4b082",
         "title": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
@@ -1820,6 +1830,78 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_070359_52c4c0",
+        "ref_code": "H-21",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
+        "lead": "Miközben egy szövetségi perben szerzők a Meta könyvletöltéseit felmentő ítélet megfordításáért küzdenek, a magyar és uniós szabályok papíron már szigorú falat húznak az engedély nélküli MI-tanítás elé. A bökkenő csak az,",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_authors_urge_judge_t",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "szerzoi_jog",
+          "mesterseges_intelligencia",
+          "ebook",
+          "digitalis_olvasas",
+          "magyar_konyvpiac",
+          "krystalykonyv"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "Szőjük bele egy félmondattal ott, ahol a szürke zónás könyvkeresők eltűnése kapcsán összevetjük az engedély nélküli letöltést és a valódi digitális megőrzést.",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Kapcsoljuk a saját tulajdonú, offline .kryst olvasás említéséhez, emlékeztetőként arra, hogy nemcsak a kalózoldalak, hanem a platformok kiszámíthatatlansága miatt is számít a kontrollált digitális példány.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_212125_f46a34",
+            "ref_code": "K-24",
+            "title": "Négy zöld fény a sós félhomályban – Éjszakai őrség a Toborzóbarakkban",
+            "lead": "Ahogy leszáll az est Hebok kikötőjére, zöldes derengés szűrődik ki a Toborzóbarakk ablakán. Itt minden elolvasott könyv láthatatlan rangot ad, és egyetlen ajánl",
+            "url": "https://www.patreon.com/u65968802/posts/negy-zold-feny-179031711",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 24,
+              "chapter_id": "kikoto_3d_es_hivatalok",
+              "subtopic": "4.3. A Toborzóbarakk (`#toborzo-modal` — `TENGERÉSZTOBORZÓ`)",
+              "prev_art_id": "art_20261221_210109_0ad546",
+              "prev_ref_code": "K-23",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T07:03:59+00:00"
+      },
       {
         "id": "art_20261229_064236_c4b082",
         "ref_code": "K-39",
