@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_050355_99a3c9",
-  "ts": "2026-12-29T05:03:55+00:00",
+  "id": "pkt_20261229_050850_c9ae70",
+  "ts": "2026-12-29T05:08:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a7f6656b",
+  "h": "aa51715d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:03:55+00:00",
+    "updated_at": "2026-12-29T05:08:50+00:00",
     "series_count": 1,
     "article_count": 69,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nInkább nekem okozol!       kráni hangja fenyegető éllel vágott Geri felé.    A corgának, aminek most még tagja vagy te is, minden fegyverforgatóra szüksége lesz, ha meg akarja őrizni függetlenségét. Magam sem tudom, hogy a bíbornok, vagy az akvilonai ha\n\n---\n\n[egi_haboru.docx]\n– Van egy mentős rokonom is… és eléggé valószínű volt, hogyha történik veletek valami, akkor a mentősökhöz fog befutni az első hír. Úgyhogy átvállaltam az aktuális fuvart, amikor Siobhan hívta őket.\n\n---\n\n[teakonyv.docx]\nA harcosnak a jövőről nincs ismereteMegtanulta ezért a változás formáitHalál vagy győzelem helyett a harcra készülTudja, hogy jó munkája gyümölcse győzelemAkár élve vagy holtan osztja rá RhonogulAz ellenség legyőzése másodlagos célRam szerint járni az utat a fő."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter elterelődött gondolatait a mentőautó hátsó ajtajának csapódása rántotta vissza a valóságba. Láthatóan a mentősöket is idegesítette a piros jelzésű munka. A titkolózás nem az ő műfajuk, és bizonyára minden másra jobban vágytak, mint egy lehúzott szolgálat utáni kondícionálásra. Viszont tudták azt is, hogy kutya kötelességük alávetniük magukat a kezelésnek, ha meg akarják tartani az állásukat a klinikán: a bizalmas információkat el kell zárni oda, ahol egyetlen agyfürkész hekker sem férhet hozzá soha, semmikor.\n\n---\n\n[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek."
       }
     },
     "series": {
