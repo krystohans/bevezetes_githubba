@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_045958_59c633",
-  "ts": "2026-12-29T04:59:58+00:00",
+  "id": "pkt_20261229_050002_1e1519",
+  "ts": "2026-12-29T05:00:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "37247128",
+  "h": "eecc463c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:59:58+00:00",
+    "updated_at": "2026-12-29T05:00:02+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Az a minta az oldalán – mutatta Krisztó – egy kódolt jel. Az automaták előtt így írták le a térbeli helyek pontos navigációs adatait. Már nem tananyag az iskolákban, épp csak megemlítik, de nagyapa megtanított rá. Igaz, ez valami bonyolultabb. Kelleni fog egy régi kódleíró jegyzet, hogy vissza tudjam fejteni.\n\n---\n\n[egi_haboru.docx]\n– Ébredj, Joe! – nézett mélyen a szemébe. – Fel kell tudnod ébredned a hús kínjából, hogy a szellemvilág küszöbét átléphesd!"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nagyon jó ötlet! – vágta rá Joe örömmel. Maga sem értette, hogy mitől lelkesült fel ennyire, de olyan érzése volt, mintha egy régen benne motoszkáló ötletet Siobhanak sikerült volna végre szavakba öntenie. Mintha az öreg aborigin is ezt akarta volna folyamatosan a tudomására hozni.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Ha te se lennél hígagyú, nem nyúltad volna le a hülyegyerek siklóját, amivel simán a nyakunkra hozod a kopókat! Most akkor vihetünk mindent!\n\n---\n\n[Alomba ebredve(munka).docx]\n- Csak rád bízhatom magam. - Kényszeredett mozdulattal a válltáskájába nyúlt. - Itt a kulcs, de aztán itt legyél ötkor, mert a pótkulcs anyáméknál van. A macskatálat kiviszem a konyhába."
       }
     },
     "series": {
