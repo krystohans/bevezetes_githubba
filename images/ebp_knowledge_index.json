@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_164521_a9b2fe",
-  "ts": "2026-12-29T16:45:21+00:00",
+  "id": "pkt_20261229_165238_f017ed",
+  "ts": "2026-12-29T16:52:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "75d8535c",
+  "h": "ba0f8b9d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T16:45:20+00:00",
+    "updated_at": "2026-12-29T16:52:37+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Hát ez meg mire készül? – hallotta maga mellett a döbbent kérdést. Arra fordítva hasogatón lüktető fejét egy égre meredő, elképedt arcot látott, amit szintén nem tudott névvel illetni. Aggódva követte a tekintetét.\n\n---\n\n[feltoltesek1.docx]\nA Terristák fennen hirdették, hogy a lélek a Terra virtualitásába kerül, amikor valaki fellép azokra, és a teste üres porhüvelyként várakozik ezalatt a visszatértére. Gusztustalan gátlélástalansággal fejlesztett \"másvilág-terráik\" ezrek életét ették már tönkre a valóságban. Hiába kutatnak fel és szüntetnek meg akármennyi trinális, műanyag mennyországot, mindig van elég buta, hiszékeny követőjük ahhoz, hogy ismét lábra kapjon ez a szakadár egyház. Híveik néha az utolsó virtukreditjüket is arra költik, hogy megváltsák maguknak a túlvilági helyet ezeken az összetákolt terravilágokon, giccses Betlehemekbe zarándokolnak Karácsony és Húsvét idején, ahol flitterfényű jászolok, meg keresztek előtt szórják az áldozati ajándékokat.\n\n---\n\n[egi_haboru.docx]\n– Hátrébb! – kiáltotta gondolati úton, és maga is meglepődött, milyen mély, mennydörgésszerű rezdülést okozott ezzel maga körül. A szellemlények riadtan spicceltek szerteszét."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nEkkor azonban már repült a nyílvessző. Hessgeron ijedten kapott a fejéhez, amikor a lövedék rezegve megállt jó ötvenlépésnyire egy fa törzsében.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n„Hülye vagy!” – korholta magát, amiért ilyenekre gondolt, ahelyett, hogy csinálná, amiért jött: Elsőként a légnyomást szabályozó palackot nyitotta meg, és az előírtnál jóval vastagabb sugárban kezdte beereszteni a levegőt. Majd visszafelé lesz fontos finomkodni. Közben felkapcsolta a készülékeket, amik közül kettő azonnal sípolva jelezte, hogy nem biztonságos a nyomáskülönbség és túl gyors a nyomás emelkedése, de most nem törődött ezekkel. A külső reflektorokat kattintotta fel, hogy lássa végre, mi is vár rájuk a nagyapja által megjelölt helyen."
       }
     },
     "series": {
