@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_043813_7324b2",
-  "ts": "2026-12-29T04:38:13+00:00",
+  "id": "pkt_20261229_044524_f8cab1",
+  "ts": "2026-12-29T04:45:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a8199abe",
+  "h": "6c436f82",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:38:13+00:00",
+    "updated_at": "2026-12-29T04:45:24+00:00",
     "series_count": 1,
-    "article_count": 67,
+    "article_count": 68,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Csodálkozom rajtatok – jegyezte meg a fehér ruhás. – A társaitok nem kérdezősködtek ennyit. Úgy hiszem, azóta már rég át is jutottak.\n\n---\n\n[teakonyv.docx]\nKiemelkedett élete áldással teliMagvetése teremtés, étele áldozásDerűje tavaszi nap, borúja téli éjKunyhója cifra palota, rongya dísztalárFegyvere puszta bot mellyel hegyet hasít átSzava tanítás, keze érintése gyógyítLátja, de meg nem értheti nayan."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Én mehetek az éjszakai géppel, anyádnak viszont pihennie kell – vetette fel bizonytalan hangon az apja, de Joe erre csak a fejét rázta:\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nEgy kis támlás ülőzsámolyon ült, s bár szívesebben állt volna, lázasan égő izmai ezt egye lőre nem engedték meg neki. Előtte ikerhúga térdepelt – koránt sem önszántából, hanem két testőre kényszerítésére. Henam kicsavart kezekkel, sötéten villogó tekintett"
       }
     },
     "series": {
@@ -528,6 +528,16 @@
       }
     },
     "hypertext_graph": {
+      "H-19": {
+        "art_id": "art_20261229_044351_24fba4",
+        "title": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senkié",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-18": {
         "art_id": "art_20261228_223345_aeb68a",
         "title": "Kölcsönkért lakáskulcs helyett saját padlás: hol ér véget a legális házi e-könyvtár?",
@@ -561,7 +571,7 @@
       "H-15": {
         "art_id": "art_20261228_212406_6ee9d8",
         "title": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél elaludtunk?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1683,6 +1693,87 @@
     ],
     "articles": [
       {
+        "id": "art_20261229_044351_24fba4",
+        "ref_code": "H-19",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senkié",
+        "lead": "Egy új generatív képkészítő gépezet harminchat másodperc alatt ígér éles feliratú e-könyv-borítót és sorozatillusztrációt. Csakhogy itthon elég hozzá egyetlen magyar ékezet, egy szürkeárnyalatos kijelző vagy a szerzői jo",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_automating_typograph",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyvkiadas",
+          "tipografia",
+          "e_ink",
+          "szerzoi_jog",
+          "onkiadas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "A réteges, emberi kontrollú vizuális világépítés konkrét példájaként sződd bele, hogyan sűrűsödik össze egyetlen áttekinthető térképbe Abrigó tizenhat kanonikus régiója.",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "Kapcsold az E-ink kijelzők kontrasztjáról szóló részhez, emlékeztetve rá, hogy egy hat hüvelykes digitális tintás olvasón pillanatok alatt kiderül, mennyire olvasható egy valóban átgondolt borító és tipográfia.",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          },
+          {
+            "art_id": "art_20261227_045622_cdd6e9",
+            "ref_code": "N-13",
+            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+            "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünk",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 34,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+              "prev_art_id": "art_20261226_045614_6beec1",
+              "prev_ref_code": "N-12",
+              "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261226_045614_6beec1",
+            "ref_code": "N-12",
+            "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+            "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó ",
+            "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 33,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+              "prev_art_id": "art_20261225_124155_b1534c",
+              "prev_ref_code": "K-32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T04:43:51+00:00"
+      },
+      {
         "id": "art_20261228_223345_aeb68a",
         "ref_code": "H-18",
         "category": "breaking_rss",
@@ -1887,7 +1978,7 @@
         "priority": 2,
         "title": "A könyvespolc visszanéz: ki jegyzeteli fel, hogy a harmadik fejezetnél elaludtunk?",
         "lead": "Egy amerikai nyomozó akár kereskedelmi adatbrókerektől is megvásárolhatja, mit olvastál és hol hagytad félbe a regényt. Magyarországon szerencsére erősebb a jogi pajzs – de a kérdés itthon is ott ketyeg a háttérben: menn",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_e_-_book_-_berwachun",
         "series": null,
         "chapter_id": "",
