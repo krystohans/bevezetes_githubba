@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_054704_1b80d6",
-  "ts": "2026-12-29T05:47:04+00:00",
+  "id": "pkt_20261229_054716_f0ac98",
+  "ts": "2026-12-29T05:47:16+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ba6aaf82",
+  "h": "4e49a9d4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:47:04+00:00",
+    "updated_at": "2026-12-29T05:47:16+00:00",
     "series_count": 1,
     "article_count": 71,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nAz emberiség Rhonogul egy vetületeAmikor bölcs vezeti, egyre csöndesedikNayanok uraskodása alatt zajosodikAz emberiség nagyja vágyik a zajokraCélja felé csak bölcs vezető alatt haladIlyenkor értik meg egyre többen a csöndetEzért kívánatos bölcs vezető.\n\n---\n\n[Alomba ebredve(munka).docx]\n„Ennyire biztos lenne a dolgában?” - vetődött fel Anneban a kérdés, miközben követte az érthetetlen nyelven fecsegő nőszemélyeket. Nehéz illatuk nyomán még percek múlva is visszatalált volna a terembe. A szobája, amibe vezették egyszerre volt modern és kényelmes. Nyomát sem mutatta az európai agyban megképződő keleti kényelemnek. Hangulatos volt, de cseppet sem otthonos. Marianne természetesen nem volt itt. Kísérői halandzsáztak neki valamit, majd kis meghajlással távoztak. Mély, megadó sóhajjal vetette bele magát az egyik karszékbe, s megpróbált elkészülni az előtte álló három hónapra.\n\n---\n\n[feltoltesek1.docx]\nPéter elterelődött gondolatait a mentőautó hátsó ajtajának csapódása rántotta vissza a valóságba. Láthatóan a mentősöket is idegesítette a piros jelzésű munka. A titkolózás nem az ő műfajuk, és bizonyára minden másra jobban vágytak, mint egy lehúzott szolgálat utáni kondícionálásra. Viszont tudták azt is, hogy kutya kötelességük alávetniük magukat a kezelésnek, ha meg akarják tartani az állásukat a klinikán: a bizalmas információkat el kell zárni oda, ahol egyetlen agyfürkész hekker sem férhet hozzá soha, semmikor."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nAz üvegajtón túl egy teremre láttak, amiben széksorok U alakban fogtak közre egy nagy tárgyalóasztalt és egy emelvényt. Az asztalnál alig néhány öltönyös úriember, és kosztümös nő üldögélt, ám a fura csoport érkezésére mind elképedt arccal fordultak feléjük, sokan fel is pattantak a székükről. Siobhan tett egy próbát az üvegajtóval, és az minden gond nélkül kinyílt.\n\n---\n\n[Olmudreg_hu.docx]\nDélután megérkeztek a farkasok. A fél falu kiszaladt a fogadásukra. Ha nem is voltak úgy kigömbölyödve, mint régen, azért látszott a horpaszukon, hogy akadt zsákmány. És volt más változás is. Míg hordaként mentek el, kis falkaként értek vissza. Elöl Marduh haladt, mellette Karah lépkedett. Bár Marduhnak vérzett a füle és a pofáján is loncsosan, csapzottan lógott a szőr, egy falkavezér méltóságával viselte sérüléseit. Mögötte sorban Mauh, Horag, Rorros és legvégül Nelejg. Ő fájdalmasan húzta a bal hátsó lábát."
       }
     },
     "series": {
