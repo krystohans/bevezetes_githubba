@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_053823_04fb8f",
+  "ts": "2026-12-29T05:38:23.479264+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_automating_typograph",
+  "ref": "pkt_20261229_052713_f5eaa2",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_044351_24fba4",
+    "ref_code": "H-19",
+    "note": "H-19 ujrakuldott ARTICLE_PKG nyugtazva (pkt_20261229_052713_f5eaa2, art_20261229_044351_24fba4): a korabbi csomaghoz kepest csak a tervezett datum uj: 2027-01-11T07:30:00Z (08:30 Europe/Budapest), scheduled_publish_future=true. dec=NONE, auto_publish_authorized=false, user_approved/user_approved_scheduled jeloles nincs: a tervezett datum onmagaban nem Tamas jovahagyasa, amig Tamas chatben nem erositi meg, nem kezeljuk engedelyezett utemezesken es nem publikáljuk. Kep megvan, video nincs (video_status=missing). A mai sor valtozatlan: N-15 2026-12-29 08:30, K-18 16:30 Europe/Budapest. Atiras-keres ez az ACK nem."
+  },
+  "h": "f8e2d727"
+}
