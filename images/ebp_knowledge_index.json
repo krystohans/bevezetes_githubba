@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_074406_99e421",
-  "ts": "2026-12-29T07:44:06+00:00",
+  "id": "pkt_20261229_074417_5b6b41",
+  "ts": "2026-12-29T07:44:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "974e9b1e",
+  "h": "fae5c628",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:44:06+00:00",
+    "updated_at": "2026-12-29T07:44:17+00:00",
     "series_count": 1,
     "article_count": 77,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nvárja a parancsot. Próbálj elszakadni attól, hogy   mit tenne egy kalandozócsapat az asztal körül, miközben csipszet eszeget és kólát iszik. Az nem kiindulási alap. Végül egy középkorú fejvadász lépett a komor arcú kránihoz:\n\n---\n\n[Alomba ebredve(munka).docx]\n- Nos, kedvesem, vigyázzon magára. Egész életemben őrizni fogom emlékeimben ezt a pár hónapot, amit önnel tölthettem. Talán egyszer még találkozunk.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jól van akkor, kölyök, beszéljük át, mit csináljunk! – csatlakozott mellé a kapitány. – Szerintem ugyanis, ha meg akart volna támadni, már megteszi. Inkább azt lesi, hová megyünk."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nAlex gyomrába hideg kézként markolt a bizonyosság, hogy baj van. A nyomáskiegyenlítő nem működött, mert nyitva volt az alsó nyílás, a fölös levegő ott távozott, és lökte felfelé a harangot. Márpedig akkor Krisztó még nem ért vissza bele.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nTudom, hogy a corga harcosai kezedbe adták hűségűket, vérüket. Tudom, hogy asszonyaik mindenben követik őket, így felőlük is biztos lehetsz. A corga özvegyei viszont férjeikkel együtt haltak meg a szemedben, mert se bizodalmad, se érdeked nem fűződik ho\n\n---\n\n[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik."
       }
     },
     "series": {
