@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_134950_79011b",
-  "ts": "2026-12-29T13:49:50+00:00",
+  "id": "pkt_20261229_155150_14799d",
+  "ts": "2026-12-29T15:51:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "955d3947",
+  "h": "f6c3a986",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T13:49:50+00:00",
+    "updated_at": "2026-12-29T15:51:50+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Ha te se lennél hígagyú, nem nyúltad volna le a hülyegyerek siklóját, amivel simán a nyakunkra hozod a kopókat! Most akkor vihetünk mindent!\n\n---\n\n[Olmudreg_hu.docx]\nMejime is csak annak köszönhette az életét, hogy a levágott mancsú szörnyeteg, fájdalomtól elborult tudattal, egyenesen el akarta taposni őt. A villámgyors vetődése nem csak a vakon rárontó lábai elől, de a másik csapásától is megmenekítette.  Csak a levegőben érte el a lendülő mancs, legalább négy méterrel megnyújtva repülését."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA következményekbe még belegondolni is borzalmas volt. Péter gyomra mégsem ettől rándult görcsbe. A lehetőség, hogy valahol, valakik megtalálták azt, amit ő már hosszú évek óta kutat eredménytelenül, egyszerre keserítette el, és villanyozta fel.\n\n---\n\n[Olmudreg_hu.docx]\n– Egy évre rá, hogy hó esett, és sokáig megmaradt, a törzs lehúzódott a hegyekből, vissza a tavak vidékére, ahol addigra felszikkadt a sok összegyűlt víz. A felnőttek azonnal szorgos munkához láttak, mert az áradás sokmindent tönkretett Tavaspagonyban. Főleg csónakokat kellett újakat készíteni, de sok fa is eldűlt, kikorhadt a víztől, és így néhány család ház nélkül maradt. Csak én, meg néhány másik velem tartó ifjú barangoltunk ezalatt a farkastestvérekkel, mert még nem voltunk munkára foghatók, és jobban jártak velünk, ha elküldtek, semmint, hogy láb alatt legyünk… – itt néhány megjegyzés biztosította Olmudot afelől, hogy ez még manapság is így van, ám az ifjú csak egy megbocsátó mosolyt küldött válaszul, majd zavartalanul folytatta: – Így vettük észre, hogy kicsit korán jöttünk; a múnok nyájai, hogy miért, nem tudom, de még nem jöttek le a hegyi legelőkről. A falka egy ideig próbált s\n\n---\n\n[Alomba ebredve(munka).docx]\nEz az ember ért a mágiához, háza mégis tele van technokrata műremekekkel: fotocellás ajtók, kamerák, automata öntözőrendszer a kertben, és mindent a számítógépes rendszer szabályoz. A saját találmányai. Mintha összes mágia-tudásával a technokrata fejlődést szolgálná."
       }
     },
     "series": {
