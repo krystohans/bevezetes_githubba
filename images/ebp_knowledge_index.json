@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_060635_ed91c5",
-  "ts": "2026-12-29T06:06:35+00:00",
+  "id": "pkt_20261229_060927_bee5df",
+  "ts": "2026-12-29T06:09:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8774ed16",
+  "h": "c7d27457",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:06:35+00:00",
+    "updated_at": "2026-12-29T06:09:26+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Évek óta nem volt ilyen jó lelőhely! Ezek itt még szakadozottak, meg ki tudja, mi van rajtuk, de most azonnal felírjuk a helyet! Hozd a szextánst, Krisztó, te meg, Frici, azonnal állítsd le a hajócsavart, így is szétszaggathatott vagy ezret!\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik.\n\n---\n\n[Olmudreg_hu.docx]\nMár közel jártak a kaptató aljához, amikor a hegy ismét ellenük fordult. Először gyenge csilingeléssel elindult a magasból egy kis törmelékes pala, majd néhány pillanattal később egy egész kőfolyó követte."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMorek vigyora még szélesebb lett, ahogy fürgén meghajolt Baldi felé, jelezve, hogy köszöni az engedélyt, és sietve a társai után nézett.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Az nem lesz gond – bólintott Alex, és kis büszkeséggel gondolt a Kék Sirályon őrzött könyvtárára. Tucatnyi polc roskadozott a másolatok alatt, és a zárható részen még vagy tíz felszentelt, valódi könyv is akadt. Ez volt az igazi gyümölcse annak az elmúlt közel négy évtizednek, amit az öreg Hans Ballonmentel megbízásaival töltött a tengeren. Nem a nagy kincsekre vadászott, hanem tudást és kultúrát küldött a szárazföld belsejében porosodó Mukulasidonba. Ahogy ott kinőtt a városi könyvtár, felépült az iskola, azzal együtt gyarapodott az ő gyűjteménye is. Krisztó ott végzett navigációs iskolát, hát szinte biztos, hogy nála is meglesznek azoknak a tananyagoknak a másolatai, amikből oktatták. – És arról tudsz valami közelebbit, hogy mégis, mi a fenét keressünk majd azon a helyen?"
       }
     },
     "series": {
@@ -501,7 +501,7 @@
             "chapter_id": "hajomuhely_hajoepites",
             "subtopic": "7.3. A 22 Építhető Hajótípus Teljes Katalógusa (`SHIP_BASE_STATS`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261226_045614_6beec1",
@@ -698,7 +698,7 @@
       "K-32": {
         "art_id": "art_20261225_124155_b1534c",
         "title": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk tengereihez",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -2752,7 +2752,7 @@
         "priority": 3,
         "title": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk tengereihez",
         "lead": "Különös, lámpásfényű csend honol Holckopf mester mólóján, amikor a napnyugta után végre elül a kalapácsok zaja. Ilyenkor mutatkozik meg igazán a műhely csodája: huszonkét különböző álom szunnyad itt fából, rézből és sely",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep32",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
