@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_064417_b1e139",
-  "ts": "2026-12-29T06:44:17+00:00",
+  "id": "pkt_20261229_064430_20005f",
+  "ts": "2026-12-29T06:44:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b3a9b0f2",
+  "h": "9ec28eb0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:44:16+00:00",
+    "updated_at": "2026-12-29T06:44:30+00:00",
     "series_count": 1,
     "article_count": 74,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nák mögött. A zaj elültével hallható lett, hogy az alatta elterülő völgy rejtekében sebes hegyipatak tör utat magának, tajtékzó dühvel csapkodva az elé álló köveket. A hegygerinc vonulata, amit még éppen bevilágított az alábukó, rozsdaszínű napkorong, egyér\n\n---\n\n[egi_haboru.docx]\nHosszú ölelgetés és cuppogás után tudtak csak elválni, amikor Tim doktor már figyelmeztető krákogással jelezte, hogy neki is dolga volna.\n\n---\n\n[Olmudreg_hu.docx]\nÁm nem volt következő ütés. A szörny pofája hirtelen a fájdalom grimaszába torzult, aztán csodálkozásba meredt még egy néhány pillanatig. Hallatszott, ahogy újabb és újabb lövések érik hátulról. A nyilakkal teletűzdelt quetter Olmud lábai elé rogyott. Mögötte feltűntek az imént felszabadított íjászok, akik ezek szerint hamar reagáltak a megváltozott helyzetre. Hessgeron is köztük volt. Riadtan ugráló szemekkel kémlelt körbe, majd amikor meggyőződött róla, hogy egyelőre nincs újabb támadójuk, egy teli tegezt hajított Olmud felé."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\narmadik harcos mégis meglepte; felkarján vékony vágást ejtett a villanó penge. A negyedik életben maradt harcos beljebb, a fák között állt   dermedve, láthatóan még eszébe sem jutott támadni.    Raun oldalról rúgta térdhajlaton az őt megsebzőt, majd ugyanezt a rúgást tovább vezetve combtőnél törte el a másik lábát.        Az   zuhanó test már átvágott torokkal hanyatlott az avarra. A maradék kettő zárt támadást indított ellene, amit gyorsan fellazított néhány tánclépéssel kísért dupla vágással,       majd szemmel követhetetlen gyorsasággal kifordult előlük. Pördülése végén a jobboldali f\n\n---\n\n[egi_haboru.docx]\n...vagy inkább őt! Hideg borzongással futott végig rajta a felismerés: ha ezek tudnak a folyamatos látomásairól, simán nézhetik őrültnek, aki egy ott sem lévő akadályt látva ráveti magát a kormányra, amire aztán Billy bá’ sem számít…\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be."
       }
     },
     "series": {
