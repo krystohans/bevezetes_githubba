@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_061000_98ddd0",
-  "ts": "2026-12-29T06:10:00+00:00",
+  "id": "pkt_20261229_061008_24c79b",
+  "ts": "2026-12-29T06:10:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8c13b0e7",
+  "h": "dfb74088",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:10:00+00:00",
+    "updated_at": "2026-12-29T06:10:07+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nPróbált rájönni, miért akadt el a szava a látványtól, miért képtelen elfordítani róla a tekintetét, de aztán megérezte, hogy harchoz és éjsötét mágiákhoz szoktatott agya túl   ahhoz, hogy a felszíni látvány mögé pillanthasson vele.   Nézte hát inkább ezt a tökéletes csodát, az Úr pillanat szülte mesterművét, és megpróbálta minél részletesebben megőrizni a képet, mert tudta, hogy most már bármennyit élhet még – eónokra bezárva e\n\n---\n\n[Alomba ebredve(munka).docx]\nA lány végigsimított a szakállas arcon, ujjhegyével körberajzolta a félig elnyílt, duzzadt ajkakat, a szemöldök ívét. Öntudatlan sétája befejezéseként mutatóujját ráfektette az egyenes orra, mintegy lemérve annak hosszát, majd gyors mozdulattal a fiú vállára húzta a takarót, felpattant és elindult zuhanyozni."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nRaun végzett fogai élezésével, lovára terítette félig száradt pokrócát, felnyergelt, majd miután maga is felpattant, a fra-sadorissal bal kezének csuklójára kötözte a beleillő smaragdgombos ramierát. Előző nap a jobb csuklóján hordozta a másikat, és a mági\n\n---\n\n[Olmudreg_hu.docx]\n– Most nincs időm elmagyarázni. Blasztodon messze merészkedett a saját területétől, és ha nem akarja magára vonni egy másik sárkányúr haragját, indulnunk kell."
       }
     },
     "series": {
