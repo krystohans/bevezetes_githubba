@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_070653_22a0d1",
-  "ts": "2026-12-29T07:06:53+00:00",
+  "id": "pkt_20261229_070707_8ff758",
+  "ts": "2026-12-29T07:07:07+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "366d2c46",
+  "h": "3d2b5aad",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:06:53+00:00",
+    "updated_at": "2026-12-29T07:07:07+00:00",
     "series_count": 1,
     "article_count": 75,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nRaun kíváncsi lett volna, honnan tettek szert az ősöreg keresőszerszámra, amit – akár csak a nyakában lógó medaliont     lelke pontos lenyomataként, személyesen csakis az ő számára készíthettek nagyhatalmú boszorkány urak.  Afelől, ho\n\n---\n\n[Olmudreg_hu.docx]\n– Én már most megyek – nyögte végül. – A törzsnek megyek segíteni, elhozni a fát. És aki egy kicsit is a törzsbe tartozónak érzi magát, az velem tart.\n\n---\n\n[egi_haboru.docx]\n– Khm. Talán nem őt fogják minden rosszcsont kisfiúhoz kiküldeni – adta meg a választ kis vállvonogatás kíséretében az ügynök. Bár nagyszerűen tartotta magát, az uborkaorr enyhén lilásabb színt öltött, és az a kis krákogás is azt jelezte, hogy váratlanul érte a kérdés. Joe úgy érezte, szúrhat még egyet, hátha kap valami választ:"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n– Az nem lesz nehéz. Felgurul a város elejéig, és a benzinkút után már látni fogja. Neon. Ott világít, hogy motel. Kábé tíz dolcsiér kap szobát. Na, ez kész! – egyenesedett fel a Buick motorházteteje alól. – Akár már mehet is.\n\n---\n\n[egi_haboru.docx]\nJoe nagyon nem akart beszélni az álmairól, de tudta, eddig csak azért élte túl ép ésszel, mert valahol tudta, ha túl szörnyűvé válnak az álomképek, képes lesz felébredni. Bealtatózva ez a kétes biztonságérzet nem lenne meg."
       }
     },
     "series": {
