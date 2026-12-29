@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_044810_6d2b04",
-  "ts": "2026-12-29T04:48:10+00:00",
+  "id": "pkt_20261229_045023_1b9e56",
+  "ts": "2026-12-29T04:50:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "8973ada8",
+  "h": "e8df2a33",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -72,9 +72,9 @@
       {
         "id": "art_20261228_214405_0473db",
         "t": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sö",
-        "st": "ARTICLE_READY",
+        "st": "SENT_TO_MUSE",
         "dec": "NONE",
-        "ms": "NOT_SENT",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
