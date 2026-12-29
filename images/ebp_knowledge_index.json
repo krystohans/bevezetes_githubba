@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_061819_0bfeb5",
-  "ts": "2026-12-29T06:18:19+00:00",
+  "id": "pkt_20261229_061847_1b4363",
+  "ts": "2026-12-29T06:18:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7ed1ad0e",
+  "h": "4b6dbbb7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:18:18+00:00",
+    "updated_at": "2026-12-29T06:18:47+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Nem egészen. Miután meguntam, hogy már sokadjára mondatják el velem ugyanazt, kikötöttem, hogy a további kérdéseikre csak a ti jelenlétetekben és ügyvéddel vagyok hajlandó válaszolni.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Ajaj, ez komolynak hangzik! – próbálta meg Chris tréfával oldani asszonya szigorát. Sikertelenül. Kényszeredetten vonult utána a konyhába. Leült az asztalhoz. Az ablakon túl már éledezett a város. A hajnali napfény még csak szürkítette az eget, az utcán égtek a lámpák, de már mélyen dübörgött a new yorki autók tömege. Negyven perc múlva ő is egy lesz a többmillió autós között.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nWarvik sziklabércekről lezúduló  városa a Casada-folyó túloldaláról fenséges látvány, éjszakai utcáit járva maga a pokol. Messziről"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA falu népe utat nyitott hazatért harcosainak a Buthellek háza felé. Koso feladata volt a corga pénzügyeinek intézése, így a zsákmány számba vétele is. Ő már a kapujában állva várta jöttüket, s széles mozdulattal invitálta beljebb az egész társaságot. Miut\n\n---\n\n[Alomba ebredve(munka).docx]\n(Mihori tanácskozás arról, miként is lehetnének a túlnan maradók segítségére, főként a most születő különleges figurák tekintetében.)\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Nem, valahogy a szolgaszállásra csalhatták az öreget. Át kellett vánszorognom vele a házig, közben mondta el, hogy szerinte ki van az egész mögött, meg, hogy régen a Cherubionon szolgált tengerészként, és neki kellett elmenekítenie egy táskányi kincset…"
       }
     },
     "series": {
