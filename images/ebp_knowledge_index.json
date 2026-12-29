@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_044534_75d204",
-  "ts": "2026-12-29T04:45:34+00:00",
+  "id": "pkt_20261229_044814_e9ddeb",
+  "ts": "2026-12-29T04:48:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2565f7dc",
+  "h": "69c619f4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:45:34+00:00",
+    "updated_at": "2026-12-29T04:48:14+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n- A sok tudós butaságát felejtsd el. Akkor jöttünk mi Ázsiából, amikor ufók építettek piramisokat a Szaharában! Mikor a fehér ember civilizációja még csak Afrika körül terjedt el, mi már ott voltunk ősi városainkban, amikről a legendáink szólnak.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nEgy virtuális karakter a Terra irányításával esetleg beléd rúg egy nagyot a virtuális világon, de ha felébredsz, maximum az emléke fáj. Ha viszont egy ilyen programozott lelket küldenek a Terra világaira, az bármikor elfoglalhatja a hasonmása testét - a Terra nem fogja tudni megkülönböztetni a kettőt. A Lélekvadász feladata lett volna valami fürkészt telepíteni a Terra rendszerébe, amivel le tudják másolni a fent lévő lelkeket, és a beküldött másolatokkal elfoglalhatták volna a terravilágokon lévők védtelen testeit.\n\n---\n\n[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[Olmudreg_hu.docx]\n– Nem. Csak zsibbaszt, és megpuhítja a húst a csípés helyén. Viszont annyian vannak, hogy pillanatok alatt csontig csupaszítják, ami a hálójukba kerül. Amíg ezt elkerülitek, nem jelentenek veszélyt."
       }
     },
     "series": {
