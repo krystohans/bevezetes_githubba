@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_053946_7bef94",
-  "ts": "2026-12-29T05:39:46+00:00",
+  "id": "pkt_20261229_054004_8042d2",
+  "ts": "2026-12-29T05:40:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ba992660",
+  "h": "a0a2821d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:39:46+00:00",
+    "updated_at": "2026-12-29T05:40:04+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Csssst! Ugye nem akarod felébreszteni a rendőrbácsikat odakint? Tudod, egy éjszakás nővér tud csendben maradni, ha akar.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nA ház, amiben a különös alakú tűzhely volt, a falu magasabbik végében állt. Ezért is nem költöztek bele, hiszen minden irányból érték a szelek. Ablakait sem deszka fedte, hanem valami jégszerű anyag, ami vékony volt és átlátszó, és úgy engedhette kifelé a meleget, mint egy nyitott ajtó. Mejiméék innen szerezték a ruháiknak való anyagot és a lábbelijüket megérkezésük után, ám azóta nem szívesen jártak felé, akárcsak a többiek. A tűzrevaló, fából készült holmikat természetesen kihordták belőle, de egyébként magányosan emelkedett a ház a falu fölé.\n\n---\n\n[Alomba ebredve(munka).docx]\nBijránban már könnyebb dolguk volt. Komoly katonai állomásoztatóhely lévén viszonylag karbantartott utak és sok kocsma jellemezte az oázist.\n\n---\n\n[teakonyv.docx]\nTűzben nyilvánul meg Ram pusztító erejeKínját rettegi a halált megvető seregDe pusztíthat élelmet, lakhelyet egyarántHatalmas felelősség e tűz irányításaVégső pusztulásra ítéli mit felemésztSzéllel fordul, könnyen égeti meg szítójátHalál ura lesz, ki irányítja."
       }
     },
     "series": {
