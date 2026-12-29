@@ -1,0 +1,104 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_060539_029025",
+  "ts": "2026-12-29T06:05:39+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_rss_clockss_celebrates_a",
+  "ref": "",
+  "h": "0782b2da",
+  "d": {
+    "id": "art_20261229_060344_35994a",
+    "ref_code": "H-20",
+    "category": "breaking_rss",
+    "priority": 2,
+    "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
+    "lead": "Háromévnyi mérnöki egyeztetés után megjelent az ISO/IEC 22424:2026 jelzetű EPUB/A szabvány, amely új fájltípus helyett egy tartós, archiválásra csiszolt változatot ad az e-könyvek kezébe. Miközben a nemzetközi sajtó egyetlen szóval sem említi Magyarországot, a hír itthon pontosan a 2025 óta kötelező akadálymentes EPUB 3 és a merev PDF/A-ra épülő hazai archívumok metszéspontján robban be.",
+    "mood": "verne_krystohans",
+    "chars": 6658,
+    "article_markdown": "Háromévnyi mérnöki egyeztetés után megjelent az ISO/IEC 22424:2026 jelzetű EPUB/A szabvány, amely új fájltípus helyett egy tartós, archiválásra csiszolt változatot ad az e-könyvek kezébe. Miközben a nemzetközi sajtó egyetlen szóval sem említi Magyarországot, a hír itthon pontosan a 2025 óta kötelező akadálymentes EPUB 3 és a merev PDF/A-ra épülő hazai archívumok metszéspontján robban be.\n\nOlvtársak!\n\nEgy négyszáz éves papírkötetnek meglehetősen szerény az üzemeltetési igénye: ne ázzon el, ne rágja meg a szú, és legfeljebb hunyorogjon mellette egy gyertyaszál – vagy Abrigó kék fényű Holdja, ha épp az ablakpárkányon maradt. A digitális könyv viszont jóval kényesebb jószág. Elég néhány jó szándékú szoftverfrissítés, egy csődbe ment webáruház vagy egy túlbuzgón kódolt másolásvédelem, és máris búcsút mondhatunk az életműnek, ahogyan a [Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső](https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765) című írásunkban már láttuk: egyetlen kattintással borul sötétbe az egész polc.\n\n## Új szabvány új csomagolás nélkül: mi az az EPUB/A?\n\nA CLOCKSS digitális archiválási szervezet nemrég lelkesen köszöntötte a frissen publikált **Code of practice for EPUB 3 archiving for long-term preservation (EPUB/A)** szabványt, hivatalos nevén az **ISO/IEC 22424:2026** előírást. Ritka pillanat ez a műszaki világban, amikor a józan ész nyer: a dokumentum **nem talál ki új fájlformátumot**. Helyette a már ismert **EPUB 3** egy szigorúbb, megőrzésbarát részhalmazát szabja meg.\n\nKicsit olyan ez, mint amikor Holckopf mester nem épít új bárkát a nulláról minden hullámverés után, csak kicseréli a korhadó dúcokat a már bevált gerendázatban. A mérnöki logika régről ismerős: ugyanez a gondolat szülte annak idején a **PDF/A** szabványt is. Ha kigyomláljuk a múlandó látványtrükköket, sokkal könnyebbé válik a későbbi technológiai migráció – a könyvtárak, a tudományos kiadók és az akadálymentesítéssel foglalkozó műhelyek pedig fellélegezhetnek, hogy egy évtizedek múlva megnyitott fájl nem esik szét szilánkjaira a képernyőn.\n\n## Itthon már törvény tiltja a lakatot – de ki segít a kis kiadóknak?\n\nKülföldön most ünneplik az elvet, nálunk viszont a jogalkotó egy fontos lépést már évekkel ezelőtt megtett. A kötelespéldányokról szóló **717/2020. (XII. 30.) Korm. rendelet 14. §-a** előírja az online e-könyvek nyílt formátumban (a gyakorlatban PDF/A-ban vagy EPUB-ban) történő leadását az Országos Széchényi Könyvtár (OSZK) Digitális Könyvtárába. A legszebb mondat pedig **a 14. § (5) bekezdése**: a kötelespéldány **nem tartalmazhat másolásvédelmet (DRM-et)**. Vagyis ha egy kereskedelmi bolt egyszer csak lehúzza a rolót, a nemzeti könyvtárban őrzött példány még nyugodtan tovább élhet.\n\nA hazai tudományos világban mégis megmaradt egy merev kőszikla. Az **MTA REAL** (az MTA 24/2016. elnöki határozata nyomán), az **ELTE EDIT** és a **Károli Gáspár Református Egyetem intézményi repozitóriuma (KRE Repozitórium)** polcain eddig szinte egyeduralkodó volt a **PDF/A**. Tisztességes, megbízható öntvény, csak épp telefonon vagy e-olvasón nagyjából olyan kényelmes bogarászni, mint egy összehajtogatott hajózási térképet a huzatban. Az EPUB/A segítségével az **MTMT**-hez kapcsolt egyetemi kiadók végre olyan, kijelzőre áttördelhető szakkönyvek archiválásában gondolkodhatnak, amelyeket nem fertőznek meg törött külső hivatkozások vagy idővel elnémuló szkriptek.\n\nRáadásul itthon két malomkő is egyszerre forog. Az uniós akadálymentesítési irányelvet (**2019/882/EU**) átültető **2022. évi XVII. törvény** **2025. június 28-án hatályba lépett előírásai** – az átmeneti szabályokra figyelemmel – ettől a naptól kötelezővé tették az akadálymentességi követelmények teljesítését az új e-könyvek és kapcsolódó szolgáltatások esetében, amelyek műszaki alapja az **EPUB 3 / EPUB Accessibility 1.1**. Míg a magyar törvény a bolti használhatóságra és a hozzáférhetőségre ügyel, az EPUB/A pontosan ugyanezt a vázat készíti fel a hosszú távú, évtizedes túlélésre.\n\nÉs mit tehet ma egy magyar független szerző vagy mikrokiadó, aki nem szívesen bízza az életművét zárt ökoszisztémák (például a Kindle/KDP vagy az Adobe DRM) pillanatnyi szeszélyére? Ahogyan a [Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?](https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881) cikkünkben is boncolgattuk, ég és föld a különbség egy távoli szerverről bérelt olvasási engedély és egy saját fiókban őrzött példány között. A valódi mentőöv itthon ma három egyszerű lépésből áll: **DRM-mentes OSZK-kötelespéldány**, önkéntes elhelyezés a **Magyar Elektronikus Könyvtárban (MEK)**, valamint egy tiszta, beágyazott betűtípusú, szabványos metaadatokkal felszerelt EPUB mesterfájl, amelyet nem ér váratlanul az EPUB/A eljövetele.\n\n## Amit őszintén nem tudunk (még)\n\nMielőtt bárki lázas tömegkonvertálásba fogna, húzzuk meg a józanság határát, és nézzük meg, miről hallgat a hír. A beszámoló **sem Magyarországot, sem egyetlen közép-kelet-európai vagy más konkrét országot nem nevesít** – így a szomszédos országok hazaihoz hasonló archiválási lépéseiről felelőtlenség lenne találgatni, még akkor is, ha az uniós akadálymentesítési keret közös talajt teremt a régióban.\n\nNem derül ki a forrásból a szabvány **pontos megjelenési napja** sem (kizárólag az ISO/IEC 22424:2026 azonosító), ahogyan az sem, hogy **mely multimédiás vagy interaktív EPUB 3 elemeket tiltja vagy követeli meg**. Sőt, jelenleg egyetlen **támogató szoftvert, kiadói rendszert vagy megfelelőségi ellenőrző (validátor) eszközt** sem említ a szöveg. Ez most még a tervrajz pillanata, nem a nagy költözködésé.\n\n## Saját fiók vagy múzeumi polc?\n\nAz EPUB/A mögötti nagy kérdés – hogyan marad meg egy digitális könyv lakatok és múlandó webshopok nélkül úgy, hogy évtizedek múlva is gond nélkül olvasható legyen – kísértetiesen ismerős az eBookPirates háza táján is. Pontosan ebből a makacs elvből született a **Krystálykönyv** és az offline saját példány gondolata: amit egyszer a polcodra tettél, az maradjon meg a saját helyi széfedben, és ne párologjon el egy felhős szerverleállás vagy valami újabb DRM-szeszély miatt. Persze ne keverjük össze a szerepeket: a Krystálykönyv egy élő, olvasásra termett példány és ökoszisztéma-eszköz, nem pedig szigorú ISO archiválási szabvány. Mégis kifejezetten biztató látni, hogy a nemzetközi könyvtári világ is ugyanabba az irányba evez: a nyitott, tartós, szabványos alapok felé.\n\nMert a legjobb könyvespolc sosem a legnagyobb szerverfarm, hanem az, amelyről az unokánk is gond nélkül leveszi a kötetet, lefújja róla a port, és a kedvenc fejezet közepén sem ugrik fel neki egy ablak, hogy lejárt az előfizetés.\n\n**Forrás:** [CLOCKSS Celebrates a New International Ebook Standard for Preservation – NewsBreaks](https://newsbreaks.infotoday.com/Digest/CLOCKSS-Celebrates-a-New-International-Ebook-Standard-for-Preservation-177942.asp)\n\n---\nForrás: https://newsbreaks.infotoday.com/Digest/CLOCKSS-Celebrates-a-New-International-Ebook-Standard-for-Preservation-177942.asp",
+    "sources": [
+      "https://newsbreaks.infotoday.com/Digest/CLOCKSS-Celebrates-a-New-International-Ebook-Standard-for-Preservation-177942.asp"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261229_060344_35994a_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 92,
+    "krystohans_model_approved": true,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Egy négyszáz éves papírkötetnek elég, ha nem ázik el, a digitális könyvünket viszont egyetlen szoftverfrissítés, csődbe ment webáruház vagy makacs másolásvédelem is elnémíthatja – most mégis új fájltípus nélkül született meg az e-könyvek hosszú távú időkapszulája.\n\nA legfontosabb tények és számok a friss EPUB/A szabványról:\n\n• 3 év fejlesztés, új csomagolás nélkül: megjelent az ISO/IEC 22424:2026 (EPUB/A) előírás, amelyet a CLOCKSS archiválási szervezet is üdvözölt. A PDF/A logikájára építve nem talál ki új formátumot, hanem a már ismert EPUB 3 szigorúbb, megőrzésbarát részhalmazát szabja meg.\n• Hosszabb túlélés, kevesebb törés: a múlandó trükkök kiszűrésével a fájlok évtizedek múlva is könnyebben migrálhatók maradnak, és nem hullnak szét törött külső hivatkozások vagy veszélyes szkriptek miatt.\n• 2025. június 28. óta él az akadálymentesítési elvárás: az EU 2019/882/EU irányelvét átültető 2022. évi LXIX. törvény itthon is kötelezővé tette az akadálymentes e-könyvet (EPUB 3 / EPUB Accessibility 1.1) – az EPUB/A pontosan ennek ad több évtizedes archiválási keretet.\n• Nyitott kérdések az interaktív elemeknél: a forrás egyelőre nem közli sem a pontos közzétételi napot, sem a részletes technikai megkötéseket (például az interaktív és multimédiás funkciók sorsát), sem a támogató szoftverek és validátorok listáját.\n\nÉs hol vagyunk mi ebben?\n\nMagyarországon a jogi alap egy lépéssel már előrébb is járt: a kötelespéldányokról szóló 717/2020. (XII. 30.) Korm. rendelet 14. §-a szerint az OSZK Digitális Könyvtárába leadandó online e-könyvnek nyílt formátumúnak (PDF/A vagy EPUB), a 14. § (5) bekezdése értelmében pedig szigorúan DRM-mentesnek kell lennie. A hazai tudományos szférában (MTA REAL, ELTE EDIT, Károli KREPOZIT) mégis szinte egyeduralkodó a merev PDF/A, amelyet telefonon vagy e-olvasón nehézkes forgatni – az EPUB/A révén az MTMT-hez kapcsolt egyetemi kiadók végre kijelzőre áttördelhető szakkönyveket is megőrizhetnek. Őszinte adathiány ugyanakkor, hogy a forrás sem Magyarországot, sem egyetlen más közép-kelet-európai vagy konkrét szomszédos országot nem nevesít, így a régiós gyakorlatról felelőtlenség lenne találgatni. Itthon ma egy független szerzőnek vagy mikrokiadónak három józan lépés áll nyitva a zárt ökoszisztémák (pl. Kindle/KDP vagy Adobe DRM) helyett: a DRM-mentes OSZK-kötelespéldány, az önkéntes elhelyezés a Magyar Elektronikus Könyvtárban (MEK), valamint egy tiszta, beágyazott betűtípusú és szabványos metaadatokkal ellátott EPUB mesterfájl.\n\nAz EPUB/A mögött húzódó nagy kérdés – hogyan marad meg egy digitális könyv DRM-bilincsek és múlandó boltok nélkül, még évtizedek múlva is olvashatóan – pontosan az a tervezési logika, amelyből az eBookPirates projekt saját, helyi böngészőtárba (OPFS) menthető .kryst konténere és 16 karakteres HEX könyvazonosítója is kinőtt. Bár a jelenleg működő .kryst egy interaktív ökoszisztéma-formátum, nem pedig ISO archiválási szabvány, hosszú távú tervként és nyitott lehetőségként kifejezetten izgalmas irány, hogyan tudna a jövőben szorosan illeszkedni az olyan nyitott, akadálymentes alapkövekhez, mint az EPUB/A.\n\nTi mit gondoltok: itthon a megszokott, merev PDF/A mellett valóban teret nyer majd a könyvtárakban és az egyetemi repozitóriumokban az EPUB/A, és ti milyen formátumban bíztok meg leginkább, ha több évtizedre szeretnétek eltenni egy digitális könyvet?\n\nhttps://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Egy négyszáz éves papírkötetnek elég, ha nem ázik el, a digitális könyvünket viszont egyetlen szoftverfrissítés, csődbe ment webáruház vagy makacs másolásvédelem is elnémíthatja – most mégis új fájltípus nélkül született meg az e-könyvek hosszú távú időkapszulája.\n\nA legfontosabb tények és számok a friss EPUB/A szabványról:\n\n• 3 év fejlesztés, új csomagolás nélkül: megjelent az ISO/IEC 22424:2026 (EPUB/A) előírás, amelyet a CLOCKSS archiválási szervezet is üdvözölt. A PDF/A logikájára építve nem talál ki új formátumot, hanem a már ismert EPUB 3 szigorúbb, megőrzésbarát részhalmazát szabja meg.\n• Hosszabb túlélés, kevesebb törés: a múlandó trükkök kiszűrésével a fájlok évtizedek múlva is könnyebben migrálhatók maradnak, és nem hullnak szét törött külső hivatkozások vagy veszélyes szkriptek miatt.\n• 2025. június 28. óta él az akadálymentesítési elvárás: az EU 2019/882/EU irányelvét átültető 2022. évi LXIX. törvény itthon is kötelezővé tette az akadálymentes e-könyvet (EPUB 3 / EPUB Accessibility 1.1) – az EPUB/A pontosan ennek ad több évtizedes archiválási keretet.\n• Nyitott kérdések az interaktív elemeknél: a forrás egyelőre nem közli sem a pontos közzétételi napot, sem a részletes technikai megkötéseket (például az interaktív és multimédiás funkciók sorsát), sem a támogató szoftverek és validátorok listáját.\n\nÉs hol vagyunk mi ebben?\n\nMagyarországon a jogi alap egy lépéssel már előrébb is járt: a kötelespéldányokról szóló 717/2020. (XII. 30.) Korm. rendelet 14. §-a szerint az OSZK Digitális Könyvtárába leadandó online e-könyvnek nyílt formátumúnak (PDF/A vagy EPUB), a 14. § (5) bekezdése értelmében pedig szigorúan DRM-mentesnek kell lennie. A hazai tudományos szférában (MTA REAL, ELTE EDIT, Károli KREPOZIT) mégis szinte egyeduralkodó a merev PDF/A, amelyet telefonon vagy e-olvasón nehézkes forgatni – az EPUB/A révén az MTMT-hez kapcsolt egyetemi kiadók végre kijelzőre áttördelhető szakkönyveket is megőrizhetnek. Őszinte adathiány ugyanakkor, hogy a forrás sem Magyarországot, sem egyetlen más közép-kelet-európai vagy konkrét szomszédos országot nem nevesít, így a régiós gyakorlatról felelőtlenség lenne találgatni. Itthon ma egy független szerzőnek vagy mikrokiadónak három józan lépés áll nyitva a zárt ökoszisztémák (pl. Kindle/KDP vagy Adobe DRM) helyett: a DRM-mentes OSZK-kötelespéldány, az önkéntes elhelyezés a Magyar Elektronikus Könyvtárban (MEK), valamint egy tiszta, beágyazott betűtípusú és szabványos metaadatokkal ellátott EPUB mesterfájl.\n\nAz EPUB/A mögött húzódó nagy kérdés – hogyan marad meg egy digitális könyv DRM-bilincsek és múlandó boltok nélkül, még évtizedek múlva is olvashatóan – pontosan az a tervezési logika, amelyből az eBookPirates projekt saját, helyi böngészőtárba (OPFS) menthető .kryst konténere és 16 karakteres HEX könyvazonosítója is kinőtt. Bár a jelenleg működő .kryst egy interaktív ökoszisztéma-formátum, nem pedig ISO archiválási szabvány, hosszú távú tervként és nyitott lehetőségként kifejezetten izgalmas irány, hogyan tudna a jövőben szorosan illeszkedni az olyan nyitott, akadálymentes alapkövekhez, mint az EPUB/A.\n\nTi mit gondoltok: itthon a megszokott, merev PDF/A mellett valóban teret nyer majd a könyvtárakban és az egyetemi repozitóriumokban az EPUB/A, és ti milyen formátumban bíztok meg leginkább, ha több évtizedre szeretnétek eltenni egy digitális könyvet?\n\nhttps://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Háromévnyi munka után elkészült az EPUB/A (ISO/IEC 22424:2026) archiválási szabvány, amely új fájlformátum nélkül tenné évtizedekre időtállóvá az e-könyveket. Megnéztük, mit üzen ez Magyarországnak – ahol a DRM-mentes OSZK-kötelespéldány már törvény, a 2025. június 28-tól kötelező akadálymentes EPUB 3 viszont még csak most keresi a helyét a merev PDF/A mellett.",
+      "fb_first_comment": "A teljes oknyomozó cikk, a magyar jogszabályi háttérrel és a forrás által nyitva hagyott kérdésekkel itt olvasható: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Egy négyszáz éves papírkötetnek elég egy száraz polc – egy e-könyv viszont egyetlen lekapcsolt szerverrel eltűnhet. Elkészült a három éven át fejlesztett ISO/IEC 22424:2026 (EPUB/A) szabvány, amely a PDF/A logikájával teszi évtizedekre megőrizhetővé az EPUB 3 kiadványokat. Itthon már törvény tiltja a DRM-et az OSZK-kötelespéldányon, és 2025 nyara óta kötelező az akadálymentes EPUB 3 – mégis a merev PDF/A uralja a tudományos archívumokat. Hol marad a valódi digitális időkapszula? A teljes írás linkje a bióban és Patreonon! #ekonyv #epub #epuba #digitalismegorzes #magyarkonyv #ebook #digitalpreservation",
+      "threads": "Megjelent az új nemzetközi EPUB/A (ISO/IEC 22424:2026) archiválási szabvány – Magyarországot persze meg sem említi a hír, pedig itthon a 2025 óta kötelező akadálymentes EPUB 3 és a DRM-mentes OSZK-kötelespéldány már előkészítette a terepet. Egyelőre viszont azt sem tudni, melyik szoftver vagy validátor támogatja. Rohanni még kár konvertálni, gondolkodni viszont nagyon érdemes: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Elkészült az ISO/IEC 22424:2026 (EPUB/A) szabvány: új fájltípus nélkül tartós e-könyveket ígér. Itthon a DRM-mentes OSZK-példány már törvény, a PDF/A viszont szorít. https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Három év után itt az ISO/IEC 22424:2026 (EPUB/A) e-könyv-archiválási szabvány. Itthon már törvény tiltja a DRM-et a kötelespéldányon, mégis a merev PDF/A uralkodik. Részletek: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20261229_060344_35994a",
+  "refs": [
+    {
+      "art_id": "art_20261221_190101_302c2e",
+      "ref_code": "H-14",
+      "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+      "lead": "A DRM-mentes helyi megőrzés és az offline saját tarisznya gondolatánál szőjük be természetesen, példaként arra, miért nem mindegy, hogy a kedvenc könyvünk egy távoli szerveren vagy a saját gépünkön él tovább.",
+      "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+      "series": null
+    },
+    {
+      "art_id": "art_20261219_045549_558e0b",
+      "ref_code": "N-05",
+      "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+      "lead": "A digitális örökség törékenységéről és az archiválási kényszerről szóló átkötésben hivatkozzunk rá, amikor felvetjük, mi választ el egy valóban időtálló digitális könyvtárat egy egyik napról a másikra lekapcsolható gyűjteménytől.",
+      "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+      "series": null
+    },
+    {
+      "art_id": "art_20261218_000110_09a619",
+      "ref_code": "K-14",
+      "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+      "lead": "Kedves Olvtársak! Aki először lép ki a Kozmikus Terminál ajtaján, könnyen érezheti úgy magát, mint egy szárazföldi patkány a forgószélben – Meerwolf kapitány vi",
+      "url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 14,
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)",
+        "prev_art_id": "art_20261217_150049_7619d2",
+        "prev_ref_code": "K-13",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_024150_b28d32",
+      "ref_code": "K-04",
+      "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+      "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+      "url": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 4,
+        "chapter_id": "kezdo_lepesek_belepes",
+        "subtopic": "belépés és regisztráció",
+        "prev_art_id": "art_20261214_024044_3693e8",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
