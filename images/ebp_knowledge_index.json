@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_045405_f1c6ff",
-  "ts": "2026-12-29T04:54:05+00:00",
+  "id": "pkt_20261229_045958_59c633",
+  "ts": "2026-12-29T04:59:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9b910307",
+  "h": "37247128",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:54:05+00:00",
+    "updated_at": "2026-12-29T04:59:58+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nViszont ezt így nem lehet folytatni. Szintén tananyag, hogy ez hová vezet. Akkor meg inkább kiugrik az ablakon. Innen a negyvenedik emeletről ez lenne a legtutibb megoldás.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKözben Karas nekivadultan rángatta jobbra-balra az egyre ernyedtebben kapálódzó Jonast. A tarkójánál sikerült elkapnia, és ő az a fajta kutya volt, aki egy tenyészbikát is földre vitt, ha fogást talált rajta. Jonasnak nem volt keze ügyében az ólmos botja, amivel pár órával korábban még le tudta verni magáról a bokáját marcangoló ebet.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nErélyes hangja nyomán máris két alabárdos lépett a hirtelen  e sápadó nemeshez, az őrség parancsnoka pedig szinte a semmiből termett az asztalfőnél."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Az a minta az oldalán – mutatta Krisztó – egy kódolt jel. Az automaták előtt így írták le a térbeli helyek pontos navigációs adatait. Már nem tananyag az iskolákban, épp csak megemlítik, de nagyapa megtanított rá. Igaz, ez valami bonyolultabb. Kelleni fog egy régi kódleíró jegyzet, hogy vissza tudjam fejteni.\n\n---\n\n[egi_haboru.docx]\n– Ébredj, Joe! – nézett mélyen a szemébe. – Fel kell tudnod ébredned a hús kínjából, hogy a szellemvilág küszöbét átléphesd!"
       }
     },
     "series": {
