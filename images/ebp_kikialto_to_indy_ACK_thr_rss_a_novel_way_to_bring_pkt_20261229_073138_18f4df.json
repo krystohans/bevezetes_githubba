@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_073138_18f4df",
+  "ts": "2026-12-29T07:31:38+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_a_novel_way_to_bring",
+  "ref": "pkt_20261229_073039_9e8518",
+  "h": "c84cf49b",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20261229_073039_9e8518"
+  }
+}
