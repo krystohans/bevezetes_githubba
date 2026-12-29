@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_053032_f9f472",
-  "ts": "2026-12-29T05:30:32+00:00",
+  "id": "pkt_20261229_053504_de8928",
+  "ts": "2026-12-29T05:35:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "77cfbcdd",
+  "h": "62c9c2b3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:30:32+00:00",
+    "updated_at": "2026-12-29T05:35:03+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó szeme összeszűkült a haragtól. Hát, márpedig nem azért halt meg az anyja és a nagyapja, hogy végül a gyilkosaiké legyen!\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nSorban mindegyikükhöz odalépet, és eloldozta őket. Közben nem nézett a szemükbe, és próbálta kerülni pillantásával a megtépett ruhák, a mögüle kivillogó megalázott testek látványát is.\n\n---\n\n[egi_haboru.docx]\n– Hogy le vagyok kötve, büdös és száraz a szám, nem csak a szememhez nem tudok hozzányúlni, de a hasamat sem tudom megvakarni magamnak. Úgy érzem magam, mint valami kísérleti nyúl a vágódeszkán.\n\n---\n\n[teakonyv.docx]\nA harcos ellenfele erejét veszi elElőbb harc nélküli győzelemre törekszikDe ha támad, csattan a lég mozdulatátólCélja onnantól az ellenség levágásaFegyvert, páncélt elkerülve puha húsba szúrSzükség szoríthatja csak hosszas küzdelemreKész cselt vetni a gyors győzelemért."
       }
     },
     "series": {
