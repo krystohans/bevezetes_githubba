@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_054811_d31c07",
+  "ts": "2026-12-29T05:48:11.053041+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_k_cikk_altalanos_szabaly_20261229",
+  "d": {
+    "muse_status": "RULE_RECORDED",
+    "note": "Altalanos szabaly Tamas dontese alapjan (2026-12-29 06:47 CET): napi egy K-cikk (Kalauz) 16:00-kor Europe/Budapest, amit Tamas Kuldés Indynek gombbal kuld. A kuldes az engedely, kulon datumot nem kell megadnia: Indy utemezi a kovetkezo olyan nap 16:00-jara, amelyen meg nincs K-cikk utemezve. Az 05:55-os napi cikk mellett delutan plusz K-cikk is kimehet aznap. Egyedi datum felulirja a szabalyt. Gomb nelkuli Kikialto-kuldes tovabbra sem engedely. Videogeneralas es idozitett publikalas Indy munkaja publikalaskor, keret hijan VIDEO_REQ; kerjuk, a motor ne generaljon automatikusan videot a Kuldés Indynek uton, es a kijelolt 16:00-s idopontokban kuldjon PUBLISH_GO-t. Ez nem cikk-atiras keres es nem co-edit.",
+    "video_owner": "indy_at_publication",
+    "auto_video_by_motor": false,
+    "co_edit": false
+  },
+  "h": "039ac9ed"
+}
