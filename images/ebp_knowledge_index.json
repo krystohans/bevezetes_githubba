@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_082523_dae898",
-  "ts": "2026-12-29T08:25:23+00:00",
+  "id": "pkt_20261229_082536_5d064d",
+  "ts": "2026-12-29T08:25:36+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c07836f2",
+  "h": "c67eebb2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:25:23+00:00",
+    "updated_at": "2026-12-29T08:25:36+00:00",
     "series_count": 1,
     "article_count": 79,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nFigyelte a hullámok táncát, a hajnali napsugarak szivárványszín csillogását a vízen, a tenger játékát a fénnyel, de gondolatai máshol, időben-térben szinte mérhetetlen távolságban kalandoztak.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nd ápolására küldött emberek  holtan fekszenek a híd körül, a reggeli őrjáratnak pedig már órák óta vissza kellett volna érkeznie. Az ő keresésükre indultam, én lettem volna a déli őrjárat vezetője…\n\n---\n\n[feltoltesek1.docx]\nhogy oldja a feszültségét, Péter nekidőlt a bejárat melletti falnak, és mély lélegzeteket véve próbált ráhangolódni arra a nyugtató hullámra, amit az egész városban sugároztak több-kevesebb sikerrel, próbálva csillapítani a lakosok agresszív indulatait."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nHűség és engedelmesség a sereg lelkeAz a fél győz, hol e két erény erősebbNayanoknál használ jutalom és büntetésIgaz harcosoknál Rhonogul igazságaHogy meglegyen a vezér iránti bizalomA sereg hadereje mindezek után jönNélkülük győzni lehetetlenség.\n\n---\n\n[Alomba ebredve(munka).docx]\nRendszertani besorolás és származási hely szerint elkülönítve - viszont szédítő szimmetrikus alakzatokban kiültetve - pompáztak a csodálatosnál csodálatosabb növények. Mind virágzott. A délutáni gyenge szellő a palota felől lengedezett. Könnyű illat töltötte be a levegőt, az ágyások között elrejtett kis szökőkutak üdítően tavasziassá varázsolták a légkört. A harsogó-tarka növénytömeg megduplázódott a parkot koronázó kristálypalota tükrében: Gyönyörűen faragott márvány oszlopok tartották a mahagóni keretbe foglalt hatalmas üvegtáblákat. Az aranylapokkal kirakott tető szemkápráztatóan ragyogott a ferdén érkező napsugarak fényében."
       }
     },
     "series": {
