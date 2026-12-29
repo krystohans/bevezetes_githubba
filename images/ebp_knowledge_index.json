@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_045243_d01f59",
-  "ts": "2026-12-29T04:52:43+00:00",
+  "id": "pkt_20261229_045405_f1c6ff",
+  "ts": "2026-12-29T04:54:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e88fa5cb",
+  "h": "9b910307",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:52:42+00:00",
+    "updated_at": "2026-12-29T04:54:05+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– De ha megígérnénk nekik, hogy összefogdossuk az összest? Gondolj csak bele! Mi megtehetjük nekik azt, amire ők képtelenek. Cserébe csak annyit kéne megengedniük, hogy rendes felszerelést szedjünk össze magunknak a falvakból. Ha mindenkinek volna tűzszerszáma, sátra, lova, miegymás, nem volna gondunk egy szál se!\n\n---\n\n[egi_haboru.docx]\n– Mi lenne, ha felszállnék a metróra, és a Gungahlinon meg felvennél kocsival? – vetette fel Joe. Azzal legalább egy fél óra kocsikázást megtakaríthatott volna odafent."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nViszont ezt így nem lehet folytatni. Szintén tananyag, hogy ez hová vezet. Akkor meg inkább kiugrik az ablakon. Innen a negyvenedik emeletről ez lenne a legtutibb megoldás.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKözben Karas nekivadultan rángatta jobbra-balra az egyre ernyedtebben kapálódzó Jonast. A tarkójánál sikerült elkapnia, és ő az a fajta kutya volt, aki egy tenyészbikát is földre vitt, ha fogást talált rajta. Jonasnak nem volt keze ügyében az ólmos botja, amivel pár órával korábban még le tudta verni magáról a bokáját marcangoló ebet.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nErélyes hangja nyomán máris két alabárdos lépett a hirtelen  e sápadó nemeshez, az őrség parancsnoka pedig szinte a semmiből termett az asztalfőnél."
       }
     },
     "series": {
