@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_061008_24c79b",
-  "ts": "2026-12-29T06:10:08+00:00",
+  "id": "pkt_20261229_061058_b310fa",
+  "ts": "2026-12-29T06:10:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dfb74088",
+  "h": "cd54aa14",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:10:07+00:00",
+    "updated_at": "2026-12-29T06:10:58+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nRaun végzett fogai élezésével, lovára terítette félig száradt pokrócát, felnyergelt, majd miután maga is felpattant, a fra-sadorissal bal kezének csuklójára kötözte a beleillő smaragdgombos ramierát. Előző nap a jobb csuklóján hordozta a másikat, és a mági\n\n---\n\n[Olmudreg_hu.docx]\n– Most nincs időm elmagyarázni. Blasztodon messze merészkedett a saját területétől, és ha nem akarja magára vonni egy másik sárkányúr haragját, indulnunk kell."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\ngy a fürkész még most is kiválóan működik, szemernyi kétsége sem támadt; a pici fémdarab mágnesként vonzotta a figyelmét – ezért is vette észre azonnal.\n\n---\n\n[Olmudreg_hu.docx]\n– Talán. De akkor most hol vagy? Nekem úgy tűnik, egy vértől sáros mezőn, ahol egymás után kaszabolod le az embereket! – Megláthatta Mejime szemében a tettenérés villanását, mert nekibátorodva folytatta: – Azt hiszed, nem világos? Látom, hogyan nézel Huiskawára, meg azokra, akiket vezet! Amióta csak találkoztatok velünk, kerülöd őket, mintha ragályos kórságban szenvednének! Látom, hogyan néztek egymásra Zovával a sebeitek fölött! Mikor lesz ennek vége? Tényleg szeretnélek végre megtalálni! A fél erdőséget keresztülkutattam utánad, s csak egy veszett nőstényt találtam! Szeretnélek végre visszakapni!"
       }
     },
     "series": {
