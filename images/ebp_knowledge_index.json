@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_091017_32e7cb",
-  "ts": "2026-12-29T09:10:17+00:00",
+  "id": "pkt_20261229_131127_48aa2e",
+  "ts": "2026-12-29T13:11:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "77b29c4c",
+  "h": "39571c28",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T09:10:17+00:00",
+    "updated_at": "2026-12-29T13:11:26+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Na, mit mondott? – kérdezte egy jóval öblösebb, nyöszörgő hang. Krisztó nem láthatta a beszélgetőket, mert a bejárat mellett egy nagy bála szalma magasodott, a szagából ítélve már évek óta ottfelejtve."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Úgy beszélsz, mintha az apám lennél! – lépett elő egy hosszú, fekete hajú fiatal. Tekintélyes méretei dacára még serdülőkora legelején járhatott. Izmos felsőtestén csupán egy ujjatlan bőrmellényt viselt. – Ha még élne, nem játszanád itt nekünk a falufőt!\n\n---\n\n[egi_haboru.docx]\n– Szerinted? Egész Amerikában végigsajtózzák, hogy miért marad el a tervezett program. Jobb reklám ez annak a szerencsétlen könyvnek…\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Évek óta nem volt ilyen jó lelőhely! Ezek itt még szakadozottak, meg ki tudja, mi van rajtuk, de most azonnal felírjuk a helyet! Hozd a szextánst, Krisztó, te meg, Frici, azonnal állítsd le a hajócsavart, így is szétszaggathatott vagy ezret!"
       }
     },
     "series": {
