@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_061847_1b4363",
-  "ts": "2026-12-29T06:18:47+00:00",
+  "id": "pkt_20261229_062234_42727d",
+  "ts": "2026-12-29T06:22:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "4b6dbbb7",
+  "h": "3357b5fd",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:18:47+00:00",
+    "updated_at": "2026-12-29T06:22:33+00:00",
     "series_count": 1,
-    "article_count": 72,
+    "article_count": 73,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA falu népe utat nyitott hazatért harcosainak a Buthellek háza felé. Koso feladata volt a corga pénzügyeinek intézése, így a zsákmány számba vétele is. Ő már a kapujában állva várta jöttüket, s széles mozdulattal invitálta beljebb az egész társaságot. Miut\n\n---\n\n[Alomba ebredve(munka).docx]\n(Mihori tanácskozás arról, miként is lehetnének a túlnan maradók segítségére, főként a most születő különleges figurák tekintetében.)\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Nem, valahogy a szolgaszállásra csalhatták az öreget. Át kellett vánszorognom vele a házig, közben mondta el, hogy szerinte ki van az egész mögött, meg, hogy régen a Cherubionon szolgált tengerészként, és neki kellett elmenekítenie egy táskányi kincset…"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMost mégsem aludt senki, hiszen szorgos munkában voltak mindnyájan. A hosszú asztalt rogyásig telítették a legkülönfélébb, korban és minőségben is igen változatos fegyverek. Az asztal körül állók láthatóan az állapotukat próbálták minél jobbá tenni. Fegyverolaj orrfacsaró szaga lengett a levegőben, élezőkövek csiszogása hallatszott innen-onnan. Ósdi számszeríjakra feszítettek új húrokat, s nyilakat válogattak hozzá.\n\n---\n\n[feltoltesek1.docx]\nPéter még így is irigyen nézett utánuk, amikor a halkan zümmögő mentő eltűnt a következő kanyarban. Ők legalább ennyi beavatkozás után felléphetnek a Terrára, elmehetnek karácsonyozni a családjukkal közösen, valami virtuális síparadicsomba, vagy akár a tópusi óceánpartra, neki viszont mi marad?"
       }
     },
     "series": {
@@ -441,7 +441,7 @@
             "chapter_id": "taverna_rozsaszin_gyongy",
             "subtopic": "5.2. Összes 3D Hotspot, 2D Gomb és Funkció",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261221_223130_39c23d",
@@ -552,12 +552,36 @@
             "subtopic": "9.3. Az eBankPirates (`bank_oldal.html`) és a Főkönyvi Prezentáció (`ebank_prognozis_prezentacio.html`)",
             "url": "",
             "status": "SENT_TO_MUSE"
+          },
+          {
+            "art_id": "art_20261229_062218_3496d3",
+            "ref_code": "K-38",
+            "ep": 38,
+            "title": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
+            "chapter_id": "piac_es_ebank_penz_utja",
+            "subtopic": "9.4. Teljes Díj- és Bevétel-Összefoglaló + Kifosztási Szabály (`kifoszto.js`)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 38
+        "next_ep": 39
       }
     },
     "hypertext_graph": {
+      "K-38": {
+        "art_id": "art_20261229_062218_3496d3",
+        "title": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-35",
+          "K-36",
+          "K-37"
+        ]
+      },
       "H-20": {
         "art_id": "art_20261229_060344_35994a",
         "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
@@ -798,7 +822,7 @@
       "K-26": {
         "art_id": "art_20261221_220120_2385d2",
         "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1578,11 +1602,12 @@
           "9.4. Teljes Díj- és Bevétel-Összefoglaló + Kifosztási Szabály (`kifoszto.js`)"
         ],
         "covered_articles": [
+          "art_20261229_062218_3496d3",
           "art_20261229_054407_5bfec9",
           "art_20261229_052205_c05833",
           "art_20261229_050217_2fd91b"
         ],
-        "covered_count": 3
+        "covered_count": 4
       },
       {
         "num": 10,
@@ -1771,6 +1796,101 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_062218_3496d3",
+        "ref_code": "K-38",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
+        "lead": "Egy tisztességes vásárban már a kapuban tudja az ember, hány fillért kérnek a mázsálásért – a digitális könyvpiacon mégis legtöbbször csak az apróbetűs számlán derül ki, hová szivárgott el a haszon. Az eBookPirates kiköt",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep38",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 38,
+          "chapter_id": "piac_es_ebank_penz_utja",
+          "subtopic": "9.4. Teljes Díj- és Bevétel-Összefoglaló + Kifosztási Szabály (`kifoszto.js`)",
+          "prev_art_id": "art_20261229_054407_5bfec9",
+          "prev_ref_code": "K-37",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "piac_es_ebank_penz_utja",
+        "subtopic": "9.4. Teljes Díj- és Bevétel-Összefoglaló + Kifosztási Szabály (`kifoszto.js`)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "fuggetlen_szerzok",
+          "krystohans"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-35",
+          "K-36",
+          "K-37"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261229_052205_c05833",
+            "ref_code": "K-36",
+            "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
+            "lead": "A nagy digitális könyvesboltokban a birtoklás gyakran olyan, mint egy láthatatlan bérleti szerződés, amelyet éjfélkor írtak alá apró betűkkel. Abrigó kék fényű ",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 36,
+              "chapter_id": "piac_es_ebank_penz_utja",
+              "subtopic": "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
+              "prev_art_id": "art_20261229_050217_2fd91b",
+              "prev_ref_code": "K-35",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261229_050217_2fd91b",
+            "ref_code": "K-35",
+            "title": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriumát",
+            "lead": "Minden magyar ismeri a furcsa optikai csalódást a pénzváltó ablaknál: két mozdulattól összemegy a bankjegy. Abrigó kék holdfénye alatt viszont olyan átlátható a",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 35,
+              "chapter_id": "piac_es_ebank_penz_utja",
+              "subtopic": "9.1. Valuták és Alapvető Átváltások (`kalozadatok` & `eBankPirates`)",
+              "prev_art_id": "art_20261227_045622_cdd6e9",
+              "prev_ref_code": "N-13",
+              "prev_url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261226_045614_6beec1",
+            "ref_code": "N-12",
+            "title": "Dupla vagy semmi a hullámokon: hogyan csinál a sós szél hazárdőrt a legjózanabb olvasóból is",
+            "lead": "Elég egyetlen laza csónakút a nyílt öbölben, hogy az emberből előbújjon a kocsmai kockajátékos. Különösen, ha nyolc hártya lebeg a vízen, feletted egy túlbuzgó ",
+            "url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 33,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.1. 3D Hártyavadászat (`WXXX_G_R_GEN_WHL_X0X_wb01`)",
+              "prev_art_id": "art_20261225_124155_b1534c",
+              "prev_ref_code": "K-32",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T06:22:18+00:00"
+      },
       {
         "id": "art_20261229_060344_35994a",
         "ref_code": "H-20",
@@ -3477,7 +3597,7 @@
         "priority": 3,
         "title": "Esti lámpafény a Rózsaszín Gyöngyben: Szőke Rozmár és a Bétázók Asztalának titka",
         "lead": "Kedves Olvtársak! Vannak esték, amikor jólesik lehuppanni egy barátságos bokszba, ahol zsong a társaság, és a friss tinta helyett már a holnap történetei illatoznak. Ma este együtt lépünk be a Rózsaszín Gyöngybe!",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep26",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
