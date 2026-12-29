@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_084446_8fdc22",
-  "ts": "2026-12-29T08:44:46+00:00",
+  "id": "pkt_20261229_090455_7777ac",
+  "ts": "2026-12-29T09:04:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bd3eb6b3",
+  "h": "bdd6b97a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T08:44:46+00:00",
+    "updated_at": "2026-12-29T09:04:55+00:00",
     "series_count": 1,
-    "article_count": 80,
+    "article_count": 81,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nGond nélkül jutottak az istállóig, már érezték a lovak jellegzetes verítékszagát, mikor hírtelen fény gyúlt az udvaron. Percek alatt nappali világosság borította be a palotát, elvakítva a behatolókat.\n\n---\n\n[teakonyv.docx]\nRhonogul a végtelen kútforrásává teszIgéje az őseredetbe ad pillantástMinden hatalom eme hatalomból eredMinden rendszer ennek hiányos másolataMinden alkotásban a Ram ereje rezegKövetők felé mikor tanítást intézelFelelősséggel tartozol ezért."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nAz idő kedvező volt a szabadtéri ceremóniához, hiszen sütött a nap, erejét mégis ellágyította      az Eternundus-tó felől fújó, bárányfelhőket kergető, hűvös szellő.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nMély sóhajjal vette tudomásul, hogy ismét úsznia kell. Igaz, most alig tíz méterrel a felszín alatt, de egy vízalatti barlangbejárat nyílását világították meg a reflektorok. Krisztó lekapcsolta a fényeket, készenlétbe helyezte a búvárhajót, fogta a kézi lámpát, majd a zsilipen át kiúszott. Amire nem számított, az a kinti áramlat. Úgy kapta el, mint vihar az őszi falevelet, és minden erejére szüksége volt, hogy ne a sziklák közé vigye, hanem elérje a barlangot. Ott viszont a nyílásba beáramló víz ragadta magával, kétszer koppant a feje valami kiálló sziklába, és a kézilámpája is majdnem elmaradt párszor. Mire elcsendesedett körülötte az örvénylés, már azt sem tudta volna megmondani, merre van az előre. Viszont a megcsendesedő víz egy barlangi tóba lökte ki, ami szélesen elterülve ölelte körbe egy föld alatti part homokos fövenyét. Krisztó bárhová világított, a fény elől menekülő rovarok é"
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "H-23": {
+        "art_id": "art_20261229_090332_7a19a1",
+        "title": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő kiköltözik Indiából?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-43": {
         "art_id": "art_20261229_084202_f102f7",
         "title": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a hazai szerkesztőségek elnémulnak?",
@@ -1934,6 +1944,69 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_090332_7a19a1",
+        "ref_code": "H-23",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő kiköltözik Indiából?",
+        "lead": "A digitális könyvvásárlás egyik legszebb udvariassági formulája a „Megvásárlás” gomb — amelyet a nagyvállalatok jogászai csendben mindig csak tartós bérleti szerződésként olvasnak. Indiában most élesben kiderül, mi törté",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_readers_mourn_closur",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "kindle",
+          "szerzoi_jog",
+          "drm_free",
+          "digitalis_olvasas",
+          "magyar_konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "A saját tárolású `.kryst` konténer és az offline könyvtár biztonsága mellé természetesen fűzzük be a linket egy rövid utalásként arra, hogy a német könyvkereskedelmi vihar kapcsán már korábban is végigjártuk, miért nyugtatóbb, ha a kedvenc ",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "ref_code": "H-02",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltok és az alternatív terjesztési utak távlatának bemutatásakor érdemes egyetlen félmondatban visszautalni arra, hogy a világ más részein is akadnak DRM-mentes, könyvesboltpárti válaszok a bezárkózó óriásokra, például a",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "A független szerzők régi álma egy olyan iránytű, amely nyelvhatárok nélkül juttatja el történeteiket távoli kikötőkbe. Az Amazon mesterséges intelligenciára épü",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          },
+          {
+            "art_id": "art_20261218_045548_c6dd78",
+            "ref_code": "N-04",
+            "title": "Húsz százaléknyi csend a mélység kapujában: egyetlen napra megnyílt a Kindle-kincstár",
+            "lead": "Néha a digitális óceán legnagyobb leviatánja is leereszti a hídját egyetlen árapály erejéig, hogy az utazók könnyebben gyarapíthassák titkos könyvtárukat. De va",
+            "url": "https://www.patreon.com/u65968802/posts/husz-szazaleknyi-178617967",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T09:03:32+00:00"
+      },
       {
         "id": "art_20261229_084202_f102f7",
         "ref_code": "K-43",
