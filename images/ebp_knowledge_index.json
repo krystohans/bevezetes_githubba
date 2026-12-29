@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_050855_58388b",
-  "ts": "2026-12-29T05:08:55+00:00",
+  "id": "pkt_20261229_051231_247a0b",
+  "ts": "2026-12-29T05:12:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b98d9830",
+  "h": "3912a473",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:08:54+00:00",
+    "updated_at": "2026-12-29T05:12:31+00:00",
     "series_count": 1,
     "article_count": 69,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nTelnek is tetszett az új lány. A fiú arca nyitott könyv volt, ha csak nem figyelt rá különösen, hogy bezárja. Hiába volt a szervezet legjobb illúzionistája, nem tudta - vagy talán nem is akarta? - elrejteni az őszinte örömöt, amikor Mariannere nézett. Anne ezt kissé nehezen fogadta, pedig inkább örülhetett volna, amiért ilyen hamar összekovácsolódtak.\n\n---\n\n[egi_haboru.docx]\nJoe egy idő után azon vette észre magát, hogy kissé bebóbiskolt. Mivel elképzelése sem lehetett róla, mennyi ideig tartott, teljesen elveszítette az időérzékét."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nBalzsamos éjszaka ölelte körül, halk tücsökzene szólt, a rózsaillat a friss vízével keveredve szépítette az éjszakát. Anne mégis borzongva feküdt az ágyon, álmatlanul meredve a díszes mennyezetre.\n\n---\n\n[feltoltesek1.docx]\nA jelentését rendben letette az asszisztens konzolnál, bőven tarkítva a szöveget az ide vágó latin szakkifejezésekkel. Kis gonoszdi játéka volt ez: olyan sűrűn tarkította a jelentéseit a terminuszokkal, hogy néha már látható megtorpanásra késztette az aszisztáló programot, amíg elválasztotta az orvosi latint a programozási nyelv szavaitól, megfelelően burkolva azokat, nehogy zavart okozzanak a feldolgozásuk során más programoknál. Péter szerint veszélyes dolog volt a latint választani a trinális programozás alapjául, de hát ugye az angolt még rosszabb lett volna, a kínai meg túl bonyolult ehhez."
       }
     },
     "series": {
