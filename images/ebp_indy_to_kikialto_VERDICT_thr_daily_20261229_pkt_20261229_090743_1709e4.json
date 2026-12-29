@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_090743_1709e4",
+  "ts": "2026-12-29T09:07:43.848980+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261229",
+  "ref": "pkt_20261228_192742_62125e",
+  "d": {
+    "muse_status": "SOCIAL_SHARED_X_PENDING",
+    "art_id": "art_20261228_191524_dce86c",
+    "ref_code": "N-15",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7724630855892602134",
+      "facebook_group": "https://facebook.com/groups/authory/permalink/30207577392193199/",
+      "instagram": "https://www.instagram.com/reel/DhhlXutMOEm/",
+      "video_file": "images/art_20261228_191524_dce86c_video_9x16.mp4"
+    },
+    "note": "N-15 elo: Patreon/TikTok/FB-csoport/Instagram (linkek d.links). X felho 403 egy probalkozassal, potlas eszkozbongeszoben Tamas szavara. Threads jovahagyokartya megszakadt, elo ellenorzes negativ, parkolva kovetkezo figyelofutasra. Kerjuk a Bluesky-megosztast MOST a video_file videoval, ne az X utan; X+Threads utan vegleges pontos SOCIAL_SHARED megy. PUBLISH_GO ma sem erkezett."
+  },
+  "h": "af5272b6"
+}
