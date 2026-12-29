@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_072813_7c5b90",
-  "ts": "2026-12-29T07:28:13+00:00",
+  "id": "pkt_20261229_073210_6937c7",
+  "ts": "2026-12-29T07:32:10+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a48583d3",
+  "h": "40e65da6",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:28:12+00:00",
+    "updated_at": "2026-12-29T07:32:09+00:00",
     "series_count": 1,
     "article_count": 76,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény.\n\n---\n\n[Olmudreg_hu.docx]\n– Nem. Csak zsibbaszt, és megpuhítja a húst a csípés helyén. Viszont annyian vannak, hogy pillanatok alatt csontig csupaszítják, ami a hálójukba kerül. Amíg ezt elkerülitek, nem jelentenek veszélyt.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ngy kavicsba   , semmivé foszló emlékei között mindörökké ragyogni fog e pillanat: a fekete tölgy lombjából aláereszkedő aranyköd…"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nbarackba. A gyümölcs leve freccsenve terült szét a hab tetején. – Talán, ha megmutatom neki, hogy élni is tudok ezekkel a jogokkal, visszafogja magát. Senkinek sem hiányzik, hogy a carri-ombra módszerei teljesen szétzilálják most már az egyházat is!\n\n---\n\n[teakonyv.docx]\nA létezésnek nincs igazi ellentéteAz elmúlás csak a változás működéseAz elmúlás nem fejez ki új állapototMert létezőre értjük, ami megváltozottA kiemelkedett, ki megéli ezt a tantCsak változik, el nem múlhat már többé sohaAz öröklét állapotában van."
       }
     },
     "series": {
