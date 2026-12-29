@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_054208_d2041e",
-  "ts": "2026-12-29T05:42:08+00:00",
+  "id": "pkt_20261229_054212_5f774f",
+  "ts": "2026-12-29T05:42:12+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "80fca61f",
+  "h": "37dd6039",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:42:08+00:00",
+    "updated_at": "2026-12-29T05:42:11+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Szerintem nem cikkeznének az orvosok, mert nem volna miről, ha nem támogatja azt a műtétet az a mágia, ami a sárkányokat is látni engedi.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nViszont nem volt idő további kutyaajnározásra. Sietve kotorta elő a priccse alól a pisztolyát, amit egyszerűen csak az övébe tolt."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nSzédítő száguldással vágtak keresztül a városon, néhány kanyarnál csupán két keréken fordult a könnyű kis hintó, szikrát hánytak a vasalások. A lovak lobogó sörénnyel vágtattak, első riadalmuk után láthatóan élvezték az esti mozgást.  Tanult állatok voltak, valószínűleg nem egyszer üldöztek már vadat, terepen húzva a vadászhintót – most is nagyon érezték, mikor mennyire iramodhatnak bele egy-egy kanyarba.\n\n---\n\n[Olmudreg_hu.docx]\n– Nézzétek! – Hules izgatottan mutatott körbe a sáros pocsolyán. – Igaz, a legtöbb nyomot már széttaposták az állatok, de itt, meg itt jól látszanak a kezek lenyomatai. Ittak, aztán… – Az elf figyelmesen kezdte körbejárni a zavaros vizet. Néhány lépés után megállt. – …erre mentek tovább. Futva."
       }
     },
     "series": {
