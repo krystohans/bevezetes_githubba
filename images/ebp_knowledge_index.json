@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_073210_6937c7",
-  "ts": "2026-12-29T07:32:10+00:00",
+  "id": "pkt_20261229_073216_78c15d",
+  "ts": "2026-12-29T07:32:16+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "40e65da6",
+  "h": "d191377f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:32:09+00:00",
+    "updated_at": "2026-12-29T07:32:16+00:00",
     "series_count": 1,
     "article_count": 76,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nbarackba. A gyümölcs leve freccsenve terült szét a hab tetején. – Talán, ha megmutatom neki, hogy élni is tudok ezekkel a jogokkal, visszafogja magát. Senkinek sem hiányzik, hogy a carri-ombra módszerei teljesen szétzilálják most már az egyházat is!\n\n---\n\n[teakonyv.docx]\nA létezésnek nincs igazi ellentéteAz elmúlás csak a változás működéseAz elmúlás nem fejez ki új állapototMert létezőre értjük, ami megváltozottA kiemelkedett, ki megéli ezt a tantCsak változik, el nem múlhat már többé sohaAz öröklét állapotában van."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAz anyaszült meztelen hopi-maja indián férfi hangosan énekelve lépett elő a gőzsátorból. A wigwam félrehajtott bőrajtaja mögül sűrű felhőként szökött ki a forró vízpára. Egyszerű tánclépésekkel, magasra emelt kézzel közeledett a midéwigan felé, aminek belsejéből tűz fénye villogott elő, s ritmikusan püfögő dobok, csengettyűk zaja kísérte egyszerű dalát. Ponchóba tekert öregasszony sietett hozzá, hogy még mielőtt belépne a sámánavatás helyére, nyakába akassza vidrabőr zacskóját, amiben a gyógyító erejét hordozó mígiket tartotta.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Mielőtt lehányta anyám beszakadt fejű hulláját egy félvödörnyi vérrel – szakadt ki a másikból, sírósan remegő hangon. Mégsem tört ki zokogásban, hanem izzó szemmel, összeszorított állkapoccsal vizsgálta pár pillanatig Alexet, majd folytatta: – Ott jött rá az öreg, hogy neki annyi. Még azt tudta kinyögni, hogy „a botom”, aztán vége volt. És én visszaszereztem ezt a botot – emelte meg a paravánnak támasztott sétabotot, amit az öreg hajóskapitány pontosan ugyanolyan jól ismert, mint a fiú. Ez volt hát, ami miatt két embernek meg kellett halnia, és a fiú kész volt beavatni őt a titkába. Alex beleegyezően bólintott, miközben visszahúzta a kezét. Nem játszadozott tovább, és a fiú megértette. Az alku megköttetett."
       }
     },
     "series": {
