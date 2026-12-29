@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_060303_e75ed4",
-  "ts": "2026-12-29T06:03:03+00:00",
+  "id": "pkt_20261229_060550_432c9a",
+  "ts": "2026-12-29T06:05:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "486521d5",
+  "h": "471385df",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:03:03+00:00",
+    "updated_at": "2026-12-29T06:05:49+00:00",
     "series_count": 1,
-    "article_count": 71,
+    "article_count": 72,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nMi tagadás, soha eddig még nem volt ehhez fogható kirá  nő avatás Raquwarrában. Az ifjú Henim an Sanuka csillogó-villogó, uszályos ruhájában is eltörpült a körülötte álló urak között. Vékony alakjához egyáltalán nem illett az a frizura, amit most viselni\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA kapitány azonban nem találgatott, hanem elővette zubbonya alól a távcsövét. Kicsit állítgatott a fókuszvezérlőn, majd teljesen egyértelműen kijelentette:"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Szevasz, Joe – mondta egy kissé esetlenül jópofizó hang, ami bizonyára egy túlsúlyos emberhez tartozott. Joe elképzelte, hogy még csípőmagasságban integet is hozzá a figura. – Remélem, hogy még látjuk egymást, hihi.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nzínűleg létszámukban bízva oly' felelőtlen könnyelműséggel járkáltak az általuk ismert terepen, hogy Raun nem állhatta meg, hogy néha egyet-egyet le ne vadásszon közülük.     Ha valamelyik nyikkant is, még a közelében sem akadt olyan társa, aki meghallhatta volna. Tucatnál"
       }
     },
     "series": {
@@ -531,7 +531,7 @@
             "chapter_id": "piac_es_ebank_penz_utja",
             "subtopic": "9.1. Valuták és Alapvető Átváltások (`kalozadatok` & `eBankPirates`)",
             "url": "",
-            "status": "ARTICLE_READY"
+            "status": "SENT_TO_MUSE"
           },
           {
             "art_id": "art_20261229_052205_c05833",
@@ -558,6 +558,16 @@
       }
     },
     "hypertext_graph": {
+      "H-20": {
+        "art_id": "art_20261229_060344_35994a",
+        "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-37": {
         "art_id": "art_20261229_054407_5bfec9",
         "title": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a legtöbb könyvkiadónál?",
@@ -586,7 +596,7 @@
       "K-35": {
         "art_id": "art_20261229_050217_2fd91b",
         "title": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriumát",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
@@ -1762,6 +1772,87 @@
     ],
     "articles": [
       {
+        "id": "art_20261229_060344_35994a",
+        "ref_code": "H-20",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
+        "lead": "Háromévnyi mérnöki egyeztetés után megjelent az ISO/IEC 22424:2026 jelzetű EPUB/A szabvány, amely új fájltípus helyett egy tartós, archiválásra csiszolt változatot ad az e-könyvek kezébe. Miközben a nemzetközi sajtó egye",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_clockss_celebrates_a",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "epub",
+          "digitalis_megorzes",
+          "konyvtar",
+          "magyar_konyvpiac",
+          "akademikus_kiadas",
+          "drm_mentes"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "A DRM-mentes helyi megőrzés és az offline saját tarisznya gondolatánál szőjük be természetesen, példaként arra, miért nem mindegy, hogy a kedvenc könyvünk egy távoli szerveren vagy a saját gépünkön él tovább.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "A digitális örökség törékenységéről és az archiválási kényszerről szóló átkötésben hivatkozzunk rá, amikor felvetjük, mi választ el egy valóban időtálló digitális könyvtárat egy egyik napról a másikra lekapcsolható gyűjteménytől.",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          },
+          {
+            "art_id": "art_20261218_000110_09a619",
+            "ref_code": "K-14",
+            "title": "Turistából tengerész: így igazodsz el elsőre Abrigó fedélzetén",
+            "lead": "Kedves Olvtársak! Aki először lép ki a Kozmikus Terminál ajtaján, könnyen érezheti úgy magát, mint egy szárazföldi patkány a forgószélben – Meerwolf kapitány vi",
+            "url": "https://www.patreon.com/u65968802/posts/turistabol-igy-179160730",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 14,
+              "chapter_id": "kezdo_lepesek_belepes",
+              "subtopic": "2.4. A Főoldali Fejléc és Globális Ablakok (`index.html` & `web_fordito.js`)",
+              "prev_art_id": "art_20261217_150049_7619d2",
+              "prev_ref_code": "K-13",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_024150_b28d32",
+            "ref_code": "K-04",
+            "title": "Belépés Abrigóra: ahol a kedvenc ételed nyitja a Kozmikus Terminált",
+            "lead": "Kedves Olvtársak, aki azt hitte, egy új világ kapuján csak szigorú űrlapokon át lehet belépni, még nem látta Abrigó zümmögő rézműszerét! Tartsatok velünk az els",
+            "url": "https://www.patreon.com/u65968802/posts/belepes-abrigora-178386415",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 4,
+              "chapter_id": "kezdo_lepesek_belepes",
+              "subtopic": "belépés és regisztráció",
+              "prev_art_id": "art_20261214_024044_3693e8",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T06:03:44+00:00"
+      },
+      {
         "id": "art_20261229_054407_5bfec9",
         "ref_code": "K-37",
         "category": "series_kalauz",
@@ -1945,7 +2036,7 @@
         "priority": 3,
         "title": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriumát",
         "lead": "Minden magyar ismeri a furcsa optikai csalódást a pénzváltó ablaknál: két mozdulattól összemegy a bankjegy. Abrigó kék holdfénye alatt viszont olyan átlátható a számvetés — és olyan rafinált az egyirányú kapu —, hogy még",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_kalauz_ep35",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
