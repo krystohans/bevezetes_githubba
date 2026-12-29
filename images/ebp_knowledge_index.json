@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_155150_14799d",
-  "ts": "2026-12-29T15:51:50+00:00",
+  "id": "pkt_20261229_161935_64b64b",
+  "ts": "2026-12-29T16:19:35+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f6c3a986",
+  "h": "b8de2dd1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T15:51:50+00:00",
+    "updated_at": "2026-12-29T16:19:35+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA következményekbe még belegondolni is borzalmas volt. Péter gyomra mégsem ettől rándult görcsbe. A lehetőség, hogy valahol, valakik megtalálták azt, amit ő már hosszú évek óta kutat eredménytelenül, egyszerre keserítette el, és villanyozta fel.\n\n---\n\n[Olmudreg_hu.docx]\n– Egy évre rá, hogy hó esett, és sokáig megmaradt, a törzs lehúzódott a hegyekből, vissza a tavak vidékére, ahol addigra felszikkadt a sok összegyűlt víz. A felnőttek azonnal szorgos munkához láttak, mert az áradás sokmindent tönkretett Tavaspagonyban. Főleg csónakokat kellett újakat készíteni, de sok fa is eldűlt, kikorhadt a víztől, és így néhány család ház nélkül maradt. Csak én, meg néhány másik velem tartó ifjú barangoltunk ezalatt a farkastestvérekkel, mert még nem voltunk munkára foghatók, és jobban jártak velünk, ha elküldtek, semmint, hogy láb alatt legyünk… – itt néhány megjegyzés biztosította Olmudot afelől, hogy ez még manapság is így van, ám az ifjú csak egy megbocsátó mosolyt küldött válaszul, majd zavartalanul folytatta: – Így vettük észre, hogy kicsit korán jöttünk; a múnok nyájai, hogy miért, nem tudom, de még nem jöttek le a hegyi legelőkről. A falka egy ideig próbált s\n\n---\n\n[Alomba ebredve(munka).docx]\nEz az ember ért a mágiához, háza mégis tele van technokrata műremekekkel: fotocellás ajtók, kamerák, automata öntözőrendszer a kertben, és mindent a számítógépes rendszer szabályoz. A saját találmányai. Mintha összes mágia-tudásával a technokrata fejlődést szolgálná."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nTűzben nyilvánul meg Ram pusztító erejeKínját rettegi a halált megvető seregDe pusztíthat élelmet, lakhelyet egyarántHatalmas felelősség e tűz irányításaVégső pusztulásra ítéli mit felemésztSzéllel fordul, könnyen égeti meg szítójátHalál ura lesz, ki irányítja.\n\n---\n\n[egi_haboru.docx]\n– Még a földutakon is kitetted az irányjelzőt, a városból kifelé meg nem győztem eléggé lassan menni, nehogy elveszíts minket.\n\n---\n\n[Alomba ebredve(munka).docx]\nA rozzant terepjáró nyöszörgő motorral kaparta tovább magát a homokkal borított úton, remegő délibábok felé. A rekkenő hőségben csakhamar víz nélkül maradtak: a folyton túlhevülő motor miatt a hűtő itta meg az ő adagjukat is."
       }
     },
     "series": {
@@ -360,7 +360,7 @@
             "title": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
             "status": "SENT_TO_MUSE"
           },
           {
@@ -1070,7 +1070,7 @@
         "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-17"
@@ -5159,7 +5159,7 @@
           "kaland",
           "krystohans"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
