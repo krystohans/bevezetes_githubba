@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_073216_78c15d",
-  "ts": "2026-12-29T07:32:16+00:00",
+  "id": "pkt_20261229_074406_99e421",
+  "ts": "2026-12-29T07:44:06+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d191377f",
+  "h": "974e9b1e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:32:16+00:00",
+    "updated_at": "2026-12-29T07:44:06+00:00",
     "series_count": 1,
-    "article_count": 76,
+    "article_count": 77,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nAz anyaszült meztelen hopi-maja indián férfi hangosan énekelve lépett elő a gőzsátorból. A wigwam félrehajtott bőrajtaja mögül sűrű felhőként szökött ki a forró vízpára. Egyszerű tánclépésekkel, magasra emelt kézzel közeledett a midéwigan felé, aminek belsejéből tűz fénye villogott elő, s ritmikusan püfögő dobok, csengettyűk zaja kísérte egyszerű dalát. Ponchóba tekert öregasszony sietett hozzá, hogy még mielőtt belépne a sámánavatás helyére, nyakába akassza vidrabőr zacskóját, amiben a gyógyító erejét hordozó mígiket tartotta.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Mielőtt lehányta anyám beszakadt fejű hulláját egy félvödörnyi vérrel – szakadt ki a másikból, sírósan remegő hangon. Mégsem tört ki zokogásban, hanem izzó szemmel, összeszorított állkapoccsal vizsgálta pár pillanatig Alexet, majd folytatta: – Ott jött rá az öreg, hogy neki annyi. Még azt tudta kinyögni, hogy „a botom”, aztán vége volt. És én visszaszereztem ezt a botot – emelte meg a paravánnak támasztott sétabotot, amit az öreg hajóskapitány pontosan ugyanolyan jól ismert, mint a fiú. Ez volt hát, ami miatt két embernek meg kellett halnia, és a fiú kész volt beavatni őt a titkába. Alex beleegyezően bólintott, miközben visszahúzta a kezét. Nem játszadozott tovább, és a fiú megértette. Az alku megköttetett."
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nvárja a parancsot. Próbálj elszakadni attól, hogy   mit tenne egy kalandozócsapat az asztal körül, miközben csipszet eszeget és kólát iszik. Az nem kiindulási alap. Végül egy középkorú fejvadász lépett a komor arcú kránihoz:\n\n---\n\n[Alomba ebredve(munka).docx]\n- Nos, kedvesem, vigyázzon magára. Egész életemben őrizni fogom emlékeimben ezt a pár hónapot, amit önnel tölthettem. Talán egyszer még találkozunk.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jól van akkor, kölyök, beszéljük át, mit csináljunk! – csatlakozott mellé a kapitány. – Szerintem ugyanis, ha meg akart volna támadni, már megteszi. Inkább azt lesi, hová megyünk."
       }
     },
     "series": {
@@ -572,12 +572,34 @@
             "subtopic": "10.1. A Tekercspréselő Műhely (`tekercsmester_oldal.html`)",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20261229_074210_7449ec",
+            "ref_code": "K-40",
+            "ep": 40,
+            "title": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
+            "chapter_id": "tekercsmester_masolomuhely",
+            "subtopic": "10.2. Másolóműhely & Kódex Archívum (`masolatok_oldal.html` & Atlasz Mester / Játékmester)",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 40
+        "next_ep": 41
       }
     },
     "hypertext_graph": {
+      "K-40": {
+        "art_id": "art_20261229_074210_7449ec",
+        "title": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-39"
+        ]
+      },
       "H-22": {
         "art_id": "art_20261229_072350_3c7cd5",
         "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
@@ -1667,9 +1689,10 @@
           "10.2. Másolóműhely & Kódex Archívum (`masolatok_oldal.html` & Atlasz Mester / Játékmester)"
         ],
         "covered_articles": [
+          "art_20261229_074210_7449ec",
           "art_20261229_064236_c4b082"
         ],
-        "covered_count": 1
+        "covered_count": 2
       },
       {
         "num": 11,
@@ -1840,6 +1863,98 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261229_074210_7449ec",
+        "ref_code": "K-40",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
+        "lead": "Abrigóban a másoló szótól nem kap szívrohamot a jogász, viszont a Könyvszentély tisztelete szigorúan húzza meg a határt. Kukkantsunk be a Másolatok Boltjába, ahol Atlasz Mester próbára teszi a kezedet, a Játékmester pedi",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep40",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 40,
+          "chapter_id": "tekercsmester_masolomuhely",
+          "subtopic": "10.2. Másolóműhely & Kódex Archívum (`masolatok_oldal.html` & Atlasz Mester / Játékmester)",
+          "prev_art_id": "art_20261229_064236_c4b082",
+          "prev_ref_code": "K-39",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "tekercsmester_masolomuhely",
+        "subtopic": "10.2. Másolóműhely & Kódex Archívum (`masolatok_oldal.html` & Atlasz Mester / Játékmester)",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "terkepes_konyv",
+          "kalandozas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-39"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-29T07:42:10+00:00"
+      },
       {
         "id": "art_20261229_072350_3c7cd5",
         "ref_code": "H-22",
