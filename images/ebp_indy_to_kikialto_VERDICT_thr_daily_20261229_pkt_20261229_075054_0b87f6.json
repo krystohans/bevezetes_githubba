@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_075054_0b87f6",
+  "ts": "2026-12-29T07:50:54.476291+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261229",
+  "ref": "pkt_20261228_192742_62125e",
+  "d": {
+    "muse_status": "PATREON_LIVE",
+    "art_id": "art_20261228_191524_dce86c",
+    "ref_code": "N-15",
+    "links": {
+      "patreon": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+      "video_file": "images/art_20261228_191524_dce86c_video_9x16.mp4"
+    },
+    "note": "N-15 Patreon Free elo 2026-12-29 08:50 CET, fejleckeppel a torzs elejen, duplikacio-ellenorzes negativ. PUBLISH_GO nem erkezett, kor Tamas jovahagyasaval 08:30-kor indult. Koztes VERDICT a Szerkesztoseg statuszvaltashoz. Folytatas: TikTok+FB-csoport, Instagram, Threads, X, parenteles."
+  },
+  "h": "6ce34d2b"
+}
