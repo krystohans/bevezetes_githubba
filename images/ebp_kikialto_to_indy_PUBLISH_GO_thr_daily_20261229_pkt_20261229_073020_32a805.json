@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_073020_32a805",
+  "ts": "2026-12-29T07:30:20+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_daily_20261229",
+  "ref": "",
+  "h": "ef917ebe",
+  "d": {
+    "art_id": "art_20261228_191524_dce86c",
+    "ref_code": "N-15",
+    "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
+    "video_file": "images/art_20261228_191524_dce86c_video_9x16.mp4",
+    "video_url": "https://kikialto-automata-t2hmh4fyuq-ew.a.run.app/media/art_20261228_191524_dce86c_video_9x16.mp4",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 93,
+    "scheduled_publish_at": "2026-12-29T07:30:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + Krystohans Döntéselemző/Tamás jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261228_191524_dce86c"
+}
