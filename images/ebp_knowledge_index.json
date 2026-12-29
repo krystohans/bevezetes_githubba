@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_063106_23a71c",
-  "ts": "2026-12-29T06:31:06+00:00",
+  "id": "pkt_20261229_063856_d9a308",
+  "ts": "2026-12-29T06:38:56+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "77dd53cb",
+  "h": "f004b622",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:31:06+00:00",
+    "updated_at": "2026-12-29T06:38:56+00:00",
     "series_count": 1,
     "article_count": 73,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó értetlenül pislogott a részegen imbolygó matrózra, akit még soha nem látott józanul. Nem igazán barátkoztak össze, bár Tenri a részegek közvetlenségével viszonyult hozzá. Mostani bejelentését is ugyanígy tette, majd választ sem várva indult vissza a hídra, ahol a kényelmes lócán, egy flaska társaságában tölthette az estét. Nem sok dolga akadt ilyen viszonylag békés időben, amikor egyenletes szél hajtotta a szélkerekeket, és még hosszú órákig egyirányba haladtak előre. Alex bácsi azért is tette meg fedélzetmesternek, mert amíg nem volt semmi gond, ezt a feladatot pompásan elláthatta. Egyébként, ha komolyabb munka akadt a fedélzeten, úgyis a kapitány vette át az irányítást, és Tenri keményen tudott dolgozni a keze alatt.\n\n---\n\n[Olmudreg_hu.docx]\nOlmud egészen sokáig követte a partvonalat lefelé, csak a csónakokat rejtő öblöcskénél fordult vissza. Ekkor már erősen sötétedett."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Ne sajnáld. Csak ne gondold, hogy egyedül te vesztettél bármit. Anyám a pénzből felújíttatta a szétrobbantott házat, most épp fizetés nélküli szabadságon van, és az apám után kutat.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nTermészetesen ezt meg is kellett ünnepelni, úgyhogy előkerült Alex bácsi egyik féltve őrzött rumospalackja, és erre már Tenri is megjelent."
       }
     },
     "series": {
