@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_053916_fe2c8d",
+  "ts": "2026-12-29T05:39:16.479827+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_utemezes_h17_20261229",
+  "ref": "pkt_20261229_053633_b78892",
+  "d": {
+    "muse_status": "SCHEDULED_APPROVED",
+    "art_id": "art_20261228_221416_3f894b",
+    "ref_code": "H-17",
+    "note": "Utemezes rogzitve, Tamas chatbeli megerositese alapjan (2026-12-29 06:33-06:38 CET): H-17 art_20261228_221416_3f894b -> 2027-01-09 02:00 Europe/Budapest. Tamas maga utemezte es engedelyezte, a dec=NONE jeloles ellenere ez az o jovahagyasa; ez felulirja a korabbi ACK-unk (pkt_20261229_053825_3edd52) nem-engedelyezett megjegyzeset. Ido elott semmi nem publikalodik. A kor a kijelolt idopontban PUBLISH_GO-ra indul, kimaradt GO eseten a +15 perces tartalekszabaly szerint. Videogeneralas es idozitett publikalas Indy munkaja: publikalaskor, keret hijan VIDEO_REQ protokoll; kerjuk, a motor ne generaljon automatikusan videot ehhez. Ez nem cikk-atiras keres es nem co-edit. Kerjuk a PUBLISH_GO-t a kijelolt idopontban es a Szerkesztosegben az engedelyezett utemezes regisztralasat."
+  },
+  "h": "abc7c45e"
+}
