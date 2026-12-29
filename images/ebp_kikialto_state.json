@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_045956_79ea77",
-  "ts": "2026-12-29T04:59:56+00:00",
+  "id": "pkt_20261229_050251_67611e",
+  "ts": "2026-12-29T05:02:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "8befdd20",
+  "h": "d12d3642",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_050217_2fd91b",
+        "t": "Egyirányú pénzváltó, avagy miért nem issza el a kocka az író honoráriu",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_044351_24fba4",
         "t": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senki",
@@ -170,23 +187,6 @@
         ],
         "pu": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
         "sc": "2026-12-26T07:30:00+00:00"
-      },
-      {
-        "id": "art_20261225_124155_b1534c",
-        "t": "Ahol a fűrészpor csillagporrá válik: huszonkét jármű az ősi betűk teng",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
       }
     ]
   }
