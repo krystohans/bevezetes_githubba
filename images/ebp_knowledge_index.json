@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_045023_2daede",
-  "ts": "2026-12-29T04:50:23+00:00",
+  "id": "pkt_20261229_045030_5f1268",
+  "ts": "2026-12-29T04:50:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "495511fe",
+  "h": "f7cb6de1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:50:22+00:00",
+    "updated_at": "2026-12-29T04:50:30+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát.\n\n---\n\n[Olmudreg_hu.docx]\n– És addig? – vonta fel a szemöldökét Hessgeron. – Addig ki fog védeni benneteket? A quetterek elég gyorsan rájöhetnek majd, hogy ha az íjászokra támadnak, nem tudjátok fedezni a kapu felé igyekvőket.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost pedig már az egyik régi fűút mentén siklanak kifelé a városközpontból, a NAT központja felé. A kínai luxusjárgényban csak a gyorsulások és lassulások intenzitásából következtethetett arra, hogy igencsak komoly sebességekkel haladhatnak. Ablakot nem nyitottak neki, így a jármű falán kitekintve csupán békés tájakat láthatott elsuhanni, virágos mezőkkel, kanyargó patakokkal az út mindkét oldalán.\n\n---\n\n[Alomba ebredve(munka).docx]\n– Nem, nem megyek többet ezekhez sem. Valami drogos antropológus koholmánya körül megy náluk valami újhullámos hisztéria. Több benne a drog, mint a misztérium, az biztos. A jaki kultúra egyfajta kiforgatása akar lenni az egész. Ráadásul rögtön le akartak gombolni rólam kétszáz dolcsit, és persze meg akarták vetetni velem azt a könyvet.\n\n---\n\n[egi_haboru.docx]\n– Valami kattant és elkezdett ömleni belőle a füst. Alig bírtam leállítani a motort. Már azt hittem, kigyullad az egész, azért rángattalak ide."
       }
     },
     "series": {
