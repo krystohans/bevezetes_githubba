@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_090827_37b2f1",
-  "ts": "2026-12-29T09:08:27+00:00",
+  "id": "pkt_20261229_091017_32e7cb",
+  "ts": "2026-12-29T09:10:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f81f23d0",
+  "h": "77b29c4c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T09:08:27+00:00",
+    "updated_at": "2026-12-29T09:10:17+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA midéwigan nyílásán keresztül lépve ismét kellemes melegbe került. A középen lobogó hatalmas máglya ontotta magából a hőt. Véget ért a dal, s a férfi gyakorlott mozdulatokkal magára öltötte  tűz mellé készített ruháit. Ősi maja jelképek díszítették a makulátlan fehér anyagot, ujjáról, szegélyéről, nadrágszárának oldaláról hosszan csüngtek a fehér hajból készült fonatok, amikre varázsszövegeket csomóztak hozzáértő kezek. A túlsó fal tövében ücsörgő dobosok és csengettyűsök ezalatt sem hagyták abba rettenetes lármájukat, sőt, mintha még extatikusabban rázták és csépelték volna szerszámaikat. A férfi mégis nyugodt arccal foglalt helyet a tűz előtt. Az mintha csak erre várt volna; lángjai megnyúltak, vonaglani kezdtek, majd kiterebélyesedtek, aztán megnyílt a máglya, mint egy  forró száj, s egy alak lépett elő belőle. Teste mintha szénné égett volna, fekete kontrasztként rajzolódott ki a tű\n\n---\n\n[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Na, mit mondott? – kérdezte egy jóval öblösebb, nyöszörgő hang. Krisztó nem láthatta a beszélgetőket, mert a bejárat mellett egy nagy bála szalma magasodott, a szagából ítélve már évek óta ottfelejtve."
       }
     },
     "series": {
