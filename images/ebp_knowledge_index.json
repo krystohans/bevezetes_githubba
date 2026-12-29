@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_060550_432c9a",
-  "ts": "2026-12-29T06:05:50+00:00",
+  "id": "pkt_20261229_060601_dda9d8",
+  "ts": "2026-12-29T06:06:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "471385df",
+  "h": "5a43508f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:05:49+00:00",
+    "updated_at": "2026-12-29T06:06:00+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Szevasz, Joe – mondta egy kissé esetlenül jópofizó hang, ami bizonyára egy túlsúlyos emberhez tartozott. Joe elképzelte, hogy még csípőmagasságban integet is hozzá a figura. – Remélem, hogy még látjuk egymást, hihi.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nzínűleg létszámukban bízva oly' felelőtlen könnyelműséggel járkáltak az általuk ismert terepen, hogy Raun nem állhatta meg, hogy néha egyet-egyet le ne vadásszon közülük.     Ha valamelyik nyikkant is, még a közelében sem akadt olyan társa, aki meghallhatta volna. Tucatnál"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogult vesztett népek kultúrát koholnakRam lüktetésére süketen időt mérnekTudós hazugságokkal vakítják magukatCivilizáció rejti ösztönlényüketHagyományba ölik faji szokásaikatTermészetességet törvényekre cserélnekKínokat teremtenek maguknak.\n\n---\n\n[egi_haboru.docx]\n– Igen, talán nekem túl sok is ez a beteg. De ez csak szakmai ártalom – mosolyodott el Wanda. – Majd, ha a családomnál leszek, ha ismét eltüntetnek a hivatalos közegek szeme elől, mint adatot, talán jobb lesz.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Cső! Én volnék a csőszerelő - vigyorgott le rá. - Szerencsére itt lakom a közelben, úgyhogy hamar tudtak ugrasztani. Munkába készülsz?"
       }
     },
     "series": {
