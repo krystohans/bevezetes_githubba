@@ -1,0 +1,50 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_154703_23ce83",
+  "ts": "2026-12-29T15:47:03+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_kalauz_ep18",
+  "ref": "pkt_20261229_154517_3cd66c",
+  "h": "3b3d6cbc",
+  "d": {
+    "id": "art_20261221_192059_49b32c",
+    "t": "Vesszenek a hártyák! – avagy miért nem harap a kormányrúd az első vitorlabontás előtt",
+    "tid": "thr_kalauz_ep18",
+    "series": {
+      "sid": "ser_ebookpirates_kalauz",
+      "ep": 18,
+      "chapter_id": "tutorial_matrozkepzes",
+      "subtopic": "3.2. Főmenü, Beállítások és Felső Eszköztár (`TUTORIAL_MainMenu`, `SettingsMenu`, `topbar`)",
+      "prev_art_id": "art_20261221_123100_fcfb81",
+      "prev_ref_code": "K-17",
+      "prev_url": "",
+      "next_hint": ""
+    },
+    "st": "SENT_TO_MUSE",
+    "dec": "NONE",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "2026-12-29T15:30:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-29T15:52:14Z",
+      "mode": "poll_only"
+    }
+  }
+}
