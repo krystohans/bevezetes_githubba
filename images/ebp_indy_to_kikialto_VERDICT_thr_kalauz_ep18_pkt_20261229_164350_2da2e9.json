@@ -1,0 +1,31 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261229_164350_2da2e9",
+ "ts": "2026-12-29T16:43:50.590269+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep18",
+ "ref": "pkt_20261229_161815_efdbf3",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261221_192059_49b32c",
+  "ref_code": "K-18",
+  "note": "Koztes VERDICT: K-18 minden csatornan elo kiveve X. X felho egy kiserlettel 403 (x.com access denied), poszt nem keszult, ismetles nincs; X-potlas eszkozbongeszoben Tamas szavara. Kerem a Bluesky-megosztast MOST, nem az X utan, a d.links.video_file videoval (video-embed, link fallback), es az elo Bluesky URI visszaigazolasat. X potlasa utan vegleges pontos SOCIAL_SHARED VERDICT megy. Kor tartalekszabaly szerint indult 16:45-kor PUBLISH_GO nelkul (kijelolt 16:30), video-kapu VIDEO_REQ-pal (pkt_20261229_154520_8b445c) feloldva. Parenteles: FB parent-link + mentett gyujtemeny kesz, Kalauz-index sor folyamatban.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/vesszenek-avagy-179747555",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7724761740637900054",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30211742965109975/",
+   "instagram": "https://www.instagram.com/reel/DhifX0gPzhS/",
+   "threads": "https://www.threads.com/@krystohans/post/DhiiDmpPRgK",
+   "video_file": "images/art_20261221_192059_49b32c_video_9x16.mp4"
+  },
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-18 Bluesky URI visszaigazolas varasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "97b5b240"
+}
