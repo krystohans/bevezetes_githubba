@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_072752_fb95c1",
-  "ts": "2026-12-29T07:27:52+00:00",
+  "id": "pkt_20261229_072813_7c5b90",
+  "ts": "2026-12-29T07:28:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d942e446",
+  "h": "a48583d3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:27:52+00:00",
+    "updated_at": "2026-12-29T07:28:12+00:00",
     "series_count": 1,
     "article_count": 76,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nA Sötét Úr színe előtt adtok választ kérdéseimre! – szólalt meg kenetteljes orrhangon Morceler.  – Akinek igaztalan szó hagyja el a száját, az vérével s szenvedésével mossa le vétkének mocskát!\n\n---\n\n[egi_haboru.docx]\n– Hát, nem egészen – dörgölte meg az orrát Joe. – Jövőre áthelyeznek az ország másik felébe, bentlakásos suliba. Itt csak a helyi csodabogár lennék ezek után.\n\n---\n\n[teakonyv.docx]\nRhonogulról kiemelkedett szól igazatEgy nayan csupán ál-erkölcsökről papolhatÁl-erkölcsöknek értéke nayanok közt vanKiemelkedettnek sárnál értéktelenebbRhonogul bölcsességéhez közel sem vezetKínok, vágyak kielégítésére számítRam erejét nayan nem értheti."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény.\n\n---\n\n[Olmudreg_hu.docx]\n– Nem. Csak zsibbaszt, és megpuhítja a húst a csípés helyén. Viszont annyian vannak, hogy pillanatok alatt csontig csupaszítják, ami a hálójukba kerül. Amíg ezt elkerülitek, nem jelentenek veszélyt.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\ngy kavicsba   , semmivé foszló emlékei között mindörökké ragyogni fog e pillanat: a fekete tölgy lombjából aláereszkedő aranyköd…"
       }
     },
     "series": {
