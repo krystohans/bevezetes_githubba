@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_052723_0f4a93",
-  "ts": "2026-12-29T05:27:23+00:00",
+  "id": "pkt_20261229_052816_d528f1",
+  "ts": "2026-12-29T05:28:16+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e41999ab",
+  "h": "9b202be9",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T05:27:23+00:00",
+    "updated_at": "2026-12-29T05:28:16+00:00",
     "series_count": 1,
     "article_count": 70,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[Alomba ebredve(munka).docx]\nAlex határozottnak akart látszani, ezért kényelmesen hátra dőlt a másik fotelban, lábait keresztbe rakta, ujjait összefűzte maga előtt.\n\n---\n\n[egi_haboru.docx]\nEkkor az egyik termetesebb állat olyat lódított a kocsin, hogy kis híján mindketten kirepültek belőle. Rettegve kapaszkodtak egymásba. Gonoszul villogó hüllőszemek százai lesték, vajon lesz-e belőlük vacsora."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Nincs rá szükség – válaszolt neki szúrós kísérője. – A szél hetek óta a tenger felől fúj, így nemhogy elszökni nem tudnánk, de még azok a hajók sem tudnak kifutni, amikkel az északról jött namreg foglyokat kéne a túlpartra szállítanunk. A szárazföld felé meg nincs hová menekülnünk. Így aztán egész nyugodtan alszanak a rohadékok!\n\n---\n\n[Alomba ebredve(munka).docx]\n- Szép. De talán keressük meg a bemutató színhelyét. Ott úgyse engednek tovább - mutatott a külső kapuk mellett strázsáló fegyveresekre.\n\n---\n\n[egi_haboru.docx]\nWanda erre élesen jobbra rántotta a kormányt, és a szembesávon keresztülvágva egyenesen a gyepre hajtott. Joe majd leharapta a nyelvét, amikor a járdaszegélyen áthuppantak."
       }
     },
     "series": {
@@ -573,7 +573,7 @@
       "H-19": {
         "art_id": "art_20261229_044351_24fba4",
         "title": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senkié",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1908,7 +1908,7 @@
         "priority": 2,
         "title": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senkié",
         "lead": "Egy új generatív képkészítő gépezet harminchat másodperc alatt ígér éles feliratú e-könyv-borítót és sorozatillusztrációt. Csakhogy itthon elég hozzá egyetlen magyar ékezet, egy szürkeárnyalatos kijelző vagy a szerzői jo",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_automating_typograph",
         "series": null,
         "chapter_id": "",
