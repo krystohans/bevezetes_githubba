@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_082529_b8510f",
-  "ts": "2026-12-29T08:25:29+00:00",
+  "id": "pkt_20261229_084429_86096d",
+  "ts": "2026-12-29T08:44:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "a5108054",
+  "h": "95c6c0cf",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_084202_f102f7",
+        "t": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a h",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_082234_fd664a",
         "t": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőko",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261229_054407_5bfec9",
         "t": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a le",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_052205_c05833",
-        "t": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenz",
         "st": "SENT_TO_MUSE",
         "dec": "NONE",
         "ms": "PENDING",
