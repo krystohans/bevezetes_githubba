@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_134536_23bd46",
-  "ts": "2026-12-29T13:45:36+00:00",
+  "id": "pkt_20261229_134643_fb9747",
+  "ts": "2026-12-29T13:46:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e88dc949",
+  "h": "148bce3b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T13:45:35+00:00",
+    "updated_at": "2026-12-29T13:46:43+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nAzzal máris eleresztette utolsó nyílvesszőjét, mivel egy szárnyas fenevad egyenesen rátámadt. Az mégsem a mellkasába fúródó lövedéktől csapódott a földnek, hanem attól a sárgásvörös tűzcsóvától, ami alig, hogy hátba kapta, máris úgy lobbantotta lángra a szőrét és vékony, hártyás szárnyait, mintha előtte olajba mártották volna.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Igen, tudok hatni a pszihére. Tényleg nem tűnik nehéznek, hogy elérjem egy ötéves kislánynál, ne emlékezzen többé az álmaira.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Lehet, de ha nincs semmi ott, akkor mit érnek vele? Ha egy táskát hozol fel, akkor utána mihez kezdenek a hellyel? Csak akkor leszünk gondban, ha olyan halom kincset találsz, hogy napokig tart felcsörlőzni mindent, haha!"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nAzzal széttárta karját, s mint valami vadászgép, kilőtt a felhők közé. Joe utánozta a mozdulatát, és érezte, ahogy a gondolatának engedelmeskedve teste felgyorsul, és immár ő is hasította a levegőeget. hatalmas, toronyszerű felhőt céloztak meg, és ahogy közeledtek hozzá, furcsamód egyre tömörebbnek tűnt. Amikor a felső pereméhez értek, Joe már szinte meg se lepődött, hogy a tetején, a fehér, habos dombok között egy hagyományos, fűből font falú kalyibát pillantott meg. Nigas már ott állt a bejáratában, és amikor látta, hogy Joe biztonsággal megveti lábát a felhő tetején, belépett.\n\n---\n\n[Olmudreg_hu.docx]\nIzgatott röhhentésekkel, visszafogott sutyorgással hagyták ott a kínjába görnyedt Draudant. Az nemsokára hallhatta a foglyok felől felhangzó tompán csattanó pofonokat, a reccsenő ruhákat, majd a rongyokba fulladt, riadt, aztán fájdalmas sikolyokat. Később a felszakadó, megalázott zokogást.\n\n---\n\n[teakonyv.docx]\nRam erejével nem véshetsz – a véső te vagyJó szerszámként környezeted alakíthatodKiváló vésőként a világot faragodEzt teszi minden kiemelkedett tanítóMeg kell ezt tanítanod miden követőnekÍgy gyarapíthatod Rhonogul követőitNem kell törődnöd a törmelékkel."
       }
     },
     "series": {
