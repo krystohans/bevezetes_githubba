@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_090509_d3c03d",
-  "ts": "2026-12-29T09:05:09+00:00",
+  "id": "pkt_20261229_090827_37b2f1",
+  "ts": "2026-12-29T09:08:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0d7595c5",
+  "h": "f81f23d0",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T09:05:08+00:00",
+    "updated_at": "2026-12-29T09:08:27+00:00",
     "series_count": 1,
     "article_count": 81,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nA teljes összeomlás széléről vitték fényes győzelemre az ifjú országot, hogy aztán hosszú évszázadokra kedvét szegje a tudatlanoknak hasonló meggondolatlanságoktól.  Amikor pedig néhány évtizede mégis újra megpróbálták, talán még keményebb leckét\n\n---\n\n[Olmudreg_hu.docx]\n– Mondd meg neki – hajolt egészen közel a földön hebegő-habogóhoz -, hogy én vagyok az, aki valami hasonlóra készül, de még véletlenül sem mocskolnám össze magam a beleikkel!"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA midéwigan nyílásán keresztül lépve ismét kellemes melegbe került. A középen lobogó hatalmas máglya ontotta magából a hőt. Véget ért a dal, s a férfi gyakorlott mozdulatokkal magára öltötte  tűz mellé készített ruháit. Ősi maja jelképek díszítették a makulátlan fehér anyagot, ujjáról, szegélyéről, nadrágszárának oldaláról hosszan csüngtek a fehér hajból készült fonatok, amikre varázsszövegeket csomóztak hozzáértő kezek. A túlsó fal tövében ücsörgő dobosok és csengettyűsök ezalatt sem hagyták abba rettenetes lármájukat, sőt, mintha még extatikusabban rázták és csépelték volna szerszámaikat. A férfi mégis nyugodt arccal foglalt helyet a tűz előtt. Az mintha csak erre várt volna; lángjai megnyúltak, vonaglani kezdtek, majd kiterebélyesedtek, aztán megnyílt a máglya, mint egy  forró száj, s egy alak lépett elő belőle. Teste mintha szénné égett volna, fekete kontrasztként rajzolódott ki a tű\n\n---\n\n[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének."
       }
     },
     "series": {
@@ -825,7 +825,7 @@
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30207577392193199/",
         "pending_outbound_refs": []
       },
       "N-14": {
@@ -3416,7 +3416,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30207577392193199/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
