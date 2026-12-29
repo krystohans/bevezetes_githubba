@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_044524_f8cab1",
-  "ts": "2026-12-29T04:45:24+00:00",
+  "id": "pkt_20261229_044534_75d204",
+  "ts": "2026-12-29T04:45:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6c436f82",
+  "h": "2565f7dc",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T04:45:24+00:00",
+    "updated_at": "2026-12-29T04:45:34+00:00",
     "series_count": 1,
     "article_count": 68,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Én mehetek az éjszakai géppel, anyádnak viszont pihennie kell – vetette fel bizonytalan hangon az apja, de Joe erre csak a fejét rázta:\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nEgy kis támlás ülőzsámolyon ült, s bár szívesebben állt volna, lázasan égő izmai ezt egye lőre nem engedték meg neki. Előtte ikerhúga térdepelt – koránt sem önszántából, hanem két testőre kényszerítésére. Henam kicsavart kezekkel, sötéten villogó tekintett"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\n- A sok tudós butaságát felejtsd el. Akkor jöttünk mi Ázsiából, amikor ufók építettek piramisokat a Szaharában! Mikor a fehér ember civilizációja még csak Afrika körül terjedt el, mi már ott voltunk ősi városainkban, amikről a legendáink szólnak.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik."
       }
     },
     "series": {
