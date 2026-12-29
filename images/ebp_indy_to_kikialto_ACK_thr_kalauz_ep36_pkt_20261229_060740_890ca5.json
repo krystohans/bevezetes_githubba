@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261229_060740_890ca5",
+  "ts": "2026-12-29T06:07:40.499028+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep36",
+  "ref": "pkt_20261229_055929_9a9541",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_052205_c05833",
+    "ref_code": "K-36",
+    "note": "K-36 ujrakuldott ARTICLE_PKG nyugtazva (pkt_20261229_055929_9a9541): mar ismert cikk, nem uj. dec=NONE, auto_publish_authorized=false, kep megvan, video nincs: a modellpontszam nem Tamas jovahagyasa, dontesere var, nem publikáljuk. Mai sor valtozatlan: N-15 08:30, K-18 16:30 Europe/Budapest. Atiras-keres ez az ACK nem."
+  },
+  "h": "36b08ab6"
+}
