@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_064855_b0efd0",
-  "ts": "2026-12-29T06:48:55+00:00",
+  "id": "pkt_20261229_070647_fc88aa",
+  "ts": "2026-12-29T07:06:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b5f7b538",
+  "h": "85247777",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_070359_52c4c0",
+        "t": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techór",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_064236_c4b082",
         "t": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2027-01-09T01:00:00Z"
-      },
-      {
-        "id": "art_20261228_214405_0473db",
-        "t": "Félszemű orákulum a cédulafiók mögött: 99 százalékos címolvasás, és sö",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2027-01-08T13:30:00Z"
       }
     ]
   }
