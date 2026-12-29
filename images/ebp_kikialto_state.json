@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_075132_6d13d0",
-  "ts": "2026-12-29T07:51:32+00:00",
+  "id": "pkt_20261229_080355_867ba4",
+  "ts": "2026-12-29T08:03:55+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9dd2e04f",
+  "h": "470040ac",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261229_080213_8821aa",
+        "t": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261229_074210_7449ec",
         "t": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": ""
-      },
-      {
-        "id": "art_20261229_044351_24fba4",
-        "t": "Óramű a raszterben: tíz mintakép, egyetlen „ű”, és a borító, ami senki",
-        "st": "SENT_TO_MUSE",
-        "dec": "NONE",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": "2027-01-11T07:30:00Z"
       }
     ]
   }
