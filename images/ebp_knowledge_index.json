@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_074417_5b6b41",
-  "ts": "2026-12-29T07:44:17+00:00",
+  "id": "pkt_20261229_075137_e7d415",
+  "ts": "2026-12-29T07:51:37+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fae5c628",
+  "h": "b2d39e9d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T07:44:17+00:00",
+    "updated_at": "2026-12-29T07:51:37+00:00",
     "series_count": 1,
     "article_count": 77,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nAlex gyomrába hideg kézként markolt a bizonyosság, hogy baj van. A nyomáskiegyenlítő nem működött, mert nyitva volt az alsó nyílás, a fölös levegő ott távozott, és lökte felfelé a harangot. Márpedig akkor Krisztó még nem ért vissza bele.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nTudom, hogy a corga harcosai kezedbe adták hűségűket, vérüket. Tudom, hogy asszonyaik mindenben követik őket, így felőlük is biztos lehetsz. A corga özvegyei viszont férjeikkel együtt haltak meg a szemedben, mert se bizodalmad, se érdeked nem fűződik ho\n\n---\n\n[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik.\n\n---\n\n[teakonyv.docx]\nA létezésnek nincs igazi ellentéteAz elmúlás csak a változás működéseAz elmúlás nem fejez ki új állapototMert létezőre értjük, ami megváltozottA kiemelkedett, ki megéli ezt a tantCsak változik, el nem múlhat már többé sohaAz öröklét állapotában van.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nMély sóhajjal vette tudomásul, hogy ismét úsznia kell. Igaz, most alig tíz méterrel a felszín alatt, de egy vízalatti barlangbejárat nyílását világították meg a reflektorok. Krisztó lekapcsolta a fényeket, készenlétbe helyezte a búvárhajót, fogta a kézi lámpát, majd a zsilipen át kiúszott. Amire nem számított, az a kinti áramlat. Úgy kapta el, mint vihar az őszi falevelet, és minden erejére szüksége volt, hogy ne a sziklák közé vigye, hanem elérje a barlangot. Ott viszont a nyílásba beáramló víz ragadta magával, kétszer koppant a feje valami kiálló sziklába, és a kézilámpája is majdnem elmaradt párszor. Mire elcsendesedett körülötte az örvénylés, már azt sem tudta volna megmondani, merre van az előre. Viszont a megcsendesedő víz egy barlangi tóba lökte ki, ami szélesen elterülve ölelte körbe egy föld alatti part homokos fövenyét. Krisztó bárhová világított, a fény elől menekülő rovarok é"
       }
     },
     "series": {
@@ -747,7 +747,7 @@
         "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -2994,7 +2994,7 @@
           "digitalis_olvasas",
           "magyar_irodalom"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
