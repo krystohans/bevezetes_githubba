@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_060927_bee5df",
-  "ts": "2026-12-29T06:09:27+00:00",
+  "id": "pkt_20261229_061000_98ddd0",
+  "ts": "2026-12-29T06:10:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c7d27457",
+  "h": "8c13b0e7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T06:09:26+00:00",
+    "updated_at": "2026-12-29T06:10:00+00:00",
     "series_count": 1,
     "article_count": 72,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMorek vigyora még szélesebb lett, ahogy fürgén meghajolt Baldi felé, jelezve, hogy köszöni az engedélyt, és sietve a társai után nézett.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Az nem lesz gond – bólintott Alex, és kis büszkeséggel gondolt a Kék Sirályon őrzött könyvtárára. Tucatnyi polc roskadozott a másolatok alatt, és a zárható részen még vagy tíz felszentelt, valódi könyv is akadt. Ez volt az igazi gyümölcse annak az elmúlt közel négy évtizednek, amit az öreg Hans Ballonmentel megbízásaival töltött a tengeren. Nem a nagy kincsekre vadászott, hanem tudást és kultúrát küldött a szárazföld belsejében porosodó Mukulasidonba. Ahogy ott kinőtt a városi könyvtár, felépült az iskola, azzal együtt gyarapodott az ő gyűjteménye is. Krisztó ott végzett navigációs iskolát, hát szinte biztos, hogy nála is meglesznek azoknak a tananyagoknak a másolatai, amikből oktatták. – És arról tudsz valami közelebbit, hogy mégis, mi a fenét keressünk majd azon a helyen?"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nPróbált rájönni, miért akadt el a szava a látványtól, miért képtelen elfordítani róla a tekintetét, de aztán megérezte, hogy harchoz és éjsötét mágiákhoz szoktatott agya túl   ahhoz, hogy a felszíni látvány mögé pillanthasson vele.   Nézte hát inkább ezt a tökéletes csodát, az Úr pillanat szülte mesterművét, és megpróbálta minél részletesebben megőrizni a képet, mert tudta, hogy most már bármennyit élhet még – eónokra bezárva e\n\n---\n\n[Alomba ebredve(munka).docx]\nA lány végigsimított a szakállas arcon, ujjhegyével körberajzolta a félig elnyílt, duzzadt ajkakat, a szemöldök ívét. Öntudatlan sétája befejezéseként mutatóujját ráfektette az egyenes orra, mintegy lemérve annak hosszát, majd gyors mozdulattal a fiú vállára húzta a takarót, felpattant és elindult zuhanyozni."
       }
     },
     "series": {
