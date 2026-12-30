@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_091224_27a591",
-  "ts": "2026-12-30T09:12:24+00:00",
+  "id": "pkt_20261230_125321_3df970",
+  "ts": "2026-12-30T12:53:21+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "09cb4a86",
+  "h": "6289cd86",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,7 +16,7 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 10,
+    "cnt": 12,
     "arts": [
       {
         "id": "art_20261230_045916_d6b678",
@@ -33,7 +33,7 @@
           "muse"
         ],
         "pu": "",
-        "sc": "2026-12-30T07:30:00Z"
+        "sc": "2026-12-31T04:55:00Z"
       },
       {
         "id": "art_20261229_090332_7a19a1",
@@ -177,6 +177,40 @@
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_060344_35994a",
+        "t": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_054407_5bfec9",
+        "t": "Tízkredites józanság: miért becsületesebb a húszszázalékos bankár a le",
+        "st": "SENT_TO_MUSE",
+        "dec": "NONE",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
