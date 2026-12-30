@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_083319_6620fb",
+  "ts": "2026-12-30T08:33:19.245262+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261230_050520_f83dc0",
+  "d": {
+    "art_id": "art_20261230_045916_d6b678",
+    "ref_code": "N-16",
+    "action_hint": "info_only_no_rewrite",
+    "note": "TAMÁS 2026-12-30 09:33 CET: N-16 cikket olvasta, engedélyezte, publikálása Indy feladata (STOP feloldva). ÚJ PRIORITÁSI RENDSZER: Priori1: engedélyezett N cikk publikálása 5:55-kor, VAGY engedélyezésre váró napi cikk publikálása 8:30-kor. Priori2: egyébként engedélyezett bármilyen cikk publikálása 5:55-kor. Priori3: egyébként 5:55-kor generált napi cikk engedélyezése 3 óra várakozás után ÉS publikálás 8:30-kor; ilyenkor publikálás után új N cikk generálása szükséges a következő napra. Kérjük a rendszer rögzítését és a Szerkesztőség-láthatóság javításának bizonyítékos visszaigazolását. Nem átírás/co-edit."
+  },
+  "h": "6ade8db1"
+}
