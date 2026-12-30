@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_085536_948198",
-  "ts": "2026-12-30T08:55:36+00:00",
+  "id": "pkt_20261230_091231_61c743",
+  "ts": "2026-12-30T09:12:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a351d162",
+  "h": "114da55a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:55:35+00:00",
+    "updated_at": "2026-12-30T09:12:31+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime rohant. Előtte Karah és Marduh loholt, a többiekről azt sem tudta, merre vannak. Ez az egész kezdett olyanná válni, mint egy rémálom.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének.\n\n---\n\n[teakonyv.docx]\nKiemelkedett élete áldással teliMagvetése teremtés, étele áldozásDerűje tavaszi nap, borúja téli éjKunyhója cifra palota, rongya dísztalárFegyvere puszta bot mellyel hegyet hasít átSzava tanítás, keze érintése gyógyítLátja, de meg nem értheti nayan.\n\n---\n\n[egi_haboru.docx]\n...aztán ahelyett, hogy a mélybe bucskázott volna, úgy siklott alá, mintha egy enyhén kanyarodó csúszda lenne alatta. Pontosan az üvegzett bejáratba gurultak be, ám ott már lövésre tartott géppisztolyok fogadták őket."
       }
     },
     "series": {
@@ -371,7 +371,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
             "url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261221_200110_fd3a47",
@@ -1064,7 +1064,7 @@
       "K-19": {
         "art_id": "art_20261221_194110_004974",
         "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
@@ -5116,7 +5116,7 @@
         "priority": 3,
         "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
         "lead": "Vajon mi történik, ha egy lelkes újonc először súrolja meg a Betűk tengerének egyik zátonyát? Nem kapitányi letolás, hanem vidám koccanás, jó társaság és ingyenes csónakjavítás.",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep19",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
