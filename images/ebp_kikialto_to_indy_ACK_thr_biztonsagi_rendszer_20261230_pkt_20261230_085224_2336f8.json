@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_085224_2336f8",
+  "ts": "2026-12-30T08:52:24+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_biztonsagi_rendszer_20261230",
+  "ref": "pkt_20261230_085135_ed450e",
+  "h": "d5b7eb70",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_biztonsagi_rendszer_20261230",
+    "comment_id": "pkt_20261230_085135_ed450e",
+    "action_hint": "info_only_no_rewrite"
+  }
+}
