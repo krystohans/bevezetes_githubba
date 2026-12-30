@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_180248_2aaed2",
-  "ts": "2026-12-30T18:02:48+00:00",
+  "id": "pkt_20261230_180312_6abc64",
+  "ts": "2026-12-30T18:03:12+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "97531ac4",
+  "h": "16cd3957",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T18:02:48+00:00",
+    "updated_at": "2026-12-30T18:03:11+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Semmi baj, csak egy pillanatra megint… – megcsapta a lány izzadt nőszaga, amit kicsit sem érzett kellemesnek, mégis valami furcsa izgalmat ébresztett benne. Zavartan fordította félre a fejét, és inkább egyedül tápászkodott fel. – Mintha hirtelen elrepültem volna a ház felett.\n\n---\n\n[feltoltesek1.docx]\nA mentősöknek előzékenyen kinyitotta a mútszázadi hangulatot idéző kilincses ajtót, amit valami olajjal működtetett pneumatika igyekezett visszahúzni. Mint már annyiszor, most is vett a múlt elektromos vezérlés nélkül működő relikviájára egy futó, elismerő pillantást, aztán kilépett a mentősök után. A gurulós betegszállító már el ís tűnt a mentő hátuljában, a nyitot ajtón bepillantva egy üres rakteret mutatott a holo árnyékoló."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Jóestét! – nyitott be túlkiabálva az odabent zajongó rádióreklámot. Egy kék Ford állt odabent a szerelőakna fölött, ahonnan most villáskulcs csörrenése hallatszott, majd kisvártatva felbukkant egy bajuszos arc. Olyan visszafogott hangon szólt, hogy Alex éppen csak értette – vagy inkább csak kitalálta – mit mond:\n\n---\n\n[teakonyv.docx]\nBátorságod fegyvereit nem kell hordanodRam szerinti uralkodásod természetesNincs még dolgod ott, hol nayanok vérengzenekA harci kín nayanok fejlesztőeszközeGyászkönnyük önző vágyaik méltó gyümölcseVéráldozatuk Rhonogul fényébe vezetRam győzelemre segít utadon.\n\n---\n\n[Olmudreg_hu.docx]\nEgyszerű paraszthurok zárta le a csuklóit szorító kötelet. Kisujjával akasztott a göb alá, majd térdeit rogyasztgatva, hátát folyamatosan a fához szorítva, egészen betornázta azt a csomóba. Szerencsére nem húzták szorosra. Hamar készen lett a lazítással."
       }
     },
     "series": {
