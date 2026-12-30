@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_233938_2f400b",
-  "ts": "2026-12-30T23:39:38+00:00",
+  "id": "pkt_20261230_234229_37e5f5",
+  "ts": "2026-12-30T23:42:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f63bef8f",
+  "h": "e395c5d5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T23:39:38+00:00",
+    "updated_at": "2026-12-30T23:42:29+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nSioban egyetlen hang nélkül, sietve távozott a szobából. Joe érezte, hogy most jobb, ha meg se mukan, így csak magában vigyorgott, fülig vörösödve.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nGondolom, ismered a régi legendákat. Azokat, amiket még rólatok költöttek szentséges ősöm, Raquo Amanovik idejéből. A Shackallor küldte fejvadászok egyetlen éjszaka alatt fordították meg a háború menetét, amit Shadonnal vívtak az elkeseredett   orvikiak."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter egy pillanatig sem visszakozott, de miközben helyet foglalt a söllyedős puhaságú ülésben, gondolatai egyre-másra riadoztak odabent.\n\n---\n\n[egi_haboru.docx]\n– A Dog Trapon és a Cavan roadon át jutunk leghamarabb a Wee Jasperre. Ott megint egy balos, és vagy harminc mérföld kanyargás, mire elérjük a hidat…. Te, késő éjszaka lesz, mire visszaérünk!\n\n---\n\n[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet."
       }
     },
     "series": {
