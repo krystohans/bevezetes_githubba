@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_233205_aac0a3",
-  "ts": "2026-12-30T23:32:05+00:00",
+  "id": "pkt_20261230_233938_2f400b",
+  "ts": "2026-12-30T23:39:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3a700643",
+  "h": "f63bef8f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T23:32:05+00:00",
+    "updated_at": "2026-12-30T23:39:38+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKözben kis füttyentés jelezte, hogy a levegőtartály elzáródott, mert a nyomás kiegyenlítődött. Krisztó érezte az összes kellemetlen tünetet, amire Alex bácsi felkészítette; a nyomást a fülében, mellkasában, a bizsergést a tenyerében. A szemgolyói be akartak cuppanni az agyába, az orra teljesen eldugult. Elnehezült tagokkal húzta a fejére a maszkot, majd ügyetlenkedve a lábára szuszakolta a békauszonyokat. Magában megjegyezte, hogy legközelebb az uszonyokat kell előbb felvennie.\n\n---\n\n[Alomba_ebredve(munka).docx]\n(Az ynevi Noír-pap különös álomból ébred. Istennője jóslatként adta ezt az álmot, amit az öreg Cwa Taaka számára kért., aki viszont a lánya felől akart valamit megtudni, aki egy vadászbalesetben eltűnt.)"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nSioban egyetlen hang nélkül, sietve távozott a szobából. Joe érezte, hogy most jobb, ha meg se mukan, így csak magában vigyorgott, fülig vörösödve.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nGondolom, ismered a régi legendákat. Azokat, amiket még rólatok költöttek szentséges ősöm, Raquo Amanovik idejéből. A Shackallor küldte fejvadászok egyetlen éjszaka alatt fordították meg a háború menetét, amit Shadonnal vívtak az elkeseredett   orvikiak."
       }
     },
     "series": {
@@ -391,7 +391,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
             "url": "https://www.patreon.com/u65968802/posts/tengeribetegseg-179899407",
-            "status": "BUSY"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261221_204059_9241d9",
@@ -1036,11 +1036,11 @@
       "K-21": {
         "art_id": "art_20261221_202103_ad8908",
         "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengeribetegseg-179899407",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30225147873769484/",
         "pending_outbound_refs": []
       },
       "K-20": {
@@ -4840,7 +4840,7 @@
         "priority": 3,
         "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
         "lead": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep21",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4865,7 +4865,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengeribetegseg-179899407",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30225147873769484/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
