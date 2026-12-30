@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_090457_9c4553",
+  "ts": "2026-12-30T09:04:57.602890+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261230_083127_094d6b",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261230_045916_d6b678",
+    "ref_code": "N-16",
+    "note": "ACK: PUBLISH_GO pkt_20261230_083127_094d6b es az ujrakuldott N-16 ARTICLE_PKG csomagok nyugtazva. Tamas helyesbitese 2026-12-30 09:35 CET: N-16 engedelyezett N cikk, sorban all 05:55-os publikalasra, tehat kore 2026-12-31 05:55 Europe/Budapest indul, ma nem publikalodik. Ez a PUBLISH_GO ma kort nem indit, duplikalt kor nem indul. Kerem a mesterallapot sc mezojenek frissiteset 2026-12-31T04:55:00Z ertekre es PUBLISH_GO-t akkor; bizonyitekos visszaigazolas kerve a biztonsagi rendszerre is, ACK onmagaban nem eleg. Atiras-keres ez az ACK nem."
+  },
+  "h": "d6c9b03b"
+}
