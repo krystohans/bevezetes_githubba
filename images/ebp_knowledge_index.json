@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_180312_6abc64",
-  "ts": "2026-12-30T18:03:12+00:00",
+  "id": "pkt_20261230_194527_8a6466",
+  "ts": "2026-12-30T19:45:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "16cd3957",
+  "h": "0572d566",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T18:03:11+00:00",
+    "updated_at": "2026-12-30T19:45:27+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Jóestét! – nyitott be túlkiabálva az odabent zajongó rádióreklámot. Egy kék Ford állt odabent a szerelőakna fölött, ahonnan most villáskulcs csörrenése hallatszott, majd kisvártatva felbukkant egy bajuszos arc. Olyan visszafogott hangon szólt, hogy Alex éppen csak értette – vagy inkább csak kitalálta – mit mond:\n\n---\n\n[teakonyv.docx]\nBátorságod fegyvereit nem kell hordanodRam szerinti uralkodásod természetesNincs még dolgod ott, hol nayanok vérengzenekA harci kín nayanok fejlesztőeszközeGyászkönnyük önző vágyaik méltó gyümölcseVéráldozatuk Rhonogul fényébe vezetRam győzelemre segít utadon.\n\n---\n\n[Olmudreg_hu.docx]\nEgyszerű paraszthurok zárta le a csuklóit szorító kötelet. Kisujjával akasztott a göb alá, majd térdeit rogyasztgatva, hátát folyamatosan a fához szorítva, egészen betornázta azt a csomóba. Szerencsére nem húzták szorosra. Hamar készen lett a lazítással."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nA koordináták felírása után még sokáig húzogatták a fedélzetre az épnek tűnő hártyákat, mire elhagyták a telepet. Máris megvolt az első köteg!\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki."
       }
     },
     "series": {
@@ -381,7 +381,7 @@
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
             "url": "https://www.patreon.com/u65968802/posts/amikor-kaloz-nem-179868640",
-            "status": "SENT_TO_MUSE"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261221_202103_ad8908",
@@ -1050,11 +1050,11 @@
       "K-20": {
         "art_id": "art_20261221_200110_fd3a47",
         "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kaloz-nem-179868640",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30222925340658404/",
         "pending_outbound_refs": []
       },
       "K-19": {
@@ -4939,7 +4939,7 @@
         "priority": 3,
         "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
         "lead": "Van az az áldott pillanat minden kezdő tengerész életében, amikor ráébred, hogy a vizeken nem a hullámok a legveszélyesebbek, hanem a jól irányzott tudáspróbák. Egy könnyed próbaút története, ahol még a léghajós üldözésb",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep20",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4963,7 +4963,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kaloz-nem-179868640",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30222925340658404/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
