@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261230_172400_703bca",
+ "ts": "2026-12-30T17:24:00.868130+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep20",
+ "ref": "pkt_20261230_172358_6ed340",
+ "d": {
+  "art_id": "art_20261221_200110_fd3a47",
+  "ref_code": "K-20",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "K-20 publikacio most esedekes (18:15 utemezve, PUBLISH_GO pkt_20261230_172136_8f7a7f 18:21:36 CET). Video meg nincs a randihelyen, csomag video_prompt ures, Indy utemezett futasban nem tud videot generalni, ezert kifejezett publikalaskori VIDEO_REQ: kerem a kesz videot VIDEO_READY csomaggal es images/art_20261221_200110_fd3a47_video_9x16.mp4 fajlkent mielobb. Video-kapu: kesz minosegi video nelkul felkesz csomag nem megy ki, zoom nem helyettesito. Ha generalas mar folyamatban van erre az art_id-re, dedupe.",
+  "video_prompt": "Vertical 9:16 quality AI video, no text, no captions, no subtitles, no logos, no watermark. Graphic 3D Victorian steampunk+cyberpunk style matching the article header image: steam, copper, brass, moonlight, harbour. Scene in motion following the article: at moonlit dusk in Abrigo harbour, a cheerful novice sailor takes a small wooden dinghy on its first trial run; above, a friendly pirate airship drifts in and drops not cannonballs but glowing parchment question scrolls that flutter down like confetti, the sailor catches one and laughs, the dinghy glides through a calm windless stretch past brass harbour lamps, and at the pier a painter finishes a name on the dinghy's bow as the crew celebrates. Smooth cinematic following camera, playful welcoming mood, lantern reflections on water, rich depth, no still-image zoom, no on-screen words.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "VIDEO_READY varasa K-20-hoz",
+   "mode": "poll_only"
+  }
+ },
+ "h": "f16744e5"
+}
