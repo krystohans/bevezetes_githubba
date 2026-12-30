@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_200359_71a201",
-  "ts": "2026-12-30T20:03:59+00:00",
+  "id": "pkt_20261230_232424_a8ef99",
+  "ts": "2026-12-30T23:24:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "16bbbdc1",
+  "h": "77cadaf2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T20:03:59+00:00",
+    "updated_at": "2026-12-30T23:24:24+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nal nyíló, csukódó gigantikus zsilipkapuk, feltöltődő, vizüket zúdító medencék, amik a fennsíkon terpeszkedő kristályvizű L’altezza-tó és az alant folyó Casada közötti majd' kétszáz méteres szintkülönbséget voltak hivatottak áthidalni. A Gáton túl, a vízpár"
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Jerikó régebben épült az egyiptomi városoknál, de nem az a legrégibb város. Hamarabb is épült egy, nem messze onnan, a mai India területén. Nagyjából akkor, amikor a mostani Antillák helyén nekünk is épült néhány nagyobb városunk. Huume, Mazzitac, Koklhome. Mára tenger alá kerültek, mi pedig szétszóródtunk a nagy kontinensen. De addigra a Nagy Öregek régen elmentek.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Akivel végre beszélni tudtam, azt mondta, egyedül van az őrsön, szólnia kell az ünnepséget felügyelő kollégáknak. – Alex vett már részt a város legnagyobb mulatságán, amit minden évben a mukula betakarítása után tartottak. Az Első Sör Ünnepére még a távolabbi városokból is szívesen utaztak oda. –  Ki tudja, mikor érkeztek ki végül? Közben pedig tudtam, hogy Jonas a siklómmal lépett le, a kijelzőmön még az is megvolt, melyik irányba futott ki… aztán besántikált Karas, az is csak hörögni tudott, amikor meglátta anyámat meg nagyapámat abban a rengeteg vérben, én meg begőzöltem… leakasztottam azt a nyílköpőt, felugrottam az első járműre, ami ott volt, és meg sem álltam, amíg be nem értem azt a rohadékot.\n\n---\n\n[teakonyv.docx]\nBölcs vezető a természetben hagyja népétA követők fejlődése így folyamatosA nép fejlődését kizsarolni nem lehetÍgy a bölcs vezér tanítókat támogatLehetőséget ad nayanoknak, nem kényszertA természet törvényei szerint kormányozNem bíz nayanokra ítélkezést."
       }
     },
     "series": {
@@ -390,8 +390,8 @@
             "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.5. Akadálymentes Tutorial (3D-mentes, 7 Nyelvű Hangos Mód)",
-            "url": "",
-            "status": "SENT_TO_MUSE"
+            "url": "https://www.patreon.com/u65968802/posts/tengeribetegseg-179899407",
+            "status": "BUSY"
           },
           {
             "art_id": "art_20261221_204059_9241d9",
@@ -1036,16 +1036,12 @@
       "K-21": {
         "art_id": "art_20261221_202103_ad8908",
         "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengeribetegseg-179899407",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18",
-          "K-20"
-        ]
+        "pending_outbound_refs": []
       },
       "K-20": {
         "art_id": "art_20261221_200110_fd3a47",
@@ -4844,7 +4840,7 @@
         "priority": 3,
         "title": "Tengeribetegség nélkül a Betűk tengerén: így horgászunk történetet csendes vizeken",
         "lead": "Akinek a gyomra felfordul a himbálódzó háromdimenziós hullámoktól, az se maradjon ki a kalandból! Meerwolf kapitány megmutatja az akadálymentes matrózképzés csendes, hét nyelven mesélő mólóját, ahol jókedvvel jár a saját",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_kalauz_ep21",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -4867,14 +4863,10 @@
           "ebookpirates",
           "kaland"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/tengeribetegseg-179899407",
         "patreon_draft_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-17",
-          "K-18",
-          "K-20"
-        ],
+        "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
           {
