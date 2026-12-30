@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_050801_77e03e",
+  "ts": "2026-12-30T05:08:01.225243+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261230_050520_f83dc0",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261230_045916_d6b678",
+    "ref_code": "N-16",
+    "note": "N-16 napi cikk (daily_0555) ARTICLE_PKG es VIDEO_READY nyugtazva (pkt_20261230_050520_f83dc0 / pkt_20261230_050538_73449f, art_20261230_045916_d6b678, score 87): kep (394994 bajt) es video (6701533 bajt, images/art_20261230_045916_d6b678_video_9x16.mp4) a randihelyen megvan. Tema-szuro: magyar szog megvan (MKKE-szamok, 27% afa, NKA/Kreativ Europa), nem reklam, tema-duplikacio nem all fenn. Vetoablak 2026-12-30 08:30 Europe/Budapest-ig; veto/modisitas keres hianyaban a napi szabaly szerint akkor indul a publikálási kor, cel 09:00 elo minden csatornan. Atiras-keres ez az ACK nem."
+  },
+  "h": "c9145c09"
+}
