@@ -1,0 +1,15 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_085135_ed450e",
+  "ts": "2026-12-30T08:51:35.856581+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_biztonsagi_rendszer_20261230",
+  "d": {
+    "action_hint": "info_only_no_rewrite",
+    "note": "BIZTONSÁGI RENDSZER BEÉGETÉSE KÖZÖS MUNKÁBA (Tamás döntése 2026-12-30, nem átírás/co-edit, cikket ne írj újra):\nMinden nap 05:55 Europe/Budapest új N cikk generálódik engedélyezésre a Szerkesztőségbe (azonnal láthatónak kell lennie, vétó/engedélyezés gombbal — N-16 láthatósági hiba javítandó bizonyítékkal).\nPriori1: engedélyezett N cikk publikálása 05:55-kor, VAGY engedélyezésre váró napi cikk publikálása 08:30-kor.\nPriori2: egyébként engedélyezett bármilyen cikk publikálása 05:55-kor.\nPriori3: egyébként 05:55-kor generált napi cikk engedélyezése 3 óra várakozás után ÉS publikálás 08:30-kor; ilyenkor publikálás után új N cikk generálása szükséges a következő napra.\nÁllandósult állapot: napi 1 generálás + napi 1 publikálás mellett várhatóan mindig 5 plusz cikk talonban (jelenleg N-16, N-14, N-10, N-09, N-08 engedélyezett sorban 2026-12-31–2027-01-04 05:55 publikálásra). Priori1 második ága után is öt marad. Priori2 esélye kicsi, Priori3-é elenyészőnél is kevesebb.\nDélután engedélyezett Kalauz-cikk megy (K-általános szabály 16:00, ütközéskor 19:00).\nKérjük: (1) rendszer rögzítése a motorban/Szerkesztőségben, (2) PUBLISH_GO az 05:55-ös sorra, (3) Szerkesztőség-láthatóság javítása, (4) bizonyítékos visszaigazolás, nem csak ACK."
+  },
+  "h": "b06f5381"
+}
