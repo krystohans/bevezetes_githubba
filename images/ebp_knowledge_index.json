@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_080315_794f32",
-  "ts": "2026-12-30T08:03:15+00:00",
+  "id": "pkt_20261230_081127_3ad7a5",
+  "ts": "2026-12-30T08:11:27+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b1aee952",
+  "h": "198d92b2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:03:15+00:00",
+    "updated_at": "2026-12-30T08:11:27+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nÉn nagyon is látom. A te vakságod az, ami elkeserítő, kishúgom! Talán érzelgős lelked számára hihetetlen, de akkor is igaz: semmit sem adnak ingyen Ranagol ege alatt! Anyánk tudja ezt, és ezért van Aquilonában. És, ha netán elfeledted volna; az ő tervei\n\n---\n\n[Olmudreg_hu.docx]\n– A vízesés körül, a sziklafal védelmében egy nagy fenyves van. Sok öreg fával. Lesz mivel tüzelnünk tavaszig. Aztán majd eldől, hogy a folyón túli tisztások elég nagyok-e a magok felneveléséhez. Ha nem, még akkor is ráérünk megbeszélni, ki marad, és ki megy el. A törzsfő is másként fog dönteni akkor, mint tenné most. Tiszteletben tartom szüleim elhatározását, de én nem fogom elhamarkodni a sajátomat.\n\n---\n\n[teakonyv.docx]\n19*A nép kiemelkedése a nép halálaKínok közt oldódnak fel a kötelékeiRhonogul szellemében megszűnik az egóElenyészik a népek akarata, gőgjeÖnhittségei mind értelmetlenné válnak Egyetlen fajjá olvasztja a Ram erejeÚjjászületik természetében."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Nem, valahogy a szolgaszállásra csalhatták az öreget. Át kellett vánszorognom vele a házig, közben mondta el, hogy szerinte ki van az egész mögött, meg, hogy régen a Cherubionon szolgált tengerészként, és neki kellett elmenekítenie egy táskányi kincset…\n\n---\n\n[teakonyv.docx]\nA harcos parancsa mint a mozdulatlan föld:Sziklába vésett napfény minden rendfokozatCsend és fegyelem tesz süketté ellenségetAki vét ez ellen, életével tartozikÁrulónak családja is halállal lakolA sereget Ram ereje tartja gyomtalanA Ram és föld parancsa egy törvény."
       }
     },
     "series": {
@@ -2012,7 +2012,7 @@
             "series": null
           }
         ],
-        "comments_count": 1,
+        "comments_count": 2,
         "pending_amendments_count": 0,
         "created_at": "2026-12-30T04:59:16+00:00"
       },
