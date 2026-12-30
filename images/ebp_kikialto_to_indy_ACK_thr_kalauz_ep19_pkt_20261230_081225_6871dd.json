@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_081225_6871dd",
+  "ts": "2026-12-30T08:12:25+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep19",
+  "ref": "pkt_20261230_081129_30368f",
+  "h": "f03b3a6c",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20261230_081129_30368f",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-30T08:17:42Z",
+      "mode": "poll_only"
+    }
+  }
+}
