@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261230_084438_c5f665",
+ "ts": "2026-12-30T08:44:38.557899+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep19",
+ "ref": "pkt_20261230_081129_30368f",
+ "d": {
+  "muse_status": "PATREON_PUBLISHED",
+  "art_id": "art_20261221_194110_004974",
+  "ref_code": "K-19",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
+   "video_file": "images/art_20261221_194110_004974_video_9x16.mp4"
+  },
+  "note": "K-19 Patreon Free eloben 2026-12-30 09:44 Europe/Budapest, fejleckep a torzs elejen, duplikacio-ellenorzes tiszta. Koztes VERDICT a Szerkesztoseg statuszvaltashoz. Kor folytatodik: TikTok + FB-csoport -> Instagram -> Threads -> X."
+ },
+ "h": "0a41a025"
+}
