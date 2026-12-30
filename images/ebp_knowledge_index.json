@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_232424_a8ef99",
-  "ts": "2026-12-30T23:24:24+00:00",
+  "id": "pkt_20261230_233205_aac0a3",
+  "ts": "2026-12-30T23:32:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "77cadaf2",
+  "h": "3a700643",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T23:24:24+00:00",
+    "updated_at": "2026-12-30T23:32:05+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Jerikó régebben épült az egyiptomi városoknál, de nem az a legrégibb város. Hamarabb is épült egy, nem messze onnan, a mai India területén. Nagyjából akkor, amikor a mostani Antillák helyén nekünk is épült néhány nagyobb városunk. Huume, Mazzitac, Koklhome. Mára tenger alá kerültek, mi pedig szétszóródtunk a nagy kontinensen. De addigra a Nagy Öregek régen elmentek.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Akivel végre beszélni tudtam, azt mondta, egyedül van az őrsön, szólnia kell az ünnepséget felügyelő kollégáknak. – Alex vett már részt a város legnagyobb mulatságán, amit minden évben a mukula betakarítása után tartottak. Az Első Sör Ünnepére még a távolabbi városokból is szívesen utaztak oda. –  Ki tudja, mikor érkeztek ki végül? Közben pedig tudtam, hogy Jonas a siklómmal lépett le, a kijelzőmön még az is megvolt, melyik irányba futott ki… aztán besántikált Karas, az is csak hörögni tudott, amikor meglátta anyámat meg nagyapámat abban a rengeteg vérben, én meg begőzöltem… leakasztottam azt a nyílköpőt, felugrottam az első járműre, ami ott volt, és meg sem álltam, amíg be nem értem azt a rohadékot.\n\n---\n\n[teakonyv.docx]\nBölcs vezető a természetben hagyja népétA követők fejlődése így folyamatosA nép fejlődését kizsarolni nem lehetÍgy a bölcs vezér tanítókat támogatLehetőséget ad nayanoknak, nem kényszertA természet törvényei szerint kormányozNem bíz nayanokra ítélkezést."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKözben kis füttyentés jelezte, hogy a levegőtartály elzáródott, mert a nyomás kiegyenlítődött. Krisztó érezte az összes kellemetlen tünetet, amire Alex bácsi felkészítette; a nyomást a fülében, mellkasában, a bizsergést a tenyerében. A szemgolyói be akartak cuppanni az agyába, az orra teljesen eldugult. Elnehezült tagokkal húzta a fejére a maszkot, majd ügyetlenkedve a lábára szuszakolta a békauszonyokat. Magában megjegyezte, hogy legközelebb az uszonyokat kell előbb felvennie.\n\n---\n\n[Alomba_ebredve(munka).docx]\n(Az ynevi Noír-pap különös álomból ébred. Istennője jóslatként adta ezt az álmot, amit az öreg Cwa Taaka számára kért., aki viszont a lánya felől akart valamit megtudni, aki egy vadászbalesetben eltűnt.)"
       }
     },
     "series": {
