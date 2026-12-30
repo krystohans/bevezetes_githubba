@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_080212_047c6a",
-  "ts": "2026-12-30T08:02:12+00:00",
+  "id": "pkt_20261230_080315_794f32",
+  "ts": "2026-12-30T08:03:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "de52b566",
+  "h": "b1aee952",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:02:12+00:00",
+    "updated_at": "2026-12-30T08:03:15+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Csak ha maguk közé hívnak. Ám az egyirányú út. A legfőbb Oltalmazók levetik a földi terheket, és már csak a szellemvilág rejtett mélységeiből segítik a harmónia fenntartását.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\nMióta   acorga nélkül maradt a falu, kénytelenek voltak maguk beszerezni a napi betevőt. Vadásztak, halásztak, kibővítették a házak mögötti kiskerteket, de a legtöbbet mégis a férfiak fosztogató hadjáratai hozták a konyhára. A környező falvakba indított ,,"
+        "krystohans_mu_resztletek": "[Kopott dicsfeny lektoralt.rtf]\nÉn nagyon is látom. A te vakságod az, ami elkeserítő, kishúgom! Talán érzelgős lelked számára hihetetlen, de akkor is igaz: semmit sem adnak ingyen Ranagol ege alatt! Anyánk tudja ezt, és ezért van Aquilonában. És, ha netán elfeledted volna; az ő tervei\n\n---\n\n[Olmudreg_hu.docx]\n– A vízesés körül, a sziklafal védelmében egy nagy fenyves van. Sok öreg fával. Lesz mivel tüzelnünk tavaszig. Aztán majd eldől, hogy a folyón túli tisztások elég nagyok-e a magok felneveléséhez. Ha nem, még akkor is ráérünk megbeszélni, ki marad, és ki megy el. A törzsfő is másként fog dönteni akkor, mint tenné most. Tiszteletben tartom szüleim elhatározását, de én nem fogom elhamarkodni a sajátomat.\n\n---\n\n[teakonyv.docx]\n19*A nép kiemelkedése a nép halálaKínok közt oldódnak fel a kötelékeiRhonogul szellemében megszűnik az egóElenyészik a népek akarata, gőgjeÖnhittségei mind értelmetlenné válnak Egyetlen fajjá olvasztja a Ram erejeÚjjászületik természetében."
       }
     },
     "series": {
