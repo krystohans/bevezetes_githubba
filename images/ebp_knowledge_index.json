@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_084351_82a583",
-  "ts": "2026-12-30T08:43:51+00:00",
+  "id": "pkt_20261230_084638_9600e5",
+  "ts": "2026-12-30T08:46:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d7b9a3a7",
+  "h": "6940efad",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:43:51+00:00",
+    "updated_at": "2026-12-30T08:46:37+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Na, mit mondott? – kérdezte egy jóval öblösebb, nyöszörgő hang. Krisztó nem láthatta a beszélgetőket, mert a bejárat mellett egy nagy bála szalma magasodott, a szagából ítélve már évek óta ottfelejtve.\n\n---\n\n[egi_haboru.docx]\n– Aha. Ezért lepi a szobát pár száz csónak és daru. Meg repülők mindenfelé. Ha meg jönnek az egészségügyisek a régi dokumentációkért, majd kihajtogatják. Nem tudtatok volna valami értelmesebbel foglalkozni?\n\n---\n\n[feltoltesek1.docx]\n- Itt nincs semmilyen kisérleti eszköz! - az orvosprogramozó úgy meredt az aggódó üzletvezetőre, mintha a puszta akaratával szeretné átprogramoznia a fejében futkározó biobitek útvonalait. - Ha csak el nem baszod itt nekem, semmiféle tüntetés nem lesz a bolt előtt. Egyszerű baleset történt, váratlan szívroham, vagy mi. Majd küldünk hivatalos jelentést. Okés?!"
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA fiú elvesztésének gondolatától fizikai rosszullét hullámzott rajta végig. Lábai megremegtek, jeges tüskeként szúrt szívébe a hírtelen rátörő félelem. Nyílt az ajtó, s a lány képtelen volt leplezni ijedelmét. Ostorcsapáként vágott bele valami negatív érzés, mikor  a belépő felé fordult.\n\n---\n\n[Olmudreg_hu.docx]\nElőször is ki kell szabadítania hátrakötözött kezét. Egy pillanatig sem hitte, hogy Morekék majd lekötözik, miután végeztek.\n\n---\n\n[teakonyv.docx]\nA kiemelkedettek kormányzata könnyűA Ram törvényei mind tévedhetetlenekA vezető biztos támasz a követőknekUtat mutat a kiemelkedő népeknekBefogadója a kiemelkedetteknekÉrtelmet ad a nayanok létezésénekAz egész világot kormányozza."
       }
     },
     "series": {
@@ -370,7 +370,7 @@
             "title": "Zozó csónakja, a makacs zátony és a viharlámpa irgalma",
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.3. Irányítás, Fizika és Életerő (HP)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
             "status": "SENT_TO_MUSE"
           },
           {
@@ -1067,7 +1067,7 @@
         "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
         "fb_group_url": "",
         "pending_outbound_refs": [
           "K-17",
@@ -5137,7 +5137,7 @@
           "jatek",
           "tortenetmeseles"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [
