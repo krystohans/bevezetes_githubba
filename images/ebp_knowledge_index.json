@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_083513_9d7c34",
-  "ts": "2026-12-30T08:35:13+00:00",
+  "id": "pkt_20261230_084351_82a583",
+  "ts": "2026-12-30T08:43:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "cab4fc1f",
+  "h": "d7b9a3a7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:35:13+00:00",
+    "updated_at": "2026-12-30T08:43:51+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó elhallgatott, Alex pedig jobbnak látta, ha nem kérdezgeti tovább. Mindketten a maguk sötét gondolataiba merülve tülekedtek a Kék Sirály irányába.\n\n---\n\n[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Na, mit mondott? – kérdezte egy jóval öblösebb, nyöszörgő hang. Krisztó nem láthatta a beszélgetőket, mert a bejárat mellett egy nagy bála szalma magasodott, a szagából ítélve már évek óta ottfelejtve.\n\n---\n\n[egi_haboru.docx]\n– Aha. Ezért lepi a szobát pár száz csónak és daru. Meg repülők mindenfelé. Ha meg jönnek az egészségügyisek a régi dokumentációkért, majd kihajtogatják. Nem tudtatok volna valami értelmesebbel foglalkozni?\n\n---\n\n[feltoltesek1.docx]\n- Itt nincs semmilyen kisérleti eszköz! - az orvosprogramozó úgy meredt az aggódó üzletvezetőre, mintha a puszta akaratával szeretné átprogramoznia a fejében futkározó biobitek útvonalait. - Ha csak el nem baszod itt nekem, semmiféle tüntetés nem lesz a bolt előtt. Egyszerű baleset történt, váratlan szívroham, vagy mi. Majd küldünk hivatalos jelentést. Okés?!"
       }
     },
     "series": {
