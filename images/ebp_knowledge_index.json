@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_175014_ddfb1b",
-  "ts": "2026-12-29T17:50:14+00:00",
+  "id": "pkt_20261230_050531_cdb944",
+  "ts": "2026-12-30T05:05:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "016bfd5f",
+  "h": "41bff809",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-29T17:50:13+00:00",
+    "updated_at": "2026-12-30T05:05:31+00:00",
     "series_count": 1,
-    "article_count": 81,
+    "article_count": 82,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nMost már tényleg lopva közelített tovább, Karast is nyugalomra intve. A termetes kutya némán igazodott a baljához. Krisztó, amint az épülethez ért, hangokat hallott a deszkafal túloldaláról:\n\n---\n\n[Alomba ebredve(munka).docx]\nAz azték öreg nyugodtan szívott egyet a pipáján. A kifújt füst lustán keveredett el a gőzzel, majd mocskos nászukban megszorultak a wigwam tetején. Kinyúlt, lökött néhány kanál vizet a középen izzó kőre. Sisteregve csapott fel a gőz, még nehezebbé vált a levegő."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Anyám ember volt. Sokáig nevelt, aztán megöregedett, meghalt. Apám vett törzsbe utána. Törzset pusztította quetter sereg, utána maradtam én. Fél ember, fél elf. Bemutatkoztam. Ti kik vagy?\n\n---\n\n[egi_haboru.docx]\n– Igen kicsim – szólt hátra Lisa is –, reméltem, hogy Sio kihozza belőled a mágikus képességeket, mivel ő nagyon, hogy mondjam, potenciális tanítvány. Te meg nagyon jól haladtál a kelta nyelv elsajátításával."
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "N-16": {
+        "art_id": "art_20261230_045916_d6b678",
+        "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-23": {
         "art_id": "art_20261229_090332_7a19a1",
         "title": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő kiköltözik Indiából?",
@@ -1944,6 +1954,68 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261230_045916_d6b678",
+        "ref_code": "N-16",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
+        "lead": "Egy félbeszakadt nemzetközi nyilatkozat szerint az arab világban szembemennek a nyugati hangoskönyv-lázzal – itthon pedig az MKKE adatai igazolják, hogy a huszonhét százalékos áfa és a millió fölötti stúdiószámla mellett",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261230",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "hangoskonyv",
+          "konyvpiac",
+          "digitalis_olvasas",
+          "magyar_konyvkiadas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261228_191524_dce86c",
+            "ref_code": "N-15",
+            "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás m",
+            "lead": "A többnyelvű távlat és a kisebb piacok támogatási lehetőségeinek említésekor természetesen szőjük be a linket az arab világ sávos fordítási és interaktív e-könyves programjairól szóló korábbi összefoglalónkhoz (pl. az „abu-dzabi sávos támog",
+            "url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Az offline is biztonságban birtokolható Krystálykönyv gondolatánál kapcsoljuk be szervesen ezt a cikket ott, ahol arról esik szó, miért nyugtatóbb, ha a megvásárolt könyv a zárt boltoktól függetlenül is a saját tarisznyánkban marad.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_000039_d3c263",
+            "ref_code": "H-08",
+            "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+            "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
+            "url": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-30T04:59:16+00:00"
+      },
       {
         "id": "art_20261229_090332_7a19a1",
         "ref_code": "H-23",
