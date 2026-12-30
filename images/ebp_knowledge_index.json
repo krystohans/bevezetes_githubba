@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_081127_3ad7a5",
-  "ts": "2026-12-30T08:11:27+00:00",
+  "id": "pkt_20261230_081301_544b75",
+  "ts": "2026-12-30T08:13:01+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "198d92b2",
+  "h": "e954c082",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:11:27+00:00",
+    "updated_at": "2026-12-30T08:13:01+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Nem, valahogy a szolgaszállásra csalhatták az öreget. Át kellett vánszorognom vele a házig, közben mondta el, hogy szerinte ki van az egész mögött, meg, hogy régen a Cherubionon szolgált tengerészként, és neki kellett elmenekítenie egy táskányi kincset…\n\n---\n\n[teakonyv.docx]\nA harcos parancsa mint a mozdulatlan föld:Sziklába vésett napfény minden rendfokozatCsend és fegyelem tesz süketté ellenségetAki vét ez ellen, életével tartozikÁrulónak családja is halállal lakolA sereget Ram ereje tartja gyomtalanA Ram és föld parancsa egy törvény."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos figyelme, mint a szél simítása:Szeretettel öleli, mit megölni készülMindent megfigyel egyetlen pillanat alattDe port hint ellenség szemébe, hogy vakuljonA védelmen minden rejtett nyílást megtalálMegismeri ellenfelét és rejtve maradRam és szél teljessége egy törvény.\n\n---\n\n[Alomba ebredve(munka).docx]\nAnne magába merülten ballagott tovább. Próbálta felidézni, milyen szigorúan titkos információkat adhatott a tudtára így a sejknek, de nem igazán tudott visszaemlékezni."
       }
     },
     "series": {
