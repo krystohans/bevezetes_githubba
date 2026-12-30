@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_194527_8a6466",
-  "ts": "2026-12-30T19:45:27+00:00",
+  "id": "pkt_20261230_200359_71a201",
+  "ts": "2026-12-30T20:03:59+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0572d566",
+  "h": "16bbbdc1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T19:45:27+00:00",
+    "updated_at": "2026-12-30T20:03:59+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nA koordináták felírása után még sokáig húzogatták a fedélzetre az épnek tűnő hártyákat, mire elhagyták a telepet. Máris megvolt az első köteg!\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nal nyíló, csukódó gigantikus zsilipkapuk, feltöltődő, vizüket zúdító medencék, amik a fennsíkon terpeszkedő kristályvizű L’altezza-tó és az alant folyó Casada közötti majd' kétszáz méteres szintkülönbséget voltak hivatottak áthidalni. A Gáton túl, a vízpár"
       }
     },
     "series": {
