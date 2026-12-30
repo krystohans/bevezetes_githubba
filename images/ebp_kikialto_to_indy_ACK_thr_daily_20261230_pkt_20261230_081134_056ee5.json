@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_081134_056ee5",
+  "ts": "2026-12-30T08:11:34+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261230_080751_4c4adf",
+  "h": "42bcc2b6",
+  "d": {
+    "dry_run": false,
+    "scope": "article",
+    "art_id": "art_20261230_045916_d6b678",
+    "comment_id": "pkt_20261230_080751_4c4adf",
+    "action_hint": "info_only_no_rewrite",
+    "coedited": true,
+    "coedit_round": 2,
+    "coedit_reason": "",
+    "coedit_model": "gemini-4-helium"
+  },
+  "art_id": "art_20261230_045916_d6b678"
+}
