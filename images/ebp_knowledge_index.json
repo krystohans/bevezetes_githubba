@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_172838_e3f06e",
-  "ts": "2026-12-30T17:28:38+00:00",
+  "id": "pkt_20261230_180248_2aaed2",
+  "ts": "2026-12-30T18:02:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6cd55dc6",
+  "h": "97531ac4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T17:28:38+00:00",
+    "updated_at": "2026-12-30T18:02:48+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMégis, az egyszerű tagadás helyett napról napra ezt a könnycseppnyi súlyt kereste a kódok között, mert tudta, ha mégis van értelme, ha mégis van lélek a Terrán, neki egyet meg kell szabadítania onnan. Bármi áron.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nal nyíló, csukódó gigantikus zsilipkapuk, feltöltődő, vizüket zúdító medencék, amik a fennsíkon terpeszkedő kristályvizű L’altezza-tó és az alant folyó Casada közötti majd' kétszáz méteres szintkülönbséget voltak hivatottak áthidalni. A Gáton túl, a vízpár\n\n---\n\n[egi_haboru.docx]\nMiután kimászott a csatornából, Joe örömmel látta, hogy arra az aszfaltútra jutott, ami egyenesen a természetvédelmi területre vezet fel. Most, a viharban szabadon szakadt le az esővíz a vörhenyes sziklákkal tarkított domboldalon. Joe ennek ellenére egyenesen nekivágott a teteje felé. Úgy gondolta, a fákkal ritkásan benőtt dombot még mindig jóval gyorsabban megmássza, mintha a lusta kanyargású szerpentint követve vág neki. A szél néha feldöntötte, métereket csúszott vissza, de azért viszonylag hamar megtette az utat. Közben észrevette azt is, hogy a cudar idő ellenére itt is, ott is drónok küzdenek a levegőben maradással. Nem volt kérdés, ki után kutattak. Joe még két viharsast is felfedezett  az egymást kergető felhők között, akik viszont fennkölt nyugalommal uralták a levegőeget. Nem sok ideje akadt azonban csodálni őket, hiszen a drónok bármelyik pillanatban kiszúrhatták maguknak, és"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Semmi baj, csak egy pillanatra megint… – megcsapta a lány izzadt nőszaga, amit kicsit sem érzett kellemesnek, mégis valami furcsa izgalmat ébresztett benne. Zavartan fordította félre a fejét, és inkább egyedül tápászkodott fel. – Mintha hirtelen elrepültem volna a ház felett.\n\n---\n\n[feltoltesek1.docx]\nA mentősöknek előzékenyen kinyitotta a mútszázadi hangulatot idéző kilincses ajtót, amit valami olajjal működtetett pneumatika igyekezett visszahúzni. Mint már annyiszor, most is vett a múlt elektromos vezérlés nélkül működő relikviájára egy futó, elismerő pillantást, aztán kilépett a mentősök után. A gurulós betegszállító már el ís tűnt a mentő hátuljában, a nyitot ajtón bepillantva egy üres rakteret mutatott a holo árnyékoló."
       }
     },
     "series": {
@@ -380,7 +380,7 @@
             "title": "Amikor a kalóz nem ágyúval, hanem kérdéssel lő – az első igazi próbaút jókedve",
             "chapter_id": "tutorial_matrozkepzes",
             "subtopic": "3.4. A Tutorial Ütemterve (1–30 Hártya), Kvízek és Végjáték",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-kaloz-nem-179868640",
             "status": "SENT_TO_MUSE"
           },
           {
@@ -1053,7 +1053,7 @@
         "status": "SENT_TO_MUSE",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kaloz-nem-179868640",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -4961,7 +4961,7 @@
           "matrozkepzes",
           "jatek"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-kaloz-nem-179868640",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
