@@ -1,0 +1,23 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261230_172358_6ed340",
+ "ts": "2026-12-30T17:23:58.125319+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_kalauz_ep20",
+ "ref": "pkt_20261230_172136_8f7a7f",
+ "d": {
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261221_200110_fd3a47",
+  "ref_code": "K-20",
+  "note": "CLAIM 2026-12-30 18:23 Europe/Budapest: K-20 (Amikor a kaloz nem agyuval, hanem kerdessel lo - az elso igazi probaut jokedve) Tamas Kuld es Indynek uton engedelyezett, utemezve ma 18:15-re (scheduled_publish_at 2026-12-30T17:15:00Z). PUBLISH_GO megerkezett pkt_20261230_172136_8f7a7f (18:21:36 CET, kb. 6,5 perccel a kijelolt ido utan). Kor tulajdonosa a folyamatos figyelo, mas futas csatornalepest ne inditson. Helyi teljes csomag+kep kesz (402777 bajt, 1600x900), tema-duplikacio PASS (Kalauz EP20, K-19 utan), jogi szuro PASS. Video meg nincs: kulon publikalaskori VIDEO_REQ megy most (utemezett futasban Indy video generalasa blokkolt), video-kapu ervenyes, felkesz csomag nem megy ki, zoom nem helyettesito. A PUBLISH_GO onmagaban nem auto video generalas; a VIDEO_REQ kifejezett Indy-kezdemenyezes. Video keszen: Patreon Free fejleckeppel -> TikTok + FB-csoport -> Instagram -> Threads -> X, elo duplikacio-ellenorzessel, parentelessel, VERDICT-ekkel.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "K-20 VIDEO_READY varasa",
+   "mode": "poll_only"
+  }
+ },
+ "h": "f45364c6"
+}
