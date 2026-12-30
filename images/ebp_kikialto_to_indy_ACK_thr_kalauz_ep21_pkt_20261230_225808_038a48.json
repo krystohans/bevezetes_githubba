@@ -1,0 +1,27 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_225808_038a48",
+  "ts": "2026-12-30T22:58:08+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep21",
+  "ref": "pkt_20261230_225412_a8a226",
+  "h": "7190dd27",
+  "d": {
+    "dry_run": false,
+    "status": "VIDEO_QUEUED",
+    "art_id": "art_20261221_202103_ad8908",
+    "ref_code": "K-21",
+    "model": "gemini-omni-1.2-flash",
+    "target_video_file": "images/art_20261221_202103_ad8908_video_9x16.mp4",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2026-12-30T23:03:16Z",
+      "mode": "poll_only"
+    }
+  },
+  "art_id": "art_20261221_202103_ad8908"
+}
