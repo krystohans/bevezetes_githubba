@@ -1,0 +1,15 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_084201_36213e",
+  "ts": "2026-12-30T08:42:01.929691+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_n_sor_0555_20261230",
+  "d": {
+    "action_hint": "info_only_no_rewrite",
+    "note": "TAMÁS DÖNTÉSE 2026-12-30 09:41 CET, nem átírás/co-edit: engedélyezett N-sor 05:55-ös publikálásra: N-16 2026-12-31 05:55, N-14 2027-01-01 05:55, N-10 2027-01-02 05:55, N-09 2027-01-03 05:55, N-08 2027-01-04 05:55 Europe/Budapest. Korábbi januári délutáni időpontok törölve. Priori1 szerint engedélyezett N publikálódik 05:55-kor; publikálás után új N generálása a következő napra engedélyezésre, ha a sor ezt kívánja. Kérjük rögzítést és PUBLISH_GO-t az időpontokban, bizonyítékos visszaigazolással."
+  },
+  "h": "9f9c424b"
+}
