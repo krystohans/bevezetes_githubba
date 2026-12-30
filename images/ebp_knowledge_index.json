@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_091231_61c743",
-  "ts": "2026-12-30T09:12:31+00:00",
+  "id": "pkt_20261230_125326_cfb048",
+  "ts": "2026-12-30T12:53:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "114da55a",
+  "h": "81830fea",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T09:12:31+00:00",
+    "updated_at": "2026-12-30T12:53:25+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének.\n\n---\n\n[teakonyv.docx]\nKiemelkedett élete áldással teliMagvetése teremtés, étele áldozásDerűje tavaszi nap, borúja téli éjKunyhója cifra palota, rongya dísztalárFegyvere puszta bot mellyel hegyet hasít átSzava tanítás, keze érintése gyógyítLátja, de meg nem értheti nayan.\n\n---\n\n[egi_haboru.docx]\n...aztán ahelyett, hogy a mélybe bucskázott volna, úgy siklott alá, mintha egy enyhén kanyarodó csúszda lenne alatta. Pontosan az üvegzett bejáratba gurultak be, ám ott már lövésre tartott géppisztolyok fogadták őket."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nNehéz délután volt mögötte. Zárásig sikerült kerítenie egy csadort, amiben aztán besorjázott a trágyahordó asszonyok közé. A lócitrom tömör szaga beszorult az arcát takaró ruha alá, amitől előbb csak levegőt nem kapott, aztán okádhatnékja támadt. Szerencse a szerencsétlenségben, hogy a többi asszonynak sem volt sok beszélhetnékje.\n\n---\n\n[egi_haboru.docx]\n– És még koránt sincs vége – húzta el a száját Joe. – Nem sokára biztosan kiér a segítség, és lefogadom, hogy a rendőrségen töltjük az éjszakát.\n\n---\n\n[Olmudreg_hu.docx]\n– Úgy legyen! – csapott a kardjára az öreg, és velük együtt lépett ki a pincefolyosóra. – Nekem is indulnom kell a piactérhez. Siessetek! Azt a hírt hozták legutóbb, hogy a quetterek látszólag nyugodtak ugyan, de mégis többen maradtak a városban, mint máskor, alig mentek portyázni a környékre. Mintha csak számítanának valamire!"
       }
     },
     "series": {
