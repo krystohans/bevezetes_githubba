@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_081917_36de20",
-  "ts": "2026-12-30T08:19:17+00:00",
+  "id": "pkt_20261230_082108_5f4f5a",
+  "ts": "2026-12-30T08:21:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bf56d4e0",
+  "h": "2fa84be5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:19:17+00:00",
+    "updated_at": "2026-12-30T08:21:07+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó értetlenül pislogott a részegen imbolygó matrózra, akit még soha nem látott józanul. Nem igazán barátkoztak össze, bár Tenri a részegek közvetlenségével viszonyult hozzá. Mostani bejelentését is ugyanígy tette, majd választ sem várva indult vissza a hídra, ahol a kényelmes lócán, egy flaska társaságában tölthette az estét. Nem sok dolga akadt ilyen viszonylag békés időben, amikor egyenletes szél hajtotta a szélkerekeket, és még hosszú órákig egyirányba haladtak előre. Alex bácsi azért is tette meg fedélzetmesternek, mert amíg nem volt semmi gond, ezt a feladatot pompásan elláthatta. Egyébként, ha komolyabb munka akadt a fedélzeten, úgyis a kapitány vette át az irányítást, és Tenri keményen tudott dolgozni a keze alatt.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Dzhe Manido kijelölt engem, hogy megismerjem a vidra tudományát - válaszolt az indián férfi átszellemült hangon. - Azért hívtalak, hogy ítéld meg tudásom, és mutass utat tovább az ösvényen, amit járok, ha érdemesnek találsz rá."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó elsőnek a kutyájához lépett. Végigsimított a beteg állat oldalán. Ujjai alatt érezte a kiálló bordákat, a nehezen szuszogó eb hálásan nyalta meg a kezét. Krisztó nagyon megbánta, hogy magával hozta. Ha bárkire rábízza a kikötőben, sokkal kevesebb szenvedést okoz neki. Még a lába sem gyógyult meg rendesen, de így, hogy egész nap émelyegve feküdt a folyton hintázó hajón, esélye sem volt, hogy újra erőre kapjon. A vize és a tálkában elé rakott étel szinte érintetlenül maradt ma is.\n\n---\n\n[Olmudreg_hu.docx]\n– De hogyan? – kérdezte most már szinte hangosan Mejime. – Ha vadásztak, és halat fogtak, még megértem. De én is egyek állatokat? Már a haltól is hánynom kell, pedig azt még eszik más testvéreink is. És honnan van a fa, amivel tele a házuk, tartja a tetőt, honnan a fű, amiből a takaróikat szőtték, honnan a fű, amivel az állatokat etették?"
       }
     },
     "series": {
@@ -621,7 +621,7 @@
       "N-16": {
         "art_id": "art_20261230_045916_d6b678",
         "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1961,7 +1961,7 @@
         "priority": 1,
         "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
         "lead": "Egy félbeszakadt nemzetközi nyilatkozat szerint az arab világban szembemennek a nyugati hangoskönyv-lázzal – itthon pedig az MKKE adatai igazolják, hogy a huszonhét százalékos áfa és a millió fölötti stúdiószámla mellett",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20261230",
         "series": null,
         "chapter_id": "",
