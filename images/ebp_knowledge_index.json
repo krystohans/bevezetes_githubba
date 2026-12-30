@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_050531_cdb944",
-  "ts": "2026-12-30T05:05:31+00:00",
+  "id": "pkt_20261230_051008_92cb91",
+  "ts": "2026-12-30T05:10:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "41bff809",
+  "h": "9ebc4784",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T05:05:31+00:00",
+    "updated_at": "2026-12-30T05:10:07+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Anyám ember volt. Sokáig nevelt, aztán megöregedett, meghalt. Apám vett törzsbe utána. Törzset pusztította quetter sereg, utána maradtam én. Fél ember, fél elf. Bemutatkoztam. Ti kik vagy?\n\n---\n\n[egi_haboru.docx]\n– Igen kicsim – szólt hátra Lisa is –, reméltem, hogy Sio kihozza belőled a mágikus képességeket, mivel ő nagyon, hogy mondjam, potenciális tanítvány. Te meg nagyon jól haladtál a kelta nyelv elsajátításával."
+        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nVégül is a toronyház majdnem minden lakása irodaként üzemel, néhány hozzá hasonló különcöt kivéve, akik bár a pénzükért kertes házat is vehettek volna valahol kintebb, inkább mégis maradtak a zajos belváros szédületében. A fazon megint a csengőre tenyerelt. Megadó sóhajjal inkább ajtót nyitott.\n\n---\n\n[teakonyv.docx]\nRhonogul lényege szavakba nem önthetőKi ezzel próbálkozik, mindinkább megőrülRam gyógyítója mindennek, ami felbomlottA Ram a káoszból rendet teremtő erőRam oldja a rosszul összeforrt kötéseketEme kettős természetétől mindenhatóHasználd erejét tanításodban!\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon."
       }
     },
     "series": {
