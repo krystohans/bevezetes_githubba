@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261229_175004_276f4f",
-  "ts": "2026-12-29T17:50:04+00:00",
+  "id": "pkt_20261230_050526_b54330",
+  "ts": "2026-12-30T05:05:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "2bb732f6",
+  "h": "c7b8a4a3",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261230_045916_d6b678",
+        "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2026-12-30T07:30:00+00:00"
+      },
       {
         "id": "art_20261229_090332_7a19a1",
         "t": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő k",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261229_062218_3496d3",
         "t": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_060344_35994a",
-        "t": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
