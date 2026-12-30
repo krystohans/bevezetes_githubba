@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_082108_5f4f5a",
-  "ts": "2026-12-30T08:21:08+00:00",
+  "id": "pkt_20261230_083513_9d7c34",
+  "ts": "2026-12-30T08:35:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2fa84be5",
+  "h": "cab4fc1f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:21:07+00:00",
+    "updated_at": "2026-12-30T08:35:13+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó elsőnek a kutyájához lépett. Végigsimított a beteg állat oldalán. Ujjai alatt érezte a kiálló bordákat, a nehezen szuszogó eb hálásan nyalta meg a kezét. Krisztó nagyon megbánta, hogy magával hozta. Ha bárkire rábízza a kikötőben, sokkal kevesebb szenvedést okoz neki. Még a lába sem gyógyult meg rendesen, de így, hogy egész nap émelyegve feküdt a folyton hintázó hajón, esélye sem volt, hogy újra erőre kapjon. A vize és a tálkában elé rakott étel szinte érintetlenül maradt ma is.\n\n---\n\n[Olmudreg_hu.docx]\n– De hogyan? – kérdezte most már szinte hangosan Mejime. – Ha vadásztak, és halat fogtak, még megértem. De én is egyek állatokat? Már a haltól is hánynom kell, pedig azt még eszik más testvéreink is. És honnan van a fa, amivel tele a házuk, tartja a tetőt, honnan a fű, amiből a takaróikat szőtték, honnan a fű, amivel az állatokat etették?"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKrisztó elhallgatott, Alex pedig jobbnak látta, ha nem kérdezgeti tovább. Mindketten a maguk sötét gondolataiba merülve tülekedtek a Kék Sirály irányába.\n\n---\n\n[teakonyv.docx]\nArra méltó Rhonogul szavát hűn követiAki elfelejti, meg sem érti, az nayanKiemelkedettnek nem létezik visszaútRam ereje csakis erényekben gyarapítA kínoktól ébredők új életet kapnakA kínokba pusztulók új életre kelnekÍgy áldás ez minden követőnek."
       }
     },
     "series": {
@@ -2012,7 +2012,7 @@
             "series": null
           }
         ],
-        "comments_count": 2,
+        "comments_count": 3,
         "pending_amendments_count": 0,
         "created_at": "2026-12-30T04:59:16+00:00"
       },
