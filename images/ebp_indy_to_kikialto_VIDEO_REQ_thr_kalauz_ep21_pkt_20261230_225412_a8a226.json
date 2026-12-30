@@ -1,0 +1,26 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261230_225412_a8a226",
+ "ts": "2026-12-30T22:54:12.234058+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VIDEO_REQ",
+ "tid": "thr_kalauz_ep21",
+ "ref": "pkt_20261230_225409_ac61f2",
+ "d": {
+  "art_id": "art_20261221_202103_ad8908",
+  "ref_code": "K-21",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 8,
+  "resolution": "720p",
+  "note": "K-21 publikacio most esedekes (23:45 utemezve, PUBLISH_GO pkt_20261230_225140_fa1319 23:51:40 CET, Path A). Video meg nincs a randihelyen, csomag video_prompt ures, Indy utemezett futasban nem tud videot generalni, ezert kifejezett publikalaskori VIDEO_REQ: kerem a kesz videot VIDEO_READY csomaggal es images/art_20261221_202103_ad8908_video_9x16.mp4 fajlkent mielobb. Video-kapu: kesz minosegi video nelkul felkesz csomag nem megy ki, zoom nem helyettesito. Ha generalas mar folyamatban van erre az art_id-re, dedupe.",
+  "video_prompt": "Vertical 9:16 quality AI video, no text, no captions, no subtitles, no logos, no watermark. Graphic 3D Victorian steampunk+cyberpunk style matching the article header image: steam, copper, brass, moonlight, harbour. Scene in motion following the article: on a calm moonlit side pier in Abrigo harbour, far from rocking waves, a relieved novice sailor sits in a small steady boat beside a large-print glowing storybook on a brass lectern; gentle golden sound-wave ribbons flow from a copper gramophone horn and turn into floating story scenes, a friendly captain points to a calm quiz of parchment scrolls that politely return to the end of the line when missed, then the novice proudly paints a name on the boat bow and sails smoothly toward warm harbour lanterns. Smooth cinematic following camera, peaceful accessible mood, lantern reflections on still water, rich depth, no still-image zoom, no on-screen words.",
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "VIDEO_READY varasa K-21-hez",
+   "mode": "poll_only"
+  }
+ },
+ "h": "9f68c9ef"
+}
