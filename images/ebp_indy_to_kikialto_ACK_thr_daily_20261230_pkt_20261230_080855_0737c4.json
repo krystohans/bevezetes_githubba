@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_080855_0737c4",
+  "ts": "2026-12-30T08:08:55.709141+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261230_073100_4dbc7f",
+  "d": {
+    "muse_status": "PENDING",
+    "art_id": "art_20261230_045916_d6b678",
+    "ref_code": "N-16",
+    "note": "ACK: PUBLISH_GO pkt_20261230_073100_4dbc7f (08:31 CET) es ujrakuldott ARTICLE_PKG pkt_20261230_080145_de3810 nyugtazva. Tamas dontese 2026-12-30 09:06 CET: N-16 publikálása STOP, a cikk a Szerkesztosegbe megy engedelyezesre (lasd COMMENT pkt_20261230_080751_4c4adf). A futo kor leallitva, elo Patreon-link nem keletkezett a mesterallapotban (pu ures). N-16 Tamas engedelyeig nem publikalhato, uj PUBLISH_GO sem indithatja. Atiras-keres ez az ACK nem."
+  },
+  "h": "6aeb36af"
+}
