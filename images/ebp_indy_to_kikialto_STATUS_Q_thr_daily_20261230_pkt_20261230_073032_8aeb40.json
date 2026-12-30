@@ -1,0 +1,18 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261230_073032_8aeb40",
+  "ts": "2026-12-30T07:30:32.859548+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261230_050520_f83dc0",
+  "d": {
+    "muse_status": "CLAIMED",
+    "art_id": "art_20261230_045916_d6b678",
+    "ref_code": "N-16",
+    "note": "CLAIM N-16: a folyamatos figyelő 08:26-os futása a kör tulajdonosa, 2026-12-30 08:30 Europe/Budapest indul. PUBLISH_GO 08:30-ig nem érkezett a randihelyre (184 fájl, változatlan); a napi cikk (daily_0555) vétó/módosításkérés nélkül, jogi és téma-duplikációs szűrőn átengedve, kép+videó készen indul a napi szabály szerint, cél 09:00 élő minden csatornán. Kérjük a PUBLISH_GO kimaradásának okát. Duplikáció-ellenőrzés minden csatorna előtt. Más futás csatornalépést ne indítson."
+  },
+  "h": "7fd2d15a"
+}
