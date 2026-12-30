@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_084638_9600e5",
-  "ts": "2026-12-30T08:46:38+00:00",
+  "id": "pkt_20261230_085343_77c4fd",
+  "ts": "2026-12-30T08:53:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "6940efad",
+  "h": "2af744f1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:46:37+00:00",
+    "updated_at": "2026-12-30T08:53:42+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba ebredve(munka).docx]\nA fiú elvesztésének gondolatától fizikai rosszullét hullámzott rajta végig. Lábai megremegtek, jeges tüskeként szúrt szívébe a hírtelen rátörő félelem. Nyílt az ajtó, s a lány képtelen volt leplezni ijedelmét. Ostorcsapáként vágott bele valami negatív érzés, mikor  a belépő felé fordult.\n\n---\n\n[Olmudreg_hu.docx]\nElőször is ki kell szabadítania hátrakötözött kezét. Egy pillanatig sem hitte, hogy Morekék majd lekötözik, miután végeztek.\n\n---\n\n[teakonyv.docx]\nA kiemelkedettek kormányzata könnyűA Ram törvényei mind tévedhetetlenekA vezető biztos támasz a követőknekUtat mutat a kiemelkedő népeknekBefogadója a kiemelkedetteknekÉrtelmet ad a nayanok létezésénekAz egész világot kormányozza."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Ó, dehogy! - tört fel Anneból. - Leginkább aludnék talán egy kicsit. Vagyis mégis! Nem költözhetnék egy szobába Marianne-nel?\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\noz, hogy segítsenek feltárni a súlyos ajtót, ám épp, amikor odaértek, annak szárnya hatalmas döndüléssel kivágódott, kis híján elsodorva őket. Nem túl magas, vékonyka nő ugrott ki mögüle, hatalmas uszályú köpenye vérvörös hullámként lobbant utána. Meredeke"
       }
     },
     "series": {
