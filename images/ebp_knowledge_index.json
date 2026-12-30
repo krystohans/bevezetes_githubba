@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_081301_544b75",
-  "ts": "2026-12-30T08:13:01+00:00",
+  "id": "pkt_20261230_081431_160937",
+  "ts": "2026-12-30T08:14:31+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e954c082",
+  "h": "db0622ed",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:13:01+00:00",
+    "updated_at": "2026-12-30T08:14:31+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos figyelme, mint a szél simítása:Szeretettel öleli, mit megölni készülMindent megfigyel egyetlen pillanat alattDe port hint ellenség szemébe, hogy vakuljonA védelmen minden rejtett nyílást megtalálMegismeri ellenfelét és rejtve maradRam és szél teljessége egy törvény.\n\n---\n\n[Alomba ebredve(munka).docx]\nAnne magába merülten ballagott tovább. Próbálta felidézni, milyen szigorúan titkos információkat adhatott a tudtára így a sejknek, de nem igazán tudott visszaemlékezni."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható.\n\n---\n\n[egi_haboru.docx]\n– Biztos kipusztult a környékről az összes hal, ezek meg kiéheztek – zihálta Siobhan, csapzott haját törölgetve az arcából. – Azt hiszem, erre rácsesztünk.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nA további balesetek elkerülése végett Krisztót a vállánál átkarolva kísérte ki, termetes testével takarva őt. Érezte, ahogy az remeg a kimerültségtől, léptei szinte rogyadoznak."
       }
     },
     "series": {
