@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_085343_77c4fd",
-  "ts": "2026-12-30T08:53:43+00:00",
+  "id": "pkt_20261230_085536_948198",
+  "ts": "2026-12-30T08:55:36+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2af744f1",
+  "h": "a351d162",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T08:53:42+00:00",
+    "updated_at": "2026-12-30T08:55:35+00:00",
     "series_count": 1,
     "article_count": 82,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[Alomba ebredve(munka).docx]\n- Ó, dehogy! - tört fel Anneból. - Leginkább aludnék talán egy kicsit. Vagyis mégis! Nem költözhetnék egy szobába Marianne-nel?\n\n---\n\n[Kopott dicsfeny lektoralt.rtf]\noz, hogy segítsenek feltárni a súlyos ajtót, ám épp, amikor odaértek, annak szárnya hatalmas döndüléssel kivágódott, kis híján elsodorva őket. Nem túl magas, vékonyka nő ugrott ki mögüle, hatalmas uszályú köpenye vérvörös hullámként lobbant utána. Meredeke"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nMejime rohant. Előtte Karah és Marduh loholt, a többiekről azt sem tudta, merre vannak. Ez az egész kezdett olyanná válni, mint egy rémálom.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Louist. De csak a nyílköpővel. Azonban az a kis görény ráborult a nyílra, és az a szívéig szaladt. Karas ráugrott Jonasra, aki egy gödörben állt, ezért nem tudta megint a lábát támadni, ahogy tanítva van. Úgy kapta el, mint egy vaddisznót… és kitörte a nyakát."
       }
     },
     "series": {
@@ -1068,7 +1068,7 @@
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30218441544440117/",
         "pending_outbound_refs": [
           "K-17",
           "K-18"
@@ -5139,7 +5139,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/zozo-csonakja-es-179822409",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30218441544440117/",
         "pending_outbound_refs": [
           "K-17",
           "K-18"
