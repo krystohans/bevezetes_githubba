@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_051250_76e519",
-  "ts": "2026-12-31T05:12:50+00:00",
+  "id": "pkt_20261231_051838_0c7145",
+  "ts": "2026-12-31T05:18:38+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a86c1fa2",
+  "h": "c4632a8a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T05:12:50+00:00",
+    "updated_at": "2026-12-31T05:18:38+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul szemében minden egyneművé leszA Ram szerint élni gyermeki visszatérésA kiemelkedett a nayanok közt égő lámpaEgyszerre visz éjpilléknek fényt és szenvedéstVezető követőknek, ura nayanoknakRhonogul bölcsességét osztja mindenkinekEzért nem kivételez senkivel.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nk vagyunk helyt állni egy megmérettetésben. Vezetőtök, Soumar Buthell két fiát veszítette el pár napja, csak mert ők nem állták ki azt a próbát, amit a kráni emelt eléjük. Most ő maga fog példát mutatni nektek, hogy okuljatok. Kövessetek!"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Ugye nem baj, hogy aláírtam, hogy beültethetik? Amikor hallottam, hogy mi történt a gyönyörű, kék szemeiddel… – hangja belefúlt feltörő zokogásába.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nnni – nincs az a kopó, amelyik oda-vissza tudna olvasni a nyomok között   J   , végül majd az egyik patakon, amin már átvágott tegnap, el\n\n---\n\n[Olmudreg_hu.docx]\nTrritokk kínosan érezte magát. Bár tudta, hogy a tanácsnok tévedésben él, mégsem gondolta, hogy képes lenne elmagyarázni neki az igazságot. Azért megpróbálkozott vele."
       }
     },
     "series": {
@@ -634,7 +634,7 @@
         "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -1958,7 +1958,7 @@
           "digitalis_olvasas",
           "magyar_konyvkiadas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
