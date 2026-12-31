@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_124523_3a7bcc",
-  "ts": "2026-12-31T12:45:23+00:00",
+  "id": "pkt_20261231_124818_0b5584",
+  "ts": "2026-12-31T12:48:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "adc9760f",
+  "h": "a37a8996",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T12:45:22+00:00",
+    "updated_at": "2026-12-31T12:48:18+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Elnézést - lépett hátrébb a fickó egy bocsánatkérő félmosollyal -, csak azért zavarom, mert nálunk, maga alatt folyik a víz a plafonból. Gondolom, eltörhetett egy cső, vagy valami.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nzágban. Családok haltak ki, földek váltak megműveletlen pusztasággá. A nélkülözés és félelem ellentéteket, háborúságot szült köztetek is. Hagyományok tűntek el.\n\n---\n\n[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Joe, légy szíves, ne beszéld ki a titkaimat, és én is hallgatok a tieidről – szólt félig tréfásan Wanda, ám a fiú ettől még érezte, hogy bokáig elpirul.\n\n---\n\n[teakonyv.docx]\nHarcos, ha csapatban küzd, eszközzé semmisülNem kíván védelmet sem küzdelmet magánakCélja feladata teljesítése maradTársaival egyként gondolkodik, cselekszikAzonnal kész meghalni, ha parancsba kapjaÖnfegyelme kikezdhetetlen sziklaoromSerege így győzedelmeskedik."
       }
     },
     "series": {
