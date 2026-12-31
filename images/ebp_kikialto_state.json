@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_053314_376e49",
-  "ts": "2026-12-31T05:33:14+00:00",
+  "id": "pkt_20261231_073500_d1dae1",
+  "ts": "2026-12-31T07:35:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "75359fc7",
+  "h": "044c3333",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -40,7 +40,7 @@
         "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
         "st": "SOCIAL_SHARED",
         "dec": "APPROVED",
-        "ms": "PENDING",
+        "ms": "SOCIAL_SHARED",
         "tt": "BUSY",
         "tg": [
           "patreon",
