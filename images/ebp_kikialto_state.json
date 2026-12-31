@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_051244_f7513b",
-  "ts": "2026-12-31T05:12:44+00:00",
+  "id": "pkt_20261231_051832_0c03f3",
+  "ts": "2026-12-31T05:18:32+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "424a8096",
+  "h": "47f9c9c6",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -49,7 +49,7 @@
           "tiktok",
           "muse"
         ],
-        "pu": "",
+        "pu": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
         "sc": "2026-12-31T04:55:00Z"
       },
       {
