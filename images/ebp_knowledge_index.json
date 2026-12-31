@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_073519_26316b",
-  "ts": "2026-12-31T07:35:19+00:00",
+  "id": "pkt_20261231_073534_e12b77",
+  "ts": "2026-12-31T07:35:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e689e477",
+  "h": "bf206dd9",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T07:35:19+00:00",
+    "updated_at": "2026-12-31T07:35:34+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA természet csak a fajt, családot ismeri Ezért oldja kiemelkedése a népetNayanok maradnak a nemzetek tagjaiRam kormányozza a kiemelkedetteketRhonogul bölcsessége irányítja őketUralmuk alá vetettek a nayan népekRam törvénye mindenek fölötti.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Azért alakultunk, hogy mentsük a menthetőt. Gondoltuk, ha gyorsak vagyunk, és széthintjük a sámánok tudását a leszármazottak között, megelőzzük a teljes széthullást: talán a legjobbak megmenekülnek. De a világ sajnos még ennél is gyorsabb volt, s úgy megváltozott, hogy ma már csak holmi ősleletként vagyunk itt. - Nagyot szívott faragott pipáján, és a sárga füst vastag oszlopként tört fel szájából. - De talán hamarosan vége is lesz."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nÉs az a szürkés szőrű, sárga szemű perzsa is egyetlen lompos ugrással mellette termett, végigcsiklandozta a hasát, mintegy felületesen figyelmeztetve, hogy a Való Világ követelései rá is vonatkoznak.\n\n---\n\n[egi_haboru.docx]\nMás talán tüzetesen átvizsgálta volna a rácsot, az ágyat, mindent, hátha eszébe jut valami jó ötlet, miként szabadulhatna ki. Vagy őrült edzésbe kezd, hogy ne sorvadjanak az izmai. Joe csupán feküdt a hátán, és azt a kis üvegbúrát fixírozta, ami alatt a kamera lapult. Közvetlenül a neoncsövek mellett."
       }
     },
     "series": {
