@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_073534_e12b77",
-  "ts": "2026-12-31T07:35:34+00:00",
+  "id": "pkt_20261231_110958_b33f99",
+  "ts": "2026-12-31T11:09:58+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "bf206dd9",
+  "h": "230f1e04",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T07:35:34+00:00",
+    "updated_at": "2026-12-31T11:09:58+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nÉs az a szürkés szőrű, sárga szemű perzsa is egyetlen lompos ugrással mellette termett, végigcsiklandozta a hasát, mintegy felületesen figyelmeztetve, hogy a Való Világ követelései rá is vonatkoznak.\n\n---\n\n[egi_haboru.docx]\nMás talán tüzetesen átvizsgálta volna a rácsot, az ágyat, mindent, hátha eszébe jut valami jó ötlet, miként szabadulhatna ki. Vagy őrült edzésbe kezd, hogy ne sorvadjanak az izmai. Joe csupán feküdt a hátán, és azt a kis üvegbúrát fixírozta, ami alatt a kamera lapult. Közvetlenül a neoncsövek mellett."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[teakonyv.docx]\nKiemelkedettnek Rhonogul a szeretetSzeretetét szórja maga köré szüntelenSzeretetéből táplálkoznak a követőkEttől ébred kínjaiból a méltó nayanSzeretet teszi értelmessé a láthatótÓvja a semmivéhullástól az anyagotÍgy a legegyetemesebb érzés."
       }
     },
     "series": {
@@ -291,7 +291,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "BUSY"
           },
           {
             "art_id": "art_20261217_000101_e70add",
@@ -1251,17 +1251,12 @@
       "K-11": {
         "art_id": "art_20261216_010106_e7404f",
         "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-02",
-          "K-04",
-          "K-09",
-          "K-10"
-        ]
+        "pending_outbound_refs": []
       },
       "N-01": {
         "art_id": "art_20261215_045556_28669e",
@@ -6448,7 +6443,7 @@
         "priority": 3,
         "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
         "lead": "Kedves Olvtársak! Nem kell hozzá más, csak egy jó hangzású kalóznév és tíz nyugodt perc: máris feltárul előtted a Kozmikus Terminál, mögötte pedig tizenhat vidék történetei, hangos kalandjai és barátságos társasága vár.",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_kalauz_ep11",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -6473,12 +6468,7 @@
         "patreon_live_url": "",
         "patreon_draft_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-02",
-          "K-04",
-          "K-09",
-          "K-10"
-        ],
+        "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
           {
