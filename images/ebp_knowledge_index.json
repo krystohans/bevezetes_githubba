@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_110958_b33f99",
-  "ts": "2026-12-31T11:09:58+00:00",
+  "id": "pkt_20261231_114334_9d201c",
+  "ts": "2026-12-31T11:43:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "230f1e04",
+  "h": "dbf4b0c1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T11:09:58+00:00",
+    "updated_at": "2026-12-31T11:43:34+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\n- Okés, ja persze. - Láthatóan legszívesebben kiköpött volna, de a saját cafféjában ezt azért mégsem tette. - De ezt a szart most azonnal takarítsák el innen!\n\n---\n\n[teakonyv.docx]\nKiemelkedettnek Rhonogul a szeretetSzeretetét szórja maga köré szüntelenSzeretetéből táplálkoznak a követőkEttől ébred kínjaiból a méltó nayanSzeretet teszi értelmessé a láthatótÓvja a semmivéhullástól az anyagotÍgy a legegyetemesebb érzés."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nSzédítő száguldással vágtak keresztül a városon, néhány kanyarnál csupán két keréken fordult a könnyű kis hintó, szikrát hánytak a vasalások. A lovak lobogó sörénnyel vágtattak, első riadalmuk után láthatóan élvezték az esti mozgást.  Tanult állatok voltak, valószínűleg nem egyszer üldöztek már vadat, terepen húzva a vadászhintót – most is nagyon érezték, mikor mennyire iramodhatnak bele egy-egy kanyarba.\n\n---\n\n[egi_haboru.docx]\nMiközben elindultak, Joe megrettenve nézte az ablakon át, ahogy a szörny eléri a lányt, ám valamiért úgy tűnt, nem akar rátámadni. Fura mód, mintha Siobhan is észre vette volna a lényt, de aztán a folytatást már nem láthatta. Arra lett figyelmes, hogy színes fénypászmák hagyták el a testét, és olvadtak bele a metrókocsi plafonjába. Csak az első ijedtség múltával fedezte fel, hogy a kiáramlás közben nem rosszabbul lesz, hanem inkább felfrissül. Mintha fokozatosan felszabadulna a napok óta rátelepedett lidércnyomás alól. Aggodalmait, nehéz álmait kezdte feledni, miközben a metrószerelvény átszáguldott vele a fél város alatt. Úgy döntött, ezt az élményt megismétli, ezért vett még két jegyet és oda-vissza utazott még egyet. Ahogy számolta, Siobhannak nagyjából ennyi idejébe telhetett a város forgalmán elérni az utolsó metróállomást. A végállomáson leszállva mégis nagyot dobbant a szíve: A le"
       }
     },
     "series": {
@@ -290,7 +290,7 @@
             "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064",
             "status": "BUSY"
           },
           {
@@ -1254,7 +1254,7 @@
         "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -6465,7 +6465,7 @@
           "kaland",
           "jatek"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
