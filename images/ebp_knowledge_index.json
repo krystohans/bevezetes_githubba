@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_051838_0c7145",
-  "ts": "2026-12-31T05:18:38+00:00",
+  "id": "pkt_20261231_052226_ab5fa6",
+  "ts": "2026-12-31T05:22:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c4632a8a",
+  "h": "5040d681",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T05:18:38+00:00",
+    "updated_at": "2026-12-31T05:22:26+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Ugye nem baj, hogy aláírtam, hogy beültethetik? Amikor hallottam, hogy mi történt a gyönyörű, kék szemeiddel… – hangja belefúlt feltörő zokogásába.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nnni – nincs az a kopó, amelyik oda-vissza tudna olvasni a nyomok között   J   , végül majd az egyik patakon, amin már átvágott tegnap, el\n\n---\n\n[Olmudreg_hu.docx]\nTrritokk kínosan érezte magát. Bár tudta, hogy a tanácsnok tévedésben él, mégsem gondolta, hogy képes lenne elmagyarázni neki az igazságot. Azért megpróbálkozott vele."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nSzeretettel telve tekints a követőkre!Vétkes nayanból is lehet kiemelkedettA követő akadálya csak vágya lehetBízz a követők elkötelezettségében!Tetteiddel legyél nekik élő tanítás!Sötétben botladozókat fáklyaként vezesd!A szeretet a Ram fő forrása.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nNem feledtem előző szavaidat, amiket corgánkról mondtál, és az eddig követelt áldozatokról. Nem vagyok féltékeny – egy félmosoly suhant át Buthell ráncok szabdalta arcán, jelezve, micsoda képtelenség még az ötlet is   , de két fiamat áldoztam már erre a"
       }
     },
     "series": {
