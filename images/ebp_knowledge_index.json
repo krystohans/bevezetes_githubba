@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_234229_37e5f5",
-  "ts": "2026-12-30T23:42:29+00:00",
+  "id": "pkt_20261231_051250_76e519",
+  "ts": "2026-12-31T05:12:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e395c5d5",
+  "h": "a86c1fa2",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-30T23:42:29+00:00",
+    "updated_at": "2026-12-31T05:12:50+00:00",
     "series_count": 1,
-    "article_count": 82,
+    "article_count": 83,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter egy pillanatig sem visszakozott, de miközben helyet foglalt a söllyedős puhaságú ülésben, gondolatai egyre-másra riadoztak odabent.\n\n---\n\n[egi_haboru.docx]\n– A Dog Trapon és a Cavan roadon át jutunk leghamarabb a Wee Jasperre. Ott megint egy balos, és vagy harminc mérföld kanyargás, mire elérjük a hidat…. Te, késő éjszaka lesz, mire visszaérünk!\n\n---\n\n[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul szemében minden egyneművé leszA Ram szerint élni gyermeki visszatérésA kiemelkedett a nayanok közt égő lámpaEgyszerre visz éjpilléknek fényt és szenvedéstVezető követőknek, ura nayanoknakRhonogul bölcsességét osztja mindenkinekEzért nem kivételez senkivel.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nk vagyunk helyt állni egy megmérettetésben. Vezetőtök, Soumar Buthell két fiát veszítette el pár napja, csak mert ők nem állták ki azt a próbát, amit a kráni emelt eléjük. Most ő maga fog példát mutatni nektek, hogy okuljatok. Kövessetek!"
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "N-17": {
+        "art_id": "art_20261231_050051_606872",
+        "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-16": {
         "art_id": "art_20261230_045916_d6b678",
         "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
@@ -1867,6 +1877,68 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20261231_050051_606872",
+        "ref_code": "N-17",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
+        "lead": "Egy díjnyertes ausztrál író körüli vihar megmutatja, milyen kínos vakfoltja van a digitális kiadásnak: ha a szöveg már eljutott az olvasóhoz, nincs valódi visszahívás. Közben itthon a ragozó nyelv miatt félremérő MI-dete",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20261231",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "mesterseges_intelligencia",
+          "szerzoi_jog",
+          "digitalis_olvasas",
+          "konyvkiadas"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261219_010044_167737",
+            "ref_code": "K-15",
+            "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+            "lead": "Szőjük bele természetesen abba a mondatba, ahol az élő olvasók és bétázók szerepét állítjuk szembe a vak MI-detektorokkal, mint a megjelenés előtti emberi bizalomépítés találkozóhelyét.",
+            "url": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Kapcsoljuk ahhoz a gondolathoz, ahol a távolról eltüntethető bolt-adatlap és az olvasó saját tarisznyájában maradó offline példány kettősségét tárgyaljuk, érzékeltetve a valódi könyvtulajdonlás felelősségét.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_153625_640160",
+            "ref_code": "H-05",
+            "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+            "lead": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadó",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+            "series": null
+          },
+          {
+            "art_id": "art_20261228_191524_dce86c",
+            "ref_code": "N-15",
+            "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
+            "lead": "Az abu-dzabi könyvvásáron 119 fordítási, interaktív e-könyves és hangoskönyves támogatást osztottak ki 22 ország kiadói között — Magyarország nincs a listán, mi",
+            "url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2026-12-31T05:00:51+00:00"
+      },
       {
         "id": "art_20261230_045916_d6b678",
         "ref_code": "N-16",
