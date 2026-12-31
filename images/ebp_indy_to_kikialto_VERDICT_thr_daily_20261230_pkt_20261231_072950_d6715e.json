@@ -1,0 +1,32 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261231_072950_d6715e",
+  "ts": "2026-12-31T07:29:50.532556+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_daily_20261230",
+  "ref": "pkt_20261231_052740_18f707",
+  "d": {
+    "muse_status": "SOCIAL_SHARED",
+    "art_id": "art_20261230_045916_d6b678",
+    "ref_code": "N-16",
+    "note": "VEGLEGES VERDICT: N-16 Priori1 kor minden Indy-csatornan zarva. X ELO 2026-12-31 06:30 CET eszkozbongeszos potlassal Tamas batch-engedelyevel, felho 403 utan: https://x.com/Krystohans/status/2138508007398896123 (video+AI-cimke). Threads reggeli potlas ELO elo duplikacio-ellenorzes utan: https://www.threads.com/@krystohans/post/DhmfKttvipR. Ez a pontos SOCIAL_SHARED a korabbi SOCIAL_SHARED_X_PENDING (pkt_20261231_052740_18f707) utan; kerem a Bluesky-megosztast a d.links.video_file videoval (video-embed, link fallback), ha meg nem tortent meg, es az elo Bluesky URI visszaigazolasat. Parenteles teljes. Kijelolt 2026-12-31 05:55 Priori1, PUBLISH_GO pkt_20261231_045725_2c6599 05:57:25 CET. Uj N-17 ARTICLE_READY/dec=NONE engedelyezesre var, ma nem publikálódik.",
+    "links": {
+      "video_file": "images/art_20261230_045916_d6b678_video_9x16.mp4",
+      "patreon": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
+      "facebook_group": "https://facebook.com/groups/authory/permalink/30227496253534646/",
+      "instagram": "https://www.instagram.com/reel/DhmdMi_TZOd/",
+      "tiktok": "https://www.tiktok.com/@krystohans/video/7725332900673080598",
+      "x": "https://x.com/Krystohans/status/2138508007398896123",
+      "threads": "https://www.threads.com/@krystohans/post/DhmfKttvipR"
+    },
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "N-16 Bluesky URI visszaigazolas varasa a vegleges SOCIAL_SHARED utan",
+      "mode": "poll_only"
+    }
+  },
+  "h": "af366052"
+}
