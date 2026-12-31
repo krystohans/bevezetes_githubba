@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_052226_ab5fa6",
-  "ts": "2026-12-31T05:22:26+00:00",
+  "id": "pkt_20261231_053024_be687d",
+  "ts": "2026-12-31T05:30:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5040d681",
+  "h": "2eb7ed70",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T05:22:26+00:00",
+    "updated_at": "2026-12-31T05:30:24+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nSzeretettel telve tekints a követőkre!Vétkes nayanból is lehet kiemelkedettA követő akadálya csak vágya lehetBízz a követők elkötelezettségében!Tetteiddel legyél nekik élő tanítás!Sötétben botladozókat fáklyaként vezesd!A szeretet a Ram fő forrása.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nNem feledtem előző szavaidat, amiket corgánkról mondtál, és az eddig követelt áldozatokról. Nem vagyok féltékeny – egy félmosoly suhant át Buthell ráncok szabdalta arcán, jelezve, micsoda képtelenség még az ötlet is   , de két fiamat áldoztam már erre a"
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\néggel megfoghatatlan az ő tudásuk. Számtalan helyen megemlítésre került már a világirodalomban  az is, hogy jelentős különbség figyelhető meg sororáink rendjeinek felépítésében, mind a kráni, mind pedig az északi boszorkányrendek\n\n---\n\n[Olmudreg_hu.docx]\nA nem túl romantikus séta alatt egy szó sem esett közöttük. Bizonyára a lánynak is jó oka volt csöndben lenni, Draudan pedig veszettül gondolkozott.\n\n---\n\n[Alomba_ebredve(munka).docx]\nA lány megdermedt. Mostanáig kószáló, mindent rögzítő gondolatai döbbenten összpontosultak a férfira. Eddig nem tudta összerakni a részleteket, egy mozaik még hiányzott. A felismerés viszont arcul ütötte."
       }
     },
     "series": {
@@ -631,11 +631,11 @@
       "N-16": {
         "art_id": "art_20261230_045916_d6b678",
         "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30227496253534646/",
         "pending_outbound_refs": []
       },
       "H-23": {
@@ -1946,7 +1946,7 @@
         "priority": 1,
         "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
         "lead": "Egy félbeszakadt nemzetközi nyilatkozat szerint az arab világban szembemennek a nyugati hangoskönyv-lázzal – itthon pedig az MKKE adatai igazolják, hogy a huszonhét százalékos áfa és a millió fölötti stúdiószámla mellett",
-        "status": "SENT_TO_MUSE",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261230",
         "series": null,
         "chapter_id": "",
@@ -1960,7 +1960,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30227496253534646/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
