@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261230_234215_038009",
-  "ts": "2026-12-30T23:42:15+00:00",
+  "id": "pkt_20261231_051244_f7513b",
+  "ts": "2026-12-31T05:12:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b3d4fdb8",
+  "h": "424a8096",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20261231_050051_606872",
+        "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerz",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261230_045916_d6b678",
         "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261229_064236_c4b082",
         "t": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_062218_3496d3",
-        "t": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
