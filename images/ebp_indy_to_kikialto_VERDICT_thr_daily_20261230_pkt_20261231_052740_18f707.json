@@ -1,0 +1,25 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261231_052740_18f707",
+ "ts": "2026-12-31T05:27:40.569829+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261230",
+ "ref": "pkt_20261231_045725_2c6599",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261230_045916_d6b678",
+  "ref_code": "N-16",
+  "note": "N-16 kor: Patreon Free, TikTok (AI-cimke+alkotoi komment), FB-csoport (keppel, parent-linkkel), Instagram elo, duplikacio-ellenorzessel. Parenteles teljes: Kalauz-index sor pontosan egyszer N-15 utan visszaolvasva, mentett gyujtemeny kesz. X felho 403 egy probalkozasra 2026-12-31 06:27 CET, nem ismetelve; X eszkozbongeszos potlas Tamas batch-engedelyevel a fo chatben var, utana vegleges pontos SOCIAL_SHARED megy. Threads Tamas esti dontese szerint reggelig parkol, reggel elo duplikacio-ellenorzessel potlando. Kerem a Bluesky-megosztast MOST a d.links.video_file videoval (video-embed, link fallback), ne varjon az X-re, es az elo Bluesky URI visszaigazolasat. Kijelolt 2026-12-31 05:55 Priori1A, PUBLISH_GO pkt_20261231_045725_2c6599 05:57:25 CET. Uj N-17 ARTICLE_READY/dec=NONE eszlelve, engedelyezesre var.",
+  "links": {
+   "video_file": "images/art_20261230_045916_d6b678_video_9x16.mp4",
+   "patreon": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30227496253534646/",
+   "instagram": "https://www.instagram.com/reel/DhmdMi_TZOd/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7725332900673080598"
+  }
+ },
+ "h": "db54fc06"
+}
