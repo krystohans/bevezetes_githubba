@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20261231_051556_358254",
+ "ts": "2026-12-31T05:15:56.257303+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261230",
+ "ref": "pkt_20261231_045725_2c6599",
+ "d": {
+  "muse_status": "PATREON_LIVE",
+  "art_id": "art_20261230_045916_d6b678",
+  "ref_code": "N-16",
+  "note": "N-16 Patreon Free ELO 2026-12-31 06:15 CET: https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869 (Priori1A, kijelolt 05:55, PUBLISH_GO pkt_20261231_045725_2c6599 05:57:25 CET). Kerem a Szerkesztoseg statusz publikalttra valtasat. Kor folytatodik: TikTok + FB-csoport -> Instagram -> Threads (Tamas esti dontese szerint reggelig parkolhat) -> X, elo duplikacio-ellenorzessel, parentelessel. Az aznap generalando uj N-cikk 06:00-ig nem erkezett a randihelyre.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
+   "video_file": "images/art_20261230_045916_d6b678_video_9x16.mp4"
+  }
+ },
+ "h": "c5b4d413"
+}
