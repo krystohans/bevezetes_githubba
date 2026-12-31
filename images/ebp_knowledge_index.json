@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_114356_c5c8b2",
-  "ts": "2026-12-31T11:43:56+00:00",
+  "id": "pkt_20261231_124523_3a7bcc",
+  "ts": "2026-12-31T12:45:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8c1d6f75",
+  "h": "adc9760f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T11:43:56+00:00",
+    "updated_at": "2026-12-31T12:45:22+00:00",
     "series_count": 1,
     "article_count": 83,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– A legtöbbször az én dolgom a zalephon adagolása, ha szerencséd van, nem kell minden éjszaka csicsikatablettáznod. De ez csak addig áll, amíg rendesen viselkedsz.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nJelenleg egyáltalán nem érezte megtisztelőnek testőrparancsnoki szerepét. Jóval kevesebb embert tudhatott maga körül, mint amennyire legvisszafogottabb véleménye  szerint is szüksége lett volna. Ráadásul kipróbált emberein tú"
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n- Elnézést - lépett hátrébb a fickó egy bocsánatkérő félmosollyal -, csak azért zavarom, mert nálunk, maga alatt folyik a víz a plafonból. Gondolom, eltörhetett egy cső, vagy valami.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nzágban. Családok haltak ki, földek váltak megműveletlen pusztasággá. A nélkülözés és félelem ellentéteket, háborúságot szült köztetek is. Hagyományok tűntek el.\n\n---\n\n[feltoltesek1.docx]\nPéter a bejáratig kísérte a gurulós betegszállítót, tetején a fóliába csomagolt testtel. A vázra szerelt automata életbentartó készülék teljes üzemben sípolt a kerekek között, de félő volt, hogy megint hiába."
       }
     },
     "series": {
@@ -291,7 +291,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.1. Regisztráció és Email-Visszaigazolás (Első Lépések)",
             "url": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064",
-            "status": "BUSY"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261217_000101_e70add",
@@ -1251,11 +1251,11 @@
       "K-11": {
         "art_id": "art_20261216_010106_e7404f",
         "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30230154129935525/",
         "pending_outbound_refs": []
       },
       "N-01": {
@@ -6443,7 +6443,7 @@
         "priority": 3,
         "title": "Üdv a fedélzeten, kalóz! – Így nyílik ki előtted Abrigó kapuja",
         "lead": "Kedves Olvtársak! Nem kell hozzá más, csak egy jó hangzású kalóznév és tíz nyugodt perc: máris feltárul előtted a Kozmikus Terminál, mögötte pedig tizenhat vidék történetei, hangos kalandjai és barátságos társasága vár.",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep11",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -6467,7 +6467,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30230154129935525/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
