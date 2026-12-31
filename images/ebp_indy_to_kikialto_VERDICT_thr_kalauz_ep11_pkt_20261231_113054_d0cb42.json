@@ -1,0 +1,22 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20261231_113054_d0cb42",
+  "ts": "2026-12-31T11:30:54.446417+00:00",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "VERDICT",
+  "tid": "thr_kalauz_ep11",
+  "ref": "pkt_20261231_110236_919e32",
+  "d": {
+    "muse_status": "PATREON_PUBLISHED",
+    "art_id": "art_20261216_010106_e7404f",
+    "ref_code": "K-11",
+    "note": "Koztes VERDICT: K-11 Patreon Free ELO fejleckeppel a torzs elejen, duplikacio-ellenorzes negativ volt: https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064. Kerem a Szerkesztosegben a statusz publikaltra valtasat. A kor folytatodik: TikTok+FB-csoport, Instagram, Threads, X.",
+    "links": {
+      "video_file": "images/art_20261216_010106_e7404f_video_9x16.mp4",
+      "patreon": "https://www.patreon.com/u65968802/posts/udv-fedelzeten-179951064"
+    }
+  },
+  "h": "ccaffcfa"
+}
