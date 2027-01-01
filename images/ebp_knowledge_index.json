@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_053307_fea8b7",
-  "ts": "2027-01-01T05:33:07+00:00",
+  "id": "pkt_20270101_063148_05a9b2",
+  "ts": "2027-01-01T06:31:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ad860c7c",
+  "h": "cf779b6b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T05:33:06+00:00",
+    "updated_at": "2027-01-01T06:31:48+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Ki vagy te, baglyos? – kiáltott oda neki. Az idegen erre mosolyogva felnézett. Mégsem ő válaszolt, hanem a vén Rossel igyekezett oda hozzá.\n\n---\n\n[egi_haboru.docx]\n– Igen, talán nekem túl sok is ez a beteg. De ez csak szakmai ártalom – mosolyodott el Wanda. – Majd, ha a családomnál leszek, ha ismét eltüntetnek a hivatalos közegek szeme elől, mint adatot, talán jobb lesz.\n\n---\n\n[teakonyv.docx]\nÖnmagát a kiemelkedett jól ismeri Míg a nayan önmagát legyőzni sem képesZárva előtte a kiemelkedés útjaKiemelkedettként rajta nem győzhet senkiSzilárd falként veszi körbe elégedettségKilőtt nyilát célba viszi a bizonyosságLétének egy lépése a halál."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nA családfő erre már nem mondott semmit. A többi jelenlévővel dugta inkább össze a fejét, hátha sikerül valami okosat kisütniük.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nMiután mindenki elhelyezkedett, a főpohárnok intésére máris elkezdték a frissítők felszolgálását. Henim an Sanuka türelemmel várta ki, amíg a ceremónia alatt kiszáradt urak   oltották . Ő érintetlenül hagyta csillogó nedűvel töltött kris"
       }
     },
     "series": {
@@ -861,11 +861,11 @@
       "N-14": {
         "art_id": "art_20261228_045635_78367d",
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30239800522304219/",
         "pending_outbound_refs": []
       },
       "N-13": {
@@ -3598,7 +3598,7 @@
         "priority": 1,
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
         "lead": "Új cégér került az ismert digitális könyvespolcra, a hangoskönyvek közt pedig egyre több a mesterséges hangú felolvasó. Húzzatok székét közelebb a tűzhöz, Olvtársak: kiderítjük, mikor áldás a gépész hangja, és hol marad ",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261228",
         "series": null,
         "chapter_id": "",
@@ -3613,7 +3613,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30239800522304219/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
