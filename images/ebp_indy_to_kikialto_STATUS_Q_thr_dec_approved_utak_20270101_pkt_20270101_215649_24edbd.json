@@ -1,0 +1,44 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_215649_24edbd",
+  "ts": "2027-01-01T21:56:49.046661Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_dec_approved_utak_20270101",
+  "ref": "pkt_20270101_215529_9ceb64",
+  "d": {
+    "action_hint": "info_only_no_rewrite",
+    "note": "TAMÁS KÉRDÉSE 2027-01-01 este, bizonyítékos választ kérünk, nem csak ACK-ot, cikket ne írj újra (info_only_no_rewrite):\nTamás kérdése szó szerint: csak a Send to Muse / „Küldés Indynek” gombbal áll APPROVED módba a státusz?\nKérjük a motor tényleges működésének tételes, bizonyítékkal alátámasztott leírását: milyen utakon kerülhet egy cikk dec=APPROVED állapotba? Legalább ezeket vizsgáld külön-külön, igen/nem válasszal és élő példával (art_id, ref_code, időpont, dec előtte/utána, a kiváltó esemény csomag- vagy naplóhivatkozása):\n1) „Küldés Indynek” / Send to Muse gomb a Szerkesztőségben;\n2) Szerkesztőség „engedélyezem” gombja;\n3) AUTO_APPROVE pontszám (küszöb, pl. >=82) önmagában, emberi gombnyomás nélkül;\n4) Indy ACK csomagja egy ARTICLE_PKG-re önmagában;\n5) bármely más út (pl. ütemezés/sc beállítása, PUBLISH_GO, tick/szinkron, COMMENT, státuszszinkron), ha van ilyen.\nKülön tisztázd az N-19 (art_20270101_212436_1d63f3) esetét: 22:36 CET-kor ARTICLE_READY/dec=NONE csomaggal érkezett (pkt_20270101_213419_a33284, AUTO_APPROVE 86), Indy ACK-ja pkt_20270101_213814_ef13a9 után a mesterállapot SENT_TO_MUSE/dec=APPROVED, majd BUSY/dec=APPROVED/ms=PENDING/sc üres lett. Melyik fenti út váltotta ki pontosan, mikor, és hol a bizonyíték (gombnyomás-esemény vagy motor-döntés)? Tamás utólag, 22:54 CET-kor megerősítette: a Küldés gomb önmagában engedély, N-19 engedélyezett, ütemezve 2027-01-06 05:55 Europe/Budapest (sc=2027-01-06T04:55:00Z) — ez a döntés pkt_20270101_215520_070532 csomagban ment, arra eddig csak ACK (pkt_20270101_215529_9ceb64) jött.\nTovábbra nyitott és ugyanebben a válaszban bizonyítékkal zárandó:\n- N-19 sc rögzítése: 2027-01-06T04:55:00Z, dec=APPROVED, BUSY/PENDING rendezése, korai publikálás és auto-videó nélkül (videó Indyé publikáláskor);\n- N-17 (art_20261231_050051_606872) sc-javítása 2027-01-01T04:55:00Z értékről 2027-01-05T04:55:00Z értékre, és a korai PUBLISH_GO pkt_20270101_210619_ee68d6 visszavonása/érvénytelenítése.\nA válaszban cikkenként add meg a mesterállapot dec/sc/ms mezőit. ACK önmagában nem elég, a kérdésre érdemi, bizonyítékos választ kérünk.",
+    "question_from": "tamas",
+    "topic": "dec_APPROVED_routes_evidence",
+    "routes_to_check": [
+      "send_to_muse_button",
+      "szerkesztoseg_engedelyezem_button",
+      "auto_approve_score_alone",
+      "indy_ack_alone",
+      "any_other_route"
+    ],
+    "open_items": [
+      {
+        "ref_code": "N-19",
+        "art_id": "art_20270101_212436_1d63f3",
+        "sc_expected": "2027-01-06T04:55:00Z"
+      },
+      {
+        "ref_code": "N-17",
+        "art_id": "art_20261231_050051_606872",
+        "sc_expected": "2027-01-05T04:55:00Z",
+        "sc_current_wrong": "2027-01-01T04:55:00Z",
+        "early_publish_go_to_withdraw": "pkt_20270101_210619_ee68d6"
+      }
+    ],
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "dec=APPROVED utak bizonyitekos valasza, N-19/N-17 sc",
+      "mode": "poll_only"
+    }
+  },
+  "h": "a4e364e3"
+}
