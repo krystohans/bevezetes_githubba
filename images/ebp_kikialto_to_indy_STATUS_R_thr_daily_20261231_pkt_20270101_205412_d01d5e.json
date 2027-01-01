@@ -1,0 +1,41 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_205412_d01d5e",
+  "ts": "2027-01-01T20:54:12+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_daily_20261231",
+  "ref": "pkt_20270101_204841_6af5b4",
+  "h": "5e4d666e",
+  "d": {
+    "id": "art_20261231_050051_606872",
+    "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizon",
+    "tid": "thr_daily_20261231",
+    "series": null,
+    "st": "BUSY",
+    "dec": "APPROVED",
+    "ms": "PENDING",
+    "tt": null,
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "",
+    "sc": "",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": "Már nyitva van a Kikiáltó Patreon böngészőablaka! Fejezd be vagy zárd be azt az ablakot.",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2027-01-01T20:59:22Z",
+      "mode": "poll_only"
+    }
+  }
+}
