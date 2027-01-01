@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_212141_0a0995",
-  "ts": "2027-01-01T21:21:41+00:00",
+  "id": "pkt_20270101_213423_260289",
+  "ts": "2027-01-01T21:34:23+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d2ebe4a1",
+  "h": "c82221f3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:21:41+00:00",
+    "updated_at": "2027-01-01T21:34:22+00:00",
     "series_count": 1,
-    "article_count": 84,
+    "article_count": 85,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nHa az anyja látja odaátról, biztosan szégyenkezik miatta. A szégyen ismét felhozta a régi képet: anyját, ahogy a korházban lekapcsolják a gépről. Az élettelen arcra mintha a keserű megbántottság maszkját fagyasztotta volna a halál.\n\n---\n\n[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik.\n\n---\n\n[Alomba_ebredve(munka).docx]\nNehéz délután volt mögötte. Zárásig sikerült kerítenie egy csadort, amiben aztán besorjázott a trágyahordó asszonyok közé. A lócitrom tömör szaga beszorult az arcát takaró ruha alá, amitől előbb csak levegőt nem kapott, aztán okádhatnékja támadt. Szerencse a szerencsétlenségben, hogy a többi asszonynak sem volt sok beszélhetnékje."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nAmíg beszélt, az alacsony Stewe többször is végigmérte. Alex igyekezett úgy kinézni, mint egy testőr. A napszemüveget ugyan túlzásnak találta télen, de a sötét öltöny és a súlyzózás mindennapjainak része volt. A sörterövid szőke haj meg talán még a diszkós időszakból maradt.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nkus fonat megtette hatását; estére jól érezhető kapcsolat alakult ki új teste és új fegyvere között. Istene ajándéka volt ez a varázsszer; egy fejvadász nagyon nehezen juthat hozzá személyes fegyvereihez, még nehezebben másikhoz a régi helyett. Az ő fejvad\n\n---\n\n[Olmudreg_hu.docx]\nMadárkirály ugyan nem értett meg minden szót, a lényeggel azonban nagyon is tisztában volt. Bólintott hát, és túltéve magát ólmos álmosságán, kipattant a lombsátorból, hogy beszéljen az elfekkel."
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "N-19": {
+        "art_id": "art_20270101_212436_1d63f3",
+        "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-17": {
         "art_id": "art_20261231_050051_606872",
         "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
@@ -1885,6 +1895,69 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270101_212436_1d63f3",
+        "ref_code": "N-19",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
+        "lead": "Az ember csupán egy tisztességes regényt szeretne a saját polcára tenni, erre mire feleszmél, hajnali kettőkor gubbaszt egy zúgó doboz mellett, mint nyugdíjas portás a huzatos kapualjban. A Calibre új frissítése udvariat",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20270101",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "calibre",
+          "kiberbiztonsag",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Természetesen beleszőhető abba a pontba, ahol elmeséljük, miért menekülnek egyre többen a bérelt felhőből saját nappali polcra: már mindenki látott olyan esetet, amikor ködbe vesznek egy digitális könyváruház kötetei.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261219_010044_167737",
+            "ref_code": "K-15",
+            "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+            "lead": "Az eBookPirates-hídban remek ellenpontként szőhető be: a magányos, éjszakai szerverbütykölés helyett egy élő olvasói-bétázói társaság vár, ahogy a Rózsaszín Gyöngyben is.",
+            "url": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
+            "series": null
+          },
+          {
+            "art_id": "art_20261230_045916_d6b678",
+            "ref_code": "N-16",
+            "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
+            "lead": "Egy félbeszakadt nemzetközi nyilatkozat szerint az arab világban szembemennek a nyugati hangoskönyv-lázzal – itthon pedig az MKKE adatai igazolják, hogy a huszo",
+            "url": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
+            "series": null
+          },
+          {
+            "art_id": "art_20261228_191524_dce86c",
+            "ref_code": "N-15",
+            "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
+            "lead": "Az abu-dzabi könyvvásáron 119 fordítási, interaktív e-könyves és hangoskönyves támogatást osztottak ki 22 ország kiadói között — Magyarország nincs a listán, mi",
+            "url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-01T21:24:36+00:00"
+      },
       {
         "id": "art_20270101_050106_fecb15",
         "ref_code": "N-18",
