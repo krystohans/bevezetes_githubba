@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_212139_673680",
-  "ts": "2027-01-01T21:21:39+00:00",
+  "id": "pkt_20270101_212617_5196b2",
+  "ts": "2027-01-01T21:26:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "fdb5a848",
+  "h": "b7f8ef11",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,8 +16,25 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 10,
+    "cnt": 12,
     "arts": [
+      {
+        "id": "art_20270101_212436_1d63f3",
+        "t": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak ",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20270101_050106_fecb15",
         "t": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál",
@@ -174,6 +191,23 @@
       {
         "id": "art_20261229_070359_52c4c0",
         "t": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techór",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_064236_c4b082",
+        "t": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
