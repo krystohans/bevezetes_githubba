@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_205622_096af8",
-  "ts": "2027-01-01T20:56:22+00:00",
+  "id": "pkt_20270101_210647_e36a59",
+  "ts": "2027-01-01T21:06:47+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "0806d766",
+  "h": "dca26757",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,25 +16,8 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 10,
+    "cnt": 2,
     "arts": [
-      {
-        "id": "art_20270101_050106_fecb15",
-        "t": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
       {
         "id": "art_20261231_050051_606872",
         "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerz",
@@ -53,129 +36,10 @@
         "sc": ""
       },
       {
-        "id": "art_20261230_045916_d6b678",
-        "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "SOCIAL_SHARED",
-        "tt": "BUSY",
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
-        "sc": "2026-12-31T04:55:00Z"
-      },
-      {
-        "id": "art_20261229_090332_7a19a1",
-        "t": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő k",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_084202_f102f7",
-        "t": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a h",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_082234_fd664a",
-        "t": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőko",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_080213_8821aa",
-        "t": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_074210_7449ec",
-        "t": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_072350_3c7cd5",
-        "t": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a toll",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_070359_52c4c0",
-        "t": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techór",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
+        "id": "art_20270101_050106_fecb15",
+        "t": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál",
+        "st": "USER_VETOED",
+        "dec": "VETOED",
         "ms": "NOT_SENT",
         "tt": null,
         "tg": [
