@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_210647_e36a59",
-  "ts": "2027-01-01T21:06:47+00:00",
+  "id": "pkt_20270101_211200_5a364e",
+  "ts": "2027-01-01T21:12:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "dca26757",
+  "h": "216db813",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,8 +16,25 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 2,
+    "cnt": 3,
     "arts": [
+      {
+        "id": "art_20270101_210905_560e2b",
+        "t": "A láthatatlan szavatosság éjszakája: 2026 végén lejár a régi Kindle-ök",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261231_050051_606872",
         "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerz",
@@ -33,7 +50,7 @@
           "muse"
         ],
         "pu": "",
-        "sc": ""
+        "sc": "2027-01-01T04:55:00Z"
       },
       {
         "id": "art_20270101_050106_fecb15",
