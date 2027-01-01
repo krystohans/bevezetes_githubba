@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_160356_bbae9c",
-  "ts": "2027-01-01T16:03:56+00:00",
+  "id": "pkt_20270101_202112_698682",
+  "ts": "2027-01-01T20:21:12+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "02f9678b",
+  "h": "39052bd4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T16:03:56+00:00",
+    "updated_at": "2027-01-01T20:21:11+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Az a baj, hogy én se tudok sokat. Egyetlen vészjelre volt ideje az öregnek, mielőtt meghalt. Ezért is adtam bele apait-anyait, hogy megkaphasd a szemét, a lelke hordozóját, hatalma legfényesebb drágakövét. Így talán megöröklöd a tudását is, és fény derül rá, miért kellett meghalnia.\n\n---\n\n[teakonyv.docx]\nRhonogul harcosát kitölti az ürességMegjelenésében egyszerű, mint egy kavicsTetteiben fénylik fel Ram igaz törvényeLegyen bár követő, tanító vagy vezetőA hű Rhonogulita önzetlen kútforrásEgyetlen célja Rhonogulban feloldódniÍgy él az igaz Rhonogulita.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nák mögött. A zaj elültével hallható lett, hogy az alatta elterülő völgy rejtekében sebes hegyipatak tör utat magának, tajtékzó dühvel csapkodva az elé álló köveket. A hegygerinc vonulata, amit még éppen bevilágított az alábukó, rozsdaszínű napkorong, egyér"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nDraudan tompa nyögéssel fogta fel, mit is lát. A karóba húzott ember körül nem aludtak quetterek. Megigézve bámulta a szerencsétlent, miközben kóválygó fejjel a közelébe támolygott.\n\n---\n\n[feltoltesek1.docx]\nAz ügynök jelentése természetesen sokkal részletesebben szólt arról, hogy milyen hősies helytállással próbálta meg elfogni a kémet, de a heves harcoban végül kénytelen volt az utolsó aduját kijátszva megölni ellenfelét. Sajnálkozott egy sort, amiért az átélt sokk az élő testre is kihatott, és így késlelteti az ügy mihamarabbi felgöngyölítését, satöbbi, satöbbi..."
       }
     },
     "series": {
