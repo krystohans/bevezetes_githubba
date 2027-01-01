@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_202713_b1810e",
-  "ts": "2027-01-01T20:27:13+00:00",
+  "id": "pkt_20270101_204146_0d1c95",
+  "ts": "2027-01-01T20:41:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "79d539e4",
+  "h": "e928acd4",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -38,9 +38,9 @@
       {
         "id": "art_20261231_050051_606872",
         "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerz",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
