@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_205504_1e2323",
-  "ts": "2027-01-01T20:55:04+00:00",
+  "id": "pkt_20270101_205629_b09a44",
+  "ts": "2027-01-01T20:56:29+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "aacfddcb",
+  "h": "153b4853",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T20:55:03+00:00",
+    "updated_at": "2027-01-01T20:56:29+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos figyelme, mint a szél simítása:Szeretettel öleli, mit megölni készülMindent megfigyel egyetlen pillanat alattDe port hint ellenség szemébe, hogy vakuljonA védelmen minden rejtett nyílást megtalálMegismeri ellenfelét és rejtve maradRam és szél teljessége egy törvény.\n\n---\n\n[Alomba_ebredve(munka).docx]\nEzen a napon sorra látogatják a környék jó fickói! Az overallos, szerelőtáskát cipelő fazon szintén nem lehetett még harminc. Jó fejjel magasodott fölé, s körüllengte a reggeli borotválkozás illata.\n\n---\n\n[egi_haboru.docx]\nWanda szinte folyamatosan beszélt Joe-hoz, hogy ébren tartsa. Igaz, épp csak annyira ugrottak be a Kinleyside Parkba, amíg ágyba fektették az ájultan alvó Siobhant, de már így is közel jártak az éjfélhez, és a gyógyulófélben lévő fiú mostanra ugyanúgy az ereje végén járt, mint a lány."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nMindenképp. Lumadától Jerrizig minden nagyobb kikötőváros valóságos kiskirályságot játszik. Jól ránőtték magukat atyám fejére, és úgy tűnik, nem lesz egyszerű megtagadnom ezt az örökséget. Talán az Erone felé nyitó reformtervezetem  elég kecse\n\n---\n\n[egi_haboru.docx]\n– Nem, csakis családtagom jöhet számításba. Tudod, mi nagyon vigyázunk rá, hogy társadalom maradjunk a társadalomban. Van egy olyan hátterünk, amivel el tudunk tűnni a rendszer szeme elől, ha kell."
       }
     },
     "series": {
