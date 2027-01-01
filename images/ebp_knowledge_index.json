@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_213423_260289",
-  "ts": "2027-01-01T21:34:23+00:00",
+  "id": "pkt_20270101_213828_7c71fd",
+  "ts": "2027-01-01T21:38:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c82221f3",
+  "h": "ec8b82a7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:34:22+00:00",
+    "updated_at": "2027-01-01T21:38:27+00:00",
     "series_count": 1,
     "article_count": 85,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nAmíg beszélt, az alacsony Stewe többször is végigmérte. Alex igyekezett úgy kinézni, mint egy testőr. A napszemüveget ugyan túlzásnak találta télen, de a sötét öltöny és a súlyzózás mindennapjainak része volt. A sörterövid szőke haj meg talán még a diszkós időszakból maradt.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nkus fonat megtette hatását; estére jól érezhető kapcsolat alakult ki új teste és új fegyvere között. Istene ajándéka volt ez a varázsszer; egy fejvadász nagyon nehezen juthat hozzá személyes fegyvereihez, még nehezebben másikhoz a régi helyett. Az ő fejvad\n\n---\n\n[Olmudreg_hu.docx]\nMadárkirály ugyan nem értett meg minden szót, a lényeggel azonban nagyon is tisztában volt. Bólintott hát, és túltéve magát ólmos álmosságán, kipattant a lombsátorból, hogy beszéljen az elfekkel."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nA domb aljából valóban felhallatszott a sziréna hangja. Sietve beszálltak hát, Lisa ült előre, Wanda mellé, a fiatalok pedig hátra. Joe örömmel fedezett fel egy mindenféle hidegen fogyasztható kajákkal telepakolt bevásárlószatyrot\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[Olmudreg_hu.docx]\n– Elbontjuk a rekeszeket, amikben az állatokat tartották odabent. Sok fa lesz belőle, gondoltam hozok ide is, hiszen itt sokkal többen vagytok – szórta le a terhét a kandallónál ácsorgók elé."
       }
     },
     "series": {
@@ -621,7 +621,7 @@
       "N-19": {
         "art_id": "art_20270101_212436_1d63f3",
         "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1902,7 +1902,7 @@
         "priority": 1,
         "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
         "lead": "Az ember csupán egy tisztességes regényt szeretne a saját polcára tenni, erre mire feleszmél, hajnali kettőkor gubbaszt egy zúgó doboz mellett, mint nyugdíjas portás a huzatos kapualjban. A Calibre új frissítése udvariat",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_daily_20270101",
         "series": null,
         "chapter_id": "",
