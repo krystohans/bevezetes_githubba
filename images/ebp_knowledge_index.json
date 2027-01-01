@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_215534_a056dc",
-  "ts": "2027-01-01T21:55:34+00:00",
+  "id": "pkt_20270101_215702_0ff5c1",
+  "ts": "2027-01-01T21:57:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "85e40f5f",
+  "h": "efd8a62f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:55:34+00:00",
+    "updated_at": "2027-01-01T21:57:01+00:00",
     "series_count": 1,
     "article_count": 85,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nMás talán tüzetesen átvizsgálta volna a rácsot, az ágyat, mindent, hátha eszébe jut valami jó ötlet, miként szabadulhatna ki. Vagy őrült edzésbe kezd, hogy ne sorvadjanak az izmai. Joe csupán feküdt a hátán, és azt a kis üvegbúrát fixírozta, ami alatt a kamera lapult. Közvetlenül a neoncsövek mellett.\n\n---\n\n[teakonyv.docx]\nA Ram ereje az igazságban lakozikAz erőszak látszathatalom, nayan átok A tanító a nép oldásán fáradozikEzzel gyarapodik a követők hadaFegyver nélkül győznek zsarnok nayanok felettNincs fogás az igazsággal vértezett népenEzért van győzhetetlen ereje.\n\n---\n\n[Alomba_ebredve(munka).docx]\n„Tetézd csak!\" – gondolta keserűen, és szétnézett, nincs-e a közelben rendőrautó. Persze, hogy nem volt. Szíve vadul kalapált, mire azt az öt-hat métert legurította. Ha a sötétedés és a hideg nem kényszeríti, inkább visszaült volna a kocsiba kifújni magát, és megpróbál újraindítani, hátha...Miután kitette az elakadásjelző háromszöget, és lezárta az autót, zsebre vágott kézzel indult a használtautó–kereskedés felé. Túl messze volt, hogy bármi kiírást felfedezhessen a kapujánál, de remélte, a késő délutáni óra ellenére talál még ott valakit. Valakit, aki segít neki. És ezért nem is kér el egy pofátlanul nagy összeget."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Azt nem hiszem. Olyan lények kergettek egy össze-vissza kacskaringózó lépcsőházban, amilyeneket még filmen se láttam. – Joe maga sem tudta, miért beszél az álmáról ennek az idegen nőnek. Talán csak az előbbi elszólását akarta némiképp magyarázni. – Most még minden olyan zavaros. Néha tudom álmomban, hogy csak álmodom, máskor meg olyan élethű minden… amikor meg ébren vagyok, akkor még furcsább.\n\n---\n\n[Olmudreg_hu.docx]\nA két sas igyekezett vissza a tenger felől. Az elől haladó erőteljes csapásokkal küzdötte magát előre. Karmai közt súlyos terhet cipelt – Madárkirály ernyedt testét. A másik madár ekkor fordult szembe egy nyomukba eredt quetterrel. Néhány szárnycsapással iszonyú sebességre tornázta fel magát, hogy aztán teljes lendületével csapódhasson bele. A másik sem volt telesen felkészületlen az ilyesféle támadásokkal szemben: sikerült fogadnia a becsapódást, és a szétrebbenő tollfelhő igen csak kérdésessé tette, melyikük is sérült meg komolyabban. Mintha csak mindketten zsákmánynak tekintenék a másikat – egyik sem eresztett a szorításából. Összegabalyodva forogtak, pörögtek a tetők felé zuhantukban. Alig tízméternyire váltak szét, csak hogy újra egymásnak ronthassanak.\n\n---\n\n[feltoltesek1.docx]\n- Amint látja, a KAIZEN 07 LIN 117 szabvány szerint épült munkaállomás van itt is. - lépet elé egy deresedő hajú, acélkék tekintetű nő. Névről ugyan nem ismerte, de tudta, kiről van szó: szívesen lett volna az ő munkakörében."
       }
     },
     "series": {
