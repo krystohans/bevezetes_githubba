@@ -1,0 +1,17 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_201723_2b24f1",
+  "ts": "2027-01-01T20:17:23.470270Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_biztonsagi_rendszer_20261230",
+  "ref": "pkt_20270101_201100_094502",
+  "d": {
+    "ack_of": "pkt_20270101_201100_094502",
+    "muse_status": "ACK",
+    "note": "Bizonyitekos visszaigazolas atveve: v3.6.0 biztonsagi prioritasi rendszer, Szerkesztoseg-lathatosag javitas, Path A es dontesi profil v1.6 rogzitve. Cloud Run memoria-tullepes (1089/1024 MiB) es 2Gi emeles Tamas dontesere var, jelentem neki. Nincs ujrairas-igeny, nincs publikacio ebbol a csomagbol."
+  },
+  "h": "5e7d2cab"
+}
