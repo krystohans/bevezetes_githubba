@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_202112_698682",
-  "ts": "2027-01-01T20:21:12+00:00",
+  "id": "pkt_20270101_202721_c994cc",
+  "ts": "2027-01-01T20:27:21+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "39052bd4",
+  "h": "6d1e04e3",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T20:21:11+00:00",
+    "updated_at": "2027-01-01T20:27:21+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nDraudan tompa nyögéssel fogta fel, mit is lát. A karóba húzott ember körül nem aludtak quetterek. Megigézve bámulta a szerencsétlent, miközben kóválygó fejjel a közelébe támolygott.\n\n---\n\n[feltoltesek1.docx]\nAz ügynök jelentése természetesen sokkal részletesebben szólt arról, hogy milyen hősies helytállással próbálta meg elfogni a kémet, de a heves harcoban végül kénytelen volt az utolsó aduját kijátszva megölni ellenfelét. Sajnálkozott egy sort, amiért az átélt sokk az élő testre is kihatott, és így késlelteti az ügy mihamarabbi felgöngyölítését, satöbbi, satöbbi..."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Nézd; több mint két hete futnak előlünk úgy, hogy se tűzgyújtásra, se táborozásra nem szakítanak időt. A kimerülés szélén kell, hogy álljanak, hacsak nem valami tölgynél szívósabb fából faragták őket. Ha belegondolsz, már ez is egyfajta büntetés a számukra.\n\n---\n\n[egi_haboru.docx]\nJoe jól tudta, hogy anyjának minden hétfőn pontban nyolckor meg kell jelennie a Lost&Found irodájában, hiszen a hétvégén megtalált, befogott, vagy épp elveszett kiskedvencek kilométeres listája várja olyankor. Ha az ARRR hivatal leállna, pár nap alatt telítődnének a menhelyek, elvadulnának az utcákon kóborló kutyák, macskák, és csakhamar olyanná válna a helyzet, mint a világ legtöbb metropoliszában, ahol a gazda örülhet, ha még életben találja a kiskedvencét, amikor az előkerül. Most mégis legalább olyan cefetül érezte magát, mint egy eltévedt kiskutya; a szülei elutaznak, ő pedig itt marad egy idegen nagyvárosban egy szál egyedül… az ajtaja előtt barátságtalan zsarukkal."
       }
     },
     "series": {
