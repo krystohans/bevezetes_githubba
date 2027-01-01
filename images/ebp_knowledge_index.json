@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_150732_d86c8e",
-  "ts": "2027-01-01T15:07:32+00:00",
+  "id": "pkt_20270101_152751_7661a1",
+  "ts": "2027-01-01T15:27:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d3b435d3",
+  "h": "65ef7f2d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T15:07:32+00:00",
+    "updated_at": "2027-01-01T15:27:51+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– És még koránt sincs vége – húzta el a száját Joe. – Nem sokára biztosan kiér a segítség, és lefogadom, hogy a rendőrségen töltjük az éjszakát.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\ntermet. – De kérdem én: aki mellett Krán áll szövetségesként, nem a győzelem szövetségét alkotja-e?  – feszült csend. – Mert én, Gorvik történelmének ötvenhetedik bíbornoka megka\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Nem Héra kerti nektárja, de megjárja. Figyelmeztetem; nem ránctalanító krém, és nem is gyógyital. Ha nem vigyáz magára, akkor hiába inna ebből akár egy vödörrel."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAzonban a kinti fényár elmaradt. Krisztó néhány kapcsolgatás után feladta, és a hiba keresésébe kezdett. Emiatt még nem fogja felhúzatni a harangot, mert akkor órák kellenek, mire egy új merüléshez felkészítik. Az delejes szekrényt nyitotta fel, ahonnan már most érezte az égett szagot. Hamar átlátta, hogy a két reflektorból az egyik zárlatos lett. Csak pár mozdulat volt kiiktatni az áramkört, és újra felkapcsolta a világítást."
       }
     },
     "series": {
@@ -300,7 +300,7 @@
             "title": "Gőzhajós kíváncsisággal a Kozmikus Terminál előtt: így indul a kaland Abrigó felé",
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.2. A 3D Kozmikus Beléptető Terminál Használata (`auth_terminal_3d.html` — *NEURÁLIS TERMINÁL v4.2*)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajos-elott-180081552",
             "status": "BUSY"
           },
           {
@@ -1242,7 +1242,7 @@
         "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/gozhajos-elott-180081552",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -6335,7 +6335,7 @@
           "kaland",
           "interaktiv_olvasas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/gozhajos-elott-180081552",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
