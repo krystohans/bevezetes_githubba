@@ -1,0 +1,35 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_212110_d69619",
+  "ts": "2027-01-01T21:21:10+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_daily_20261229",
+  "ref": "pkt_20261229_073042_ffde3b",
+  "h": "5c5f5d88",
+  "d": {
+    "id": "art_20261228_191524_dce86c",
+    "t": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tíz",
+    "tid": "thr_daily_20261229",
+    "series": null,
+    "st": "SOCIAL_SHARED",
+    "dec": "APPROVED",
+    "ms": "SOCIAL_SHARED",
+    "tt": "ERROR",
+    "tg": [
+      "patreon",
+      "fb_page",
+      "bluesky",
+      "tiktok",
+      "muse"
+    ],
+    "du": "",
+    "pu": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+    "sc": "2026-12-29T07:30:00Z",
+    "comments_cnt": 0,
+    "pending_amends": 0,
+    "err": ""
+  }
+}
