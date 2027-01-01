@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_124812_7e6f8b",
-  "ts": "2026-12-31T12:48:12+00:00",
+  "id": "pkt_20270101_050443_19cce9",
+  "ts": "2027-01-01T05:04:43+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "044c3333",
+  "h": "09680e59",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,8 +16,25 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 10,
+    "cnt": 12,
     "arts": [
+      {
+        "id": "art_20270101_050106_fecb15",
+        "t": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20261231_050051_606872",
         "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerz",
@@ -174,6 +191,23 @@
       {
         "id": "art_20261229_064236_c4b082",
         "t": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_062218_3496d3",
+        "t": "A kapufélfára szegezett mérce, avagy hová dől a hamiskártyás erszénye?",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
