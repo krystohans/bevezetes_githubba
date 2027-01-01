@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_212617_5196b2",
-  "ts": "2027-01-01T21:26:17+00:00",
+  "id": "pkt_20270101_213421_809a57",
+  "ts": "2027-01-01T21:34:21+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b7f8ef11",
+  "h": "ba0d78aa",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,7 +16,7 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 12,
+    "cnt": 10,
     "arts": [
       {
         "id": "art_20270101_212436_1d63f3",
@@ -174,40 +174,6 @@
       {
         "id": "art_20261229_072350_3c7cd5",
         "t": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a toll",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_070359_52c4c0",
-        "t": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techór",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_064236_c4b082",
-        "t": "A rézcsavar és a harminc hártya: látogatás a Tekercspréselő Műhelyben",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
