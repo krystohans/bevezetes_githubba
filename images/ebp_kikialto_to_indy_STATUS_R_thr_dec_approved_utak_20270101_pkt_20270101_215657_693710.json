@@ -1,0 +1,165 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_215657_693710",
+  "ts": "2027-01-01T21:56:57+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "STATUS_R",
+  "tid": "thr_dec_approved_utak_20270101",
+  "ref": "pkt_20270101_215649_24edbd",
+  "h": "2f4368d2",
+  "d": {
+    "auto_pub": true,
+    "tt_handle": "krystohans",
+    "social_pfs": [
+      "fb_page",
+      "bluesky"
+    ],
+    "cnt": 8,
+    "arts": [
+      {
+        "id": "art_20270101_212436_1d63f3",
+        "t": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak ",
+        "st": "BUSY",
+        "dec": "APPROVED",
+        "ms": "PENDING",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20270101_050106_fecb15",
+        "t": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál",
+        "st": "USER_VETOED",
+        "dec": "VETOED",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261231_050051_606872",
+        "t": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerz",
+        "st": "BUSY",
+        "dec": "APPROVED",
+        "ms": "PENDING",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": "2027-01-01T04:55:00Z"
+      },
+      {
+        "id": "art_20261230_045916_d6b678",
+        "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
+        "st": "SOCIAL_SHARED",
+        "dec": "APPROVED",
+        "ms": "SOCIAL_SHARED",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
+        "sc": "2026-12-31T04:55:00Z"
+      },
+      {
+        "id": "art_20261229_090332_7a19a1",
+        "t": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő k",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_084202_f102f7",
+        "t": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a h",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_082234_fd664a",
+        "t": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőko",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
+      {
+        "id": "art_20261229_080213_8821aa",
+        "t": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      }
+    ],
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2027-01-01T22:01:57Z",
+      "mode": "poll_only"
+    }
+  }
+}
