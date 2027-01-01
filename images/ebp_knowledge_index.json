@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_213828_7c71fd",
-  "ts": "2027-01-01T21:38:28+00:00",
+  "id": "pkt_20270101_214811_46b872",
+  "ts": "2027-01-01T21:48:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "ec8b82a7",
+  "h": "7f3dd6ae",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:38:27+00:00",
+    "updated_at": "2027-01-01T21:48:11+00:00",
     "series_count": 1,
     "article_count": 85,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\nA domb aljából valóban felhallatszott a sziréna hangja. Sietve beszálltak hát, Lisa ült előre, Wanda mellé, a fiatalok pedig hátra. Joe örömmel fedezett fel egy mindenféle hidegen fogyasztható kajákkal telepakolt bevásárlószatyrot\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[Olmudreg_hu.docx]\n– Elbontjuk a rekeszeket, amikben az állatokat tartották odabent. Sok fa lesz belőle, gondoltam hozok ide is, hiszen itt sokkal többen vagytok – szórta le a terhét a kandallónál ácsorgók elé."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter úgyis unalomig ismerte az ilyenkor szokásos rutinfeladatokat, hiszen tanulóévei alatt évekig szolgált mentősorvosok mellett. Most sem esett hát nehezére eljátszani a szerepüket, még ha ezesetben a város felé még azt is rejteni kellett, hogy kik is valóüjában. Nincs felesleges pánikkeltés, úgysem adhatnának magyarázatot a történtekre. Nem csak, mert tilos, de ezesetben tényleg nincs is magyarázat.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nrem túlsó végében kis emelvényre lelt, valószínűleg a kiképzőmesternek fenntartott helyre. Miután fénybe vonta az öreg Torony gyomrát, ide telepedett, s a beszédén kezdte törni a fejét. Nem sok ideje maradt a megfogalmazására, mert hamarosan megjelentek a"
       }
     },
     "series": {
@@ -621,7 +621,7 @@
       "N-19": {
         "art_id": "art_20270101_212436_1d63f3",
         "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1902,7 +1902,7 @@
         "priority": 1,
         "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
         "lead": "Az ember csupán egy tisztességes regényt szeretne a saját polcára tenni, erre mire feleszmél, hajnali kettőkor gubbaszt egy zúgó doboz mellett, mint nyugdíjas portás a huzatos kapualjban. A Calibre új frissítése udvariat",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_daily_20270101",
         "series": null,
         "chapter_id": "",
