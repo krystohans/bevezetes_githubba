@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_152751_7661a1",
-  "ts": "2027-01-01T15:27:51+00:00",
+  "id": "pkt_20270101_153324_b4ca7f",
+  "ts": "2027-01-01T15:33:24+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "65ef7f2d",
+  "h": "5b0144e5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T15:27:51+00:00",
+    "updated_at": "2027-01-01T15:33:24+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost a legtöbb energiáját az emésztette fel, hogy megpróbálja palástolni az emiatt növekvő feszültségét. Az ilyen esetek több napnyi feszített túlórázással jártak, terrabájtnyi adat átkutatását, elemzését, óránkénti jelentéseket a különböző szakágazatoknak, és a végén meg egy nagyadag megválaszolatlan kérdést. Máskor sem egy felemelő élmény, de most, napokkal az ünnepek előtt már előre sajnálta a családos munkatársait.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nAzonban a kinti fényár elmaradt. Krisztó néhány kapcsolgatás után feladta, és a hiba keresésébe kezdett. Emiatt még nem fogja felhúzatni a harangot, mert akkor órák kellenek, mire egy új merüléshez felkészítik. Az delejes szekrényt nyitotta fel, ahonnan már most érezte az égett szagot. Hamar átlátta, hogy a két reflektorból az egyik zárlatos lett. Csak pár mozdulat volt kiiktatni az áramkört, és újra felkapcsolta a világítást."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény."
       }
     },
     "series": {
