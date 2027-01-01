@@ -1,0 +1,20 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_160245_e58a95",
+  "ts": "2027-01-01T16:02:45+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_kalauz_ep12",
+  "ref": "pkt_20270101_155220_a5bcf1",
+  "h": "0367d727",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261217_000101_e70add",
+    "ms": "SOCIAL_SHARED",
+    "links": true,
+    "hydrated_links": true,
+    "video_synced": "images/art_20261217_000101_e70add_video_9x16.mp4"
+  }
+}
