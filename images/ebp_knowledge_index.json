@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_204153_4f4f80",
-  "ts": "2027-01-01T20:41:53+00:00",
+  "id": "pkt_20270101_205504_1e2323",
+  "ts": "2027-01-01T20:55:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "913890c9",
+  "h": "aacfddcb",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T20:41:53+00:00",
+    "updated_at": "2027-01-01T20:55:03+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nárta, hogy azért ott, mert titkos fogásokat, kráni technikákat gyakoroltat a férfiakkal, amit senki ember fiának nem szabad ellesnie tőlük. Eléggé ésszerű magyarázat volt ez, ámbár a kopaszra borotvált fejű harcosok nem erősítették meg asszonyaik feltétele\n\n---\n\n[egi_haboru.docx]\n– Ja, ő. Hát, ti igazából a szerencsések vagytok. Na jó, te nem annyira, mert kiverte a szemedet a sok üvegszilánk, a sofőrnek meg kitört a nyaka, de ahová a kamion szállítmánya kifolyt, ott az összes mögötte jövő kocsi minden utasának kampec volt. Ezért lett állati nagy balhé, mert ugye azt titokban akarták szállítani, de ezért nem kapott biztonsági kíséretet, így meg aztán kész katasztrófa lett. Napokig lezárva tartották az egész Wee Jaspert, még jó, hogy viszonylag hamar elpárolgott az egész cucc.\n\n---\n\n[feltoltesek1.docx]\nA klinikáéhoz hasonló zsiliprendszer fogadta őket, és Péter ismét növekvő nyugtalansággal vette tudomásul, hogy itt sem járt még."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nA harcos figyelme, mint a szél simítása:Szeretettel öleli, mit megölni készülMindent megfigyel egyetlen pillanat alattDe port hint ellenség szemébe, hogy vakuljonA védelmen minden rejtett nyílást megtalálMegismeri ellenfelét és rejtve maradRam és szél teljessége egy törvény.\n\n---\n\n[Alomba_ebredve(munka).docx]\nEzen a napon sorra látogatják a környék jó fickói! Az overallos, szerelőtáskát cipelő fazon szintén nem lehetett még harminc. Jó fejjel magasodott fölé, s körüllengte a reggeli borotválkozás illata.\n\n---\n\n[egi_haboru.docx]\nWanda szinte folyamatosan beszélt Joe-hoz, hogy ébren tartsa. Igaz, épp csak annyira ugrottak be a Kinleyside Parkba, amíg ágyba fektették az ájultan alvó Siobhant, de már így is közel jártak az éjfélhez, és a gyógyulófélben lévő fiú mostanra ugyanúgy az ereje végén járt, mint a lány."
       }
     },
     "series": {
@@ -631,7 +631,7 @@
       "N-17": {
         "art_id": "art_20261231_050051_606872",
         "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "",
@@ -1950,7 +1950,7 @@
         "priority": 1,
         "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
         "lead": "Egy díjnyertes ausztrál író körüli vihar megmutatja, milyen kínos vakfoltja van a digitális kiadásnak: ha a szöveg már eljutott az olvasóhoz, nincs valódi visszahívás. Közben itthon a ragozó nyelv miatt félremérő MI-dete",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_daily_20261231",
         "series": null,
         "chapter_id": "",
