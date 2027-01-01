@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_210652_ae2ea0",
-  "ts": "2027-01-01T21:06:52+00:00",
+  "id": "pkt_20270101_211205_b7d066",
+  "ts": "2027-01-01T21:12:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "096125a4",
+  "h": "59fbbe7c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:06:52+00:00",
+    "updated_at": "2027-01-01T21:12:05+00:00",
     "series_count": 1,
-    "article_count": 2,
+    "article_count": 3,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Igen, annak idején apáddal is ez volt az állandó témájuk. – Krisztó nagy szemeit látva még hozzátette: – Igen, apád bele volt szerelmesedve azokba a búvárhajókba. Gondolom, anyád nem sokat mesélt erről. Joggal haragudott rá. – Barátságosan meglapogatta a kölyök hátát. – Na, majd a hajón lesz időnk beszélgetni erről is! Szóval, megtaláltátok Lorenát, hívtad a törvényszolgálatot, aztán közben Hans is feladta, te meg otthagytad őket és a gazfickók után eredtél… Mégis, miért nem vártad meg a zsarukat?\n\n---\n\n[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Egy család. Azon kívül már teletömted a fejedet mindenféle tudással. A legtöbb testvéred, amikor hozzánk kerül, még azt sem tudja, kik is voltak valójában az ősei. Neked már csak rostálni és rendszerezni kell a dolgokat. Neked csak a nagy öregek nyelvét kell tanulnod nálunk."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nTanítani könnyebb, mint szélnek port hinteniA tan kín a nayannak, áldás követőknekA tanító mindezzel Rhonogult szolgáljaÍgy munkája egész környezetét fejlesztiFontos minél többeket befolyásolniaHogy ne maradjon alvó, ki kész felébredniTerjessze Rhonogult szüntelenül.\n\n---\n\n[Olmudreg_hu.docx]\nIjedt pusmogás kélt az elfek között, de ellenvetése senkinek sem volt. Mindannyian tudták, hogy a törzsfő bölcsessége vetekedett a szellemjáróéval, akit sajnos még az út elején elvesztettek. Most sem kételkedtek szavai igazában.\n\n---\n\n[Alomba_ebredve(munka).docx]\nA napok napfény nélkül, az éjszakák nyugalom híján teltek, lassan folyva tova. Nem tudták mióta voltak bezárva, nem is volt lényeges. Marianne teljesen befásult, használhatatlan idegroncs lett. Anne egyre azon töprengett, hol rontották el."
       }
     },
     "series": {
@@ -187,6 +187,18 @@
       }
     },
     "hypertext_graph": {
+      "H-01": {
+        "art_id": "art_20270101_210905_560e2b",
+        "title": "A láthatatlan szavatosság éjszakája: 2026 végén lejár a régi Kindle-ök garanciája, de a magyar vízjel nem fél a szerverektől",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "N-17"
+        ]
+      },
       "N-17": {
         "art_id": "art_20261231_050051_606872",
         "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
@@ -535,6 +547,48 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270101_210905_560e2b",
+        "ref_code": "H-01",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "A láthatatlan szavatosság éjszakája: 2026 végén lejár a régi Kindle-ök garanciája, de a magyar vízjel nem fél a szerverektől",
+        "lead": "Egy napon a fiókban pihenő e-olvasó már nem kapja meg a gyártó védőbűbáját, miközben a régebbi testvéreit máris elvágták a bolttól. Utánajártunk, mit jelent valójában a 2026. december 31-i Amazon-határidő, mit árul el ró",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_amazon_just_announce",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "kindle",
+          "drm",
+          "digitalis_olvasas",
+          "magyar_ekonyvpiac",
+          "offline_archivalas",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "N-17"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261231_050051_606872",
+            "ref_code": "N-17",
+            "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
+            "lead": "Egy díjnyertes ausztrál író körüli vihar megmutatja, milyen kínos vakfoltja van a digitális kiadásnak: ha a szöveg már eljutott az olvasóhoz, nincs valódi vissz",
+            "url": "",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-01T21:09:05+00:00"
+      },
       {
         "id": "art_20261231_050051_606872",
         "ref_code": "N-17",
