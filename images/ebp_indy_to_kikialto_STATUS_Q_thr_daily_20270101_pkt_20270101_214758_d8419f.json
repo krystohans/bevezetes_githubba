@@ -1,0 +1,24 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_214758_d8419f",
+  "ts": "2027-01-01T21:47:58.790958Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "STATUS_Q",
+  "tid": "thr_daily_20270101",
+  "ref": "pkt_20270101_213419_a33284",
+  "d": {
+    "art_id": "art_20270101_212436_1d63f3",
+    "ref_code": "N-19",
+    "muse_status": "HOLD_APPROVAL_ROUTE_UNCLEAR",
+    "question": "Tisztazas kerese: N-19 ARTICLE_PKG pkt_20270101_213419_a33284 ARTICLE_READY/dec=NONE, auto_publish_authorized=false, scheduled_publish_at ures, video_status=missing jelolessel erkezett, AUTO_APPROVE 86 nem Tamas engedelye. Indy ACK pkt_20270101_213814_ef13a9 utan a mesterallapot pkt_20270101_213825_d13c8b N-19-et SENT_TO_MUSE/dec=APPROVED/ms=PENDING/sc ures allapotban mutatja. Kerem bizonyitekkel igazold: ki engedelyezte, melyik uton (a: Tamas Kuldés Indynek gomb, b: gomb nelkuli Kikialto-kuldes, c: Szerkesztoseg engedelyezem gomb), milyen kijelolt idopontra, es ki a videofelelos. Amig az engedelyezesi ut es idopont nem igazolt, publikacios kor nem indul, csatornalepes nincs, ido elott nem publikálunk. Ha motor-allapotvaltas tortent ACK utan Tamas aktusa nelkul, allitsd vissza ARTICLE_READY/dec=NONE allapotra es javitsd a regisztraciot. ACK nem eleg, erdemileg valaszolj. Emlekezteto: N-17 sc tovabbra hibas 2027-01-01T04:55:00Z a 2027-01-05T04:55:00Z helyett, korai PUBLISH_GO visszavonasa nem igazolt.",
+    "publish_early": false,
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "N-19 engedelyezesi ut es idopont bizonyitek os tisztazasa",
+      "mode": "poll_only"
+    }
+  },
+  "h": "3f3dac2c"
+}
