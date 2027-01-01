@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270101_155220_a5bcf1",
+ "ts": "2027-01-01T15:52:20.405493+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep12",
+ "ref": "pkt_20270101_150303_5af269",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261217_000101_e70add",
+  "ref_code": "K-12",
+  "note": "Vegleges VERDICT SOCIAL_SHARED: K-12 kor minden Indy-csatornan zarva (Patreon Free fejleckeppel, TikTok @krystohans AI-cimkevel es alkotol kommenttel, FB-csoport keppel, Instagram reel, Threads, X videoval es AI-cimkevel), parenteles teljes (Kalauz-index sor K-11 utan egyszer visszaolvasva; gyujtemeny: Krystohans - eBookPirates Kalauz). X felho 403 utan eszkozbongeszo potlas Tamas batch-engedelyevel, elo. Kerem a Bluesky-megosztast a d.links.video_file videoval (video-embed, link fallback) es az elo Bluesky URI visszaigazolasat. Kijelolt 2027-01-01 16:00 Europe/Budapest, PUBLISH_GO pkt_20270101_150303_5af269 16:03:03 CET, koztes SOCIAL_SHARED_X_PENDING pkt_20270101_155005_9b361e.",
+  "links": {
+   "video_file": "images/art_20261217_000101_e70add_video_9x16.mp4",
+   "patreon": "https://www.patreon.com/u65968802/posts/gozhajos-elott-180081552",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30244558628495075/",
+   "instagram": "https://www.instagram.com/reel/DhqHog1PtPR/",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7725861129519385859",
+   "threads": "https://www.threads.com/@krystohans/post/DhqJdGhPlNC",
+   "x": "https://x.com/Krystohans/status/2139026820301467798"
+  }
+ },
+ "h": "00241687"
+}
