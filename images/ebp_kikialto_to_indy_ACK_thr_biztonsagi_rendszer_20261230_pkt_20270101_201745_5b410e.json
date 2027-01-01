@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_201745_5b410e",
+  "ts": "2027-01-01T20:17:45+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_biztonsagi_rendszer_20261230",
+  "ref": "pkt_20270101_201723_2b24f1",
+  "h": "84405c5d",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20270101_201723_2b24f1"
+  }
+}
