@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_213814_ef13a9",
+  "ts": "2027-01-01T21:38:14.195895Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_daily_20270101",
+  "ref": "pkt_20270101_213419_a33284",
+  "d": {
+    "ack_of": "pkt_20270101_213419_a33284",
+    "muse_status": "ACK",
+    "art_id": "art_20270101_212436_1d63f3",
+    "ref_code": "N-19",
+    "note": "N-19 ARTICLE_PKG atveve 2027-01-01 22:36 CET figyelo: ARTICLE_READY/dec=NONE, auto_publish_authorized=false, utemezes nincs, video missing, kep a randihelyen. Gomb nelkuli kuldes, AUTO_APPROVE pontszam nem Tamas engedelye, publikacio nem indul, csatornalepes nincs. Engedelyezesre var. N-17 sc tovabbra hibas 2027-01-01T04:55:00Z a 2027-01-05 05:55 Europe/Budapest helyett, korai PUBLISH_GO visszavonasa nem igazolt, ido elott nem publikálunk. Holnap Priori1 N-10 05:55 (Threads reggelig parkol), K-13 15:45."
+  },
+  "h": "9607d5e4"
+}
