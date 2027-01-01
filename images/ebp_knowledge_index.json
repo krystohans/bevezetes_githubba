@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_214811_46b872",
-  "ts": "2027-01-01T21:48:11+00:00",
+  "id": "pkt_20270101_215534_a056dc",
+  "ts": "2027-01-01T21:55:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7f3dd6ae",
+  "h": "85e40f5f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:48:11+00:00",
+    "updated_at": "2027-01-01T21:55:34+00:00",
     "series_count": 1,
     "article_count": 85,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nPéter úgyis unalomig ismerte az ilyenkor szokásos rutinfeladatokat, hiszen tanulóévei alatt évekig szolgált mentősorvosok mellett. Most sem esett hát nehezére eljátszani a szerepüket, még ha ezesetben a város felé még azt is rejteni kellett, hogy kik is valóüjában. Nincs felesleges pánikkeltés, úgysem adhatnának magyarázatot a történtekre. Nem csak, mert tilos, de ezesetben tényleg nincs is magyarázat.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Jól tudod – biccentett Krisztó. – Aznap este akartuk megünnepelni a kitűntetésemet, amit a kiváló záróvizsgámért kaptam. Az Óralánchoz címzett vendéglőben vacsoráztunk volna anyámmal és nagyapával, de késtek. Ott ácsorogtunk vagy fél órát Sylviával, merthogy őt is aznap este akartam bemutatni nekik… azzal jöttem el, hogy elugrok a siklóval, megnézem, mi van… jól otthagytam… meg aznap este még a cimborákkal is tervben volt egy kör a Vasdisznóban…  azon az úton mentem, amin nagyapa is bejárt a városba, hátha összefutunk… a többit meg már tudod.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nrem túlsó végében kis emelvényre lelt, valószínűleg a kiképzőmesternek fenntartott helyre. Miután fénybe vonta az öreg Torony gyomrát, ide telepedett, s a beszédén kezdte törni a fejét. Nem sok ideje maradt a megfogalmazására, mert hamarosan megjelentek a"
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\nMás talán tüzetesen átvizsgálta volna a rácsot, az ágyat, mindent, hátha eszébe jut valami jó ötlet, miként szabadulhatna ki. Vagy őrült edzésbe kezd, hogy ne sorvadjanak az izmai. Joe csupán feküdt a hátán, és azt a kis üvegbúrát fixírozta, ami alatt a kamera lapult. Közvetlenül a neoncsövek mellett.\n\n---\n\n[teakonyv.docx]\nA Ram ereje az igazságban lakozikAz erőszak látszathatalom, nayan átok A tanító a nép oldásán fáradozikEzzel gyarapodik a követők hadaFegyver nélkül győznek zsarnok nayanok felettNincs fogás az igazsággal vértezett népenEzért van győzhetetlen ereje.\n\n---\n\n[Alomba_ebredve(munka).docx]\n„Tetézd csak!\" – gondolta keserűen, és szétnézett, nincs-e a közelben rendőrautó. Persze, hogy nem volt. Szíve vadul kalapált, mire azt az öt-hat métert legurította. Ha a sötétedés és a hideg nem kényszeríti, inkább visszaült volna a kocsiba kifújni magát, és megpróbál újraindítani, hátha...Miután kitette az elakadásjelző háromszöget, és lezárta az autót, zsebre vágott kézzel indult a használtautó–kereskedés felé. Túl messze volt, hogy bármi kiírást felfedezhessen a kapujánál, de remélte, a késő délutáni óra ellenére talál még ott valakit. Valakit, aki segít neki. És ezért nem is kér el egy pofátlanul nagy összeget."
       }
     },
     "series": {
