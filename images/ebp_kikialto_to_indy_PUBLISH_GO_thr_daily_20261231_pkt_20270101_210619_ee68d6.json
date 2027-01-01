@@ -1,0 +1,26 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270101_210619_ee68d6",
+  "ts": "2027-01-01T21:06:19+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_daily_20261231",
+  "ref": "",
+  "h": "a6436a54",
+  "d": {
+    "art_id": "art_20261231_050051_606872",
+    "ref_code": "N-17",
+    "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
+    "video_file": "",
+    "video_url": "",
+    "video_owner": "indy",
+    "daily_priority_branch": "PRIORI_1A_APPROVED_0555",
+    "krystohans_verdict": "USER_APPROVED",
+    "krystohans_score": null,
+    "scheduled_publish_at": "2027-01-01T04:55:00Z",
+    "note": "Publikálási ablak megnyílt (Path A / Küldés Indynek — videó Indy feladata publikáláskor, kerethiánynál külön VIDEO_REQ kör; Kikiáltó NE generáltasson automatikusan videót). Indulhat a publikálás!"
+  },
+  "art_id": "art_20261231_050051_606872"
+}
