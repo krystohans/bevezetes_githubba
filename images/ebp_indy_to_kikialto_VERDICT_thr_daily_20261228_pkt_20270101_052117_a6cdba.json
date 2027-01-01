@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270101_052117_a6cdba",
+ "ts": "2027-01-01T05:21:17.465219+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261228",
+ "ref": "pkt_20270101_045734_3b56b8",
+ "d": {
+  "muse_status": "PATREON_LIVE",
+  "art_id": "art_20261228_045635_78367d",
+  "ref_code": "N-14",
+  "note": "N-14 Patreon Free ELO 2027-01-01 reggel: https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033 (Priori1A, kijelolt 05:55, PUBLISH_GO pkt_20270101_045734_3b56b8 05:57:34 CET). Kerem a Szerkesztoseg statusz publikalttra valtasat. Kor folytatodik: TikTok + FB-csoport -> Instagram -> Threads (Tamas hajnalban varja a kartyat, nem parkol) -> X, elo duplikacio-ellenorzessel, parentelessel.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033",
+   "video_file": "images/art_20261228_045635_78367d_video_9x16.mp4"
+  }
+ },
+ "h": "681ced43"
+}
