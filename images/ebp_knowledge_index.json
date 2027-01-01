@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_053246_1ee999",
-  "ts": "2027-01-01T05:32:46+00:00",
+  "id": "pkt_20270101_053307_fea8b7",
+  "ts": "2027-01-01T05:33:07+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "db3fe785",
+  "h": "ad860c7c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T05:32:46+00:00",
+    "updated_at": "2027-01-01T05:33:06+00:00",
     "series_count": 1,
     "article_count": 84,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Azon gondolkozom, mi a francot csinálhatunk holnap délutánig – sóhajtott Siobhan, mint aki már most, két perc némaság után is halálosan unatkozik. – Játszhatunk csendkirályt, de az elég egyoldalú lesz.\n\n---\n\n[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Ki vagy te, baglyos? – kiáltott oda neki. Az idegen erre mosolyogva felnézett. Mégsem ő válaszolt, hanem a vén Rossel igyekezett oda hozzá.\n\n---\n\n[egi_haboru.docx]\n– Igen, talán nekem túl sok is ez a beteg. De ez csak szakmai ártalom – mosolyodott el Wanda. – Majd, ha a családomnál leszek, ha ismét eltüntetnek a hivatalos közegek szeme elől, mint adatot, talán jobb lesz.\n\n---\n\n[teakonyv.docx]\nÖnmagát a kiemelkedett jól ismeri Míg a nayan önmagát legyőzni sem képesZárva előtte a kiemelkedés útjaKiemelkedettként rajta nem győzhet senkiSzilárd falként veszi körbe elégedettségKilőtt nyilát célba viszi a bizonyosságLétének egy lépése a halál."
       }
     },
     "series": {
