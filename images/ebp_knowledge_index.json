@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20261231_124818_0b5584",
-  "ts": "2026-12-31T12:48:18+00:00",
+  "id": "pkt_20270101_053246_1ee999",
+  "ts": "2027-01-01T05:32:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "a37a8996",
+  "h": "db3fe785",
   "d": {
     "proto": "1.2",
-    "updated_at": "2026-12-31T12:48:18+00:00",
+    "updated_at": "2027-01-01T05:32:46+00:00",
     "series_count": 1,
-    "article_count": 83,
+    "article_count": 84,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Joe, légy szíves, ne beszéld ki a titkaimat, és én is hallgatok a tieidről – szólt félig tréfásan Wanda, ám a fiú ettől még érezte, hogy bokáig elpirul.\n\n---\n\n[teakonyv.docx]\nHarcos, ha csapatban küzd, eszközzé semmisülNem kíván védelmet sem küzdelmet magánakCélja feladata teljesítése maradTársaival egyként gondolkodik, cselekszikAzonnal kész meghalni, ha parancsba kapjaÖnfegyelme kikezdhetetlen sziklaoromSerege így győzedelmeskedik."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Azon gondolkozom, mi a francot csinálhatunk holnap délutánig – sóhajtott Siobhan, mint aki már most, két perc némaság után is halálosan unatkozik. – Játszhatunk csendkirályt, de az elég egyoldalú lesz.\n\n---\n\n[teakonyv.docx]\nTe nem lehetsz tanító – erényeid azokErényeid közvetítője lehetsz csupánHű csatornája Rhonogul bölcsességénekAhogy a Ram tapasztalására van a testÚgy van Rhonogul tanaihoz a tanítóA valóság fejlődésének eszközeiTanításoddal kapnak értelmet."
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "N-18": {
+        "art_id": "art_20270101_050106_fecb15",
+        "title": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál, és mikor nyel el a digitális formátum?",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-17": {
         "art_id": "art_20261231_050051_606872",
         "title": "Nincs vészfék az e-könyves présen: ausztrál MI-gyanú és a magyar szerzők láthatatlan bizonyítása",
@@ -851,10 +861,10 @@
       "N-14": {
         "art_id": "art_20261228_045635_78367d",
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -1872,6 +1882,69 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270101_050106_fecb15",
+        "ref_code": "N-18",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "A nappali ősi monolitjai: miért erősebb a gyerekkori polc a diplománál, és mikor nyel el a digitális formátum?",
+        "lead": "Miközben az Egyesült Államokban az évi ötven kötet fölött járó olvasók közel fele már e-könyvre vált, itthon a könyvforgalom 95,08%-a még mindig papír – a felnőttek 56%-a viszont egyetlen oldalig sem jut el.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_daily_20270101",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "olvasasszociologia",
+          "hangoskonyv",
+          "magyar_konyvpiac"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Amikor a saját Könyvtárszobát a gyerekkori fizikai polc megbízható digitális párjaként említjük, szőjük be természetesen a H-14-es cikket annak alátámasztására, miért számít, hogy a kedvenc történetek valóban a saját tarisznyánkban maradjan",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261228_191524_dce86c",
+            "ref_code": "N-15",
+            "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás m",
+            "lead": "A hazai kiadók előtt álló digitális és pályázati lehetőségek említésekor utaljunk röviden az N-15-ös írásra példaként arra, hogyan építenek más könyvpiacok tudatos fordítási és digitális támogatásokkal hosszú távú jövőt.",
+            "url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+            "series": null
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Úgy tűnik, a digitális könyvek óriása végre rájött két ősi olvasói igazságra. Senki sem szeret a hasával véletlenül kikapcsolni egy izgalmas regényt, és a többé",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-01T05:01:06+00:00"
+      },
       {
         "id": "art_20261231_050051_606872",
         "ref_code": "N-17",
@@ -3525,7 +3598,7 @@
         "priority": 1,
         "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
         "lead": "Új cégér került az ismert digitális könyvespolcra, a hangoskönyvek közt pedig egyre több a mesterséges hangú felolvasó. Húzzatok székét közelebb a tűzhöz, Olvtársak: kiderítjük, mikor áldás a gépész hangja, és hol marad ",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_daily_20261228",
         "series": null,
         "chapter_id": "",
@@ -3538,7 +3611,7 @@
           "kindle_plus",
           "ebookpirates"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
