@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_213421_809a57",
-  "ts": "2027-01-01T21:34:21+00:00",
+  "id": "pkt_20270101_213825_d13c8b",
+  "ts": "2027-01-01T21:38:25+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "ba0d78aa",
+  "h": "d3513130",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20270101_212436_1d63f3",
         "t": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak ",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
