@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_145200_92bc65",
-  "ts": "2027-01-02T14:52:00+00:00",
+  "id": "pkt_20270102_151105_d15e3a",
+  "ts": "2027-01-02T15:11:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d7a53f3f",
+  "h": "69a13ef4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T14:52:00+00:00",
+    "updated_at": "2027-01-02T15:11:05+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fiú elvesztésének gondolatától fizikai rosszullét hullámzott rajta végig. Lábai megremegtek, jeges tüskeként szúrt szívébe a hírtelen rátörő félelem. Nyílt az ajtó, s a lány képtelen volt leplezni ijedelmét. Ostorcsapáként vágott bele valami negatív érzés, mikor  a belépő felé fordult.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[teakonyv.docx]\nFő eszközöd fejlődésedben az értemMindenben lássad a természet logikájátLegyél óvatos, figyelmes a túlélésértHajlékony, szívós, igénytelen céljaidértSzerény, láthatatlan a függetlenségedértKiteljesedésedet a célhozérésigRam erejével alakíthatod."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Lenne egy kis meló. Nem nagy ügy, de rövid a felkészülési idő. Hozd el az uradat a Céghez. Pontban délre legyetek itt. Te meg kérj két hét szabit a főnöködtől. Azután jelentkezz a Bírónál. Oda is jobb, ha már együtt mentek.\n\n---\n\n[Olmudreg_hu.docx]\n– Egyáltalán nincs szükségünk az emberek segítségére! Most meg aztán különösen nem! Akármilyen szívhez szólóan is ecseteled nekem szomorú sorsukat, csak fölös teher lenne a számunkra, ha maradnának.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?\n\n---\n\n[egi_haboru.docx]\nViszont most a koponyája hátulját nyitották fel. Furcsa mód nem fűrésszel, hanem kulccsal – egy csapóajtó volt beépítve a tarkója fölé, ezen keresztül kezdte el egy robot precíziós gépkarokkal bekötni a szerkezet hátuljába a vékony kis vezetékeket, amik az agyából vezettek a szemüregéig. Amikor végzett és lecsukta a hátsó csapóajtót, már csak egyvalami akadályozta meg, hogy lásson az új szerkezettel: fel kellett ébrednie."
       }
     },
     "series": {
@@ -310,7 +310,7 @@
             "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
-            "url": "",
+            "url": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
             "status": "BUSY"
           },
           {
@@ -1335,7 +1335,7 @@
         "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -6919,7 +6919,7 @@
           "abrigo",
           "kalandozas"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
