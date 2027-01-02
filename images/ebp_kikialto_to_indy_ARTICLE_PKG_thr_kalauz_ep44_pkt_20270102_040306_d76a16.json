@@ -1,0 +1,105 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_040306_d76a16",
+  "ts": "2027-01-02T04:03:06+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep44",
+  "ref": "",
+  "h": "322984c1",
+  "d": {
+    "id": "art_20270102_040135_8598bf",
+    "ref_code": "K-44",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "A kávéházi ajánlás ára, avagy miért nem csak a kassza mosolyog Paideia Könyvszentélyében?",
+    "lead": "Egy jó könyvet ajánlani ma nagyjából olyan hálátlan sport, mint esernyőt tartani a szomszéd feje fölé: ő szárazon hazaér, te meg ázol tovább. Paideia Könyvszentélyében viszont rájöttek egy egyszerű trükkre, amitől az író, a terjesztő és a lelkes olvasó egyszerre húzhatja ki magát.",
+    "mood": "rejto_meerwolf",
+    "chars": 4034,
+    "article_markdown": "Egy jó könyvet ajánlani ma nagyjából olyan hálátlan sport, mint esernyőt tartani a szomszéd feje fölé: ő szárazon hazaér, te meg ázol tovább. Paideia Könyvszentélyében viszont rájöttek egy egyszerű trükkre, amitől az író, a terjesztő és a lelkes olvasó egyszerre húzhatja ki magát.\n\nKedves Olvtársak!\n\nVolt már olyan, hogy egy átlagos pesti presszóban addig dicsértetek egy frissen olvasott regényt, míg végül három ismerősötök is megrendelte? Ilyenkor a könyvesbolt illedelmesen csilingel egyet a kasszánál, a szerző talán fél év múlva lát belőle egy vékony szeletet, ti pedig megkaptátok a legbőségesebb jutalmat: egy elégedett bólintást, meg azt a meleg érzést, hogy remek az ízlésetek. Lakbért viszont ebből még senki nem fizetett.\n\nAbrigó világában, ahol a csarnokokat kizárólag a kék fényű Hold deríti be, és az emberek nem sietnek átrohanni a saját olvasmányaikon, valakinek eszébe jutott egy bosszantóan észszerű gondolat. Ha egy jó történet azért jut el új polcokra, mert valaki szívvel-lélekkel továbbadta, miért ne járna belőle falat mindenkinek, aki mozgásban tartotta?\n\n## Ahol a két Tálentum nem aprópénz\n\nAmikor az ember belép Paideia Könyvszentélyébe, először nem a zsúfolt akcióstáblákat látja — már csak azért sem, mert itt senki nem próbál féláron túladni a másik munkáján, mint valami állott kiflin záróra előtt. Az egyik legbarátságosabb részlet maga a józan számítás: egy 1,27 eurós alapárú kötet a rendszer 0,635 euró/Tálentum árfolyamán kerek kettő Tálentumba kerül.\n\nNincs bűvészkedés az utolsó centekkel, nincs éjszakai akciós pánik. Az árat itt nem valami álmos algoritmus rugdossa le a pincepadlóra, hanem pontosan a kötethez szabják, nehogy egy tisztességes írás belecsússzon az eldobható tucatáru langyos levesébe. Ha egyszer az ember saját hanggal és gondosan megrajzolt látványvilággal teszi le a könyvét az asztalra, akkor hadd ne bocsánatkérő aprópénzért adja tovább — maradjon csak súlya a cédulának is.\n\n## Háromszög, amiben senki nem húzza a rövidebbet\n\nAhogy a [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet](https://www.patreon.com/u65968802/posts/derengo-konzol-179600788) című részben már körülnéztünk a fedélzeten, az eBookPirates világa egyébként sem magányos olvasósarok. Paideia Könyvszentélyében pedig az a legszebb csínytevés, hogy a könyv útja nem ér véget a vásárlás pillanatában.\n\nA szerző örül, mert a műve nem olvad el a leértékelésekben, és rendesen meghálálja a befektetett munkát. A terjesztő sem pusztán kedvtelésből cipeli a jó hírt a saját polcáról a másik asztalig: ha egy kész könyv az ő ajánlásával vándorol tovább, a Tálentumban elszámolt, valós eurós árfolyamhoz kötött jutalék is az ő zsebébe csorog — vagyis a lelkesedésből már a következő kedvenc kötetére is félretehet. És az olvasó? Olyan közösségbe csöppen, ahol a lelkes ajánlás nem vész el a szélben, mint a használt villamosjegy, hanem kézzelfogható súlya marad a közös polcokon.\n\n## Amikor a polc végre visszaköszön\n\nTalán azért esik ez ilyen jól nekünk, magyar olvasóknak, mert megszoktuk a nagy külföldi rendszerek udvarias közönyét — láthattuk ezt akkor is, amikor [egy egész kalóz könyvkereső olvasólámpája aludt ki](https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765). Ott csak addig vagy vendég, amíg valakinek odafent kedve van áram alatt tartani a masinát.\n\nPaideia Könyvszentélyében viszont végre nem úgy bánnak az olvasóval, mint egy pénztárcával, aminek szeme is van. Az író megbecsülést kap, a terjesztő valódi érdekeltséget, a közösség pedig jó történeteket és társaságot — mégpedig olyan rendben, amiből egyelőre csak egyetlen ajtót nyitottunk ki. A következő sarkon már vár minket az a rejtély is, vajon mi történik akkor, ha egy könyv nemcsak elkel, hanem lassan legendává érik a közönség kezében.\n\n### Kapcsolódó olvasmányok\n\n- [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet](https://www.patreon.com/u65968802/posts/derengo-konzol-179600788)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n- [Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső](https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765)\n\nForrás: eBookPirates Kalauz (#44) – témakép: Paideia Könyvszentélye (a cikkhez generált illusztráció a kék fényű Hold alatti könyvcsarnokról).",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20270102_040135_8598bf_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 84,
+    "krystohans_model_approved": true,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Itthon, ha lelkesen ajánlasz egy jó regényt öt barátodnak és mindannyian megveszik, te pontosan mennyit kapsz érte? Egy kedves bólintást a kávézóban — a többi marad a kasszánál.\n\nAz eBookPirates világában, Paideia Könyvszentélyében viszont teljesen másként számolnak:\n- Egy alapárú kötet pontosan 1,27 euró\n- 0,635 euró/Tálentum árfolyam mellett ez kerek 2 Tálentum — rejtett centezés és záróra előtti leárazás nélkül\n- A rendszer kifejezetten védi a szerzői értéket, miközben a terjesztő és a közösség is részesül abból, ha egy jó könyv gazdát cserél\n\nMagyar olvasóként és szerzőként megszoktuk, hogy a nagy külföldi platformok udvarias közönnyel kezelnek minket: fizetünk, lapozunk, és ennyi. Pedig mennyivel emberibb lenne egy olyan ökoszisztéma, ahol a minőség nem kényszerül a tucatáru kosarába, és a lelkes olvasói ajánlás tényleg ér valamit!\n\nAz eBookPirates projektet pont erre az összefogásra építjük: itt az író megőrzi a hangja és munkája értékét, a terjesztők játékpénzhez és jutalékhoz juthatnak, az olvasók pedig olyan helyen találkoznak jó történetekkel, ahol végre számít a jelenlétük és a véleményük.\n\nTi szoktatok könyvet ajánlani ismerősöknek? Szerintetek igazságosabb lenne, ha egy digitális könyvespolcon a jó ízlést és az ajánlást is megjutalmazná a rendszer?\n\nhttps://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Itthon, ha lelkesen ajánlasz egy jó regényt öt barátodnak és mindannyian megveszik, te pontosan mennyit kapsz érte? Egy kedves bólintást a kávézóban — a többi marad a kasszánál.\n\nAz eBookPirates világában, Paideia Könyvszentélyében viszont teljesen másként számolnak:\n- Egy alapárú kötet pontosan 1,27 euró\n- 0,635 euró/Tálentum árfolyam mellett ez kerek 2 Tálentum — rejtett centezés és záróra előtti leárazás nélkül\n- A rendszer kifejezetten védi a szerzői értéket, miközben a terjesztő és a közösség is részesül abból, ha egy jó könyv gazdát cserél\n\nMagyar olvasóként és szerzőként megszoktuk, hogy a nagy külföldi platformok udvarias közönnyel kezelnek minket: fizetünk, lapozunk, és ennyi. Pedig mennyivel emberibb lenne egy olyan ökoszisztéma, ahol a minőség nem kényszerül a tucatáru kosarába, és a lelkes olvasói ajánlás tényleg ér valamit!\n\nAz eBookPirates projektet pont erre az összefogásra építjük: itt az író megőrzi a hangja és munkája értékét, a terjesztők játékpénzhez és jutalékhoz juthatnak, az olvasók pedig olyan helyen találkoznak jó történetekkel, ahol végre számít a jelenlétük és a véleményük.\n\nTi szoktatok könyvet ajánlani ismerősöknek? Szerintetek igazságosabb lenne, ha egy digitális könyvespolcon a jó ízlést és az ajánlást is megjutalmazná a rendszer?\n\nhttps://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Hányszor vették már meg miattad egy jó könyv példányát, miközben te csak egy mosolyt kaptál cserébe? Kukkants be velünk Paideia Könyvszentélyébe, ahol 2 Tálentum nem aprópénz, és az író, a terjesztő meg az olvasó egyszerre nyer a jó történeten! A link az első kommentben vár.",
+      "fb_first_comment": "A teljes, fanyar pesti iróniával fűszerezett tárcát itt olvashatjátok el: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Ha a jó kávéházi ajánlás végre nem csak meleg érzést érne, hanem valódi értéket... ☕📚 Abrigó kék fényű Holdja alatt, Paideia Könyvszentélyében kerek 2 Tálentum (1,27 euró) egy alapárú kötet — és itt nemcsak a kassza mosolyog, hanem az író, a terjesztő és a közösség is! A teljes cikk linkjét megtaláljátok a bióban lévő Patreon-oldalon. #ebookpirates #digitalisolvasas #ebook #magyarolvasok #konyvajalo #paideia #bookcommunity",
+      "threads": "A legőszintébb könyves igazságtalanság: te ajánlod szívből a regényt, öten megveszik, te meg maradsz a bólintásnál. Paideia Könyvszentélyében ezen csavartak egyet — a 2 Tálentumos könyvnél az író, a terjesztő és a közösség is részesül a sikerből. Olvasd el itt: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Ajánlottál már úgy könyvet, hogy öten megvették, te meg csak egy bólintást kaptál? Paideia Könyvszentélyében a 2 Tálentumos kötet az írót és a terjesztőt is jutalmazza. https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Miért mosolyog csak a kassza, ha jó könyvet ajánlasz a barátaidnak? Paideia Könyvszentélyében az olvasói ízlés és a terjesztés is Tálentumot ér. Részletek: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20270102_040135_8598bf",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 44,
+    "chapter_id": "konyvszentely_paideia_letkristaly",
+    "subtopic": "Paideia Könyvszentélye: Amikor az olvasó és a terjesztő is részesül a sikerből",
+    "prev_art_id": "art_20261229_084202_f102f7",
+    "prev_ref_code": "K-43",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261221_223130_39c23d",
+      "ref_code": "K-27",
+      "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+      "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+      "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 27,
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+        "prev_art_id": "art_20261221_220120_2385d2",
+        "prev_ref_code": "K-26",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261219_045549_558e0b",
+      "ref_code": "N-05",
+      "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+      "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
+      "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+      "series": null
+    },
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    }
+  ]
+}
