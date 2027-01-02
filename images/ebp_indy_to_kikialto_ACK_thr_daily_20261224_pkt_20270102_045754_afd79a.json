@@ -1,0 +1,19 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270102_045754_afd79a",
+ "ts": "2027-01-02T04:57:54.314986+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "ACK",
+ "tid": "thr_daily_20261224",
+ "ref": "pkt_20270102_045508_0a3b84",
+ "d": {
+  "ack_of": "pkt_20270102_045508_0a3b84",
+  "muse_status": "CLAIMED",
+  "art_id": "art_20261224_045656_62804b",
+  "ref_code": "N-10",
+  "note": "N-10 CLAIM a folyamatos figyeloben: PUBLISH_GO pkt_20270102_045508_0a3b84 2027-01-02 05:55:08 CET, Priori1A engedelyezett napi cikk. Kor indul felhoben (utemezett futas), duplikacio-ellenorzes minden csatorna elott, sorrend Patreon Free fejleckeppel -> TikTok + FB-csoport -> Instagram -> Threads (Tamas dontese szerint reggelig parkol, nem ebresztjuk) -> X. Kep 396504 B es video 5862272 B helyben es randihelyen ellenorizve. Egy tulajdonos kor, mas futas csak olvas/jelent."
+ },
+ "h": "ca8bb774"
+}
