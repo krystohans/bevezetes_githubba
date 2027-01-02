@@ -1,0 +1,26 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_045508_0a3b84",
+  "ts": "2027-01-02T04:55:08+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "PUBLISH_GO",
+  "tid": "thr_daily_20261224",
+  "ref": "",
+  "h": "eebf9a99",
+  "d": {
+    "art_id": "art_20261224_045656_62804b",
+    "ref_code": "N-10",
+    "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
+    "video_file": "images/art_20261224_045656_62804b_video_9x16.mp4",
+    "video_url": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20261224_045656_62804b_video_9x16.mp4",
+    "video_owner": "kikialto",
+    "daily_priority_branch": "PRIORI_1A_APPROVED_0555",
+    "krystohans_verdict": "HOLD_FOR_TAMAS",
+    "krystohans_score": 78,
+    "scheduled_publish_at": "2027-01-02T04:55:00Z",
+    "note": "Publikálási ablak megnyílt (vétó nélkül + jóváhagyás + kész videó). Indulhat a teljes publikálás minden csatornán!"
+  },
+  "art_id": "art_20261224_045656_62804b"
+}
