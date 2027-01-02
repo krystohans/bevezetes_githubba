@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_042756_5e2ec0",
-  "ts": "2027-01-02T04:27:56+00:00",
+  "id": "pkt_20270102_044244_130b56",
+  "ts": "2027-01-02T04:42:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9654d4a8",
+  "h": "905e277e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:27:56+00:00",
+    "updated_at": "2027-01-02T04:42:43+00:00",
     "series_count": 1,
-    "article_count": 90,
+    "article_count": 91,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Mielőtt lehányta anyám beszakadt fejű hulláját egy félvödörnyi vérrel – szakadt ki a másikból, sírósan remegő hangon. Mégsem tört ki zokogásban, hanem izzó szemmel, összeszorított állkapoccsal vizsgálta pár pillanatig Alexet, majd folytatta: – Ott jött rá az öreg, hogy neki annyi. Még azt tudta kinyögni, hogy „a botom”, aztán vége volt. És én visszaszereztem ezt a botot – emelte meg a paravánnak támasztott sétabotot, amit az öreg hajóskapitány pontosan ugyanolyan jól ismert, mint a fiú. Ez volt hát, ami miatt két embernek meg kellett halnia, és a fiú kész volt beavatni őt a titkába. Alex beleegyezően bólintott, miközben visszahúzta a kezét. Nem játszadozott tovább, és a fiú megértette. Az alku megköttetett.\n\n---\n\n[egi_haboru.docx]\n– Hát mi! Mi négyen vagyunk a hadirokkantak, nekem a karom van begipszelve, Judithnak a lába, Pici Billnek cipzáras lett az arca, Bearnit meg már tudod, ő az űrhajós – sorolta lelkesen Steve.\n\n---\n\n[Olmudreg_hu.docx]\n– Kövessük a példájukat! – szólt lelkesen Olmud. Amióta megbizonyosodtak róla, hogy a farkastestvérek mégis életben maradtak, sőt, a quetter tábort is jó érzékkel elkerülték, az elf fiú szinte ragyogott. Minthogy tormalaput is sikerült kerítenie a vállára, mostanra alig maradt a rövid repülésének emlékéből némi véraláfutásnál több. Ha tudta volna, merre menjen, már rég előre rohan, hogy minél előbb viszontláthassa kedvesét."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHa nem lett volna nagyfokú illetlenség, szívesen megkérdezte volna, mit csinál most a király. Ha hosszabb várakozásra van kilátása, szívesen szundított volna egy kicsinyt – szörnyen kimerült volt.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nKörülötte azonnal felhangzott a vonító csaholás, láncok és rácsok csörrentek az idegent megszimmantó,  nekivadult kutyáktól. Mire a telep végén álló házhoz ért, már ott is felviláglott az ablak, s az álmukból riadt szolgák szíjjal vissza\n\n---\n\n[egi_haboru.docx]\n– Hajjaj, neked felszökött a lázad! Feküdj vissza, adok lázcsillapítót. Remélem, nem a szájüregi varratok durrantak be, csak valami enyhe szindróma. Most csinálj úgy, mint aki szépen alszik tovább, és én elfelejtek zalephont adagolni a zacsidba.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható."
       }
     },
     "series": {
@@ -622,12 +622,34 @@
             "subtopic": "Paideia Könyvszentélye: Amikor az olvasó és a terjesztő is részesül a sikerből",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20270102_044139_6ddddb",
+            "ref_code": "K-45",
+            "ep": 45,
+            "title": "Óramű a könyvjelző mögött: hogyan őrzi titkainkat a Könyvtárszoba és a Kincses Leltár?",
+            "chapter_id": "konyvtar_kincsek_kryst_vault",
+            "subtopic": "A Könyvtárszoba csendje és a Kincses Leltár kincsei",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 45
+        "next_ep": 46
       }
     },
     "hypertext_graph": {
+      "K-45": {
+        "art_id": "art_20270102_044139_6ddddb",
+        "title": "Óramű a könyvjelző mögött: hogyan őrzi titkainkat a Könyvtárszoba és a Kincses Leltár?",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-44"
+        ]
+      },
       "H-27": {
         "art_id": "art_20270102_042313_a5f63d",
         "title": "A tégla visszacsap: amikor a könyvklub nemcsak olvas, hanem kiadót is alapít",
@@ -1869,8 +1891,10 @@
           "BYOK"
         ],
         "subtopics": [],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20270102_044139_6ddddb"
+        ],
+        "covered_count": 1
       },
       {
         "num": 14,
@@ -1959,6 +1983,97 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270102_044139_6ddddb",
+        "ref_code": "K-45",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "Óramű a könyvjelző mögött: hogyan őrzi titkainkat a Könyvtárszoba és a Kincses Leltár?",
+        "lead": "Van egy sarok Abrigóban, ahol a zsákmányolt történetek és térképek nem tűnnek el néma mappákban, hanem egy óramű pontosságával működő könyvkincstárban kapnak saját polcot. Bekukkantottunk a Könyvtárszoba csendjébe és a K",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep45",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 45,
+          "chapter_id": "konyvtar_kincsek_kryst_vault",
+          "subtopic": "A Könyvtárszoba csendje és a Kincses Leltár kincsei",
+          "prev_art_id": "art_20270102_040135_8598bf",
+          "prev_ref_code": "K-44",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "konyvtar_kincsek_kryst_vault",
+        "subtopic": "A Könyvtárszoba csendje és a Kincses Leltár kincsei",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "konyvtar"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-44"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261213_173446_3786fc",
+            "ref_code": "K-01",
+            "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+            "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+            "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 1,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+              "prev_art_id": "",
+              "prev_url": "",
+              "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T04:41:39+00:00"
+      },
       {
         "id": "art_20270102_042313_a5f63d",
         "ref_code": "H-27",
