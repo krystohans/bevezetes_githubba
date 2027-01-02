@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_052546_816874",
+  "ts": "2027-01-02T05:25:46+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_daily_20261224",
+  "ref": "pkt_20270102_052536_87c163",
+  "h": "291daffb",
+  "d": {
+    "dry_run": false,
+    "art_id": "art_20261224_045656_62804b",
+    "links": true,
+    "hydrated_links": true,
+    "video_synced": "images/art_20261224_045656_62804b_video_9x16.mp4"
+  }
+}
