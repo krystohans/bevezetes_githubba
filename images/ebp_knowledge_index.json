@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_040315_598ea2",
-  "ts": "2027-01-02T04:03:15+00:00",
+  "id": "pkt_20270102_040815_c89de5",
+  "ts": "2027-01-02T04:08:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d04bf620",
+  "h": "70c7cafd",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:03:15+00:00",
+    "updated_at": "2027-01-02T04:08:15+00:00",
     "series_count": 1,
     "article_count": 89,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fülsiketítő ar riyádi reptéren még hamar sikerült taxit fogniuk, de az autóbérléssel eltöltöttek egy fél napot. A rozzant tragacs négy kanna benzint evett meg alattuk, mire elvitte őket a háromszáz kilométerre fekvő Harad városába. A sivatagi koszfészek volt az utolsó civilizált település, amit maguk mögött hagytak. Innentől a helyi térképek is karavánutakat és oázisokat jelöltek. Hagyták a fenébe az olvashatatlan útjelző táblákat és inkább tájolóval, kilométerszámlálóval követték a térképen, hogy hol járhatnak épp. Végül csak rákényszerültek, hogy a sivatagban éjszakázzanak. Reggelre majdnem olyan rozzantak lettek, mint az autójuk.\n\n---\n\n[feltoltesek1.docx]\nSzerencsére alig néhány percig kellett élveznie ezt a giccses illúziót, mivel egy erős lassulás után ismét nyilt az ajtó, és most kifelé invitálták ugyanazzal a határozot udvariassággal.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nUtasítottam egy szolgát, hogy készítsen nekem fürdőt, és ebédet – válaszolt az őrparancsnok rekedtes, fakó hangon. – Mikor megtudtam, hogy legalább egy órát várnom kell még rá, kértem, hogy vezessenek a szobámba, ahol lepihenhetek. Már majdnem aludtam, a"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul törvénye a lét és a változás Aki nem látja rendszerét, vak a világraAki nem hallja harmóniáját, az süketAki nem beszéli nyelvét, néma szenvedőAz ilyen lény nayan: az élet rabszolgájaLétértelme a kínokkal teli szolgálat.Ez az én legfőbb tanításom.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Bocsásson meg, kedves kisasszony - hangja udvarias volt, szinte az irónia határát súrolta -, a mostoha körülményekért, amiben idáig része volt. Meg kell értenie, hogy országom békéjét és házam nyugalmát mindenkivel szemben meg kell védenem, és hát önök betörtek otthonomba. Azonban önök külföldiek, így ennek megfelelően fogok bánni becses személyükkel.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nÖccse, Dardao lovag két esztendeje nyert felvételt az első körbe. Főként a bátyja birtokaiból származó jövedelmekből rendezett pazar vadászatoknak és a szintén ebből a pénzből felfegyverzett bandériumainak szolgálatai útján. Gondolom édesanyja útján  rendezte a kisebb elidegenítéseket, de, ha jól tudom, már elindította az örökösödési kérelmét a kancelláriában is. Most udvartartásom legbefolyásosabb cabraójaként páváskodik, és ha nincs ez a kis malőr, s nem tűnik fel a bátyja néhány hete, mára"
       }
     },
     "series": {
