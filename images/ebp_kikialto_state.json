@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_034411_ec1a55",
-  "ts": "2027-01-02T03:44:11+00:00",
+  "id": "pkt_20270102_034746_c5a61d",
+  "ts": "2027-01-02T03:47:46+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "f50dc8a4",
+  "h": "48bf9507",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -38,7 +38,7 @@
       {
         "id": "art_20270102_032314_62ef60",
         "t": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premie",
-        "st": "SENT_TO_MUSE",
+        "st": "BUSY",
         "dec": "APPROVED",
         "ms": "PENDING",
         "tt": null,
@@ -55,7 +55,7 @@
       {
         "id": "art_20270102_020305_4f9676",
         "t": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
-        "st": "SENT_TO_MUSE",
+        "st": "BUSY",
         "dec": "APPROVED",
         "ms": "PENDING",
         "tt": null,
