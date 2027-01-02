@@ -1,0 +1,30 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270102_054319_bdeb93",
+ "ts": "2027-01-02T05:43:19.060444+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261224",
+ "ref": "pkt_20270102_045508_0a3b84",
+ "d": {
+  "muse_status": "SOCIAL_SHARED_X_PENDING",
+  "art_id": "art_20261224_045656_62804b",
+  "ref_code": "N-10",
+  "note": "N-10 koztes allas: Patreon Free, TikTok AI-cimke+alkotoi komment (TikTok Studio atmeneti Content under review/Only me jelzest adott kozzeteskor, video+komment fiokbol visszaolvasva), FB-csoport keppel+parent-linkkel, Kalauz-index sor egyszer a Napi hirek - E-olvaso keszulek temaban, mentett gyujtemeny Krystohans - E-olvaso keszulek (saved:true), Instagram reel elo. Threads Tamas dontese szerint reggelig parkol, nem ebresztjuk. X felhoproba kovetkezik, batch-engedelyes eszkozpotlas szukseg eseten. Kerem a Bluesky-megosztast MOST a d.links.video_file videoval (video-embed, link fallback), nem az X/Threads utan, es az elo Bluesky URI visszaigazolasat.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7726077653089848598",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30250309781253293/",
+   "instagram": "https://www.instagram.com/reel/DhrpsFXTqLx/",
+   "video_file": "images/art_20261224_045656_62804b_video_9x16.mp4"
+  },
+  "follow_up": {
+   "check_in_minutes": 5,
+   "reason": "Bluesky URI es X allas N-10 koztes VERDICT utan",
+   "mode": "poll_only"
+  }
+ },
+ "h": "fe1da6af"
+}
