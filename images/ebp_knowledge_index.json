@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_044244_130b56",
-  "ts": "2027-01-02T04:42:44+00:00",
+  "id": "pkt_20270102_044249_fe2e1e",
+  "ts": "2027-01-02T04:42:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "905e277e",
+  "h": "3bc93bf5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:42:43+00:00",
+    "updated_at": "2027-01-02T04:42:49+00:00",
     "series_count": 1,
     "article_count": 91,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHa nem lett volna nagyfokú illetlenség, szívesen megkérdezte volna, mit csinál most a király. Ha hosszabb várakozásra van kilátása, szívesen szundított volna egy kicsinyt – szörnyen kimerült volt.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nKörülötte azonnal felhangzott a vonító csaholás, láncok és rácsok csörrentek az idegent megszimmantó,  nekivadult kutyáktól. Mire a telep végén álló házhoz ért, már ott is felviláglott az ablak, s az álmukból riadt szolgák szíjjal vissza\n\n---\n\n[egi_haboru.docx]\n– Hajjaj, neked felszökött a lázad! Feküdj vissza, adok lázcsillapítót. Remélem, nem a szájüregi varratok durrantak be, csak valami enyhe szindróma. Most csinálj úgy, mint aki szépen alszik tovább, és én elfelejtek zalephont adagolni a zacsidba.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nHenim an Sanuka látható élvezettel merítette lábait a forró vízbe, amit a kicsike rézsárkány az előbb okádott a bádoglavór aljába. Tette, mintha észre sem venné a ráncos képű, öreg fejvadász leplezetlen izgalmát: két fiát küldte a balul sikerült hajtóvadás\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be."
       }
     },
     "series": {
