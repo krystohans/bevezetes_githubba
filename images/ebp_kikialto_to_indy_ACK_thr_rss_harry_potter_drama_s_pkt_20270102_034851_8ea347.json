@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_034851_8ea347",
+  "ts": "2027-01-02T03:48:51+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_harry_potter_drama_s",
+  "ref": "pkt_20270102_034836_49177c",
+  "h": "8a73352f",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20270102_034836_49177c"
+  }
+}
