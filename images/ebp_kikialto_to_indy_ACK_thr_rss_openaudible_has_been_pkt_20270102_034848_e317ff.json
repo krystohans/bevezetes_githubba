@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_034848_e317ff",
+  "ts": "2027-01-02T03:48:48+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_openaudible_has_been",
+  "ref": "pkt_20270102_034838_1d61d8",
+  "h": "643148e6",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20270102_034838_1d61d8"
+  }
+}
