@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_032503_df9c7c",
-  "ts": "2027-01-02T03:25:03+00:00",
+  "id": "pkt_20270102_032518_1cc999",
+  "ts": "2027-01-02T03:25:18+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d8051b74",
+  "h": "b16c9ab8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:25:03+00:00",
+    "updated_at": "2027-01-02T03:25:17+00:00",
     "series_count": 1,
     "article_count": 87,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA Terrátlanítók még kegyetlenebb társadalmi szipolyok, hiszen nem csak a hiszékenyekre jelentenek veszélyt, de néhány radikálisabb bandájuk terracaffékat vernek szét, bugyuta vírusokkal csinálják a pluszmunkát a felügyeleti szerveknek, ha meg valami ügyesebb rombolást hajtanak végre, tucatjával történnek a balesetek és a halálozások a leálló rendszerek miatt. Amikor egy különösen jól sikerült akciójuk miatt két sinbusz szaladt egymásba, hetvennél több halottat eredményezve, a városi tanács kitagadta őket a kupolán kívülre. Akkor persze rögtön jöttek az emberi jogaikkal, de a városban fellángoló lincshangulat nem engedte az ítélet enyhítését. Ezreket toloncoltak ki akkor, bár sokan elmenekültek a külső perem gettóiba. Azóa avar alatt izzó parázsként lapulnak az aktivistáik, bár az eszméikkel sokakat fertőznek ma is. Vallják, hogy a megtestesült Antikrisztus maga a Terra, a se nem Isten te\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Azt nem mondta el. Arról beszélt, hogy a Fuchjagerek nem nyughatnak, amíg meg nem találják a Cherubion eltűnt kincseit. Azt mondta, régen nem Ballonmentel volt a családneve, de miután megmenekült a megtámadott Cherubionról, megváltoztatta, hogy ne akadjanak a nyomára. Ezért telepedett le a szárazföldön, és lett mukulatermelő. Az egyetlen könyvkristályt, amit elhozott onnan, az Antiont Szentélynek ajánlotta fel, abból vett földet Mukuladionban…"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó elsőnek a kutyájához lépett. Végigsimított a beteg állat oldalán. Ujjai alatt érezte a kiálló bordákat, a nehezen szuszogó eb hálásan nyalta meg a kezét. Krisztó nagyon megbánta, hogy magával hozta. Ha bárkire rábízza a kikötőben, sokkal kevesebb szenvedést okoz neki. Még a lába sem gyógyult meg rendesen, de így, hogy egész nap émelyegve feküdt a folyton hintázó hajón, esélye sem volt, hogy újra erőre kapjon. A vize és a tálkában elé rakott étel szinte érintetlenül maradt ma is.\n\n---\n\n[teakonyv.docx]\nRhonogult vesztett népek kultúrát koholnakRam lüktetésére süketen időt mérnekTudós hazugságokkal vakítják magukatCivilizáció rejti ösztönlényüketHagyományba ölik faji szokásaikatTermészetességet törvényekre cserélnekKínokat teremtenek maguknak.\n\n---\n\n[Olmudreg_hu.docx]\n– Arra elég kicsi az esély – igyekezett megnyugtatni az egyik velük tartó szarvastestvér. Mejime annyit tudott róla, hogy Kalahonnak hívják. A másiknak még a nevét sem ismerte. Együttlétük pár napja alatt eddig nem sok alkalmuk volt beszélgetni. Mindketten eléggé idegenkedve fogadták a folyóparton rájuk várakozó farkasokat, de aztán mégis velük maradtak. Mostanra egészen megbékéltek a helyzettel. Jelenleg talán ők is egészen másképp vélekedtek afelől, mit jelent hat megtermett farkas védelme."
       }
     },
     "series": {
@@ -730,7 +730,7 @@
       "H-22": {
         "art_id": "art_20261229_072350_3c7cd5",
         "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2730,7 +2730,7 @@
         "priority": 2,
         "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
         "lead": "Egy sanghaji jelentés szerint kínai platformokon fiatal amatőrök tízmilliós eladásokat és milliárdos hallgatottságot termelnek kiadó nélkül, miközben Magyarország még lábjegyzetként sem szerepel a térképen. Utánajártunk,",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_a_novel_way_to_bring",
         "series": null,
         "chapter_id": "",
