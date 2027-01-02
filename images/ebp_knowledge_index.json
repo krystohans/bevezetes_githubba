@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_034852_b2e482",
-  "ts": "2027-01-02T03:48:52+00:00",
+  "id": "pkt_20270102_034857_1d1cb2",
+  "ts": "2027-01-02T03:48:57+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "d325445e",
+  "h": "8a246a82",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:48:51+00:00",
+    "updated_at": "2027-01-02T03:48:57+00:00",
     "series_count": 1,
     "article_count": 88,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nA teljes összeomlás széléről vitték fényes győzelemre az ifjú országot, hogy aztán hosszú évszázadokra kedvét szegje a tudatlanoknak hasonló meggondolatlanságoktól.  Amikor pedig néhány évtizede mégis újra megpróbálták, talán még keményebb leckét\n\n---\n\n[teakonyv.docx]\nRhonogul a végtelen kútforrásává teszIgéje az őseredetbe ad pillantástMinden hatalom eme hatalomból eredMinden rendszer ennek hiányos másolataMinden alkotásban a Ram ereje rezegKövetők felé mikor tanítást intézelFelelősséggel tartozol ezért.\n\n---\n\n[Olmudreg_hu.docx]\n– Én sem – hagyta helyben a félelf is -, viszont ezt nyugodtan ellenőrizhetem a madaraimmal. Az ő szemük nem csal. Megnézik nekünk, vannak-e, és hányan a quetterek Dumadockban. Viszont akár százan, akár valamivel kevesebben vannak, hajót csakis úgy kaphatunk tőlük, ha rabszolgaként szállunk fel rá."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Igen, annak idején apáddal is ez volt az állandó témájuk. – Krisztó nagy szemeit látva még hozzátette: – Igen, apád bele volt szerelmesedve azokba a búvárhajókba. Gondolom, anyád nem sokat mesélt erről. Joggal haragudott rá. – Barátságosan meglapogatta a kölyök hátát. – Na, majd a hajón lesz időnk beszélgetni erről is! Szóval, megtaláltátok Lorenát, hívtad a törvényszolgálatot, aztán közben Hans is feladta, te meg otthagytad őket és a gazfickók után eredtél… Mégis, miért nem vártad meg a zsarukat?\n\n---\n\n[feltoltesek1.docx]\nA kellemesen langyos levegőt átjárta valami halvány, fűszeres illat, és a cirkuláltató rendszer kellemesen hűsítő fuvallatokat generált a légmozgásba. A lakótelepi caffé előtt nem volt nagy a forgalom, a zümmögő szállító járművek mellett alig akadt néhány gyalogos. Azok sem álltak meg bámészkodni, hiszen a mentő kívülről nem különbözött a városfenntartók többi szállító járművétől. A programozó orvos sem viselte a labormunkákhoz kötelező fehér köpenyét, egyszerű farmerében ingnyakú pólüójában inkább tűnt a caffé egyik vendégének.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nEgy sötét helyen találta magát, friss, sószagú, tengeri levegő keveredett körülötte valami kellemetlen kutyaszaggal. Amint szeme hozzászokott az új fényviszonyokhoz, megnyugodva látta, hogy oda érkezett, ahová eredetileg is tervezte. Kivenni ugyan nem tudt"
       }
     },
     "series": {
