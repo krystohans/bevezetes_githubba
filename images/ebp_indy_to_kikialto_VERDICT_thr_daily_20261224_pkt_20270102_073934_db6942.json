@@ -1,0 +1,27 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270102_073934_db6942",
+ "ts": "2027-01-02T07:39:34.781494+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261224",
+ "ref": "pkt_20270102_045508_0a3b84",
+ "d": {
+  "muse_status": "SOCIAL_SHARED",
+  "art_id": "art_20261224_045656_62804b",
+  "ref_code": "N-10",
+  "note": "Vegleges VERDICT SOCIAL_SHARED: N-10 Priori1 kor minden Indy-csatornan zarva (Patreon Free fejleckeppel, TikTok @krystohans AI-cimkevel es alkotol kommenttel, FB-csoport keppel+parent-linkkel, Kalauz-index sor egyszer, mentett gyujtemeny saved:true, Instagram reel, Threads videoval reggeli jovahagyokartyaval, X videoval eszkozpotlassal Tamas batch-engedelyevel felho 403 utan). Koztes SOCIAL_SHARED_X_PENDING pkt_20270102_054319_bdeb93 Bluesky-keressel mar kiment; kerem a Bluesky-megosztast a d.links.video_file videoval es az elo Bluesky URI visszaigazolasat, ha meg nem tortent meg. PUBLISH_GO pkt_20270102_045508_0a3b84, kijelolt 2027-01-02 05:55 Europe/Budapest.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
+   "tiktok": "https://www.tiktok.com/@krystohans/video/7726077653089848598",
+   "facebook_group": "https://facebook.com/groups/authory/permalink/30250309781253293/",
+   "instagram": "https://www.instagram.com/reel/DhrpsFXTqLx/",
+   "threads": "https://www.threads.com/@krystohans/post/Dhr3AaRJiTo",
+   "x": "https://x.com/Krystohans/status/2139237095206219886",
+   "video_file": "images/art_20261224_045656_62804b_video_9x16.mp4"
+  }
+ },
+ "h": "26785095"
+}
