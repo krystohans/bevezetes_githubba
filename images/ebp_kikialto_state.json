@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_045831_ecd4ed",
-  "ts": "2027-01-02T04:58:31+00:00",
+  "id": "pkt_20270102_052548_761cf3",
+  "ts": "2027-01-02T05:25:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "5989ecf4",
+  "h": "de917fba",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -16,7 +16,7 @@
       "fb_page",
       "bluesky"
     ],
-    "cnt": 12,
+    "cnt": 10,
     "arts": [
       {
         "id": "art_20270102_045651_738f39",
@@ -187,40 +187,6 @@
         ],
         "pu": "",
         "sc": "2027-01-01T04:55:00Z"
-      },
-      {
-        "id": "art_20261230_045916_d6b678",
-        "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
-        "sc": "2026-12-31T04:55:00Z"
-      },
-      {
-        "id": "art_20261229_090332_7a19a1",
-        "t": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő k",
-        "st": "BUSY",
-        "dec": "APPROVED",
-        "ms": "PENDING",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
       }
     ]
   }
