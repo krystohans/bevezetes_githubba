@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_031800_79c02f",
-  "ts": "2027-01-02T03:18:00+00:00",
+  "id": "pkt_20270102_032452_72f025",
+  "ts": "2027-01-02T03:24:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "b2efb42b",
+  "h": "4e346fac",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20270102_032314_62ef60",
+        "t": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premie",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20270102_020305_4f9676",
         "t": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261229_080213_8821aa",
         "t": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_074210_7449ec",
-        "t": "Ahol tilos a tekercsmásolás, mégis életre kel a térkép",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
