@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_033633_d12737",
-  "ts": "2027-01-02T03:36:33+00:00",
+  "id": "pkt_20270102_033826_96f02a",
+  "ts": "2027-01-02T03:38:26+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2ff47b4a",
+  "h": "dca41448",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:36:33+00:00",
+    "updated_at": "2027-01-02T03:38:26+00:00",
     "series_count": 1,
     "article_count": 87,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\n19*A nép kiemelkedése a nép halálaKínok közt oldódnak fel a kötelékeiRhonogul szellemében megszűnik az egóElenyészik a népek akarata, gőgjeÖnhittségei mind értelmetlenné válnak Egyetlen fajjá olvasztja a Ram erejeÚjjászületik természetében.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Hallhattad. – A törzsfő elfogadta a segítő kezeket. Asszonya és lányai támogatásával indult a házak közé. Szemmel láthatóan még nem tette túl magát az előbbi élményen, talán még most sem hitte igazán, hogy életben van. Nem csak a hangja, egész teste reszketett.\n\n---\n\n[egi_haboru.docx]\nJoe csupán a szeme sarkából látta, amikor a mentő felkapcsolta a fényszirénát, majd a hangot is meghallotta. Az éles visítás kissé megzavarta a hüllőket, de csak a mentő közelében lévőket késztette menekülésre. A meglassult jármű az istennek sem akart odaérni hozzájuk. Viszont a Joe által látott repedések fölött simán átgurult, mintha azok ott se lennének."
       }
     },
     "series": {
@@ -671,7 +671,7 @@
       "H-23": {
         "art_id": "art_20261229_090332_7a19a1",
         "title": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő kiköltözik Indiából?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2299,7 +2299,7 @@
         "priority": 2,
         "title": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő kiköltözik Indiából?",
         "lead": "A digitális könyvvásárlás egyik legszebb udvariassági formulája a „Megvásárlás” gomb — amelyet a nagyvállalatok jogászai csendben mindig csak tartós bérleti szerződésként olvasnak. Indiában most élesben kiderül, mi törté",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_readers_mourn_closur",
         "series": null,
         "chapter_id": "",
