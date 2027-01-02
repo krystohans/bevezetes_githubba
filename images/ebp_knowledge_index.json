@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_054334_afa18e",
-  "ts": "2027-01-02T05:43:34+00:00",
+  "id": "pkt_20270102_073952_503339",
+  "ts": "2027-01-02T07:39:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0b611795",
+  "h": "9f5ca7af",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T05:43:34+00:00",
+    "updated_at": "2027-01-02T07:39:52+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nlapanyagot lelt. Ezt az erősítő italt mindenképpen össze kellett kotyvasztania, ha belátható időn belül fel akarta készíteni az embereit. Márpedig Koso elbeszéléséből kitűnt, hogy elég bizonytalan a helyzetük. Háború készülődik; a parti városokat hullámokb\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa a legalázatosabbŐ szolgál a legnagyobb áldozattal mindenkitKész akár nayannak is szolgálni halállalMeghalni a vezetőért Ram szellemébenHátán cipelni a bukottat, ha menthetőVagy megszabadítani az élet terhétőlLegyen akár királynak gyermeke.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Akkor csitulj el, Krisztó! – intett Alex a mesélésbe feledkező fiúnak. Rögvest átlátta, ha Rosemarg legfőbb szentélyének bármi köze van ehhez a történethez, ez a fogadó nem a megfelelő hely az elbeszélésére. Most nem avathatta be Krisztót, hogy miért, de szerencsére az megértette a jelzését, és elnémult. – Majd útközben a többit!"
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHessgeronnak egyszeriben elment a kedve a további kérdezősködéstől. Nyakába szedte a lábát. Így is majdnem felkapta a fák közé betörő szél. Körülötte recsegett-ropogott minden, levelek és ágak süvítettek el a füle mellett.\n\n---\n\n[Alomba_ebredve(munka).docx]\nAnne nem is figyelt a válaszra, előre tudta, hogy hazugságot fog kapni. A nyert időt inkább arra használta, hogy sebesen számba vegye a lehetőségeket. Túl nagy a távolság, nem tud üzenni a Bírónak, rajta múlik két másik ember élete, és ami a legfontosabb: így fontos információkhoz juthat, melyeknek megszerzéséért elindultak. Olyan csapda volt ez, amiből nem látott kiutat.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett nem gyűjt talmi kincseketNem küzd semmiért, mit megtartani nem lehetNem pazarolja erejét méltatlanokraNem töri magát evilági hatalomértEzek mind sallangok, járulékok az útonA fejlődése útján járva tapadnak ráTűri, miként csizmáján a sarat.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik."
       }
     },
     "series": {
