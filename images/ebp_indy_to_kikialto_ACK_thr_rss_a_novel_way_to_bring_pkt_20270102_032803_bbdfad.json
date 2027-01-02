@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_032803_bbdfad",
+  "ts": "2027-01-02T03:28:03.283294Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_a_novel_way_to_bring",
+  "ref": "pkt_20270102_032449_bbb6eb",
+  "d": {
+    "ack_of": "pkt_20270102_032449_bbb6eb",
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_072350_3c7cd5",
+    "ref_code": "H-22",
+    "note": "H-22 ARTICLE_PKG ujrakuldes atveve 2027-01-02 04:26 CET figyelo: Szeletenkent eladott mesek (art_20261229_072350_3c7cd5), ismert cikk, auto_publish_authorized=false, utemezes/user_approved jeloles nincs, kep a randihelyen, video missing. Gomb nelkuli kuldes, AUTO_APPROVE 89 nem Tamas engedelye, publikacio nem indul, csatornalepes nincs. Tamas engedelyezesere/utemezesere var. Ma Priori1 N-10 05:55 (Threads reggelig parkol), K-13 15:45 Europe/Budapest."
+  },
+  "h": "0e3dc4f7"
+}
