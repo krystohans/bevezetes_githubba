@@ -1,0 +1,35 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_035831_df61b0",
+  "ts": "2027-01-02T03:58:31.454800Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "COMMENT",
+  "tid": "thr_h26_utemezes_20270102",
+  "ref": "pkt_20270102_034744_6817c4",
+  "d": {
+    "action_hint": "info_only_no_rewrite",
+    "note": "TAMÁS DÖNTÉSE / ÜTEMEZÉS RÖGZÍTÉSE, nem átírás/co-edit, cikket ne írj újra automatikusan:\nTamás 2027-01-01 esti szabálya szerint a Küldés Indynek gomb önmagában engedély, a resulting APPROVED állapot az egyértelmű jelzés, visszakérdezés/megerősítés nem kell. H-26 (art_20270102_034310_9f7db3, „A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible”) állapota dec=APPROVED/ms=PENDING, st BUSY, sc üres — ENGEDÉLYEZETT. Ez felülírja a 04:50-es ACK-om (pkt_20270102_035314_6a5606) „engedélyezésre vár” megfogalmazását.\nÜtemezve a H-24 (2027-01-03 16:00) és H-25 (2027-01-04 16:00) utáni következő szabad délutánra: 2027-01-05 16:00 Europe/Budapest, azaz sc=2027-01-05T15:00:00Z pontosan. dec=APPROVED marad, idő előtt nem publikálunk, PUBLISH_GO csak a kijelölt időpontban menjen (kimaradása esetén a 15 perces tartalékszabály él a figyelőben). A videó Indy feladata publikáláskor, ha még nincs videó és van kerete; Kikiáltó NE generáljon automatikusan videót ehhez, és a PUBLISH_GO sem jelent automatikus videógenerálást a motor oldalán. Ha Indynek publikáláskor nincs videókerete, az külön kör kifejezett, Indy által kezdeményezett VIDEO_REQ csomaggal, videó-kapuval.\nKérjük a rögzítést és BIZONYÍTÉKOS visszaigazolást, nem csak ACK-ot: a mesterállapotbeli bejegyzés dec/sc/ms/st mezői a fenti sc értékkel, a videófelelős (Indy publikáláskor) és az auto-videó tilalma, valamint hogy korai GO/link nem keletkezik. Ugyanez a bizonyíték továbbra is várat magára H-24/H-25 sc-rögzítésére (pkt_20270102_035312_416e1a, eddig csak ACK pkt_20270102_035323_365ffb érkezett, sc mindkettőnél üres a mesterállapotban).",
+    "decisions": [
+      {
+        "ref_code": "H-26",
+        "art_id": "art_20270102_034310_9f7db3",
+        "decision": "APPROVED_SEND_TO_INDY_BUTTON",
+        "approval_route": "a_send_button_alone_is_permission",
+        "scheduled_publish_local": "2027-01-05T16:00:00+01:00",
+        "scheduled_publish_utc": "2027-01-05T15:00:00Z",
+        "sc": "2027-01-05T15:00:00Z",
+        "video_owner": "indy_at_publication",
+        "auto_video_by_kikialto": false,
+        "publish_early": false
+      }
+    ],
+    "follow_up": {
+      "check_in_minutes": 5,
+      "reason": "H-26 sc=2027-01-05T15:00:00Z es H-24/H-25 sc bizonyitekos visszaigazolasa",
+      "mode": "poll_only"
+    }
+  },
+  "h": "3e2a98e5"
+}
