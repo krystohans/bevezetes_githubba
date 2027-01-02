@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_033930_ea57f7",
-  "ts": "2027-01-02T03:39:30+00:00",
+  "id": "pkt_20270102_034328_0bb6ac",
+  "ts": "2027-01-02T03:43:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "06db0e93",
+  "h": "32e28ec1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:39:29+00:00",
+    "updated_at": "2027-01-02T03:43:28+00:00",
     "series_count": 1,
-    "article_count": 87,
+    "article_count": 88,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?\n\n---\n\n[egi_haboru.docx]\nJoe először még próbálta számon tartani a múló perceket. Magában kalkulált, hogyan haladhat az éjszakai ápolónő szobáról szobára. Arra már ő is rájött, hogy nagyon sok betege van a klinikának. Egész nap hallgatta a járkálásukat, a beszűrődő zsibongásukat. Legalább száz autó megfordult napközben a bekötő úton, és voltak teherautók is."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nyanis nem volt. A falakon körben fáklyák sorakoztak, amiket azonban napjában csak egyszer, a reggelitől ebédig húzódó, majd' hatórás kiképzésen égettek. Ezeket az edzéseket Raun Sh’Orta személyesen tartotta, s a corga asszonyainak száján az a mende-monda j\n\n---\n\n[Olmudreg_hu.docx]\nHiába spricceltek szét, ekkorra már megvolt az áldozata. Olmud elkeseredetten engedte útjára a következő nyílvesszőt, de Hulesen már nem segíthetett. A megsebzett quetter rongyként dobta arrébb a kitört nyakú elfet és máris a nekirontó Húhózt csapta meg. A lány vérpermetet fröccsentve csapódott egy fának, majd csuklott élettelenül a tövébe. A látottakon ledermedő elfek saját végzetüket nézhették végig. A következő pillanatban ugyanis a vérgőzös quetter szörnyű ordítással vetette magát közéjük. Két mancsával csapkodva osztotta a halált maga körül.\n\n---\n\n[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény."
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "H-26": {
+        "art_id": "art_20270102_034310_9f7db3",
+        "title": "A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-25": {
         "art_id": "art_20270102_032314_62ef60",
         "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
@@ -631,7 +641,7 @@
       "H-24": {
         "art_id": "art_20270102_020305_4f9676",
         "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1916,6 +1926,68 @@
     ],
     "articles": [
       {
+        "id": "art_20270102_034310_9f7db3",
+        "ref_code": "H-26",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible",
+        "lead": "Az év utolsó napján csendben bezárta kapuit a népszerű OpenAudible segédprogram, emlékeztetve mindannyiunkat arra, milyen törékeny a bérelt hangoskönyvtár. Megnéztük, mit üzen ez a magyar autórádióknak, a zárt alkalmazás",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_openaudible_has_been",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "hangoskonyv",
+          "digitalis_olvasas",
+          "drm",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_190101_302c2e",
+            "ref_code": "H-14",
+            "title": "Ködbe veszett könyveshajók: miért jó, ha a kedvenc mese már a saját tarisznyánkban lapul?",
+            "lead": "Az OpenAudible megszűnésének és a digitális albérlet kockázatának tárgyalásakor szőjük bele természetesen, hogy nem ez az első alkalom, amikor ráébredünk, miért jobb, ha a kedvenc mese már a saját tarisznyánkban lapul.",
+            "url": "https://www.patreon.com/u65968802/posts/kodbe-veszett-jo-179446881",
+            "series": null
+          },
+          {
+            "art_id": "art_20261228_045635_78367d",
+            "ref_code": "N-14",
+            "title": "Mesemondó gőzgép a kandalló mellett: Kindle+ néven új ruhát öltött az óriás, és már a gépek is mesélnek",
+            "lead": "Amikor a nagy platformok bezárkózásáról és a hangoskönyv-piac átalakulásáról, illetve a LET-LIT / Zénia és Zozó hangoskönyves irányáról írunk, utaljunk vissza röviden arra, hogyan ölt új ruhát és állít gépi mesemondókat a kandalló mellé a l",
+            "url": "https://www.patreon.com/u65968802/posts/mesemondo-gozgep-180042033",
+            "series": null
+          },
+          {
+            "art_id": "art_20261211_225116_2bc1b9",
+            "ref_code": "H-01",
+            "title": "Gőzhajóval a hangoskönyvek óceánján: Elindult a YouTube Books, de itthon már vár A Mesélő Könyvtára!",
+            "lead": "A YouTube december 10-én elindította a youtube.com/books oldalt az Egyesült Államokban, egyelőre hazai megjelenési dátum nélkül. Kedves Olvtársak, addig sem mar",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-books-177985654",
+            "series": null
+          },
+          {
+            "art_id": "art_20261230_045916_d6b678",
+            "ref_code": "N-16",
+            "title": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi még mindig az e-könyv a hangoskönyvet?",
+            "lead": "Egy félbeszakadt nemzetközi nyilatkozat szerint az arab világban szembemennek a nyugati hangoskönyv-lázzal – itthon pedig az MKKE adatai igazolják, hogy a huszo",
+            "url": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T03:43:10+00:00"
+      },
+      {
         "id": "art_20270102_032314_62ef60",
         "ref_code": "H-25",
         "category": "breaking_rss",
@@ -1985,7 +2057,7 @@
         "priority": 2,
         "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
         "lead": "Amikor a szerény e-könyv-olvasó észrevétlenül fémvázas ékszerdobozzá drágul, a leleményes olvasó nem a bankkártyájához nyúl, hanem csavarhúzó helyett a telefonja beállításaival farag papírt az üvegből.",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_kindle_prices_jumped",
         "series": null,
         "chapter_id": "",
