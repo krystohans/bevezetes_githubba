@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_032518_1cc999",
-  "ts": "2027-01-02T03:25:18+00:00",
+  "id": "pkt_20270102_032522_4936e3",
+  "ts": "2027-01-02T03:25:22+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "b16c9ab8",
+  "h": "94f4a2a5",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:25:17+00:00",
+    "updated_at": "2027-01-02T03:25:22+00:00",
     "series_count": 1,
     "article_count": 87,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó elsőnek a kutyájához lépett. Végigsimított a beteg állat oldalán. Ujjai alatt érezte a kiálló bordákat, a nehezen szuszogó eb hálásan nyalta meg a kezét. Krisztó nagyon megbánta, hogy magával hozta. Ha bárkire rábízza a kikötőben, sokkal kevesebb szenvedést okoz neki. Még a lába sem gyógyult meg rendesen, de így, hogy egész nap émelyegve feküdt a folyton hintázó hajón, esélye sem volt, hogy újra erőre kapjon. A vize és a tálkában elé rakott étel szinte érintetlenül maradt ma is.\n\n---\n\n[teakonyv.docx]\nRhonogult vesztett népek kultúrát koholnakRam lüktetésére süketen időt mérnekTudós hazugságokkal vakítják magukatCivilizáció rejti ösztönlényüketHagyományba ölik faji szokásaikatTermészetességet törvényekre cserélnekKínokat teremtenek maguknak.\n\n---\n\n[Olmudreg_hu.docx]\n– Arra elég kicsi az esély – igyekezett megnyugtatni az egyik velük tartó szarvastestvér. Mejime annyit tudott róla, hogy Kalahonnak hívják. A másiknak még a nevét sem ismerte. Együttlétük pár napja alatt eddig nem sok alkalmuk volt beszélgetni. Mindketten eléggé idegenkedve fogadták a folyóparton rájuk várakozó farkasokat, de aztán mégis velük maradtak. Mostanra egészen megbékéltek a helyzettel. Jelenleg talán ők is egészen másképp vélekedtek afelől, mit jelent hat megtermett farkas védelme."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKözben Karas is bekapcsolódott a kutatásba, és előrángatta a kupacba dobált holmik alól azt, aminek a szagát jól ismerte: egy dúsan faragott sétabotot. A sötétbarnára pácolt fán bonyolult levélfonat-minta kígyózott körbe a teljes hosszában. Nem tűnt többnek esztétikus díszítésnél, de Krisztó tudta, hogy sokkal több ennél. Intésére Karas engedelmesen a kezébe adta, ő pedig hümmögve forgatta körbe a gyenge lámpafénynél megvizsgálva a már ezerszer látott sétabotot. A tetején fényesre kopott rézgomb, az alján szaruból kialakított koptató; amióta az eszét tudja, az öreg soha, sehová se ment enélkül. Gondosan maga mellé tette, majd nagy buzgalommal esett neki a többi csomagnak.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Azért alakultunk, hogy mentsük a menthetőt. Gondoltuk, ha gyorsak vagyunk, és széthintjük a sámánok tudását a leszármazottak között, megelőzzük a teljes széthullást: talán a legjobbak megmenekülnek. De a világ sajnos még ennél is gyorsabb volt, s úgy megváltozott, hogy ma már csak holmi ősleletként vagyunk itt. - Nagyot szívott faragott pipáján, és a sárga füst vastag oszlopként tört fel szájából. - De talán hamarosan vége is lesz."
       }
     },
     "series": {
