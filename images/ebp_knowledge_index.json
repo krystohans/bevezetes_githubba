@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_035844_14074b",
-  "ts": "2027-01-02T03:58:44+00:00",
+  "id": "pkt_20270102_040311_b8dd49",
+  "ts": "2027-01-02T04:03:11+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7f7352f8",
+  "h": "0b1a1c90",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:58:43+00:00",
+    "updated_at": "2027-01-02T04:03:10+00:00",
     "series_count": 1,
-    "article_count": 88,
+    "article_count": 89,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nAz a kibaszott pénz viszont akkor is kell. Hol van már George, akinél aztán mindegy volt, mennyit költ! De jó, hogy már nincs! Kúrásonként százhetven dolcsit fizetett, és ez maga volt az alázat. Ha nem lövik le, most hol tartana? Heroin? Vagy az apja rúgta volna ki, és valami sugárút sarkán ácsorogna?\n\n---\n\n[Olmudreg_hu.docx]\n– A vihar Ashkaton elé küldte Airolgot – jelentette be, amint egymáshoz érkeztek. Airolg Hules bátyja volt, annak idején elsőnek tekintették az ifjak között. – Forró a teste és nincs magánál. Szerintetek a törzsfőnek, vagy az öreg Totonnak vigyem meg a hírt?\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nGon-corgák! Amanovik népe védekezni kényszerül hittestvérei, az elvakult akvilonaiak ellen. Az alföld zsarnok ura, a Fekete Bíbornok seregeit uszítja ránk mérhetetlen kapzsiságától elvakultan, mert a tengerparti városainkra szeretné rátenni mohóságtól re"
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nAz éji zivatar rövid volt és alapos; végigöntözte a hegyek hátán nyújtózó fákat, átsuhant a völgy fölött, nedves csillogást adott a feketén komorló kőtoronynak, százezer ujjával bekopogott minden ház tetején. Szelíd áldásából a reggel felékszerezéséhez hát\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Elő. Amikor még többen voltunk, ez még nem is volt akkora gond. De tudod, ebből tartjuk fenn magunkat. Régen nem volt kétezer dollár egy tagdíj, de nem is hetven-nyolcvan tanítványunk volt.\n\n---\n\n[egi_haboru.docx]\n– Inkább mi. A Nemzeti Nyomozóiroda szeretne tudni tőled pár dolgot a baleseteddel kapcsolatban. Talán már hallottad, hogy kétszáztizenhét ember maradt ott abban a szörnyű tragédiában, köszönhetően annak, hogy a buszotok belerohant egy vegyszerszállító tanker-kamionba. Egész Ausztrália szeretné tudni, miért kellett ennek bekövetkeznie. És te, Joe, ebben fogsz segíteni nekünk!\n\n---\n\n[Olmudreg_hu.docx]\nTrritokk erre sem volt felkészülve. Bár a múltkori tapasztalatai alapján úgy érezte, jobban tenné, ha a félreértések elkerülése végett kerülné a rövid, katonás jelentést, így, a beosztottjai előtt mégsem akart nekilátni fecsegni. Végül is ő az, aki elvárja tőlük a rövid, lényegre törő válaszokat. Azért belekezdett."
       }
     },
     "series": {
@@ -612,12 +612,34 @@
             "subtopic": "11.3. Papát AI 2-Fázisú Elemzés, Plágiumszabály és Gyűjteményes Kötetek",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20270102_040135_8598bf",
+            "ref_code": "K-44",
+            "ep": 44,
+            "title": "A kávéházi ajánlás ára, avagy miért nem csak a kassza mosolyog Paideia Könyvszentélyében?",
+            "chapter_id": "konyvszentely_paideia_letkristaly",
+            "subtopic": "Paideia Könyvszentélye: Amikor az olvasó és a terjesztő is részesül a sikerből",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 44
+        "next_ep": 45
       }
     },
     "hypertext_graph": {
+      "K-44": {
+        "art_id": "art_20270102_040135_8598bf",
+        "title": "A kávéházi ajánlás ára, avagy miért nem csak a kassza mosolyog Paideia Könyvszentélyében?",
+        "status": "ARTICLE_READY",
+        "category": "series_kalauz",
+        "priority": 3,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-43"
+        ]
+      },
       "H-26": {
         "art_id": "art_20270102_034310_9f7db3",
         "title": "A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible",
@@ -1819,8 +1841,10 @@
           "jutalék"
         ],
         "subtopics": [],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20270102_040135_8598bf"
+        ],
+        "covered_count": 1
       },
       {
         "num": 13,
@@ -1925,6 +1949,91 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270102_040135_8598bf",
+        "ref_code": "K-44",
+        "category": "series_kalauz",
+        "priority": 3,
+        "title": "A kávéházi ajánlás ára, avagy miért nem csak a kassza mosolyog Paideia Könyvszentélyében?",
+        "lead": "Egy jó könyvet ajánlani ma nagyjából olyan hálátlan sport, mint esernyőt tartani a szomszéd feje fölé: ő szárazon hazaér, te meg ázol tovább. Paideia Könyvszentélyében viszont rájöttek egy egyszerű trükkre, amitől az író",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep44",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 44,
+          "chapter_id": "konyvszentely_paideia_letkristaly",
+          "subtopic": "Paideia Könyvszentélye: Amikor az olvasó és a terjesztő is részesül a sikerből",
+          "prev_art_id": "art_20261229_084202_f102f7",
+          "prev_ref_code": "K-43",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "konyvszentely_paideia_letkristaly",
+        "subtopic": "Paideia Könyvszentélye: Amikor az olvasó és a terjesztő is részesül a sikerből",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "irodalom",
+          "kozosseg",
+          "paideia"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-43"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261219_045549_558e0b",
+            "ref_code": "N-05",
+            "title": "Digitális Alexandria vagy csak egy eloltott olvasólámpa? Amikor eltűnik egy kalóz könyvkereső",
+            "lead": "Olvtársak, ha az interneten bezár egy hatalmas kalóz e-könyv-kereső, a fél világ rögtön az ókori Alexandria lángjait kezdi emlegetni. De tényleg porrá éghetnek ",
+            "url": "https://www.patreon.com/u65968802/posts/digitalis-vagy-178718765",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_220134_569b3a",
+            "ref_code": "K-09",
+            "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+            "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+            "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 9,
+              "chapter_id": "bevezetes_vilag",
+              "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+              "prev_art_id": "art_20261214_180041_638768",
+              "prev_ref_code": "K-08",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T04:01:35+00:00"
+      },
       {
         "id": "art_20270102_034310_9f7db3",
         "ref_code": "H-26",
