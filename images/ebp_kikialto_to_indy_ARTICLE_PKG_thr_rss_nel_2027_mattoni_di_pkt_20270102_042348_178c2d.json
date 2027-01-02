@@ -1,0 +1,96 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_042348_178c2d",
+  "ts": "2027-01-02T04:23:48+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_rss_nel_2027_mattoni_di_",
+  "ref": "",
+  "h": "48f402fd",
+  "d": {
+    "id": "art_20270102_042313_a5f63d",
+    "ref_code": "H-27",
+    "category": "breaking_rss",
+    "priority": 2,
+    "title": "A tégla visszacsap: amikor a könyvklub nemcsak olvas, hanem kiadót is alapít",
+    "lead": "Egy vaskos orosz nagyregényekre épülő olasz könyvklub megunta a díszletszerepet, és 2027-től saját kiadói márkaként folytatja — de vajon itthon is csak saját pecséttel válhat komoly tényezővé az ajánló?",
+    "mood": "pratchett_krystohans",
+    "chars": 3277,
+    "article_markdown": "Egy vaskos orosz nagyregényekre épülő olasz könyvklub megunta a díszletszerepet, és 2027-től saját kiadói márkaként folytatja — de vajon itthon is csak saját pecséttel válhat komoly tényezővé az ajánló?\n\nKedves Olvtársak!\n\nKépzeljenek el egy vaskos orosz nagyregényt, amelyik már nem a billegő komódot támasztja ki (szegény Tolsztoj sok háztartásban szolgált építészeti elemként), hanem sorban állást okoz egy könyvesboltban. Olaszországban ez nem mese: a szó szoros értelmében vett téglákból most kiadó született.\n\nIlenia Zodiaco „Mattoni” — vagyis *Tégla* — nevű könyvklubja eddig is megmutatta, hogy az olvasók nem félnek a súlyos klasszikusoktól, ha barátságos ember mesél róluk. A hetedik évadára szintet lép: 2027. január 29-től az NR edizioni partnereként önálló kiadói márkává alakul. A *Mattoni Russi* tematikájú évben hat hatalmas orosz regényt vesznek elő, és az első kettő — Nyikolaj Leszkov, valamint Teffi műve — rögtön saját pecséttel érkezik. A Leszkov-kötet tavasszal máris a klub hivatalos olvasmánya lesz. (Ennél elegánsabb trükk kevés van arra, hogy egy kurátor biztosra menjen a kötelező listájával.)\n\n### Kurátorból kiadó — és a kartondobozok súlya\n\nItthon sem idegen ez a pálya: a NIOK-ból kinőtt Libertine Kiadó vagy a klasszikusokat újracsomagoló Poket megmutatta, mire képes a jó közösségszervezés. A hazai BookTokerek, BookTuberek és bloggerek pedig már a hagyományos kiadók és magyar szerzők útját is átrendezik — hiszen könnyebb bizalmat építeni egy ismerős arccal, mint egy plakáttal.\n\nKamerán át ajánlani csodás dolog, pláne ott, [ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér](https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990). Saját kiadói márkát vinni viszont másik műfaj: ott hirtelen megjelennek a nyomdai határidők, a terjesztői számlák és a fizika törvénye, miszerint a raktárban maradt példányok nagyon is nyomják a gerincet. Ha minden tehetséges ajánlónak külön kiadót kellene alapítania a sikerhez, hamarosan több kiadónk lenne, mint olvasónk — ami még itthon is enyhe túlzás volna.\n\n### Kell-e saját nyomda a jó ízléshez?\n\nAdja magát a kérdés: mi lenne, ha a „téglányi” klasszikusok rajongóinak és ajánlóinak nem kellene saját kiadót gründolniuk ahhoz, hogy valódi társszereplői legyenek egy könyv sikerének? A legtöbb kurátor történeteket akar megosztani, nem szállítólevelekkel vitatkozni.\n\nPont erre a közösségi fordulatra válaszol az **eBookPirates** épülő, kizárólagosság-mentes ökoszisztémája. Paideia Könyvszentélyének koncepciójában az ajánló és a terjesztő nem pusztán jófejségből tereli össze az olvasókat, hanem a tervezett **Tálentum** mikrotámogatással együtt valódi részesedést és súlyt kap a kötet útjában — külön raktár bérlése nélkül.\n\nA telt házas klubestek hangulatához sem muszáj bolti pultot bontani: Abrigó kék fényű Holdja alatt ugyanezt a légkört adja a Rózsaszín Gyöngy Taverna — ahogy korábban is írtunk róla ([Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság](https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606)) —, ahol olvasók és bétázók közös beszélgetéssel formálják a könyvek útját. Végső soron nem a pecsét számít, hanem hogy legyen kivel kibeszélni a végét — és közben a jó ajánlás is méltó helyre kerüljön.\n\n**Kapcsolódó olvasmányok**\n- [Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?](https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250)\n\nForrás: https://www.illibraio.it/news/editoria/mattoni-2027-ilenia-zodiaco-marchio-editoriale-1514983/",
+    "sources": [
+      "https://www.illibraio.it/news/editoria/mattoni-2027-ilenia-zodiaco-marchio-editoriale-1514983/"
+    ],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20270102_042313_a5f63d_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 88,
+    "krystohans_model_approved": true,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Sziasztok Olvtársak!\n\nVan az a pillanat, amikor egy vaskos orosz nagyregény már nem a billegő komódot támasztja ki (szegény Tolsztoj), hanem sorban állást okoz a boltban. Olaszországban Ilenia Zodiaco „Mattoni” (Tégla) könyvklubja szintet lép: 2027-től az NR edizioni partnereként önálló kiadói márkává alakul, rögtön saját Leszkov- és Teffi-kötettel.\n\nElegáns trükk a kötelező olvasmány bebiztosítására! Itthon is látjuk a NIOK–Libertine, a Poket vagy a hazai BookTokerek erejét, de azért egy könyv ajánlása más sportág, mint a nyomdai határidők és a raktárban porosodó kartondobozok világa. Ha minden jó ízlésű kurátornak saját kiadót kellene alapítania, hamarosan több kiadónk lenne, mint olvasónk.\n\nPedig az épülő, kizárólagosság-mentes eBookPirates pont erre válaszol: Paideia Könyvszentélyének koncepciójában az ajánló a tervezett Tálentum mikrotámogatással együtt úgy kap valódi részesedést és súlyt egy könyv útjában, hogy nem kell raktárat bérelnie.\n\nSzerintetek kell a saját kiadói pecsét ahhoz, hogy egy ajánló komoly tényező legyen, vagy jobb, ha mindenki marad a történeteknél?\n\nhttps://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Sziasztok Olvtársak!\n\nVan az a pillanat, amikor egy vaskos orosz nagyregény már nem a billegő komódot támasztja ki (szegény Tolsztoj), hanem sorban állást okoz a boltban. Olaszországban Ilenia Zodiaco „Mattoni” (Tégla) könyvklubja szintet lép: 2027-től az NR edizioni partnereként önálló kiadói márkává alakul, rögtön saját Leszkov- és Teffi-kötettel.\n\nElegáns trükk a kötelező olvasmány bebiztosítására! Itthon is látjuk a NIOK–Libertine, a Poket vagy a hazai BookTokerek erejét, de azért egy könyv ajánlása más sportág, mint a nyomdai határidők és a raktárban porosodó kartondobozok világa. Ha minden jó ízlésű kurátornak saját kiadót kellene alapítania, hamarosan több kiadónk lenne, mint olvasónk.\n\nPedig az épülő, kizárólagosság-mentes eBookPirates pont erre válaszol: Paideia Könyvszentélyének koncepciójában az ajánló a tervezett Tálentum mikrotámogatással együtt úgy kap valódi részesedést és súlyt egy könyv útjában, hogy nem kell raktárat bérelnie.\n\nSzerintetek kell a saját kiadói pecsét ahhoz, hogy egy ajánló komoly tényező legyen, vagy jobb, ha mindenki marad a történeteknél?\n\nhttps://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Egy olasz könyvklub (Mattoni, vagyis Tégla) megunta, hogy csak mások kötetéről beszéljen — 2027 januárjától saját kiadói márkaként indul hat hatalmas orosz klasszikussal. Miért fontos ez itthon a hazai BookTok- és klubközösségnek, hol a kiadói csapóajtó, és hogyan képzeli el az eBookPirates a kurátorok valódi helyét a könyvek útjában? Új Krystohans-tárcánkból kiderül! (Link az első kommentben!)",
+      "fb_first_comment": "A teljes cikk itt olvasható: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Amikor a „téglányi” orosz nagyregény már nem a billegő komódot támasztja ki, hanem sorban állást okoz — és saját kiadóvá nő. Olaszországban a Mattoni könyvklub 2027-től saját kiadói márkát indít, mi pedig megnéztük, mit tanulhat ebből a hazai olvasói közösség, a BookTok és a könyves kurátorok világa, és miért nem biztos, hogy mindenkinek külön nyomdát kell alapítania a jó ízléshez.\n\nOlvasd el a teljes Krystohans-tárcát a Patreon-oldalunkon (link a bióban)!\n\n#ebookpirates #konyvklub #digitalisolvasas #konyvajanlo #booktokhun #klasszikusok #readingcommunity",
+      "threads": "Olaszországban egy könyvklub (Mattoni) 2027-től önálló kiadói márkaként adja ki a saját klubolvasmányait. Itthon is ismerős ez a pálya a NIOK–Libertine úttal, de őszintén: kell-e minden jó ajánlónak raktárral és szállítólevéllel bajlódnia? Krystohans-tárca az eBookPirates közösségi megoldásáról: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Egy olasz könyvklub (Mattoni) 2027-től saját kiadóvá lép elő. Itthon is ismerős pálya — de kell-e nyomda a jó ajánláshoz? Krystohans-tárca az eBookPirates megoldásával: https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "A tégla visszacsap: 2027-től saját kiadói márka lesz a Mattoni könyvklub. Magyar párhuzamok, kiadói csapóajtók és az eBookPirates közösségi válasza: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20270102_042313_a5f63d",
+  "refs": [
+    {
+      "art_id": "art_20261214_163803_cbb0b5",
+      "ref_code": "K-07",
+      "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
+      "lead": "Az ajánlóból kurátorrá váló közösségi szereplők mellé természetesen fűzhető ez a hivatkozás, ott, ahol arról esik szó, hogy az őszinte ajánlás nem reklámzaj, hanem aranyat érő jó szó két olvasó között.",
+      "url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
+      "series": null
+    },
+    {
+      "art_id": "art_20261219_010044_167737",
+      "ref_code": "K-15",
+      "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+      "lead": "A zsúfolásig telt bolti könyvklubok hangulatának párhuzamaként érdemes természetesen beleszőni a Rózsaszín Gyöngy Tavernát, mint olyan találkozóhelyet, ahol olvasók és bétázók kötetlen társaságban formálják a könyvek útját.",
+      "url": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
+      "series": null
+    },
+    {
+      "art_id": "art_20261221_231108_e73827",
+      "ref_code": "K-29",
+      "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+      "lead": "A Betűk Tengerének sötétkék vize nem nyílik meg bármelyik kósza szóra: az igazi kalandhoz jó társaság, bizalom és egy meglepően barátságos kikötői rend kell. Ke",
+      "url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 29,
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+        "prev_art_id": "art_20261221_225058_78e191",
+        "prev_ref_code": "K-28",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261212_080419_b4bf83",
+      "ref_code": "H-02",
+      "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+      "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+      "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+      "series": null
+    }
+  ]
+}
