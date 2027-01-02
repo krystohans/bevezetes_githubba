@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_151105_d15e3a",
-  "ts": "2027-01-02T15:11:05+00:00",
+  "id": "pkt_20270102_152105_807f08",
+  "ts": "2027-01-02T15:21:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "69a13ef4",
+  "h": "90a749d7",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T15:11:05+00:00",
+    "updated_at": "2027-01-02T15:21:04+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n– Lenne egy kis meló. Nem nagy ügy, de rövid a felkészülési idő. Hozd el az uradat a Céghez. Pontban délre legyetek itt. Te meg kérj két hét szabit a főnöködtől. Azután jelentkezz a Bírónál. Oda is jobb, ha már együtt mentek.\n\n---\n\n[Olmudreg_hu.docx]\n– Egyáltalán nincs szükségünk az emberek segítségére! Most meg aztán különösen nem! Akármilyen szívhez szólóan is ecseteled nekem szomorú sorsukat, csak fölös teher lenne a számunkra, ha maradnának.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?\n\n---\n\n[egi_haboru.docx]\nViszont most a koponyája hátulját nyitották fel. Furcsa mód nem fűrésszel, hanem kulccsal – egy csapóajtó volt beépítve a tarkója fölé, ezen keresztül kezdte el egy robot precíziós gépkarokkal bekötni a szerkezet hátuljába a vékony kis vezetékeket, amik az agyából vezettek a szemüregéig. Amikor végzett és lecsukta a hátsó csapóajtót, már csak egyvalami akadályozta meg, hogy lásson az új szerkezettel: fel kellett ébrednie."
+        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– De hülye vagy! Pont, mint régen – kacagott Siobhan, miközben végre átölelte őt a fél karjával. Pont, mint régen. Joe viszont a lány derekára tette a kezét, és hirtelen elkomolyodva kérdezte:\n\n---\n\n[Olmudreg_hu.docx]\n– Te nem hiszel nekem – jegyezte meg az ezüstszemű, de nem megbántottan, csupán kategorikusan. – Nem baj, attól még sikerülni fog. Ha már majd magad mögött tudod a sárkányok szövetségét, könnyedén kapsz hajót, hogy áthozd velük a népet Drakóniára. Addig annyit kell csupán elérned, hogy a kontinens délkeleti csücskében összegyűjtsd őket, és megtanítsd nekik, miként vehetik fel a küzdelmet quetterek és gilfek ellen.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nMire lemásztak a kötéllétrán, gyenge fény öntötte el a termet. Ragyogó tisztaságú, csiszolt kőlapok fedték a padlót. Körben a falat és a mennyezetet feketére vakolták, így nem látszódtak rajta a fáklyák koromnyomai, ám sejtelmessé varázsolta a körvonalakat\n\n---\n\n[Alomba_ebredve(munka).docx]\n– Jaj, nem, dehogy! Csak meghívták egy... előadásra. Azért nem tudott hazajönni. Na gyere, nagyon korán van még; bújj vissza az ágyba és álmodj valami szépet, amit majd elmesélsz reggeli közben!"
       }
     },
     "series": {
