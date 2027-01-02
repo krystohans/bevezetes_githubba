@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270102_151050_7cec66",
+ "ts": "2027-01-02T15:10:50.001136+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_kalauz_ep13",
+ "ref": "pkt_20270102_145007_fae78a",
+ "d": {
+  "muse_status": "PATREON_PUBLISHED",
+  "art_id": "art_20261217_150049_7619d2",
+  "ref_code": "K-13",
+  "note": "KOZTES VERDICT 2027-01-02: K-13 Patreon Free eloben, fejleckep a torzs elejen, duplikacio-ellenorzes utan (PUBLISH_GO pkt_20270102_145007_fae78a). Kor folytatodik: TikTok + Facebook-csoport, Instagram, Threads, X. Kerem a Szerkesztosegben a statusz publikalttra allitasat.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
+   "video_file": "images/art_20261217_150049_7619d2_video_9x16.mp4"
+  }
+ },
+ "h": "8a459ad8"
+}
