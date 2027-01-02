@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_031802_1a73a6",
-  "ts": "2027-01-02T03:18:02+00:00",
+  "id": "pkt_20270102_032503_df9c7c",
+  "ts": "2027-01-02T03:25:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "c1cf576a",
+  "h": "d8051b74",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:18:02+00:00",
+    "updated_at": "2027-01-02T03:25:03+00:00",
     "series_count": 1,
-    "article_count": 86,
+    "article_count": 87,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nSzinte azonnal megrándult alatta a harang, és megkezdte az emelkedést. Látni semmit se látott, hiszen egyetlen lámpát sem mert felkapcsolva hagyni. Érezte, amint meglódul jobbra, majd ereszkedni kezd. Egy furcsa bizsergés markolt a zsigereibe, olyan, amit csak gyerekkorában, az első repülésekkor érzett… meg néha Sylvia mögött, a versenymotorján ülve… és most először jutott eszébe, hogy talán csinálhattak volna korábban egy próbamerülést. Aztán majdnem térdre esett, amikor egy csobbanással elérte a vízfelszínt. Némán számolta a másodperceket, és pontosan akkor jött a következő térdrogyasztó rántás, amikor el kellett érnie a kiszabott mélységet. Húsz méterrel a víz alatt lógott a ki tudja mekkora mélység felett. Ha most leszakadna a lánc, egy perc se maradna az életéből.\n\n---\n\n[teakonyv.docx]\nMint ahogy a változás, úgy a Ram is örökŐsokként szolgálja az őscélt – a létezéstMi az örök változásban állandósulvaÖnmagát szüli meg örök időkig újraRhonogul bölcsessége így mindenben teljesMindenhol, mindenkor, mindenkinek jelen vanÖnmagadba nézve meglelheted.\n\n---\n\n[Olmudreg_hu.docx]\n– Négy nappal járnak előttetek. Ha nem indultok azonnal, elérik az erdőség keleti szélét, ahol már a quetterek az urak. Bizonyára nekik viszik a fiainkat. Mihez kezdhetnétek már akkor?"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA Terrátlanítók még kegyetlenebb társadalmi szipolyok, hiszen nem csak a hiszékenyekre jelentenek veszélyt, de néhány radikálisabb bandájuk terracaffékat vernek szét, bugyuta vírusokkal csinálják a pluszmunkát a felügyeleti szerveknek, ha meg valami ügyesebb rombolást hajtanak végre, tucatjával történnek a balesetek és a halálozások a leálló rendszerek miatt. Amikor egy különösen jól sikerült akciójuk miatt két sinbusz szaladt egymásba, hetvennél több halottat eredményezve, a városi tanács kitagadta őket a kupolán kívülre. Akkor persze rögtön jöttek az emberi jogaikkal, de a városban fellángoló lincshangulat nem engedte az ítélet enyhítését. Ezreket toloncoltak ki akkor, bár sokan elmenekültek a külső perem gettóiba. Azóa avar alatt izzó parázsként lapulnak az aktivistáik, bár az eszméikkel sokakat fertőznek ma is. Vallják, hogy a megtestesült Antikrisztus maga a Terra, a se nem Isten te\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Azt nem mondta el. Arról beszélt, hogy a Fuchjagerek nem nyughatnak, amíg meg nem találják a Cherubion eltűnt kincseit. Azt mondta, régen nem Ballonmentel volt a családneve, de miután megmenekült a megtámadott Cherubionról, megváltoztatta, hogy ne akadjanak a nyomára. Ezért telepedett le a szárazföldön, és lett mukulatermelő. Az egyetlen könyvkristályt, amit elhozott onnan, az Antiont Szentélynek ajánlotta fel, abból vett földet Mukuladionban…"
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "H-25": {
+        "art_id": "art_20270102_032314_62ef60",
+        "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "H-24": {
         "art_id": "art_20270102_020305_4f9676",
         "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
@@ -1905,6 +1915,69 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270102_032314_62ef60",
+        "ref_code": "H-25",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
+        "lead": "Elég egyetlen jól sikerült sorozatpremier, hogy emberek milliói azonnal könyvet akarjanak — lehetőleg még azelőtt, hogy kihűlne a kanapén maradt pattogatott kukorica. Kár, hogy a lelkesedés sebességéhez a kiadói jogok és",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_harry_potter_drama_s",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "adaptacio",
+          "olvasas",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_163803_cbb0b5",
+            "ref_code": "K-07",
+            "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
+            "lead": "A Könyvszentély és a sorozatpremierek után felcsapó szájhagyomány bemutatásánál természetességgel beleszőhető, hogy Meerwolf kapitány világa szerint miért ér valódi aranyat egy őszinte olvasói ajánlás.",
+            "url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_134110_e17e80",
+            "ref_code": "H-11",
+            "title": "Léghajóval a nyelvek szorosa felett: német olvasók felé is szárnyat bont a Kindle Translate",
+            "lead": "Amikor a cikk a hét nyelvű nyitott ökoszisztéma jövőbeni irányáról és a nyelvhatárokon átívelő sorozatboomokról szól, itt érdemes rákötni a nyelvek szorosát átrepülő fordítási trendekről írt korábbi anyagunkra.",
+            "url": "https://www.patreon.com/u65968802/posts/leghajoval-nemet-178944536",
+            "series": null
+          },
+          {
+            "art_id": "art_20261228_191524_dce86c",
+            "ref_code": "N-15",
+            "title": "Láthatatlan aláírások a sivatagi vásáron: Abu-Dzabi sávosan építi a könyvjövőt, itthon tízmilliónyi suttogás marad",
+            "lead": "Az abu-dzabi könyvvásáron 119 fordítási, interaktív e-könyves és hangoskönyves támogatást osztottak ki 22 ország kiadói között — Magyarország nincs a listán, mi",
+            "url": "https://www.patreon.com/u65968802/posts/lathatatlan-abu-179711415",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_153625_640160",
+            "ref_code": "H-05",
+            "title": "Gőzhajóval a független írók tengerén: hogyan írt történelmet egy tóparti faházból Allen Levi?",
+            "lead": "Kedves Olvtársak! Képzeljenek el egy csendes tóparti faházat, ahol egy hatvanas évei közepén járó elsőkönyves író kézzel papírra vet egy történetet – majd kiadó",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-irok-178489908",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T03:23:14+00:00"
+      },
       {
         "id": "art_20270102_020305_4f9676",
         "ref_code": "H-24",
