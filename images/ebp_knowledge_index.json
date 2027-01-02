@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_035327_18b9db",
-  "ts": "2027-01-02T03:53:27+00:00",
+  "id": "pkt_20270102_035844_14074b",
+  "ts": "2027-01-02T03:58:44+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "8876007a",
+  "h": "7f7352f8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:53:27+00:00",
+    "updated_at": "2027-01-02T03:58:43+00:00",
     "series_count": 1,
     "article_count": 88,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nNéhány órája még remélte, hogy megússzák, hazamennek, és gyermeket szülhet Telnek. Mostanra tudta, hogy vége. Soha nem fogja tudni rábizonyítani a sejkre, hogy ő tehet a fertőzésről. Lehet, mindnyájukkal ezt tervezi.\n\n---\n\n[feltoltesek1.docx]\nPéter még így is irigyen nézett utánuk, amikor a halkan zümmögő mentő eltűnt a következő kanyarban. Ők legalább ennyi beavatkozás után felléphetnek a Terrára, elmehetnek karácsonyozni a családjukkal közösen, valami virtuális síparadicsomba, vagy akár a tópusi óceánpartra, neki viszont mi marad?\n\n---\n\n[teakonyv.docx]\nA kiemelkedett a természetbe olvadElkerüli a természetes ártalmakatTökéletesen uralja anyagi testétTávol tartja testi, lelki szélsőségeitIrányítója anyagi szükségeinekA természet kiszolgálja őt kincseivelA Ram erejével uralja azt.\n\n---\n\n[egi_haboru.docx]\n– Igazából nem. Ha minden igaz, épp csak az összes osztálytársam tudja bizonyítani, hogy semmi ilyesmi nem volt nálam. Viszont még mindig nem tudom, hol találtak meg, és mire fel vagyok itt."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nAz a kibaszott pénz viszont akkor is kell. Hol van már George, akinél aztán mindegy volt, mennyit költ! De jó, hogy már nincs! Kúrásonként százhetven dolcsit fizetett, és ez maga volt az alázat. Ha nem lövik le, most hol tartana? Heroin? Vagy az apja rúgta volna ki, és valami sugárút sarkán ácsorogna?\n\n---\n\n[Olmudreg_hu.docx]\n– A vihar Ashkaton elé küldte Airolgot – jelentette be, amint egymáshoz érkeztek. Airolg Hules bátyja volt, annak idején elsőnek tekintették az ifjak között. – Forró a teste és nincs magánál. Szerintetek a törzsfőnek, vagy az öreg Totonnak vigyem meg a hírt?\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nGon-corgák! Amanovik népe védekezni kényszerül hittestvérei, az elvakult akvilonaiak ellen. Az alföld zsarnok ura, a Fekete Bíbornok seregeit uszítja ránk mérhetetlen kapzsiságától elvakultan, mert a tengerparti városainkra szeretné rátenni mohóságtól re"
       }
     },
     "series": {
