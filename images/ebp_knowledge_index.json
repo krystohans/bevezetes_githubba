@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_152105_807f08",
-  "ts": "2027-01-02T15:21:05+00:00",
+  "id": "pkt_20270102_165528_13a416",
+  "ts": "2027-01-02T16:55:28+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "90a749d7",
+  "h": "2617cea4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T15:21:04+00:00",
+    "updated_at": "2027-01-02T16:55:27+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– De hülye vagy! Pont, mint régen – kacagott Siobhan, miközben végre átölelte őt a fél karjával. Pont, mint régen. Joe viszont a lány derekára tette a kezét, és hirtelen elkomolyodva kérdezte:\n\n---\n\n[Olmudreg_hu.docx]\n– Te nem hiszel nekem – jegyezte meg az ezüstszemű, de nem megbántottan, csupán kategorikusan. – Nem baj, attól még sikerülni fog. Ha már majd magad mögött tudod a sárkányok szövetségét, könnyedén kapsz hajót, hogy áthozd velük a népet Drakóniára. Addig annyit kell csupán elérned, hogy a kontinens délkeleti csücskében összegyűjtsd őket, és megtanítsd nekik, miként vehetik fel a küzdelmet quetterek és gilfek ellen.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nMire lemásztak a kötéllétrán, gyenge fény öntötte el a termet. Ragyogó tisztaságú, csiszolt kőlapok fedték a padlót. Körben a falat és a mennyezetet feketére vakolták, így nem látszódtak rajta a fáklyák koromnyomai, ám sejtelmessé varázsolta a körvonalakat\n\n---\n\n[Alomba_ebredve(munka).docx]\n– Jaj, nem, dehogy! Csak meghívták egy... előadásra. Azért nem tudott hazajönni. Na gyere, nagyon korán van még; bújj vissza az ágyba és álmodj valami szépet, amit majd elmesélsz reggeli közben!"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?\n\n---\n\n[egi_haboru.docx]\nAz égető érzés akkor lepte meg, amikor utat engedve a tudatának, megpróbálta megnézni, hol van. Azonban hiába próbálta kinyitni, olyan heves fájdalom tépett a szemébe, ami ledermesztette. Amikor pedig ösztönösen összeszorította volna a szemhéját, a lüktető fájdalom az arcából lobbant a fejébe. Kis híján újra visszaájult, ám csak erőt vett magán. A fülében zúgó vér zaján túl először csak halk háttérzörejként, majd egyre kivehetőbben, emberi beszédet kezdett hallani:\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\ndzsad vérvonalat visznek, és ragaszkodnak hagyományaikhoz, közmegvetésnek teszik ki magukat. Kényszerítve vannak a sötét hitet követni, de néha ez még kevés hozzá, hogy a közutálat ne csapjon át véres leszámolásokba. A tetovált homlokú papok is előszeretet"
       }
     },
     "series": {
@@ -311,7 +311,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
             "url": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
-            "status": "BUSY"
+            "status": "SOCIAL_SHARED"
           },
           {
             "art_id": "art_20261218_000110_09a619",
@@ -1332,11 +1332,11 @@
       "K-13": {
         "art_id": "art_20261217_150049_7619d2",
         "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30254514287499509/",
         "pending_outbound_refs": []
       },
       "N-03": {
@@ -6897,7 +6897,7 @@
         "priority": 3,
         "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
         "lead": "Minden igazán jó utazás úgy kezdődik, hogy a kapitány az indulás előtt az utolsó csavarig szemügyre veszi a gőzhajót – beleértve azt a kis rézveretes ajtót is, amelyen át bármikor partra lehet szállni. Abrigó tengeri és ",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_kalauz_ep13",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -6921,7 +6921,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/kikotoi-es-bucsu-180188261",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30254514287499509/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
