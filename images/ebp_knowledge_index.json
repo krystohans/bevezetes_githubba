@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_015107_6b77da",
-  "ts": "2027-01-02T01:51:07+00:00",
+  "id": "pkt_20270102_015751_820921",
+  "ts": "2027-01-02T01:57:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "fb6f621e",
+  "h": "9049a275",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T01:51:07+00:00",
+    "updated_at": "2027-01-02T01:57:51+00:00",
     "series_count": 1,
     "article_count": 85,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nKiemelkedettnek Rhonogul a szeretetSzeretetét szórja maga köré szüntelenSzeretetéből táplálkoznak a követőkEttől ébred kínjaiból a méltó nayanSzeretet teszi értelmessé a láthatótÓvja a semmivéhullástól az anyagotÍgy a legegyetemesebb érzés.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nÖles léptekkel sietett oda, majd elkezdte húzni a fedélzetmestertől átvett kötelet, miközben mögötte a búvárharang lassan visszakerült a hajó gyomrába. Egy pillantással felmérte, hogy ezzel most jó ideig nem merülnek sehová. A kötél viszont túl könnyen jött felfelé. Nagyon remélte, hogy a bolond kölke nem úszik felfelé. Igaz, ha meg már levegője nincs, mi mást tehetne? A kötél azonban elfogyott és a végén nem volt senki. Csak egy tenyérnyi lapocska fityegett a karabinerbe akasztva. Alex a zsebébe túrt a lámpájáért, felkattintotta, hogy el tudja olvasni a lapkára karcintott szöveget:\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Egy család. Azon kívül már teletömted a fejedet mindenféle tudással. A legtöbb testvéred, amikor hozzánk kerül, még azt sem tudja, kik is voltak valójában az ősei. Neked már csak rostálni és rendszerezni kell a dolgokat. Neked csak a nagy öregek nyelvét kell tanulnod nálunk.\n\n---\n\n[feltoltesek1.docx]\nHa az anyja látja odaátról, biztosan szégyenkezik miatta. A szégyen ismét felhozta a régi képet: anyját, ahogy a korházban lekapcsolják a gépről. Az élettelen arcra mintha a keserű megbántottság maszkját fagyasztotta volna a halál."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA szoba otthonosan, bár kevés bútorral volt berendezve. A halovány fény egy apró, kerek asztalt, faragott székeket sejtetett, a sarokban álló múlt századi fésülködőasztal tükrét színezüstté varázsolta, mellette a homályban utazóláda bújt meg. A központi, és egyben legnagyobb helyet franciaágy méretű szivacs foglalta el, melyen a két összefonódó meztelen test feküdt, fehér bőrükön megcsillant a gyönyör verítéke.\n\n---\n\n[feltoltesek1.docx]\n- Nagyszerű! -A nő hangja pattogott, mint aki egy sokkal fontosabb dolog helyett fecsérli itt az idejét. - Kérem, ismerje meg az ügynökünk jelentését, utána fél óra pihenőt kap, utána várjuk a rendkívüli ülésen, itt. Szükségünk van a tapasztalatára, és a szaktudására. Államügy. Ott a portja - mutatott csontos ujjával egy kopottra kiült csatlakozóhelyre a labor bejáratától két lépésre. Még az ujja is egy felkiáltójelhez hasonlított.\n\n---\n\n[egi_haboru.docx]\n– Pont nem. A krokodilok természetes körülmények között nem kezdenek el csapatostul egy autóra támadni. Ez nagyon természetellenes viselkedés. Nem is tudom, honnan kaphattak ennyi negatív hatalmat, ami így elbolondította őket."
       }
     },
     "series": {
@@ -756,7 +756,7 @@
       "H-20": {
         "art_id": "art_20261229_060344_35994a",
         "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2921,7 +2921,7 @@
         "priority": 2,
         "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
         "lead": "Háromévnyi mérnöki egyeztetés után megjelent az ISO/IEC 22424:2026 jelzetű EPUB/A szabvány, amely új fájltípus helyett egy tartós, archiválásra csiszolt változatot ad az e-könyvek kezébe. Miközben a nemzetközi sajtó egye",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_clockss_celebrates_a",
         "series": null,
         "chapter_id": "",
