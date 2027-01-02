@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_020555_569064",
-  "ts": "2027-01-02T02:05:55+00:00",
+  "id": "pkt_20270102_031503_edc611",
+  "ts": "2027-01-02T03:15:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "376d56e1",
+  "h": "e699b85b",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T02:05:54+00:00",
+    "updated_at": "2027-01-02T03:15:03+00:00",
     "series_count": 1,
     "article_count": 86,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKrisztó a Kék Sirály orrában állt, a korlátba kapaszkodva, és úgy leste a láthatárt, mintha azzal húzni tudná a hajót. Számításai szerint még éjfél előtt elérhetik a célt. Igaz két-három nappal hamarabb is érkezhettek volna, de Alex bácsi semmiképp sem akart eltérni az előre meghatározott útvonaltól mindaddig, amíg nem volt muszáj. Ő a kalózokkal magyarázta a döntését, de Krisztó sejtette, hogy inkább az utolsó pillanatig remélte, nem kell feladnia az eredeti útitervét, és végül történik valami, ami miatt mégis inkább a Yogga-szigeteknek vehetik az irányt a halászati engedélyükkel, és nem csak egy hetes késéssel kezdhetnek helyet keresni az öblökben. Az itt lehalászott hártyákon csodálatos szerelmes történetek álltak össze, amikért versengtek a könyvszentélyek. Sajnos azonban a frissen felfedezett lelőhelyek aprócskák voltak, hamar kiürültek, és utána újabb évet kellett várni, hogy a köv"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nMire a sikló elemelkedett a földről, már tudta, milyen koordinátákat üssön be célnak. Hiszen hová máshová is mehetne? Otthon nem várta már senki. Sylvia… vagy bármelyik haverja a városból… őket jobb lesz nem belekeverni ebbe. Ez családi ügy.\n\n---\n\n[egi_haboru.docx]\n– Szerintem még itt hajts fel a dombra, a parkoló bejárata után közvetlenül, és az országház kapuja fölött majd leereszkedünk – vetette fel az ötletét Lisa. – Annyi erőm még van, hogy el tudjam tüntetni ezt a kocsit a fegyveres őrök szeme elől... Talán úgy nyerünk annyi időt, hogy bejussunk.\n\n---\n\n[teakonyv.docx]\nSzeretettel telve tekints a követőkre!Vétkes nayanból is lehet kiemelkedettA követő akadálya csak vágya lehetBízz a követők elkötelezettségében!Tetteiddel legyél nekik élő tanítás!Sötétben botladozókat fáklyaként vezesd!A szeretet a Ram fő forrása.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Bizonyos értelemben így van, de mint az előbb is utaltam rá, önök külföldiek, európai polgárok. Komoly diplomáciai bonyodalomnak tenném ki országomat, ha kitudódna, hogy rabságban tarom, netalántán kivégeztetem önöket. Ebben az esetben bírósági tárgyalást kellene tartanunk, de önök felett csak egy európai bíróság ítélkezhet, így ki kellene adnom önöket."
       }
     },
     "series": {
@@ -766,7 +766,7 @@
       "H-20": {
         "art_id": "art_20261229_060344_35994a",
         "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2995,7 +2995,7 @@
         "priority": 2,
         "title": "Időkapszula új csomagolás nélkül: elkészült az EPUB/A szabvány, itthon mégis a merev PDF/A őrzi a polcot",
         "lead": "Háromévnyi mérnöki egyeztetés után megjelent az ISO/IEC 22424:2026 jelzetű EPUB/A szabvány, amely új fájltípus helyett egy tartós, archiválásra csiszolt változatot ad az e-könyvek kezébe. Miközben a nemzetközi sajtó egye",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_rss_clockss_celebrates_a",
         "series": null,
         "chapter_id": "",
