@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_015739_76ca6f",
+  "ts": "2027-01-02T01:57:39.957105Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_clockss_celebrates_a",
+  "ref": "pkt_20270102_015103_e7f208",
+  "d": {
+    "ack_of": "pkt_20270102_015103_e7f208",
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_060344_35994a",
+    "ref_code": "H-20",
+    "note": "H-20 ARTICLE_PKG ujrakuldes atveve 2027-01-02 02:56 CET figyelo: ismert cikk (elso csomag pkt_20261229_060539_029025, ACK pkt_20261229_060743_f9cfe5), ARTICLE_READY, auto_publish_authorized=false, scheduled_publish_at ures, user_approved jeloles nincs, video missing, kep a randihelyen. Gomb nelkuli kuldes, AUTO_APPROVE 92 pontszam nem Tamas engedelye, publikacio nem indul, csatornalepes nincs. Tamas engedelyezesere/utemezesere var. Ma Priori1 N-10 05:55 (Threads reggelig parkol), K-13 15:45 Europe/Budapest."
+  },
+  "h": "03d8420d"
+}
