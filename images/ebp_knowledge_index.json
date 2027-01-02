@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_042357_65beaa",
-  "ts": "2027-01-02T04:23:57+00:00",
+  "id": "pkt_20270102_042756_5e2ec0",
+  "ts": "2027-01-02T04:27:56+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "5257fea4",
+  "h": "9654d4a8",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:23:57+00:00",
+    "updated_at": "2027-01-02T04:27:56+00:00",
     "series_count": 1,
     "article_count": 90,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nndége a hídtartó cölöphöz kötözte lovát, majd felhúzott felleghajtószegéllyel, kimért léptekkel átkelt a hangosan dübörgő patak felett. Úgy tűnt, mintha vízen járna; sarkantyús lovaglócsizmája bokáig merült a rohanó tajtékok közé. Buthell tiszteletadó megh\n\n---\n\n[egi_haboru.docx]\nJoe elképzelte az anyját, magas, erős alakját, azzal az élénkvörös, hosszú hajjal, amivel általában ámulatba ejtette maga körül a férfiakat. Természetesen az apja is ezek közé a férfiak közé tartozott, immár több mint tizenöt éve. Csak őt még külön megbabonázta az anyja azokkal a világító zöldeskék szemeivel is, így aztán ennek eredményeként lett ő, Joe Scarrey. Apja soha nem is titkolta, hogy boszorkánynak tartja a nőt, akit úgy vett el feleségül egyetlen hónap ismeretség után, hogy előtte még egyáltalán nem tervezett házasságot, soha ebben az életben. Viszont ez a szerelmi bűbáj töretlenül kitartott már másfél évtizede, Joe pedig többször ráébredhetett, hogy iszonyú szerencsés, amiért ilyen szülei vannak. Főleg az anyját, Lisát csodálta, mert úgy gondolta, nem lehet semmi elviselni az apját, amikor hetekig jóformán csak enni és aludni jár ki egy-egy műve megírása alatt, és olyankor még"
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\n– Mielőtt lehányta anyám beszakadt fejű hulláját egy félvödörnyi vérrel – szakadt ki a másikból, sírósan remegő hangon. Mégsem tört ki zokogásban, hanem izzó szemmel, összeszorított állkapoccsal vizsgálta pár pillanatig Alexet, majd folytatta: – Ott jött rá az öreg, hogy neki annyi. Még azt tudta kinyögni, hogy „a botom”, aztán vége volt. És én visszaszereztem ezt a botot – emelte meg a paravánnak támasztott sétabotot, amit az öreg hajóskapitány pontosan ugyanolyan jól ismert, mint a fiú. Ez volt hát, ami miatt két embernek meg kellett halnia, és a fiú kész volt beavatni őt a titkába. Alex beleegyezően bólintott, miközben visszahúzta a kezét. Nem játszadozott tovább, és a fiú megértette. Az alku megköttetett.\n\n---\n\n[egi_haboru.docx]\n– Hát mi! Mi négyen vagyunk a hadirokkantak, nekem a karom van begipszelve, Judithnak a lába, Pici Billnek cipzáras lett az arca, Bearnit meg már tudod, ő az űrhajós – sorolta lelkesen Steve.\n\n---\n\n[Olmudreg_hu.docx]\n– Kövessük a példájukat! – szólt lelkesen Olmud. Amióta megbizonyosodtak róla, hogy a farkastestvérek mégis életben maradtak, sőt, a quetter tábort is jó érzékkel elkerülték, az elf fiú szinte ragyogott. Minthogy tormalaput is sikerült kerítenie a vállára, mostanra alig maradt a rövid repülésének emlékéből némi véraláfutásnál több. Ha tudta volna, merre menjen, már rég előre rohan, hogy minél előbb viszontláthassa kedvesét."
       }
     },
     "series": {
