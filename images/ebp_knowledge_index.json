@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270101_215702_0ff5c1",
-  "ts": "2027-01-01T21:57:02+00:00",
+  "id": "pkt_20270102_015107_6b77da",
+  "ts": "2027-01-02T01:51:07+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "efd8a62f",
+  "h": "fb6f621e",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-01T21:57:01+00:00",
+    "updated_at": "2027-01-02T01:51:07+00:00",
     "series_count": 1,
     "article_count": 85,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Azt nem hiszem. Olyan lények kergettek egy össze-vissza kacskaringózó lépcsőházban, amilyeneket még filmen se láttam. – Joe maga sem tudta, miért beszél az álmáról ennek az idegen nőnek. Talán csak az előbbi elszólását akarta némiképp magyarázni. – Most még minden olyan zavaros. Néha tudom álmomban, hogy csak álmodom, máskor meg olyan élethű minden… amikor meg ébren vagyok, akkor még furcsább.\n\n---\n\n[Olmudreg_hu.docx]\nA két sas igyekezett vissza a tenger felől. Az elől haladó erőteljes csapásokkal küzdötte magát előre. Karmai közt súlyos terhet cipelt – Madárkirály ernyedt testét. A másik madár ekkor fordult szembe egy nyomukba eredt quetterrel. Néhány szárnycsapással iszonyú sebességre tornázta fel magát, hogy aztán teljes lendületével csapódhasson bele. A másik sem volt telesen felkészületlen az ilyesféle támadásokkal szemben: sikerült fogadnia a becsapódást, és a szétrebbenő tollfelhő igen csak kérdésessé tette, melyikük is sérült meg komolyabban. Mintha csak mindketten zsákmánynak tekintenék a másikat – egyik sem eresztett a szorításából. Összegabalyodva forogtak, pörögtek a tetők felé zuhantukban. Alig tízméternyire váltak szét, csak hogy újra egymásnak ronthassanak.\n\n---\n\n[feltoltesek1.docx]\n- Amint látja, a KAIZEN 07 LIN 117 szabvány szerint épült munkaállomás van itt is. - lépet elé egy deresedő hajú, acélkék tekintetű nő. Névről ugyan nem ismerte, de tudta, kiről van szó: szívesen lett volna az ő munkakörében."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nKiemelkedettnek Rhonogul a szeretetSzeretetét szórja maga köré szüntelenSzeretetéből táplálkoznak a követőkEttől ébred kínjaiból a méltó nayanSzeretet teszi értelmessé a láthatótÓvja a semmivéhullástól az anyagotÍgy a legegyetemesebb érzés.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nÖles léptekkel sietett oda, majd elkezdte húzni a fedélzetmestertől átvett kötelet, miközben mögötte a búvárharang lassan visszakerült a hajó gyomrába. Egy pillantással felmérte, hogy ezzel most jó ideig nem merülnek sehová. A kötél viszont túl könnyen jött felfelé. Nagyon remélte, hogy a bolond kölke nem úszik felfelé. Igaz, ha meg már levegője nincs, mi mást tehetne? A kötél azonban elfogyott és a végén nem volt senki. Csak egy tenyérnyi lapocska fityegett a karabinerbe akasztva. Alex a zsebébe túrt a lámpájáért, felkattintotta, hogy el tudja olvasni a lapkára karcintott szöveget:\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Egy család. Azon kívül már teletömted a fejedet mindenféle tudással. A legtöbb testvéred, amikor hozzánk kerül, még azt sem tudja, kik is voltak valójában az ősei. Neked már csak rostálni és rendszerezni kell a dolgokat. Neked csak a nagy öregek nyelvét kell tanulnod nálunk.\n\n---\n\n[feltoltesek1.docx]\nHa az anyja látja odaátról, biztosan szégyenkezik miatta. A szégyen ismét felhozta a régi képet: anyját, ahogy a korházban lekapcsolják a gépről. Az élettelen arcra mintha a keserű megbántottság maszkját fagyasztotta volna a halál."
       }
     },
     "series": {
