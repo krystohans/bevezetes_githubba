@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_044754_9ef4fa",
-  "ts": "2027-01-02T04:47:54+00:00",
+  "id": "pkt_20270102_045805_00fb29",
+  "ts": "2027-01-02T04:58:05+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3e559162",
+  "h": "2eb46739",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:47:54+00:00",
+    "updated_at": "2027-01-02T04:58:05+00:00",
     "series_count": 1,
-    "article_count": 91,
+    "article_count": 92,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nHát persze! Ezért tartja fogva a családomat, ezért akasztotta a nyakamba kolonc papját, ezért intézett el már vagy fél tucat kínnal-keservvel felkutatott kránvérűt, s próbál félreállítani engem is úton, útfélen! Tanító jelleggel! – aztán hirtelen dühödte\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[egi_haboru.docx]\nJoe ismét elszámolt magában tízig, miközben azon vacillált, sírjon, vagy röhögjön a dilidoki értetlenségén. Aztán inkább nagyon-nagyon nyugodt hangon, szinte tagolva azt válaszolta:"
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nAlex szitkozódva csapta le a motorháztetőt. Rohamosan sötétedett, és a hideg kezdte az ujjaiba enni magát. A régi Buick generátorszíja visított már vagy egy hónapja, de persze arra se kapott pénzt. Talán vehetett volna repülőjegyet... de akkor nézhetné, miből fizeti a lakást a jövő hónapban. Átkozottul messze volt még Los Angelestől.Hunyorogva szétnézett, merre tudná a leghamarabb megoldani frissen támadt problémáját. A kisvárost, aminek a nevét se tudta, szerencsére még nem hagyta el. Nem lehetett messze a végétől; amerre csak nézett, sivatagi farmerépületeket, meg néhány telephelyet látott. Az alkony sötét színekkel festette át az összes alakot. Az egyik kerítéssel körbevett udvaron autók sorakoztak. Egy elmaradhatatlan használtautó-kereskedés. Alex nekigyürkőzött, hogy nehéz tragacsát az út szélére tolja. Míg a lehúzott ablakon keresztül kormányzott, s vállát az ablakkeret gumijának f\n\n---\n\n[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik."
       }
     },
     "series": {
@@ -632,12 +632,35 @@
             "subtopic": "A Könyvtárszoba csendje és a Kincses Leltár kincsei",
             "url": "",
             "status": "ARTICLE_READY"
+          },
+          {
+            "art_id": "art_20270102_045651_738f39",
+            "ref_code": "N-20",
+            "ep": 46,
+            "title": "Két tenyér között a mese: mitől lesz igazán a tiéd a Krystálykönyv?",
+            "chapter_id": "konyv_utja_kryst_p2p_nft",
+            "subtopic": "Kézből kézbe a Betűk Tengerén: A Krystálykönyv szabad útja",
+            "url": "",
+            "status": "ARTICLE_READY"
           }
         ],
-        "next_ep": 46
+        "next_ep": 47
       }
     },
     "hypertext_graph": {
+      "N-20": {
+        "art_id": "art_20270102_045651_738f39",
+        "title": "Két tenyér között a mese: mitől lesz igazán a tiéd a Krystálykönyv?",
+        "status": "ARTICLE_READY",
+        "category": "daily_0555",
+        "priority": 1,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-36",
+          "K-45"
+        ]
+      },
       "K-45": {
         "art_id": "art_20270102_044139_6ddddb",
         "title": "Óramű a könyvjelző mögött: hogyan őrzi titkainkat a Könyvtárszoba és a Kincses Leltár?",
@@ -1910,8 +1933,10 @@
           "konszenzus"
         ],
         "subtopics": [],
-        "covered_articles": [],
-        "covered_count": 0
+        "covered_articles": [
+          "art_20270102_045651_738f39"
+        ],
+        "covered_count": 1
       },
       {
         "num": 15,
@@ -1983,6 +2008,99 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270102_045651_738f39",
+        "ref_code": "N-20",
+        "category": "daily_0555",
+        "priority": 1,
+        "title": "Két tenyér között a mese: mitől lesz igazán a tiéd a Krystálykönyv?",
+        "lead": "Régen elég volt egy tintával odapingált név a belső borítóra, hogy a kölcsönadott regény becsülettel hazataláljon a szomszédból. Abrigó vizein ezt a régi, szép bizalmat kelti életre a Krystálykönyv — csakhogy sokkal bizt",
+        "status": "ARTICLE_READY",
+        "tid": "thr_kalauz_ep46",
+        "series": {
+          "sid": "ser_ebookpirates_kalauz",
+          "ep": 46,
+          "chapter_id": "konyv_utja_kryst_p2p_nft",
+          "subtopic": "Kézből kézbe a Betűk Tengerén: A Krystálykönyv szabad útja",
+          "prev_art_id": "art_20270102_044139_6ddddb",
+          "prev_ref_code": "K-45",
+          "prev_url": "",
+          "next_hint": ""
+        },
+        "chapter_id": "konyv_utja_kryst_p2p_nft",
+        "subtopic": "Kézből kézbe a Betűk Tengerén: A Krystálykönyv szabad útja",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "krystalykonyv"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [
+          "K-36",
+          "K-45"
+        ],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261229_052205_c05833",
+            "ref_code": "K-36",
+            "title": "Ahol egyetlen kredit csendesebb, mint a főkönyv: éjszakai alku Hortenzi Mama pultjánál",
+            "lead": "A nagy digitális könyvesboltokban a birtoklás gyakran olyan, mint egy láthatatlan bérleti szerződés, amelyet éjfélkor írtak alá apró betűkkel. Abrigó kék fényű ",
+            "url": "",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 36,
+              "chapter_id": "piac_es_ebank_penz_utja",
+              "subtopic": "9.2. A Kalózpiac (`piac_oldal.html`) és Hortenzi Mama",
+              "prev_art_id": "art_20261229_050217_2fd91b",
+              "prev_ref_code": "K-35",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261227_045622_cdd6e9",
+            "ref_code": "N-13",
+            "title": "Amikor két csilingelő kocka okosabb a kapitánynál: egy arany-bársony este a Betűk tengerén",
+            "lead": "Kedves Olvtársak! Vannak napok, amikor az iránytű csődöt mond, a térkép csak hallgat, és egyetlen arany-bársony ablakban két guruló kockára bízzuk a becsületünk",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-ket-kocka-179503406",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 34,
+              "chapter_id": "minijatekok_hartyavadaszat_kocka",
+              "subtopic": "8.2. 3D D100 Kockapróba (`minigame_dice.html`) és `game_oldal.html`",
+              "prev_art_id": "art_20261226_045614_6beec1",
+              "prev_ref_code": "N-12",
+              "prev_url": "https://www.patreon.com/u65968802/posts/dupla-vagy-semmi-179412830",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261221_223130_39c23d",
+            "ref_code": "K-27",
+            "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+            "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+            "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 27,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+              "prev_art_id": "art_20261221_220120_2385d2",
+              "prev_ref_code": "K-26",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T04:56:51+00:00"
+      },
       {
         "id": "art_20270102_044139_6ddddb",
         "ref_code": "K-45",
