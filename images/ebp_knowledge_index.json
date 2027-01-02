@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_032817_6830a2",
-  "ts": "2027-01-02T03:28:17+00:00",
+  "id": "pkt_20270102_033633_d12737",
+  "ts": "2027-01-02T03:36:33+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "7253a93d",
+  "h": "2ff47b4a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:28:17+00:00",
+    "updated_at": "2027-01-02T03:36:33+00:00",
     "series_count": 1,
     "article_count": 87,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[egi_haboru.docx]\n– Persze, addigra kitalál valamit a szüleivel, a barátaival az osztályból, ami hihetőnek tűnik… - Joe hirtelen azt érezte, hogy egy erős kéz grabancon ragadja, és szinte kiemeli az ágyból: – Nem, fiatalember! Ha nem  hajlandó elmondani, mi történt, teszek róla, hogy igen hosszú rehabilitációra küldjék az ACT-be! Hallott már róla, remélem!\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nRaun a partra kecmergett, megvárta, amíg nagyjából kicsurog a víz a nadrágjából, aztán pár lépéssel lentebb ment a sziklafal tetején és áthajolt a perem fölött. Legalább harminc kutya vonított, csaholt morgott és üvöltött alatta. Majd meg ette őket a fene"
+        "krystohans_mu_resztletek": "[teakonyv.docx]\n19*A nép kiemelkedése a nép halálaKínok közt oldódnak fel a kötelékeiRhonogul szellemében megszűnik az egóElenyészik a népek akarata, gőgjeÖnhittségei mind értelmetlenné válnak Egyetlen fajjá olvasztja a Ram erejeÚjjászületik természetében.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki."
       }
     },
     "series": {
