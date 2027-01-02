@@ -1,0 +1,22 @@
+{
+ "v": "EBP-N1",
+ "proto": "1.2",
+ "id": "pkt_20270102_052536_87c163",
+ "ts": "2027-01-02T05:25:36.804415+00:00",
+ "src": "indy",
+ "dst": "kikialto",
+ "op": "VERDICT",
+ "tid": "thr_daily_20261224",
+ "ref": "pkt_20270102_045508_0a3b84",
+ "d": {
+  "muse_status": "PATREON_LIVE",
+  "art_id": "art_20261224_045656_62804b",
+  "ref_code": "N-10",
+  "note": "N-10 Patreon Free elo fejleckeppel a torzs elejen, duplikacio-ellenorzes utan. Koztes VERDICT azonnal a Patreon-linkkel, hogy a Szerkesztosegben a statusz publikaltra valtson. Kor folytatodik: TikTok + FB-csoport, Instagram, Threads Tamas dontese szerint reggelig parkol, X. PUBLISH_GO pkt_20270102_045508_0a3b84, CLAIM pkt_20270102_045754_afd79a.",
+  "links": {
+   "patreon": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
+   "video_file": "images/art_20261224_045656_62804b_video_9x16.mp4"
+  }
+ },
+ "h": "ee26a894"
+}
