@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_034408_f2cee4",
-  "ts": "2027-01-02T03:44:08+00:00",
+  "id": "pkt_20270102_034413_aab977",
+  "ts": "2027-01-02T03:44:13+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "543a15b9",
+  "h": "4bbaa3b1",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:44:08+00:00",
+    "updated_at": "2027-01-02T03:44:13+00:00",
     "series_count": 1,
     "article_count": 88,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[teakonyv.docx]\nHa kapod a rosszat, akkor tudod, mi a jóHa megkapod a jót, nem tudod meg, mi a rosszEzért ismerhető csak kínokon át az útAmi a kiemelkedettséghez elvezetÍgy lelheted meg múlhatatlan értékeidMikért érdemes véred áldozva küzdenedEttől a kiemelkedés útja.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Természetesen. Az erős érzelmeket, zaklatott gondolatokat mindig megérzem, tisztán látom. Igaz, csak akkor, ha az a valaki eléggé figyelmetlen, vagy feszélyezetlen hozzá, hogy hagyja szétterjedni ezeket."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nl tarkítva összeparancsolja a kutyákat, aztán visszahúzódott a párkány biztonságosabb oldalára. Örült, hogy ezt a napot is sikerült veszteségek nélkül megúsznia (hacsak az ingét nem számította annak), ám öröme eltörpült amellett a boldogság mellett, amit a\n\n---\n\n[Olmudreg_hu.docx]\nA törzsfő farkastestvérei is az erdőt választották, így most megfogyatkozott családja körében, komor tekintettel nézett végig a törzsön, majd egyetlen intéssel a hegyek felé, útjára indította őket. Nem kellett szavakat pazarolnia rájuk; a reggel a megszokott rend szerint zajlott. Ideje volt indulni, ha nem akarták, hogy terelőjük, a Zrogdavar beérje őket. Mejime egy gyors pillantással nyugtázta, hogy Olmud szintén visszatért kisebb-nagyobb dolgáról. A fiú szülei mellé sorolt, úgy tűnt, a fázós reggel őt is visszahúzódóbbá tette. Mejime nem bánta különösebben, hogy nem kell hallgatnia bugyuta áradozásait, kétértelmű tréfáit. Jobb is így, hogy a szüleinek segít, hiszen a Zrogdavar már napok óta nem jött…"
       }
     },
     "series": {
