@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_034413_aab977",
-  "ts": "2027-01-02T03:44:13+00:00",
+  "id": "pkt_20270102_034748_314deb",
+  "ts": "2027-01-02T03:47:48+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "4bbaa3b1",
+  "h": "5a6dbe05",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:44:13+00:00",
+    "updated_at": "2027-01-02T03:47:48+00:00",
     "series_count": 1,
     "article_count": 88,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nIdebent ugyan nem sokat lehet érzékelni mindebből, de azért vannak hatásai. A humanitáriusok, ha lehet még többen gyülekeznek az egykori Nagytemplom előtt, hogy a kintiekért tűntessenek.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nl tarkítva összeparancsolja a kutyákat, aztán visszahúzódott a párkány biztonságosabb oldalára. Örült, hogy ezt a napot is sikerült veszteségek nélkül megúsznia (hacsak az ingét nem számította annak), ám öröme eltörpült amellett a boldogság mellett, amit a\n\n---\n\n[Olmudreg_hu.docx]\nA törzsfő farkastestvérei is az erdőt választották, így most megfogyatkozott családja körében, komor tekintettel nézett végig a törzsön, majd egyetlen intéssel a hegyek felé, útjára indította őket. Nem kellett szavakat pazarolnia rájuk; a reggel a megszokott rend szerint zajlott. Ideje volt indulni, ha nem akarták, hogy terelőjük, a Zrogdavar beérje őket. Mejime egy gyors pillantással nyugtázta, hogy Olmud szintén visszatért kisebb-nagyobb dolgáról. A fiú szülei mellé sorolt, úgy tűnt, a fázós reggel őt is visszahúzódóbbá tette. Mejime nem bánta különösebben, hogy nem kell hallgatnia bugyuta áradozásait, kétértelmű tréfáit. Jobb is így, hogy a szüleinek segít, hiszen a Zrogdavar már napok óta nem jött…"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nHa az anyja látja odaátról, biztosan szégyenkezik miatta. A szégyen ismét felhozta a régi képet: anyját, ahogy a korházban lekapcsolják a gépről. Az élettelen arcra mintha a keserű megbántottság maszkját fagyasztotta volna a halál.\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa a legalázatosabbŐ szolgál a legnagyobb áldozattal mindenkitKész akár nayannak is szolgálni halállalMeghalni a vezetőért Ram szellemébenHátán cipelni a bukottat, ha menthetőVagy megszabadítani az élet terhétőlLegyen akár királynak gyermeke.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?"
       }
     },
     "series": {
@@ -631,7 +631,7 @@
       "H-25": {
         "art_id": "art_20270102_032314_62ef60",
         "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -641,7 +641,7 @@
       "H-24": {
         "art_id": "art_20270102_020305_4f9676",
         "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1994,7 +1994,7 @@
         "priority": 2,
         "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
         "lead": "Elég egyetlen jól sikerült sorozatpremier, hogy emberek milliói azonnal könyvet akarjanak — lehetőleg még azelőtt, hogy kihűlne a kanapén maradt pattogatott kukorica. Kár, hogy a lelkesedés sebességéhez a kiadói jogok és",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_rss_harry_potter_drama_s",
         "series": null,
         "chapter_id": "",
@@ -2057,7 +2057,7 @@
         "priority": 2,
         "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
         "lead": "Amikor a szerény e-könyv-olvasó észrevétlenül fémvázas ékszerdobozzá drágul, a leleményes olvasó nem a bankkártyájához nyúl, hanem csavarhúzó helyett a telefonja beállításaival farag papírt az üvegből.",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_rss_kindle_prices_jumped",
         "series": null,
         "chapter_id": "",
