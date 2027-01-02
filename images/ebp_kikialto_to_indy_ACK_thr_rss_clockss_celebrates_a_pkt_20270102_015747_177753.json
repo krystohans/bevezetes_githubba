@@ -1,0 +1,16 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_015747_177753",
+  "ts": "2027-01-02T01:57:47+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_rss_clockss_celebrates_a",
+  "ref": "pkt_20270102_015739_76ca6f",
+  "h": "d02dc468",
+  "d": {
+    "received_op": "ACK",
+    "ref_id": "pkt_20270102_015739_76ca6f"
+  }
+}
