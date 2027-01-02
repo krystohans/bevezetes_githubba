@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_045805_00fb29",
-  "ts": "2027-01-02T04:58:05+00:00",
+  "id": "pkt_20270102_052551_f74082",
+  "ts": "2027-01-02T05:25:51+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2eb46739",
+  "h": "5fe80f92",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:58:05+00:00",
+    "updated_at": "2027-01-02T05:25:50+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nAlex szitkozódva csapta le a motorháztetőt. Rohamosan sötétedett, és a hideg kezdte az ujjaiba enni magát. A régi Buick generátorszíja visított már vagy egy hónapja, de persze arra se kapott pénzt. Talán vehetett volna repülőjegyet... de akkor nézhetné, miből fizeti a lakást a jövő hónapban. Átkozottul messze volt még Los Angelestől.Hunyorogva szétnézett, merre tudná a leghamarabb megoldani frissen támadt problémáját. A kisvárost, aminek a nevét se tudta, szerencsére még nem hagyta el. Nem lehetett messze a végétől; amerre csak nézett, sivatagi farmerépületeket, meg néhány telephelyet látott. Az alkony sötét színekkel festette át az összes alakot. Az egyik kerítéssel körbevett udvaron autók sorakoztak. Egy elmaradhatatlan használtautó-kereskedés. Alex nekigyürkőzött, hogy nehéz tragacsát az út szélére tolja. Míg a lehúzott ablakon keresztül kormányzott, s vállát az ablakkeret gumijának f\n\n---\n\n[teakonyv.docx]\nHarcos, ha sereget vezet, Rammá lényegülStratégiája Rhonogulban gyökerezikNem feszül ellenfél ereje ellenébenNem szorítja elkeseredett küzdelemreNem pazarolja harcosok életerejétA változások előnyét követi terveSerege így győzedelmeskedik."
+        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Nem. És ha rajtam múlik, ennyiből változni is fog az elfek eljövendölt történelme! És most én is jósolok nektek valamit! – emelte fel a hangját a fiú, akit eddigre kissé megszédített a rengeteg beszéd közben leöblített sok pohár nektarin. – Holnap, az üldözésre indulók között ott lesz egy ifjú harcos, aki ha kell, az életét áldozza az elrabolt hölgyekért! – Felállt. – Mert nagyon mérges vagyok ám, amiért megették a szarvastestvéremet, és mert nem vihettem táncba ma este azt a kedves Noyakét!\n\n---\n\n[Alomba_ebredve(munka).docx]\nAmikor behúzta maga után az ajtót, kellemes izgalommal gondolt arra, hogy a szexfilmet elfelejtette kivenni a lejátszóból. Már most tudta: rohadt türelmetlenül fogja várni a munkaidő végét.\n\n---\n\n[feltoltesek1.docx]\nA kezelések persze sokat segítettek, Péter hamarosan a munkájához is visszatérhetett, de az amúgy is zárkózott orvosból végképp kiégett valami. Élte a pedantériás életét, aminek egyetlen értelme a laborban végzett munkája lett. Se család, se barátok, csak az egymás utáni kisérletek, és a rájuk kidolgozott ellenőrző kísérletek, fejlesztések és bétázások. Valahol a tudata peremén érzékelte, hogy miért teszi tönkre az életét, de megnevezni soha nem volt mersze.\n\n---\n\n[teakonyv.docx]\nRhonogul szellemében légy ura nayannakParancsod következménye így Ramból fakadTudni fogod, miként támadhatnak ellenedAkár a küzdelmeket is elkerülhetedNem kell feltárnod erődet és hatalmadatMegfelelő mértékben adod a kínokatUralkodsz a bátorságod felett."
       }
     },
     "series": {
@@ -1010,10 +1010,10 @@
       "N-10": {
         "art_id": "art_20261224_045656_62804b",
         "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "daily_0555",
         "priority": 1,
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
         "fb_group_url": "",
         "pending_outbound_refs": []
       },
@@ -4685,7 +4685,7 @@
         "priority": 1,
         "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
         "lead": "Egy eredetileg bütykölőknek szánt E Ink apróság, amely az előlapi világításnak és a CrossPointnak köszönhetően szempillantás alatt meghitt mini e-olvasóvá válik. És ami a legjobb benne: esze ágában sincs lakat alá zárni ",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_daily_20261224",
         "series": null,
         "chapter_id": "",
@@ -4699,7 +4699,7 @@
           "digitalis_olvasas",
           "drm_mentes"
         ],
-        "patreon_live_url": "",
+        "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
         "patreon_draft_url": "",
         "fb_group_url": "",
         "pending_outbound_refs": [],
