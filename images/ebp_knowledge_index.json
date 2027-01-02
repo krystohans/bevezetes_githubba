@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_015751_820921",
-  "ts": "2027-01-02T01:57:51+00:00",
+  "id": "pkt_20270102_020550_a858c8",
+  "ts": "2027-01-02T02:05:50+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9049a275",
+  "h": "a3355150",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T01:57:51+00:00",
+    "updated_at": "2027-01-02T02:05:49+00:00",
     "series_count": 1,
-    "article_count": 85,
+    "article_count": 86,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA szoba otthonosan, bár kevés bútorral volt berendezve. A halovány fény egy apró, kerek asztalt, faragott székeket sejtetett, a sarokban álló múlt századi fésülködőasztal tükrét színezüstté varázsolta, mellette a homályban utazóláda bújt meg. A központi, és egyben legnagyobb helyet franciaágy méretű szivacs foglalta el, melyen a két összefonódó meztelen test feküdt, fehér bőrükön megcsillant a gyönyör verítéke.\n\n---\n\n[feltoltesek1.docx]\n- Nagyszerű! -A nő hangja pattogott, mint aki egy sokkal fontosabb dolog helyett fecsérli itt az idejét. - Kérem, ismerje meg az ügynökünk jelentését, utána fél óra pihenőt kap, utána várjuk a rendkívüli ülésen, itt. Szükségünk van a tapasztalatára, és a szaktudására. Államügy. Ott a portja - mutatott csontos ujjával egy kopottra kiült csatlakozóhelyre a labor bejáratától két lépésre. Még az ujja is egy felkiáltójelhez hasonlított.\n\n---\n\n[egi_haboru.docx]\n– Pont nem. A krokodilok természetes körülmények között nem kezdenek el csapatostul egy autóra támadni. Ez nagyon természetellenes viselkedés. Nem is tudom, honnan kaphattak ennyi negatív hatalmat, ami így elbolondította őket."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nÉs az a szürkés szőrű, sárga szemű perzsa is egyetlen lompos ugrással mellette termett, végigcsiklandozta a hasát, mintegy felületesen figyelmeztetve, hogy a Való Világ követelései rá is vonatkoznak.\n\n---\n\n[Olmudreg_hu.docx]\nMintha csak jelt adott volna ezzel, a többiek is tápászkodni kezdtek. A kevéske hal már régen elfogyott az utolsó szálkáig, és most még nyomottabb hangulatban kezdtek kifelé sorjázni, mint amikor még Olmudot hallgatva letelepedtek az istálló szalmájára.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nKörülöttük hömpölygött a tömeg, a kikötői piacról hazafelé tartó árusok és a dolguk után siető kikötői munkások tömegei árasztották el a mólók felé vezető utat. Alex komótos bálnaként úszott az emberi áramlatokban, a mellette lépkedő fiú viszont idegesen kapkodó tekintettel próbálta megtalálni a réseket, szinte ide-oda ugrált az emberek között. Ehhez mérten az elbeszélése is sokkal szakadozottabbá vált, mint az asztalnál:"
       }
     },
     "series": {
@@ -618,6 +618,16 @@
       }
     },
     "hypertext_graph": {
+      "H-24": {
+        "art_id": "art_20270102_020305_4f9676",
+        "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "N-19": {
         "art_id": "art_20270101_212436_1d63f3",
         "title": "Tűzfalőrség pizsamában: miért szól ránk kéretlenül a Calibre, ha csak olvasni akartunk?",
@@ -1895,6 +1905,70 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270102_020305_4f9676",
+        "ref_code": "H-24",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
+        "lead": "Amikor a szerény e-könyv-olvasó észrevétlenül fémvázas ékszerdobozzá drágul, a leleményes olvasó nem a bankkártyájához nyúl, hanem csavarhúzó helyett a telefonja beállításaival farag papírt az üvegből.",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_kindle_prices_jumped",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "e_olvaso",
+          "kindle",
+          "okostelefon",
+          "digitalis_olvasas",
+          "ebookpirates",
+          "let_lit"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261215_045556_28669e",
+            "ref_code": "N-01",
+            "title": "Csavarhúzó a fedélzeten, távirányító a takaró alatt: felnőttek a 2026-os Kindle-ök",
+            "lead": "Ott szőjük bele természetesen, ahol az új, fémvázas prémium Kindle-generáció 50–73%-os árugrását idézzük fel, mintegy visszautalva arra, hogyan léptek szintet a 2026-os modellek.",
+            "url": "https://www.patreon.com/u65968802/posts/csavarhuzo-alatt-178403608",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_043101_a4f973",
+            "ref_code": "H-04",
+            "title": "Csendes menedék a zajos gépóceánon: tíz éve nem látott lendülettel szárnyal a Kindle",
+            "lead": "A telefonos szürkeárnyalatos trükk és a zajos értesítések elől való menekülés kapcsán hivatkozzunk rá, megmutatva, miért keresnek az olvasók egyáltalán csendes menedéket a csipogó okostelefonjuk helyett.",
+            "url": "https://www.patreon.com/u65968802/posts/csendes-menedek-178230989",
+            "series": null
+          },
+          {
+            "art_id": "art_20261215_000039_d3c263",
+            "ref_code": "H-08",
+            "title": "Hat és fél milliárd oldalnyi gőzerő: kiderült, mit faltak a brit olvasók 2026-ban",
+            "lead": "Kedves Olvtársak, kapaszkodjunk meg a léghajó korlátjában, mert a friss brit hajónaplók szerint havi hat és fél milliárd digitális oldalon száguldott át az olva",
+            "url": "https://www.patreon.com/u65968802/posts/hat-es-fel-mit-179252510",
+            "series": null
+          },
+          {
+            "art_id": "art_20261214_200123_21d634",
+            "ref_code": "H-07",
+            "title": "Mélytengeri kihívó az ősi betűk tengerén: hat hüvelyknyi csenddel száll szembe az óriással az XTEINK X6",
+            "lead": "A digitális tinta sötét vizéből egy új, hat hüvelykes sziluett emelkedik ki: az apró zsebolvasóiról ismert XTEINK egy egyszerű, láncok nélküli eszközzel készül ",
+            "url": "https://www.patreon.com/u65968802/posts/melytengeri-az-178277094",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T02:03:05+00:00"
+      },
       {
         "id": "art_20270101_212436_1d63f3",
         "ref_code": "N-19",
