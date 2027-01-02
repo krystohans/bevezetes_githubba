@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_044752_0ace47",
-  "ts": "2027-01-02T04:47:52+00:00",
+  "id": "pkt_20270102_045803_b51467",
+  "ts": "2027-01-02T04:58:03+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "d673f530",
+  "h": "de917fba",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20270102_045651_738f39",
+        "t": "Két tenyér között a mese: mitől lesz igazán a tiéd a Krystálykönyv?",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20270102_044139_6ddddb",
         "t": "Óramű a könyvjelző mögött: hogyan őrzi titkainkat a Könyvtárszoba és a",
@@ -170,23 +187,6 @@
         ],
         "pu": "",
         "sc": "2027-01-01T04:55:00Z"
-      },
-      {
-        "id": "art_20261230_045916_d6b678",
-        "t": "Csonka mondat az arab világból, egymilliós számla itthon: miért előzi ",
-        "st": "SOCIAL_SHARED",
-        "dec": "APPROVED",
-        "ms": "SOCIAL_SHARED",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "https://www.patreon.com/u65968802/posts/csonka-mondat-az-179819869",
-        "sc": "2026-12-31T04:55:00Z"
       }
     ]
   }
