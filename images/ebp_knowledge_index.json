@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_033826_96f02a",
-  "ts": "2027-01-02T03:38:26+00:00",
+  "id": "pkt_20270102_033930_ea57f7",
+  "ts": "2027-01-02T03:39:30+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "dca41448",
+  "h": "06db0e93",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:38:26+00:00",
+    "updated_at": "2027-01-02T03:39:29+00:00",
     "series_count": 1,
     "article_count": 87,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\n– Hallhattad. – A törzsfő elfogadta a segítő kezeket. Asszonya és lányai támogatásával indult a házak közé. Szemmel láthatóan még nem tette túl magát az előbbi élményen, talán még most sem hitte igazán, hogy életben van. Nem csak a hangja, egész teste reszketett.\n\n---\n\n[egi_haboru.docx]\nJoe csupán a szeme sarkából látta, amikor a mentő felkapcsolta a fényszirénát, majd a hangot is meghallotta. Az éles visítás kissé megzavarta a hüllőket, de csak a mentő közelében lévőket késztette menekülésre. A meglassult jármű az istennek sem akart odaérni hozzájuk. Viszont a Joe által látott repedések fölött simán átgurult, mintha azok ott se lennének."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?\n\n---\n\n[egi_haboru.docx]\nJoe először még próbálta számon tartani a múló perceket. Magában kalkulált, hogyan haladhat az éjszakai ápolónő szobáról szobára. Arra már ő is rájött, hogy nagyon sok betege van a klinikának. Egész nap hallgatta a járkálásukat, a beszűrődő zsibongásukat. Legalább száz autó megfordult napközben a bekötő úton, és voltak teherautók is."
       }
     },
     "series": {
