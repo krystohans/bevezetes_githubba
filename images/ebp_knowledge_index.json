@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_053053_a61f2b",
-  "ts": "2027-01-02T05:30:53+00:00",
+  "id": "pkt_20270102_054334_afa18e",
+  "ts": "2027-01-02T05:43:34+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "91172a32",
+  "h": "0b611795",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T05:30:53+00:00",
+    "updated_at": "2027-01-02T05:43:34+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[egi_haboru.docx]\n– Most már szabadon mehetsz a családodhoz a Waiki erdőbe, nem? A Dobkins vállalatot felszámolták, a fakitermelő részlegeit visszavette az állam, biztosan nem fogják felperzselni az erdőt.\n\n---\n\n[feltoltesek1.docx]\nÉs valaki talált egy ilyen témát. Lelket programoznak. Nem közönséges virtuális karaktert, ami mögött nincs élő személy, valamelyik csatlakozóban révülve, hanem egy valódi személy, aminem nincs valódi teste a világon.\n\n---\n\n[teakonyv.docx]\nHa kapod a rosszat, akkor tudod, mi a jóHa megkapod a jót, nem tudod meg, mi a rosszEzért ismerhető csak kínokon át az útAmi a kiemelkedettséghez elvezetÍgy lelheted meg múlhatatlan értékeidMikért érdemes véred áldozva küzdenedEttől a kiemelkedés útja."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nlapanyagot lelt. Ezt az erősítő italt mindenképpen össze kellett kotyvasztania, ha belátható időn belül fel akarta készíteni az embereit. Márpedig Koso elbeszéléséből kitűnt, hogy elég bizonytalan a helyzetük. Háború készülődik; a parti városokat hullámokb\n\n---\n\n[teakonyv.docx]\nRhonogul harcosa a legalázatosabbŐ szolgál a legnagyobb áldozattal mindenkitKész akár nayannak is szolgálni halállalMeghalni a vezetőért Ram szellemébenHátán cipelni a bukottat, ha menthetőVagy megszabadítani az élet terhétőlLegyen akár királynak gyermeke.\n\n---\n\n[Konyvhalaszok-Ok3.docx]\n– Akkor csitulj el, Krisztó! – intett Alex a mesélésbe feledkező fiúnak. Rögvest átlátta, ha Rosemarg legfőbb szentélyének bármi köze van ehhez a történethez, ez a fogadó nem a megfelelő hely az elbeszélésére. Most nem avathatta be Krisztót, hogy miért, de szerencsére az megértette a jelzését, és elnémult. – Majd útközben a többit!"
       }
     },
     "series": {
@@ -1010,11 +1010,11 @@
       "N-10": {
         "art_id": "art_20261224_045656_62804b",
         "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "category": "daily_0555",
         "priority": 1,
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30250309781253293/",
         "pending_outbound_refs": []
       },
       "N-09": {
@@ -4685,7 +4685,7 @@
         "priority": 1,
         "title": "Amikor a csavarhúzó helyett a regény nyer: mini e-olvasóvá avanzsált az M5Stack PaperMono",
         "lead": "Egy eredetileg bütykölőknek szánt E Ink apróság, amely az előlapi világításnak és a CrossPointnak köszönhetően szempillantás alatt meghitt mini e-olvasóvá válik. És ami a legjobb benne: esze ágában sincs lakat alá zárni ",
-        "status": "BUSY",
+        "status": "SOCIAL_SHARED",
         "tid": "thr_daily_20261224",
         "series": null,
         "chapter_id": "",
@@ -4701,7 +4701,7 @@
         ],
         "patreon_live_url": "https://www.patreon.com/u65968802/posts/amikor-helyett-e-180148119",
         "patreon_draft_url": "",
-        "fb_group_url": "",
+        "fb_group_url": "https://facebook.com/groups/authory/permalink/30250309781253293/",
         "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
