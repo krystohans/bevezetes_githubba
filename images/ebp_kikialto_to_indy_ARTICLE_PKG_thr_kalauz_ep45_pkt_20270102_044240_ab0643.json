@@ -1,0 +1,113 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_044240_ab0643",
+  "ts": "2027-01-02T04:42:40+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ARTICLE_PKG",
+  "tid": "thr_kalauz_ep45",
+  "ref": "",
+  "h": "65d2de7c",
+  "d": {
+    "id": "art_20270102_044139_6ddddb",
+    "ref_code": "K-45",
+    "category": "series_kalauz",
+    "priority": 3,
+    "title": "Óramű a könyvjelző mögött: hogyan őrzi titkainkat a Könyvtárszoba és a Kincses Leltár?",
+    "lead": "Van egy sarok Abrigóban, ahol a zsákmányolt történetek és térképek nem tűnnek el néma mappákban, hanem egy óramű pontosságával működő könyvkincstárban kapnak saját polcot. Bekukkantottunk a Könyvtárszoba csendjébe és a Kincses Leltár finom fogaskerekei közé.",
+    "mood": "verne_krystohans",
+    "chars": 4303,
+    "article_markdown": "Van egy sarok Abrigóban, ahol a zsákmányolt történetek és térképek nem tűnnek el néma mappákban, hanem egy óramű pontosságával működő könyvkincstárban kapnak saját polcot. Bekukkantottunk a Könyvtárszoba csendjébe és a Kincses Leltár finom fogaskerekei közé.\n\nOlvtársak! Valljuk be őszintén: aki egyszer rákap a jó történetekre, abban előbb-utóbb felébred egy megszállott természettudós — olyan, aki gombostűre tűzve szeretné megcsodálni a zsákmányolt lepkéit, nem pedig egy nyirkos pince sarkába hajigálni őket. Nem elégszünk meg azzal, hogy egyszer átfutunk egy kötetet: rendszerezni, polcra állítani, időnként újra kézbe venni akarjuk a felfedezéseinket.\n\nA legtöbb digitális könyvespolc azonban olyan kedélyes, mint egy ablaktalan vámraktár. Ábécésorrendbe kényszerített, néma fájlok fekszenek benne sorban, és amikor fél év múlva visszatérünk egy régi kedvenchez, még a csuklónkon sem érezzük a gyűjtés súlyát — legfeljebb a csodálkozást, hogy *„jé, ezt már megvettem?”*. Pedig egy olvasási élmény ott kezd igazán lélegezni, ahol a háttérben finom, megbízható óramű dolgozik azon, hogy semmi se csússzon be a padlódeszkák résein.\n\n### A csend, amelyben hallani a pergamen suhanását\n\nAhogy belépünk az eBookPirates Könyvtárszobájába, egészen más ritmus fogad, mint a zsivajgó kikötőkben vagy az előző részben bejárt Paideia Könyvszentélyének kávéházi morajában. Ide nem a rohanás kísér el, hanem az a derűs, kissé önelégült kíváncsiság, amellyel egy régimódi műszerész hajol egy frissen összerakott csillagóra fölé. Abrigó kék fényű Holdja épp csak annyi ezüstös világosságot enged be a réseken, hogy a polcokon sorakozó kötetek gerince és a félbehajtott kalóztérképek élei sejtelmesen kirajzolódjanak.\n\nMég a [Fedélzet derengő konzolja](https://www.patreon.com/u65968802/posts/derengo-konzol-179600788) és annak nyolc hívogató gombja is mintha halkabbra venné a zümmögését, amikor itt nézelődünk. Ez az a sarok, ahol a [világtérkép tizenhat vidékén](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241) tett kóborlások végre összeállnak valami személyessé: nem száraz táblázattá, hanem valódi, saját kezűleg gyarapított kabinetté.\n\n### A Kincses Leltár láthatatlan mechanikája\n\nAz igazi bravúr azonban nem a díszes gerinceken, hanem mögöttük lapul. A Kincses Leltár pontosan úgy működik, mint egy lelkiismeretes hajólajstrom, amelyből nem tép ki lapot sem az idő, sem egy balsikerű frissítés: minden megszerzett kötet, térkép és ritka zsákmány megkapja benne a maga pontos rekeszét. Még Holckopf mester is elégedetten biccentene a csapolások láttán — ha ez a szerkezet tartja kézben a gyűjteményt, neked már tényleg csak annyi a dolgod, hogy kényelmesen eldöntsd, melyik fejezetet veszed elő legközelebb.\n\nA magyar olvasók számára ez különösen üdítő kontraszt. Itthon többnyire szétaprózva, három külön alkalmazásba és fél tucat `Majd_elolvasom_vegleges2` nevű mappába száműzve porosodnak a digitális könyveink — jó esetben sejtjük, hol tartottunk, rosszabb esetben még azt sem, egyáltalán megvan-e még a példány. Az eBookPirates ezzel szemben épp a gyűjtögetés emberi, kissé hiú, de nagyon is szerethető oldalát támasztja fel.\n\nRáadásul mindenki mást talál meg benne — szerencsére anélkül, hogy belépéskor kötelező kérdőívet kellene kitölteni. Az olvasó végre egy hanggal és térképpel bélelt, otthonos kuckót kap, ahol nem érzi magát puszta felhasználói azonosítónak. A terjesztők és kincsvadászok itt nézhetik végig elégedett félmosollyal, hogyan duzzad a saját példány- és térképarzenáljuk, a szerzők művei pedig nem egy arctalan futószalag végén landolnak, hanem olyan egyedi, látványos polcra kerülnek, amelyről egy pillanat alatt lejön: itt valaki tényleg törődött a munkájukkal. Mindaz, amit [Abrigó kék holdfénye alatt halászunk](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571), végül itt talál méltó kikötőre.\n\nLegközelebb közelebbről is meglessük, hogyan talál új gazdára egy-egy ritka térkép vagy különleges példány, amikor két elszánt gyűjtő egymásra talál. Addig viszont maradjunk még egy pillanatra ebben a jóleső csendben — elvégre ritka az a könyvespolc, amely nemcsak a történeteket őrzi, hanem egy kicsit rólunk is mesél.\n\n### Kapcsolódó olvasmányok\n\n- [Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet](https://www.patreon.com/u65968802/posts/derengo-konzol-179600788)\n- [Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka](https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241)\n- [Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák](https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571)\n\nForrás: A Könyvtárszoba csendje és a Kincses Leltár – szerkesztőségi témakép (eBookPirates Kalauz).",
+    "sources": [],
+    "patreon_draft_url": "",
+    "patreon_live_url": "",
+    "patreon_url": "https://www.patreon.com/c/u65968802",
+    "img_16x9": "https://raw.githubusercontent.com/krystohans/bevezetes_githubba/main/images/art_20270102_044139_6ddddb_16x9.jpg",
+    "video_status": "missing",
+    "video_file": "",
+    "video_url": "",
+    "video_source": "",
+    "video_prompt": "",
+    "krystohans_verdict": "AUTO_APPROVE",
+    "krystohans_score": 88,
+    "krystohans_model_approved": true,
+    "scheduled_publish_at": "",
+    "scheduled_publish_future": false,
+    "auto_publish_authorized": false,
+    "fb_group_text": "Egy valamirevaló könyvmoly gyűjteni szeret, itthon mégis többnyire szétaprózott mappákban és elfeledett alkalmazásokban porosodnak a digitális köteteink.\n\nÍgy fest egy rendezett digitális gyűjtemény a Könyvtárszobában és a Kincses Leltárban:\n• Saját polcok a névtelen fájllisták helyett — a könyveid kézzelfogható élménnyé állnak össze\n• Tizenhat vidéknyi térkép és ritka kalóztérkép, amelyeknek pontos helye van a leltárban\n• Háttérben dolgozó okos könyvkincstár, amely nem hagyja elkallódni a megszerzett példányokat\n• A Fedélzet nyolc gombja közül innen nyílik a legcsendesebb, mégis leggazdagabb olvasósarok\n\nItthon sajnos még ritka az a digitális könyves élmény, amely a letöltés után is megbecsüli az olvasót és a szerzőt — pedig a gyűjtögetés öröme pontosan ugyanaz e-könyvnél is, mint papíron.\n\nAz eBookPirates közösségi projektjében épp ezt az otthonos, rendezett könyvtárszoba-hangulatot építjük: ahol az olvasó hanggal és térképpel élő történeteket gyűjthet, a terjesztő nyomon követheti a saját példányait és térképeit, a magyar szerzők pedig egyedi, látványos polcon találkozhatnak a közönségükkel.\n\nTi hogyan rendszerezitek ma a digitális könyveiteket — pontos polcokon és mappákban, vagy már rég elengedtétek a fonalat, és csak a keresőben bíztok?\n\nA teljes Kalauz-epizód itt olvasható: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+    "socials": {
+      "muse_fb_group": "Egy valamirevaló könyvmoly gyűjteni szeret, itthon mégis többnyire szétaprózott mappákban és elfeledett alkalmazásokban porosodnak a digitális köteteink.\n\nÍgy fest egy rendezett digitális gyűjtemény a Könyvtárszobában és a Kincses Leltárban:\n• Saját polcok a névtelen fájllisták helyett — a könyveid kézzelfogható élménnyé állnak össze\n• Tizenhat vidéknyi térkép és ritka kalóztérkép, amelyeknek pontos helye van a leltárban\n• Háttérben dolgozó okos könyvkincstár, amely nem hagyja elkallódni a megszerzett példányokat\n• A Fedélzet nyolc gombja közül innen nyílik a legcsendesebb, mégis leggazdagabb olvasósarok\n\nItthon sajnos még ritka az a digitális könyves élmény, amely a letöltés után is megbecsüli az olvasót és a szerzőt — pedig a gyűjtögetés öröme pontosan ugyanaz e-könyvnél is, mint papíron.\n\nAz eBookPirates közösségi projektjében épp ezt az otthonos, rendezett könyvtárszoba-hangulatot építjük: ahol az olvasó hanggal és térképpel élő történeteket gyűjthet, a terjesztő nyomon követheti a saját példányait és térképeit, a magyar szerzők pedig egyedi, látványos polcon találkozhatnak a közönségükkel.\n\nTi hogyan rendszerezitek ma a digitális könyveiteket — pontos polcokon és mappákban, vagy már rég elengedtétek a fonalat, és csak a keresőben bíztok?\n\nA teljes Kalauz-epizód itt olvasható: https://www.patreon.com/c/u65968802?utm_source=fb_group&utm_medium=kikialto",
+      "fb_page": "Mitől lesz egy digitális könyvespolcból igazi felfedezői kabinet? Kék fényű Hold alatt bekukkantottunk az eBookPirates Könyvtárszobájába és a Kincses Leltár finom fogaskerekei közé. A linket megtaláljátok az első kommentben!",
+      "fb_first_comment": "Olvassátok el a teljes eBookPirates Kalauz-epizódot itt: https://www.patreon.com/c/u65968802?utm_source=facebook_comment&utm_medium=kikialto",
+      "instagram": "Van az a pillanat, amikor a digitális könyvgyűjtés többé nem néma mappák halmaza, hanem valódi, élő Könyvtárszoba — saját polcokkal, kalóztérképekkel és a háttérben csillogó okos könyvkincstárral.\n\nA legújabb eBookPirates Kalauz-részben bekukkantunk a Kincses Leltár finom szerkezetébe. A teljes cikket a Patreon-linkünkön (a bióban) találjátok!\n\n#ebookpirates #digitalisolvasas #ekonyv #konyvtar #konyvgyujtes #magyarolvasok #bookstagramhungary",
+      "threads": "A legtöbb digitális könyvespolc olyan, mint egy ablaktalan raktár: ábécérendbe szedett néma fájlok. Mennyivel jobb, amikor a gyűjtés mögött saját polcok, kalóztérképek és egy okos könyvkincstár zümmög halkan! Bekukkantottunk a Könyvtárszobába: https://www.patreon.com/c/u65968802?utm_source=threads&utm_medium=kikialto",
+      "bluesky": "Egy néma mappa helyett saját polc, kalóztérképek és okos könyvkincstár: bekukkantottunk az eBookPirates Könyvtárszobájába! https://www.patreon.com/c/u65968802?utm_source=bluesky&utm_medium=kikialto",
+      "x": "Miért csak mappákban gyűjtjük a digitális könyveinket, ha lehet saját polcunk és Kincses Leltárunk is? Séta a Könyvtárszoba csendjében: https://www.patreon.com/c/u65968802?utm_source=x&utm_medium=kikialto"
+    },
+    "status": "ARTICLE_READY"
+  },
+  "art_id": "art_20270102_044139_6ddddb",
+  "series": {
+    "sid": "ser_ebookpirates_kalauz",
+    "ep": 45,
+    "chapter_id": "konyvtar_kincsek_kryst_vault",
+    "subtopic": "A Könyvtárszoba csendje és a Kincses Leltár kincsei",
+    "prev_art_id": "art_20270102_040135_8598bf",
+    "prev_ref_code": "K-44",
+    "prev_url": "",
+    "next_hint": ""
+  },
+  "refs": [
+    {
+      "art_id": "art_20261221_223130_39c23d",
+      "ref_code": "K-27",
+      "title": "Derengő konzol és nyolc hívogató gomb: így ébred fel alattad a Fedélzet",
+      "lead": "Kedves Olvtársak! Amikor leszáll a sós alkonyat a kikötő fölé, egyetlen kattintásra feldereng a parancsnoki híd kiber konzolja – a Fedélzet ugyanis csak arra vá",
+      "url": "https://www.patreon.com/u65968802/posts/derengo-konzol-179600788",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 27,
+        "chapter_id": "fedelzet_flotta_hajonaplo",
+        "subtopic": "6.1. Az Interaktív Dokkoló Konzol (`fedelzet_oldal.html`)",
+        "prev_art_id": "art_20261221_220120_2385d2",
+        "prev_ref_code": "K-26",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261214_220134_569b3a",
+      "ref_code": "K-09",
+      "title": "Tizenhat vidék egyetlen zsebben: Meerwolf kapitány és a kiterített világtérkép titka",
+      "lead": "Kedves Olvtársak! Amikor a Félfülű Matyi vitatni merte, hogy Abrigó elfér egy kocsmaszobában, Meerwolf kapitány előhúzta a nagy viaszosvászon térképet, és rögtö",
+      "url": "https://www.patreon.com/u65968802/posts/tizenhat-videk-178824241",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 9,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.2. Abrigó 16 Hivatalos Kanonikus Régiója (`REG-0000-ABRIGO`, 1408×768 világkoordináta-háló)",
+        "prev_art_id": "art_20261214_180041_638768",
+        "prev_ref_code": "K-08",
+        "prev_url": "",
+        "next_hint": ""
+      }
+    },
+    {
+      "art_id": "art_20261213_173446_3786fc",
+      "ref_code": "K-01",
+      "title": "Kék holdfényben születő történetek: ahol a könyveket nem írják, hanem halásszák",
+      "lead": "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba. Olvtársak, induljunk el együtt A",
+      "url": "https://www.patreon.com/u65968802/posts/kek-holdfenyben-178255571",
+      "series": {
+        "sid": "ser_ebookpirates_kalauz",
+        "ep": 1,
+        "chapter_id": "bevezetes_vilag",
+        "subtopic": "1.1. A világ alapkoncepciója: ahol a könyveket nem írják, hanem halásszák",
+        "prev_art_id": "",
+        "prev_url": "",
+        "next_hint": "2. rész: A hajózás és a kikötővárosok kialakulása Abrigón"
+      }
+    }
+  ]
+}
