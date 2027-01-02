@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_044249_fe2e1e",
-  "ts": "2027-01-02T04:42:49+00:00",
+  "id": "pkt_20270102_044754_9ef4fa",
+  "ts": "2027-01-02T04:47:54+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "3bc93bf5",
+  "h": "3e559162",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:42:49+00:00",
+    "updated_at": "2027-01-02T04:47:54+00:00",
     "series_count": 1,
     "article_count": 91,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nDurva, harcias harcost Ram hamar fölemésztÍgy inkább béketűrő és alkalmazkodóKifelé nem mutat erőt és érzelmeketÁm ellenfeléről mindezeket felmériÚgy hárít, ahogy a másiknak legfárasztóbbOda sújt, ahol páncélzata a leggyengébbJó harcos ezért üres kifelé.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nHenim an Sanuka látható élvezettel merítette lábait a forró vízbe, amit a kicsike rézsárkány az előbb okádott a bádoglavór aljába. Tette, mintha észre sem venné a ráncos képű, öreg fejvadász leplezetlen izgalmát: két fiát küldte a balul sikerült hajtóvadás\n\n---\n\n[feltoltesek1.docx]\nMost viszont még odáig sem jutott, hogy záradékolja a jelentését, amikor a belső komon jelezték, hogy azonnali jelenése van a portán. A piros jelzésnek megfelelően, futva érkezett a zsilipelőhöz, ahol elhagyva a máskor kötelező fertőtlenítési lépcsőket, az azonnali áteresztés parancskórját modta be."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nHát persze! Ezért tartja fogva a családomat, ezért akasztotta a nyakamba kolonc papját, ezért intézett el már vagy fél tucat kínnal-keservvel felkutatott kránvérűt, s próbál félreállítani engem is úton, útfélen! Tanító jelleggel! – aztán hirtelen dühödte\n\n---\n\n[feltoltesek1.docx]\nA szivar alakú luxusjárgány ajtaját előzékenyen nyitotta ki előtte a városi tanács egyenruháját viselő férfi, de a határozott udvariasság ugyanannyira volt egyértelmű utasítás, mint rejtett fenyegetés is egyben.\n\n---\n\n[egi_haboru.docx]\nJoe ismét elszámolt magában tízig, miközben azon vacillált, sírjon, vagy röhögjön a dilidoki értetlenségén. Aztán inkább nagyon-nagyon nyugodt hangon, szinte tagolva azt válaszolta:"
       }
     },
     "series": {
