@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_032522_4936e3",
-  "ts": "2027-01-02T03:25:22+00:00",
+  "id": "pkt_20270102_032817_6830a2",
+  "ts": "2027-01-02T03:28:17+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "94f4a2a5",
+  "h": "7253a93d",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:25:22+00:00",
+    "updated_at": "2027-01-02T03:28:17+00:00",
     "series_count": 1,
     "article_count": 87,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nKözben Karas is bekapcsolódott a kutatásba, és előrángatta a kupacba dobált holmik alól azt, aminek a szagát jól ismerte: egy dúsan faragott sétabotot. A sötétbarnára pácolt fán bonyolult levélfonat-minta kígyózott körbe a teljes hosszában. Nem tűnt többnek esztétikus díszítésnél, de Krisztó tudta, hogy sokkal több ennél. Intésére Karas engedelmesen a kezébe adta, ő pedig hümmögve forgatta körbe a gyenge lámpafénynél megvizsgálva a már ezerszer látott sétabotot. A tetején fényesre kopott rézgomb, az alján szaruból kialakított koptató; amióta az eszét tudja, az öreg soha, sehová se ment enélkül. Gondosan maga mellé tette, majd nagy buzgalommal esett neki a többi csomagnak.\n\n---\n\n[teakonyv.docx]\nRhonogul igéje szüli a valóságotElválasztja a láthatót és láthatatlantA létezők szülnek számtalan nem-létezőtElvesztették a láthatatlan ismeretétKépzelt létet álmodnak a valós helyébeNémely létezők a valóságra ébrednekSzavakkal ez nem megtanítható.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Azért alakultunk, hogy mentsük a menthetőt. Gondoltuk, ha gyorsak vagyunk, és széthintjük a sámánok tudását a leszármazottak között, megelőzzük a teljes széthullást: talán a legjobbak megmenekülnek. De a világ sajnos még ennél is gyorsabb volt, s úgy megváltozott, hogy ma már csak holmi ősleletként vagyunk itt. - Nagyot szívott faragott pipáján, és a sárga füst vastag oszlopként tört fel szájából. - De talán hamarosan vége is lesz."
+        "krystohans_mu_resztletek": "[teakonyv.docx]\nHarcosnak jó tanítója csak harcos lehetKi megtanítja a gyakorlás alázatátElsőként nem-használni tanulja meg kardjátMásodiknak győzni tanul kardrántás nélkülHarmadszor tanul kard elleni ürességetNegyedszer stratégiát szerez a víváshozKardja vágásával rendet teremt.\n\n---\n\n[egi_haboru.docx]\n– Persze, addigra kitalál valamit a szüleivel, a barátaival az osztályból, ami hihetőnek tűnik… - Joe hirtelen azt érezte, hogy egy erős kéz grabancon ragadja, és szinte kiemeli az ágyból: – Nem, fiatalember! Ha nem  hajlandó elmondani, mi történt, teszek róla, hogy igen hosszú rehabilitációra küldjék az ACT-be! Hallott már róla, remélem!\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nRaun a partra kecmergett, megvárta, amíg nagyjából kicsurog a víz a nadrágjából, aztán pár lépéssel lentebb ment a sziklafal tetején és áthajolt a perem fölött. Legalább harminc kutya vonított, csaholt morgott és üvöltött alatta. Majd meg ette őket a fene"
       }
     },
     "series": {
@@ -730,7 +730,7 @@
       "H-22": {
         "art_id": "art_20261229_072350_3c7cd5",
         "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -740,7 +740,7 @@
       "H-21": {
         "art_id": "art_20261229_070359_52c4c0",
         "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2730,7 +2730,7 @@
         "priority": 2,
         "title": "Szeletenként eladott mesék – mit ér a kínai regénygép ott, ahol a tollat a NAV méri?",
         "lead": "Egy sanghaji jelentés szerint kínai platformokon fiatal amatőrök tízmilliós eladásokat és milliárdos hallgatottságot termelnek kiadó nélkül, miközben Magyarország még lábjegyzetként sem szerepel a térképen. Utánajártunk,",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_rss_a_novel_way_to_bring",
         "series": null,
         "chapter_id": "",
@@ -2810,7 +2810,7 @@
         "priority": 2,
         "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
         "lead": "Miközben egy szövetségi perben szerzők a Meta könyvletöltéseit felmentő ítélet megfordításáért küzdenek, a magyar és uniós szabályok papíron már szigorú falat húznak az engedély nélküli MI-tanítás elé. A bökkenő csak az,",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_rss_authors_urge_judge_t",
         "series": null,
         "chapter_id": "",
