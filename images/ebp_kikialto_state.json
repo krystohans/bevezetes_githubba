@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_034746_c5a61d",
-  "ts": "2027-01-02T03:47:46+00:00",
+  "id": "pkt_20270102_034849_1fd4b2",
+  "ts": "2027-01-02T03:48:49+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "48bf9507",
+  "h": "8aa98e8f",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -21,9 +21,9 @@
       {
         "id": "art_20270102_034310_9f7db3",
         "t": "A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
