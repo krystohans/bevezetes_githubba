@@ -1,19 +1,19 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_040815_c89de5",
-  "ts": "2027-01-02T04:08:15+00:00",
+  "id": "pkt_20270102_042352_7d6ce0",
+  "ts": "2027-01-02T04:23:52+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "70c7cafd",
+  "h": "f8a2c23c",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:08:15+00:00",
+    "updated_at": "2027-01-02T04:23:52+00:00",
     "series_count": 1,
-    "article_count": 89,
+    "article_count": 90,
     "style_guide": {
       "gem_name": "Krystohans Újságírói GEM",
       "golden_rule": "A mesélés nem jelent hamis információt, és a tényközlés nem jelent poroszos tömörséget.",
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[teakonyv.docx]\nRhonogul törvénye a lét és a változás Aki nem látja rendszerét, vak a világraAki nem hallja harmóniáját, az süketAki nem beszéli nyelvét, néma szenvedőAz ilyen lény nayan: az élet rabszolgájaLétértelme a kínokkal teli szolgálat.Ez az én legfőbb tanításom.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Bocsásson meg, kedves kisasszony - hangja udvarias volt, szinte az irónia határát súrolta -, a mostoha körülményekért, amiben idáig része volt. Meg kell értenie, hogy országom békéjét és házam nyugalmát mindenkivel szemben meg kell védenem, és hát önök betörtek otthonomba. Azonban önök külföldiek, így ennek megfelelően fogok bánni becses személyükkel.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nÖccse, Dardao lovag két esztendeje nyert felvételt az első körbe. Főként a bátyja birtokaiból származó jövedelmekből rendezett pazar vadászatoknak és a szintén ebből a pénzből felfegyverzett bandériumainak szolgálatai útján. Gondolom édesanyja útján  rendezte a kisebb elidegenítéseket, de, ha jól tudom, már elindította az örökösödési kérelmét a kancelláriában is. Most udvartartásom legbefolyásosabb cabraójaként páváskodik, és ha nincs ez a kis malőr, s nem tűnik fel a bátyja néhány hete, mára"
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\ny a pórnép számára ez volt az egyetlen hely, ahonnan betekintést nyerhettek a koronázási szertartásba, most jóformán az egész város ott libegett a vízen. Morceler gyakorlott szeme hamar meglátta, milyen szabályos karéjokban rendeződtek el a vártól távolodv\n\n---\n\n[Olmudreg_hu.docx]\n– Megtanulok bánni én azzal az íjjal! Hessgeron, ugye adsz nekem egyet? – Nagy nehezen talpra kecmergett, hogy a másik vállára tegye a kezét, de rápillantva annak gondterhelt arcára, félbe maradt a mozdulata. – Mi a baj, testvér?\n\n---\n\n[egi_haboru.docx]\n– Üdvözöllek az öregek igazi birodalmában – köszöntötte a belépő fiút. – Te most az első sámánutazásodon vagy. Megjárod a szellemvilágokat, megtapasztalod a hatalmadat, amit ezekben a világokban uralsz, majd visszatérsz az élők közé, hogy tudásoddal oltalmazd a hatalom nélküli testvéreinket."
       }
     },
     "series": {
@@ -628,6 +628,16 @@
       }
     },
     "hypertext_graph": {
+      "H-27": {
+        "art_id": "art_20270102_042313_a5f63d",
+        "title": "A tégla visszacsap: amikor a könyvklub nemcsak olvas, hanem kiadót is alapít",
+        "status": "ARTICLE_READY",
+        "category": "breaking_rss",
+        "priority": 2,
+        "patreon_live_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": []
+      },
       "K-44": {
         "art_id": "art_20270102_040135_8598bf",
         "title": "A kávéházi ajánlás ára, avagy miért nem csak a kassza mosolyog Paideia Könyvszentélyében?",
@@ -1949,6 +1959,79 @@
       }
     ],
     "articles": [
+      {
+        "id": "art_20270102_042313_a5f63d",
+        "ref_code": "H-27",
+        "category": "breaking_rss",
+        "priority": 2,
+        "title": "A tégla visszacsap: amikor a könyvklub nemcsak olvas, hanem kiadót is alapít",
+        "lead": "Egy vaskos orosz nagyregényekre épülő olasz könyvklub megunta a díszletszerepet, és 2027-től saját kiadói márkaként folytatja — de vajon itthon is csak saját pecséttel válhat komoly tényezővé az ajánló?",
+        "status": "ARTICLE_READY",
+        "tid": "thr_rss_nel_2027_mattoni_di_",
+        "series": null,
+        "chapter_id": "",
+        "subtopic": "",
+        "tags": [
+          "ebook",
+          "konyv",
+          "digitalis_olvasas",
+          "konyvklub",
+          "booktok",
+          "kuracio",
+          "ebookpirates"
+        ],
+        "patreon_live_url": "",
+        "patreon_draft_url": "",
+        "fb_group_url": "",
+        "pending_outbound_refs": [],
+        "backfill_patreon_needed": false,
+        "refs": [
+          {
+            "art_id": "art_20261214_163803_cbb0b5",
+            "ref_code": "K-07",
+            "title": "Ahol a fülszöveg nem hazudik, és a jó szó is aranyat ér",
+            "lead": "Az ajánlóból kurátorrá váló közösségi szereplők mellé természetesen fűzhető ez a hivatkozás, ott, ahol arról esik szó, hogy az őszinte ajánlás nem reklámzaj, hanem aranyat érő jó szó két olvasó között.",
+            "url": "https://www.patreon.com/u65968802/posts/ahol-fulszoveg-178696990",
+            "series": null
+          },
+          {
+            "art_id": "art_20261219_010044_167737",
+            "ref_code": "K-15",
+            "title": "Egy korsó mellett a Rózsaszín Gyöngyben: Olvasók, bétázók és jó társaság",
+            "lead": "A zsúfolásig telt bolti könyvklubok hangulatának párhuzamaként érdemes természetesen beleszőni a Rózsaszín Gyöngy Tavernát, mint olyan találkozóhelyet, ahol olvasók és bétázók kötetlen társaságban formálják a könyvek útját.",
+            "url": "https://www.patreon.com/u65968802/posts/egy-korso-es-jo-179515606",
+            "series": null
+          },
+          {
+            "art_id": "art_20261221_231108_e73827",
+            "ref_code": "K-29",
+            "title": "Amikor a ködkürt megszólal: miért nem engedi ki a kikötő magányosan a nagy hajót?",
+            "lead": "A Betűk Tengerének sötétkék vize nem nyílik meg bármelyik kósza szóra: az igazi kalandhoz jó társaság, bizalom és egy meglepően barátságos kikötői rend kell. Ke",
+            "url": "https://www.patreon.com/u65968802/posts/amikor-kodkurt-179123250",
+            "series": {
+              "sid": "ser_ebookpirates_kalauz",
+              "ep": 29,
+              "chapter_id": "fedelzet_flotta_hajonaplo",
+              "subtopic": "6.3. Szigorú Kihajózási Szabályok (`requestDeparture` & `_validateCrewForDeparture`)",
+              "prev_art_id": "art_20261221_225058_78e191",
+              "prev_ref_code": "K-28",
+              "prev_url": "",
+              "next_hint": ""
+            }
+          },
+          {
+            "art_id": "art_20261212_080419_b4bf83",
+            "ref_code": "H-02",
+            "title": "Gőzhajóval a digitális óceánon: 2027-ben e-könyvekkel és LibroSync-kel bővít a Libro.fm",
+            "lead": "A független könyvesboltokat támogató Libro.fm 2027 elején e-könyvekkel is elindul a nagyközönség felé, méghozzá a szöveg és a hang közötti váltást ígérő LibroSy",
+            "url": "https://www.patreon.com/u65968802/posts/gozhajoval-2027-178010924?pr=true&tse=true",
+            "series": null
+          }
+        ],
+        "comments_count": 0,
+        "pending_amendments_count": 0,
+        "created_at": "2027-01-02T04:23:13+00:00"
+      },
       {
         "id": "art_20270102_040135_8598bf",
         "ref_code": "K-44",
