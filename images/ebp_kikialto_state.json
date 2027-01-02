@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_033928_c2c937",
-  "ts": "2027-01-02T03:39:28+00:00",
+  "id": "pkt_20270102_034316_6eadf3",
+  "ts": "2027-01-02T03:43:16+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "9e2a7edf",
+  "h": "0b2cde7b",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20270102_034310_9f7db3",
+        "t": "A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20270102_032314_62ef60",
         "t": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premie",
@@ -38,9 +55,9 @@
       {
         "id": "art_20270102_020305_4f9676",
         "t": "Szürkére hangolt zsebkönyv: mérnöki lázadás a dráguló e-olvasók ellen",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261229_082234_fd664a",
         "t": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőko",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_080213_8821aa",
-        "t": "Amikor a kézirat nem űrlapra kerül, hanem Anonymus Testvér asztalára",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
