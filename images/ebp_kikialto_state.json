@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_035841_cce753",
-  "ts": "2027-01-02T03:58:41+00:00",
+  "id": "pkt_20270102_040308_e45277",
+  "ts": "2027-01-02T04:03:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "e1069e9f",
+  "h": "42379ded",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -18,6 +18,23 @@
     ],
     "cnt": 10,
     "arts": [
+      {
+        "id": "art_20270102_040135_8598bf",
+        "t": "A kávéházi ajánlás ára, avagy miért nem csak a kassza mosolyog Paideia",
+        "st": "ARTICLE_READY",
+        "dec": "NONE",
+        "ms": "NOT_SENT",
+        "tt": null,
+        "tg": [
+          "patreon",
+          "fb_page",
+          "bluesky",
+          "tiktok",
+          "muse"
+        ],
+        "pu": "",
+        "sc": ""
+      },
       {
         "id": "art_20270102_034310_9f7db3",
         "t": "A kopott pendrive és a bérelt mese: búcsút intett az OpenAudible",
@@ -157,23 +174,6 @@
       {
         "id": "art_20261229_084202_f102f7",
         "t": "Kilenc árny egy kötésben: mit lát meg a Papát ítélőszéke ott, ahol a h",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
-        "tt": null,
-        "tg": [
-          "patreon",
-          "fb_page",
-          "bluesky",
-          "tiktok",
-          "muse"
-        ],
-        "pu": "",
-        "sc": ""
-      },
-      {
-        "id": "art_20261229_082234_fd664a",
-        "t": "Előbb a térkép, aztán a tintatartó: mi zajlik öt Tálentumért a Felhőko",
         "st": "ARTICLE_READY",
         "dec": "NONE",
         "ms": "NOT_SENT",
