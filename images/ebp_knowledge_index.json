@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_040311_b8dd49",
-  "ts": "2027-01-02T04:03:11+00:00",
+  "id": "pkt_20270102_040315_598ea2",
+  "ts": "2027-01-02T04:03:15+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "0b1a1c90",
+  "h": "d04bf620",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:03:10+00:00",
+    "updated_at": "2027-01-02T04:03:15+00:00",
     "series_count": 1,
     "article_count": 89,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nAz éji zivatar rövid volt és alapos; végigöntözte a hegyek hátán nyújtózó fákat, átsuhant a völgy fölött, nedves csillogást adott a feketén komorló kőtoronynak, százezer ujjával bekopogott minden ház tetején. Szelíd áldásából a reggel felékszerezéséhez hát\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Elő. Amikor még többen voltunk, ez még nem is volt akkora gond. De tudod, ebből tartjuk fenn magunkat. Régen nem volt kétezer dollár egy tagdíj, de nem is hetven-nyolcvan tanítványunk volt.\n\n---\n\n[egi_haboru.docx]\n– Inkább mi. A Nemzeti Nyomozóiroda szeretne tudni tőled pár dolgot a baleseteddel kapcsolatban. Talán már hallottad, hogy kétszáztizenhét ember maradt ott abban a szörnyű tragédiában, köszönhetően annak, hogy a buszotok belerohant egy vegyszerszállító tanker-kamionba. Egész Ausztrália szeretné tudni, miért kellett ennek bekövetkeznie. És te, Joe, ebben fogsz segíteni nekünk!\n\n---\n\n[Olmudreg_hu.docx]\nTrritokk erre sem volt felkészülve. Bár a múltkori tapasztalatai alapján úgy érezte, jobban tenné, ha a félreértések elkerülése végett kerülné a rövid, katonás jelentést, így, a beosztottjai előtt mégsem akart nekilátni fecsegni. Végül is ő az, aki elvárja tőlük a rövid, lényegre törő válaszokat. Azért belekezdett."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fülsiketítő ar riyádi reptéren még hamar sikerült taxit fogniuk, de az autóbérléssel eltöltöttek egy fél napot. A rozzant tragacs négy kanna benzint evett meg alattuk, mire elvitte őket a háromszáz kilométerre fekvő Harad városába. A sivatagi koszfészek volt az utolsó civilizált település, amit maguk mögött hagytak. Innentől a helyi térképek is karavánutakat és oázisokat jelöltek. Hagyták a fenébe az olvashatatlan útjelző táblákat és inkább tájolóval, kilométerszámlálóval követték a térképen, hogy hol járhatnak épp. Végül csak rákényszerültek, hogy a sivatagban éjszakázzanak. Reggelre majdnem olyan rozzantak lettek, mint az autójuk.\n\n---\n\n[feltoltesek1.docx]\nSzerencsére alig néhány percig kellett élveznie ezt a giccses illúziót, mivel egy erős lassulás után ismét nyilt az ajtó, és most kifelé invitálták ugyanazzal a határozot udvariassággal.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\nUtasítottam egy szolgát, hogy készítsen nekem fürdőt, és ebédet – válaszolt az őrparancsnok rekedtes, fakó hangon. – Mikor megtudtam, hogy legalább egy órát várnom kell még rá, kértem, hogy vezessenek a szobámba, ahol lepihenhetek. Már majdnem aludtam, a"
       }
     },
     "series": {
