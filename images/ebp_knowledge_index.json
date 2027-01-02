@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_034328_0bb6ac",
-  "ts": "2027-01-02T03:43:28+00:00",
+  "id": "pkt_20270102_034408_f2cee4",
+  "ts": "2027-01-02T03:44:08+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "32e28ec1",
+  "h": "543a15b9",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:43:28+00:00",
+    "updated_at": "2027-01-02T03:44:08+00:00",
     "series_count": 1,
     "article_count": 88,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nyanis nem volt. A falakon körben fáklyák sorakoztak, amiket azonban napjában csak egyszer, a reggelitől ebédig húzódó, majd' hatórás kiképzésen égettek. Ezeket az edzéseket Raun Sh’Orta személyesen tartotta, s a corga asszonyainak száján az a mende-monda j\n\n---\n\n[Olmudreg_hu.docx]\nHiába spricceltek szét, ekkorra már megvolt az áldozata. Olmud elkeseredetten engedte útjára a következő nyílvesszőt, de Hulesen már nem segíthetett. A megsebzett quetter rongyként dobta arrébb a kitört nyakú elfet és máris a nekirontó Húhózt csapta meg. A lány vérpermetet fröccsentve csapódott egy fának, majd csuklott élettelenül a tövébe. A látottakon ledermedő elfek saját végzetüket nézhették végig. A következő pillanatban ugyanis a vérgőzös quetter szörnyű ordítással vetette magát közéjük. Két mancsával csapkodva osztotta a halált maga körül.\n\n---\n\n[teakonyv.docx]\nKövetőknek nem kellenek írott törvényekErkölcsük mondja meg hogyan, mit dolgozzanakA tanítók felemelik a tévelygőketA vezetők példájukkal utat mutatnakNayanok rettegik Rhonogul bölcsességétSzolgálnak inkább, hogy elkerüljék igazátNayannak fontos az írott törvény."
+        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[teakonyv.docx]\nHa kapod a rosszat, akkor tudod, mi a jóHa megkapod a jót, nem tudod meg, mi a rosszEzért ismerhető csak kínokon át az útAmi a kiemelkedettséghez elvezetÍgy lelheted meg múlhatatlan értékeidMikért érdemes véred áldozva küzdenedEttől a kiemelkedés útja.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Természetesen. Az erős érzelmeket, zaklatott gondolatokat mindig megérzem, tisztán látom. Igaz, csak akkor, ha az a valaki eléggé figyelmetlen, vagy feszélyezetlen hozzá, hogy hagyja szétterjedni ezeket."
       }
     },
     "series": {
@@ -631,7 +631,7 @@
       "H-25": {
         "art_id": "art_20270102_032314_62ef60",
         "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -1994,7 +1994,7 @@
         "priority": 2,
         "title": "Stáblista utáni éhség: miért csattan be a digitális ajtó pont a premier éjszakáján?",
         "lead": "Elég egyetlen jól sikerült sorozatpremier, hogy emberek milliói azonnal könyvet akarjanak — lehetőleg még azelőtt, hogy kihűlne a kanapén maradt pattogatott kukorica. Kár, hogy a lelkesedés sebességéhez a kiadói jogok és",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_harry_potter_drama_s",
         "series": null,
         "chapter_id": "",
