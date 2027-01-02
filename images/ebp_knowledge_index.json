@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_042352_7d6ce0",
-  "ts": "2027-01-02T04:23:52+00:00",
+  "id": "pkt_20270102_042357_65beaa",
+  "ts": "2027-01-02T04:23:57+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "f8a2c23c",
+  "h": "5257fea4",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T04:23:52+00:00",
+    "updated_at": "2027-01-02T04:23:57+00:00",
     "series_count": 1,
     "article_count": 90,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[feltoltesek1.docx]\nA NIT a maga nemében egyedülálló volt: virtuális világok ezreit fejlesztette a Terra néven közismert globális operációs rendszerére, és ezeken mindenki tetszés szerinti virtuális személyiséggel lehetett jelen. Szabályok természetesen vannak, de az élet bármely területét megkönnyítette, hogy egy virtuális térből lehet megoldani az élet kihívásait. Más cégek csak a gyenge utánzataikkal próbálkozhattak, ha egyátalán eljutottak a trinális programozás alapjaiig. Az egyetlen esélyt csak az jelentette a piacon, ha valami teljesen újat tudnak kitalálni a trinális programozás területén.\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\ny a pórnép számára ez volt az egyetlen hely, ahonnan betekintést nyerhettek a koronázási szertartásba, most jóformán az egész város ott libegett a vízen. Morceler gyakorlott szeme hamar meglátta, milyen szabályos karéjokban rendeződtek el a vártól távolodv\n\n---\n\n[Olmudreg_hu.docx]\n– Megtanulok bánni én azzal az íjjal! Hessgeron, ugye adsz nekem egyet? – Nagy nehezen talpra kecmergett, hogy a másik vállára tegye a kezét, de rápillantva annak gondterhelt arcára, félbe maradt a mozdulata. – Mi a baj, testvér?\n\n---\n\n[egi_haboru.docx]\n– Üdvözöllek az öregek igazi birodalmában – köszöntötte a belépő fiút. – Te most az első sámánutazásodon vagy. Megjárod a szellemvilágokat, megtapasztalod a hatalmadat, amit ezekben a világokban uralsz, majd visszatérsz az élők közé, hogy tudásoddal oltalmazd a hatalom nélküli testvéreinket."
+        "krystohans_mu_resztletek": "[Kopott_dicsfeny_lektoralt.rtf]\nndége a hídtartó cölöphöz kötözte lovát, majd felhúzott felleghajtószegéllyel, kimért léptekkel átkelt a hangosan dübörgő patak felett. Úgy tűnt, mintha vízen járna; sarkantyús lovaglócsizmája bokáig merült a rohanó tajtékok közé. Buthell tiszteletadó megh\n\n---\n\n[egi_haboru.docx]\nJoe elképzelte az anyját, magas, erős alakját, azzal az élénkvörös, hosszú hajjal, amivel általában ámulatba ejtette maga körül a férfiakat. Természetesen az apja is ezek közé a férfiak közé tartozott, immár több mint tizenöt éve. Csak őt még külön megbabonázta az anyja azokkal a világító zöldeskék szemeivel is, így aztán ennek eredményeként lett ő, Joe Scarrey. Apja soha nem is titkolta, hogy boszorkánynak tartja a nőt, akit úgy vett el feleségül egyetlen hónap ismeretség után, hogy előtte még egyáltalán nem tervezett házasságot, soha ebben az életben. Viszont ez a szerelmi bűbáj töretlenül kitartott már másfél évtizede, Joe pedig többször ráébredhetett, hogy iszonyú szerencsés, amiért ilyen szülei vannak. Főleg az anyját, Lisát csodálta, mert úgy gondolta, nem lehet semmi elviselni az apját, amikor hetekig jóformán csak enni és aludni jár ki egy-egy műve megírása alatt, és olyankor még"
       }
     },
     "series": {
