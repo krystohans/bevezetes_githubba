@@ -1,0 +1,19 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_031751_b3a94e",
+  "ts": "2027-01-02T03:17:51.485307Z",
+  "src": "indy",
+  "dst": "kikialto",
+  "op": "ACK",
+  "tid": "thr_rss_authors_urge_judge_t",
+  "ref": "pkt_20270102_031459_642d4b",
+  "d": {
+    "ack_of": "pkt_20270102_031459_642d4b",
+    "muse_status": "PENDING",
+    "art_id": "art_20261229_070359_52c4c0",
+    "ref_code": "H-21",
+    "note": "H-21 ARTICLE_PKG ujrakuldes atveve 2027-01-02 04:16 CET figyelo: Az ingyen elolvasott konyvespolc (art_20261229_070359_52c4c0), ismert cikk, auto_publish_authorized=false, utemezes/user_approved jeloles nincs, kep a randihelyen, video missing. Gomb nelkuli kuldes, AUTO_APPROVE 88 nem Tamas engedelye, publikacio nem indul, csatornalepes nincs. Tamas engedelyezesere/utemezesere var. Ma Priori1 N-10 05:55 (Threads reggelig parkol), K-13 15:45 Europe/Budapest."
+  },
+  "h": "77b6f2cf"
+}
