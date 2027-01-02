@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_073952_503339",
-  "ts": "2027-01-02T07:39:52+00:00",
+  "id": "pkt_20270102_145200_92bc65",
+  "ts": "2027-01-02T14:52:00+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "9f5ca7af",
+  "h": "d7a53f3f",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T07:39:52+00:00",
+    "updated_at": "2027-01-02T14:52:00+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Olmudreg_hu.docx]\nHessgeronnak egyszeriben elment a kedve a további kérdezősködéstől. Nyakába szedte a lábát. Így is majdnem felkapta a fák közé betörő szél. Körülötte recsegett-ropogott minden, levelek és ágak süvítettek el a füle mellett.\n\n---\n\n[Alomba_ebredve(munka).docx]\nAnne nem is figyelt a válaszra, előre tudta, hogy hazugságot fog kapni. A nyert időt inkább arra használta, hogy sebesen számba vegye a lehetőségeket. Túl nagy a távolság, nem tud üzenni a Bírónak, rajta múlik két másik ember élete, és ami a legfontosabb: így fontos információkhoz juthat, melyeknek megszerzéséért elindultak. Olyan csapda volt ez, amiből nem látott kiutat.\n\n---\n\n[teakonyv.docx]\nA kiemelkedett nem gyűjt talmi kincseketNem küzd semmiért, mit megtartani nem lehetNem pazarolja erejét méltatlanokraNem töri magát evilági hatalomértEzek mind sallangok, járulékok az útonA fejlődése útján járva tapadnak ráTűri, miként csizmáján a sarat.\n\n---\n\n[feltoltesek1.docx]\nA városban egyetlen jobb programozó orvos akadt Péternél. Az ő tudományos munkatársaként ismerte az idősödő hölgyet és ennél közelebb sohasem jutott a zseni személyiségéhez. Péterben lobot vetett a szakmai szenvedély, amint felismerte, micsoda lehetőség kínálkozik."
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\nA fiú elvesztésének gondolatától fizikai rosszullét hullámzott rajta végig. Lábai megremegtek, jeges tüskeként szúrt szívébe a hírtelen rátörő félelem. Nyílt az ajtó, s a lány képtelen volt leplezni ijedelmét. Ostorcsapáként vágott bele valami negatív érzés, mikor  a belépő felé fordult.\n\n---\n\n[feltoltesek1.docx]\nA harmadik cigarettájára gyújtott rá, de a keze még mindig úgy remegett, mint húsz perccel ez előtt. A nikotin bódulata most nem segíthetett. Akárcsak a korosodó ribanc, aki most állt fel a térdelésből, fénylő arcán olyan üdvözült mosollyal, mintha mindaz, amit elért Péternél, neki is földöntúli gyönyörrel járna. Miközben az arcát kéjesen törölgetve kilépett a homályfalon keresztül, nem hagyott mást hátra, mint megbánást a kétségek mardosta lélek mélyén. Péter már számtalanszor elhatározta, hogy megszabadul ettől a gyerekes bosszújától, de aztán mégsem törölte a századokkal ezelótt dívó, rikító rongyokba, neccharisnyába öltöztetett, kiélt kéjszolgát, akit annak idején a volt tanárnője hasonmásának pogramozott. Kizárólag privát célokra. A kicsinyes bosszú még ennyi év után is gyakran esett jól mindazokért a fusztrációkért, amiket ez a túl jó nevű magántanár okozott neki.\n\n---\n\n[teakonyv.docx]\nFő eszközöd fejlődésedben az értemMindenben lássad a természet logikájátLegyél óvatos, figyelmes a túlélésértHajlékony, szívós, igénytelen céljaidértSzerény, láthatatlan a függetlenségedértKiteljesedésedet a célhozérésigRam erejével alakíthatod."
       }
     },
     "series": {
@@ -311,7 +311,7 @@
             "chapter_id": "kezdo_lepesek_belepes",
             "subtopic": "2.3. Leléptetés (Fiók végleges törlése)",
             "url": "",
-            "status": "SENT_TO_MUSE"
+            "status": "BUSY"
           },
           {
             "art_id": "art_20261218_000110_09a619",
@@ -1332,14 +1332,12 @@
       "K-13": {
         "art_id": "art_20261217_150049_7619d2",
         "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "category": "series_kalauz",
         "priority": 3,
         "patreon_live_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-12"
-        ]
+        "pending_outbound_refs": []
       },
       "N-03": {
         "art_id": "art_20261217_045549_2f1491",
@@ -6899,7 +6897,7 @@
         "priority": 3,
         "title": "Kikötői szabadság és a tízperces búcsú: így működik a leléptetés a Kozmikus Terminálon",
         "lead": "Minden igazán jó utazás úgy kezdődik, hogy a kapitány az indulás előtt az utolsó csavarig szemügyre veszi a gőzhajót – beleértve azt a kis rézveretes ajtót is, amelyen át bármikor partra lehet szállni. Abrigó tengeri és ",
-        "status": "SENT_TO_MUSE",
+        "status": "BUSY",
         "tid": "thr_kalauz_ep13",
         "series": {
           "sid": "ser_ebookpirates_kalauz",
@@ -6924,9 +6922,7 @@
         "patreon_live_url": "",
         "patreon_draft_url": "",
         "fb_group_url": "",
-        "pending_outbound_refs": [
-          "K-12"
-        ],
+        "pending_outbound_refs": [],
         "backfill_patreon_needed": false,
         "refs": [
           {
