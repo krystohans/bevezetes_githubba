@@ -1,14 +1,14 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_033631_65bd88",
-  "ts": "2027-01-02T03:36:31+00:00",
+  "id": "pkt_20270102_033814_b4fb24",
+  "ts": "2027-01-02T03:38:14+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "SYNC_STATE",
   "tid": "",
   "ref": "",
-  "h": "4e346fac",
+  "h": "9e2a7edf",
   "d": {
     "auto_pub": true,
     "tt_handle": "krystohans",
@@ -123,9 +123,9 @@
       {
         "id": "art_20261229_090332_7a19a1",
         "t": "A nagy lakatpánik, avagy mi marad a polcodon, ha a digitális főbérlő k",
-        "st": "ARTICLE_READY",
-        "dec": "NONE",
-        "ms": "NOT_SENT",
+        "st": "SENT_TO_MUSE",
+        "dec": "APPROVED",
+        "ms": "PENDING",
         "tt": null,
         "tg": [
           "patreon",
