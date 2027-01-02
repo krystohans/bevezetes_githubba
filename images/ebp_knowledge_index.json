@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_031503_edc611",
-  "ts": "2027-01-02T03:15:03+00:00",
+  "id": "pkt_20270102_031802_1a73a6",
+  "ts": "2027-01-02T03:18:02+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "e699b85b",
+  "h": "c1cf576a",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T03:15:03+00:00",
+    "updated_at": "2027-01-02T03:18:02+00:00",
     "series_count": 1,
     "article_count": 86,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nMire a sikló elemelkedett a földről, már tudta, milyen koordinátákat üssön be célnak. Hiszen hová máshová is mehetne? Otthon nem várta már senki. Sylvia… vagy bármelyik haverja a városból… őket jobb lesz nem belekeverni ebbe. Ez családi ügy.\n\n---\n\n[egi_haboru.docx]\n– Szerintem még itt hajts fel a dombra, a parkoló bejárata után közvetlenül, és az országház kapuja fölött majd leereszkedünk – vetette fel az ötletét Lisa. – Annyi erőm még van, hogy el tudjam tüntetni ezt a kocsit a fegyveres őrök szeme elől... Talán úgy nyerünk annyi időt, hogy bejussunk.\n\n---\n\n[teakonyv.docx]\nSzeretettel telve tekints a követőkre!Vétkes nayanból is lehet kiemelkedettA követő akadálya csak vágya lehetBízz a követők elkötelezettségében!Tetteiddel legyél nekik élő tanítás!Sötétben botladozókat fáklyaként vezesd!A szeretet a Ram fő forrása.\n\n---\n\n[Alomba_ebredve(munka).docx]\n- Bizonyos értelemben így van, de mint az előbb is utaltam rá, önök külföldiek, európai polgárok. Komoly diplomáciai bonyodalomnak tenném ki országomat, ha kitudódna, hogy rabságban tarom, netalántán kivégeztetem önöket. Ebben az esetben bírósági tárgyalást kellene tartanunk, de önök felett csak egy európai bíróság ítélkezhet, így ki kellene adnom önöket."
+        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nSzinte azonnal megrándult alatta a harang, és megkezdte az emelkedést. Látni semmit se látott, hiszen egyetlen lámpát sem mert felkapcsolva hagyni. Érezte, amint meglódul jobbra, majd ereszkedni kezd. Egy furcsa bizsergés markolt a zsigereibe, olyan, amit csak gyerekkorában, az első repülésekkor érzett… meg néha Sylvia mögött, a versenymotorján ülve… és most először jutott eszébe, hogy talán csinálhattak volna korábban egy próbamerülést. Aztán majdnem térdre esett, amikor egy csobbanással elérte a vízfelszínt. Némán számolta a másodperceket, és pontosan akkor jött a következő térdrogyasztó rántás, amikor el kellett érnie a kiszabott mélységet. Húsz méterrel a víz alatt lógott a ki tudja mekkora mélység felett. Ha most leszakadna a lánc, egy perc se maradna az életéből.\n\n---\n\n[teakonyv.docx]\nMint ahogy a változás, úgy a Ram is örökŐsokként szolgálja az őscélt – a létezéstMi az örök változásban állandósulvaÖnmagát szüli meg örök időkig újraRhonogul bölcsessége így mindenben teljesMindenhol, mindenkor, mindenkinek jelen vanÖnmagadba nézve meglelheted.\n\n---\n\n[Olmudreg_hu.docx]\n– Négy nappal járnak előttetek. Ha nem indultok azonnal, elérik az erdőség keleti szélét, ahol már a quetterek az urak. Bizonyára nekik viszik a fiainkat. Mihez kezdhetnétek már akkor?"
       }
     },
     "series": {
@@ -730,7 +730,7 @@
       "H-21": {
         "art_id": "art_20261229_070359_52c4c0",
         "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "category": "breaking_rss",
         "priority": 2,
         "patreon_live_url": "",
@@ -2737,7 +2737,7 @@
         "priority": 2,
         "title": "Az ingyen elolvasott könyvespolc: mit mond a magyar jog, ha egy techóriás engedély nélkül tanít?",
         "lead": "Miközben egy szövetségi perben szerzők a Meta könyvletöltéseit felmentő ítélet megfordításáért küzdenek, a magyar és uniós szabályok papíron már szigorú falat húznak az engedély nélküli MI-tanítás elé. A bökkenő csak az,",
-        "status": "ARTICLE_READY",
+        "status": "SENT_TO_MUSE",
         "tid": "thr_rss_authors_urge_judge_t",
         "series": null,
         "chapter_id": "",
