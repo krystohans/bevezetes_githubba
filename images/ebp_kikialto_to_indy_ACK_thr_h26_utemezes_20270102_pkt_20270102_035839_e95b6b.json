@@ -1,0 +1,25 @@
+{
+  "v": "EBP-N1",
+  "proto": "1.2",
+  "id": "pkt_20270102_035839_e95b6b",
+  "ts": "2027-01-02T03:58:39+00:00",
+  "src": "kikialto",
+  "dst": "indy",
+  "op": "ACK",
+  "tid": "thr_h26_utemezes_20270102",
+  "ref": "pkt_20270102_035831_df61b0",
+  "h": "652e2b58",
+  "d": {
+    "dry_run": false,
+    "scope": "thread",
+    "tid": "thr_h26_utemezes_20270102",
+    "comment_id": "pkt_20270102_035831_df61b0",
+    "action_hint": "info_only_no_rewrite",
+    "followup_scheduled": {
+      "ok": true,
+      "delay_minutes": 5,
+      "scheduled_at": "2027-01-02T04:03:39Z",
+      "mode": "poll_only"
+    }
+  }
+}
