@@ -1,17 +1,17 @@
 {
   "v": "EBP-N1",
   "proto": "1.2",
-  "id": "pkt_20270102_165528_13a416",
-  "ts": "2027-01-02T16:55:28+00:00",
+  "id": "pkt_20270102_170804_b6d192",
+  "ts": "2027-01-02T17:08:04+00:00",
   "src": "kikialto",
   "dst": "all",
   "op": "KNOWLEDGE_R",
   "tid": "",
   "ref": "",
-  "h": "2617cea4",
+  "h": "a301d404",
   "d": {
     "proto": "1.2",
-    "updated_at": "2027-01-02T16:55:27+00:00",
+    "updated_at": "2027-01-02T17:08:04+00:00",
     "series_count": 1,
     "article_count": 92,
     "style_guide": {
@@ -120,7 +120,7 @@
           "Képzeljetek el egy végtelen, kéklő óceánt, amelynek csendes öbleiben nem halak, hanem suttogó, ősi történetek akadnak a hálóba.",
           "Kedves Olvtársak! Ma lépjünk ki a mólóra, és nézzük meg, miféle különös tenger mossa ezeket a partokat."
         ],
-        "krystohans_mu_resztletek": "[Konyvhalaszok-Ok3.docx]\nVégre a másik reflektor világítani kezdett! Körülötte a tenger hártyadaraboktól szűrkés, zavaros vize látszott mindenütt. Alig két-három méterig látott bele, utána mindent eltakartak a lebegő cafatkák. Krisztó bosszankodva lépett a reflektor irányítókarjához, és kezdett pásztázni minden irányba, de hiába: csak annyit tudott kideríteni, hogy a másik reflektornak beszakadt az üvege a túlnyomástól, és attól lett zárlatos. Minden mást elnyelt a zavaros víz. De hát hogyan lehet ilyen mélységben még ilyen sok hártya?\n\n---\n\n[egi_haboru.docx]\nAz égető érzés akkor lepte meg, amikor utat engedve a tudatának, megpróbálta megnézni, hol van. Azonban hiába próbálta kinyitni, olyan heves fájdalom tépett a szemébe, ami ledermesztette. Amikor pedig ösztönösen összeszorította volna a szemhéját, a lüktető fájdalom az arcából lobbant a fejébe. Kis híján újra visszaájult, ám csak erőt vett magán. A fülében zúgó vér zaján túl először csak halk háttérzörejként, majd egyre kivehetőbben, emberi beszédet kezdett hallani:\n\n---\n\n[Kopott_dicsfeny_lektoralt.rtf]\ndzsad vérvonalat visznek, és ragaszkodnak hagyományaikhoz, közmegvetésnek teszik ki magukat. Kényszerítve vannak a sötét hitet követni, de néha ez még kevés hozzá, hogy a közutálat ne csapjon át véres leszámolásokba. A tetovált homlokú papok is előszeretet"
+        "krystohans_mu_resztletek": "[Alomba_ebredve(munka).docx]\n„Ennyire biztos lenne a dolgában?” - vetődött fel Anneban a kérdés, miközben követte az érthetetlen nyelven fecsegő nőszemélyeket. Nehéz illatuk nyomán még percek múlva is visszatalált volna a terembe. A szobája, amibe vezették egyszerre volt modern és kényelmes. Nyomát sem mutatta az európai agyban megképződő keleti kényelemnek. Hangulatos volt, de cseppet sem otthonos. Marianne természetesen nem volt itt. Kísérői halandzsáztak neki valamit, majd kis meghajlással távoztak. Mély, megadó sóhajjal vetette bele magát az egyik karszékbe, s megpróbált elkészülni az előtte álló három hónapra.\n\n---\n\n[teakonyv.docx]\nA harcos parancsa mint a mozdulatlan föld:Sziklába vésett napfény minden rendfokozatCsend és fegyelem tesz süketté ellenségetAki vét ez ellen, életével tartozikÁrulónak családja is halállal lakolA sereget Ram ereje tartja gyomtalanA Ram és föld parancsa egy törvény.\n\n---\n\n[feltoltesek1.docx]\nMégis, az egyszerű tagadás helyett napról napra ezt a könnycseppnyi súlyt kereste a kódok között, mert tudta, ha mégis van értelme, ha mégis van lélek a Terrán, neki egyet meg kell szabadítania onnan. Bármi áron.\n\n---\n\n[Olmudreg_hu.docx]\nNem vett tudomást a feléledt városról, és a még mindig óvatos patkányokként előmerészkedő lakosok eget kutató pillantásairól sem. Az, ahogyan rá néznek, már egyáltalán nem érdekelte."
       }
     },
     "series": {
